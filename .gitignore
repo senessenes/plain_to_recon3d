@@ -10,3 +10,10 @@ models/*
 
 # Local backups
 backups/
+
+# KEGG data (copyright Kanehisa Laboratories; REST API for academic use only) and the training files built from it.
+# Recreate with scripts/data/fetch_kegg_compounds.py, then scripts/train/prepare_ce_data.py and prepare_listwise_data.py.
+data/kegg_compounds.tsv
+data/ce_train*.jsonl
+data/ce_val*.jsonl
+data/ce_listwise_*.jsonl

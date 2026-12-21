@@ -1,0 +1,11 @@
+query,status,base_id,recon_name,probability,p_none,review_reasons,source,decision,note,list_parts,alt1_base_id,alt1_name,alt1_probability,alt2_base_id,alt2_name,alt2_probability,alt3_base_id,alt3_name,alt3_probability
+L-Glutamine,AUTO,gln__L,L-Glutamine,0.9996,0.0002,,model,,,,gln__L,L-Glutamine,0.9996,glu__L,L-Glutamate,0.0001,gluglu,Glutamyl-Glutamate,0.0001
+Grape sugar,AUTO,glc__D,D-Glucose,0.9761,0.0229,,model,,,,glc__D,D-Glucose,0.9761,sucr,Sucrose C12H22O11,0.0007,malt,Maltose C12H22O11,0.0001
+Citric acid,AUTO,cit,Citrate,0.9992,0.0006,,model,,,,cit,Citrate,0.9992,icit,Isocitrate,0.0001,2mcit,2-Methylcitrate,0.0001
+"2,5-Diaminovaleric acid",AUTO,orn,Ornithine,0.9839,0.0141,,model,,,,orn,Ornithine,0.9839,5a2opntn,5-Amino-2-oxopentanoate,0.0010,orn__D,D-Ornithine,0.0005
+Lactic acid,AUTO,lac__L,L-Lactate,0.9993,0.0006,,model,,,,lac__L,L-Lactate,0.9993,lald__L,L-Lactaldehyde,0.0001,vanillac,Vanil-Lactate,0.0000
+"Glycine, 3TMS",AUTO,gly,Glycine,0.9996,0.0001,,model,,,,gly,Glycine,0.9996,glygly,Glycylglycine C4H8N2O3,0.0001,glyb,Glycine betaine,0.0000
+dGMP,AUTO,dgmp,DGMP C10H12N5O7P,0.9999,0.0001,,model,,,,dgmp,DGMP C10H12N5O7P,0.9999,gmp,GMP C10H12N5O8P,0.0000,35cgmp,"3',5'-Cyclic GMP",0.0000
+Hexadecanoic acid,AUTO,hdca,Hexadecanoate (n-C16:0),0.8781,0.0351,,model,,,,hdca,Hexadecanoate (n-C16:0),0.8781,caproic,Caproic Acid,0.0281,hdcea,Hexadecenoate (n-C16:1),0.0251
+Thalidomide;Thymidine;Telbivudine,REVIEW,thymd,Thymidine C10H14N2O5,0.9994,0.0002,several_names_in_query,model,,,Thalidomide -> - | Thymidine -> thymd 1.00 | Telbivudine -> -,thymd,Thymidine C10H14N2O5,0.9994,,,,,,
+Caffeine,UNMATCHED,,,0.0000,0.9952,,model,,,,hmcr,Homocitrulline,0.0008,coke,Cocaine,0.0006,chol,Choline C5H14NO,0.0003

@@ -16,6 +16,7 @@ python3 -m venv .venv
 
 - Sadece CPU ile çalışacaksanız, daha küçük olan CPU sürümü torch'u önce kurabilirsiniz: `.venv/bin/pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu`.
 - Model ağırlıkları (~420 MB CE + ~420 MB SapBERT) ilk çalıştırmada indirilir.
+- **KEGG verisi repoda yok.** `data/kegg_compounds.tsv` ve ondan üretilen eğitim dosyaları (`data/ce_*.jsonl`) git'e konmuyor. KEGG'in telif hakkı Kanehisa Laboratories'e ait ve REST API'si yalnızca akademik kullanıcıların akademik kullanımı için sunuluyor. Bu dosyalar yalnızca modeli yeniden eğitmek ve tarihsel sentetik test setini yeniden üretmek için gerekli; `reconcile.py` ve gerçek veri değerlendirmeleri bunlara ihtiyaç duymaz. KEGG koşulları kullanımınıza izin veriyorsa şu komutla indirebilirsiniz: `.venv/bin/python scripts/data/fetch_kegg_compounds.py`. KEGG sürekli güncellendiği için yeni bir indirme, yayınlanan modelin eğitildiği kopyadan (19.713 bileşik) farklı olabilir.
 
 ## Hızlı Kullanım (`reconcile.py`)
 
@@ -285,6 +286,7 @@ Düzeltilmiş isim temizleme, ID kısayolu giderilmiş listwise gruplar ve `eval
 **Sonuç:** Fark tüm metriklerde güven aralıklarının içinde (tek tohum, 798 sorgu). Sıralamada `kegg_real_diff` +1.3–1.9 puan ve tuzak reddinde küçük bir artış var, eşikli recall'da küçük bir düşüş var; anlamlı bir iyileşme ya da kötüleşme yok. v2, doğru aday metinleriyle ve kısayolsuz eğitildiği için tutarlılık açısından tercih edilebilir, ancak performans iddiası için tohum tekrarları ve eşleştirilmiş bir test (sorgu bazlı McNemar) gerekir. Darboğaz CE değil: sözlükte olmayan semantik sinonimler (`kegg_real_diff` holdout ~%71–73) ve kalibrasyon (top-1 ECE ~0.07–0.09).
 
 ```bash
+.venv/bin/python scripts/data/fetch_kegg_compounds.py   # data/kegg_compounds.tsv (repoda yok; KEGG akademik kullanım koşulları)
 .venv/bin/python scripts/train/prepare_ce_data.py --train-out data/ce_train_v2.jsonl --val-out data/ce_val_v2.jsonl
 .venv/bin/python scripts/train/prepare_listwise_data.py --in-train data/ce_train_v2.jsonl --in-val data/ce_val_v2.jsonl \
     --out-train data/ce_listwise_train_v2.jsonl --out-val data/ce_listwise_val_v2.jsonl
@@ -516,6 +518,7 @@ plain_to_recon/                        (proje kökü)
 │   └── hub.py                         # Eksik CE ağırlıklarını Hugging Face'ten indirir (sabit commit)
 ├── scripts/
 │   ├── data/
+│   │   ├── fetch_kegg_compounds.py    # KEGG bileşik adları -> data/kegg_compounds.tsv (git'te yok)
 │   │   ├── build_chebi_synonyms.py    # ChEBI names.tsv.gz -> offline Recon3D sinonim tablosu
 │   │   ├── build_test_dataset.py      # test_1000 üreticisi (tarihsel)
 │   │   ├── build_eval_splits.py       # Dev/test ayrımı, tekrar sorgular, doğrulanmış tuzaklar
@@ -552,7 +555,9 @@ plain_to_recon/                        (proje kökü)
 │   ├── real/                         # Ham MAF satırları, puanlanmış adlar, hata dosyaları
 │   ├── recon3d_chebi_synonyms.json   # Offline ChEBI sinonim tablosu
 │   ├── recon3d_sapbert_fp16.npz      # Önceden hesaplanmış Recon3D vektörleri
-│   └── test_1000.csv                 # Tarihsel held-out test seti
+│   ├── test_1000.csv                 # Tarihsel held-out test seti
+│   ├── kegg_compounds.tsv            # git'te yok: fetch_kegg_compounds.py ile indirilir
+│   └── ce_*.jsonl                    # git'te yok: KEGG'den üretilen eğitim dosyaları (prepare_*_data.py)
 ├── results/                          # Değerlendirme JSON çıktıları
 ├── curation/                         # Küratör kararları (ilk --import-decisions ile oluşur)
 └── backups/                          # Yeniden yapılandırma öncesi kaynak yedeği (silinebilir)

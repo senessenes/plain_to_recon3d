@@ -4,6 +4,11 @@ Sadece **bileşik adı** verildiğinde (moleküler formül, kütle veya dış ve
 
 ## Hızlı Kullanım (`reconcile.py`)
 
+**Modeller:** Model ağırlıkları git deposunda değil.
+- Eğitilmiş CE (`models/ce_listwise_v2`, 418 MB) private Hugging Face deposu [`lalettayin48/plain-to-recon-ce`](https://huggingface.co/lalettayin48/plain-to-recon-ce) üzerinde, kalibratörle eşleşen commit'e sabitlenmiş durumda.
+- SapBERT, herkese açık `cambridgeltl/SapBERT-from-PubMedBERT-fulltext` modelinden geliyor.
+- Klasörler yoksa ilk çalıştırmada ikisi de otomatik indirilir. Private depo için önce bir kez `.venv/bin/hf auth login` ile depoya erişimi olan bir hesapla giriş yapın (ya da `HF_TOKEN` ortam değişkenini ayarlayın).
+
 ```bash
 # Adları doğrudan ver
 .venv/bin/python reconcile.py --names "Palmitoyl-CoA" "Grape sugar" "2,5-Diaminovaleric acid" "Caffeine"
@@ -491,7 +496,8 @@ plain_to_recon/                        (proje kökü)
 │   ├── stage3_assigner.py             # Kalibratörler (ListwiseNullCalibrator) + eşikli Hungarian
 │   ├── query_rules.py                 # Ad temizleme (GC-MS, m/z–RT, peptit), stereo varsayılanı, aday listesi ayırma
 │   ├── review_policy.py               # AUTO / REVIEW / UNMATCHED kararı ve inceleme nedenleri
-│   └── curation.py                    # Küratör kararları deposu ve içe aktarma
+│   ├── curation.py                    # Küratör kararları deposu ve içe aktarma
+│   └── hub.py                         # Eksik CE ağırlıklarını Hugging Face'ten indirir (sabit commit)
 ├── scripts/
 │   ├── data/
 │   │   ├── build_chebi_synonyms.py    # ChEBI names.tsv.gz -> offline Recon3D sinonim tablosu
@@ -512,13 +518,15 @@ plain_to_recon/                        (proje kökü)
 │   │   ├── eval_nucleotides.py        # Nükleotid adlarına hedefli test
 │   │   ├── eval_candidate_lists.py    # "A;B;C" aday listesi hücreleri
 │   │   └── eval_stage3_e2e.py         # Tarihsel uçtan uca kıstas (compute_ece buradan da kullanılır)
-│   └── experiments/                   # Tarihsel 1.–2. aşama deneyleri
-│       ├── demo_prefilter.py
-│       ├── eval_prefilter.py
-│       ├── eval_hybrid_stage1.py
-│       └── eval_stage2_e2e.py
-├── models/
-│   ├── ce_listwise_v2/                 # Düzeltilmiş veriyle eğitilmiş CE (varsayılan)
+│   ├── experiments/                   # Tarihsel 1.–2. aşama deneyleri
+│   │   ├── demo_prefilter.py
+│   │   ├── eval_prefilter.py
+│   │   ├── eval_hybrid_stage1.py
+│   │   └── eval_stage2_e2e.py
+│   └── release/
+│       └── upload_to_hub.py           # CE + kalibratörü Hugging Face'e yükler (model kartıyla)
+├── models/                           # git'te yalnızca kalibratör; ağırlıklar Hugging Face'ten iner
+│   ├── ce_listwise_v2/                 # Düzeltilmiş veriyle eğitilmiş CE (varsayılan; HF: lalettayin48/plain-to-recon-ce)
 │   └── calibrator_ce_listwise_v2.json  # Kaydedilmiş ListwiseNullCalibrator + tau + metadata
 ├── data/
 │   ├── Recon3D.json

@@ -46,6 +46,7 @@ import numpy as np
 from plain_to_recon.recon_loader import load_recon3d
 from plain_to_recon.stage1_hybrid import DEFAULT_RECON, DEFAULT_SYNONYMS, HybridStage1Retriever
 from plain_to_recon.curation import NONE, CurationStore, import_decisions
+from plain_to_recon.hub import ensure_ce_model
 from plain_to_recon.query_rules import apply_stereo_default, clean_query, split_candidate_list
 from plain_to_recon.review_policy import REASON_CANDIDATE_LIST, REASON_LIST_HITS, T_AUTO, heavy_formula, review_reasons
 from plain_to_recon.stage2 import FEATURE_NAMES, FEATURE_VERSION, CEScorer, query_slices, run_pipeline
@@ -124,7 +125,7 @@ class Reconciler:
             synonyms_path=DEFAULT_SYNONYMS if use_chebi else None,
             device=device,
         )
-        self.scorer = CEScorer(model_dir, device=device)
+        self.scorer = CEScorer(ensure_ce_model(model_dir), device=device)
 
     def score(self, names: list[str]) -> tuple[list[list[tuple[str, float]]], np.ndarray]:
         """Calibrated candidate lists [(base_id, P)] (best first) and P(none) per name."""

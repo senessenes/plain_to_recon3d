@@ -1,0 +1,1435 @@
+query,label_status,accepted,category,p_none,id1,p1,id2,p2,id3,p3
+"(6R)-L-erythro-6,7-dihydrobiopterin",in_recon,CE2705,other,0.03208,CE2705,0.33897,thbpt,0.31802,dhbpt,0.30765
+(N(1) + N(8))-acetylspermidine,in_recon,n8aspmd,other,0.02230,n8aspmd,0.49680,N1aspmd,0.47302,CE5586,0.00331
+(R)-3-hydroxybutyrate,in_recon,bhb,stereo_or_ion,0.00081,bhb,0.99612,3hbcoa__R,0.00243,2hb,0.00037
+(R)-5-Diphosphomevalonic acid,in_recon,5dpmev,stereo_or_ion,0.00014,5dpmev,0.99931,5pmev,0.00053,mev__R,0.00002
+(r)-butyrylcarnitine,in_recon,c4crn,lipid_other,0.00900,c4crn,0.98789,3bcrn,0.00129,ivcrn,0.00106
+(R)-carnitine,in_recon,crn,lipid_other,0.00494,crn,0.99257,adrncrn,0.00076,pcrn,0.00026
+(R)-Mevalonic acid,in_recon,mev__R,stereo_or_ion,0.00053,mev__R,0.99818,5pmev,0.00117,mvlac,0.00008
+(R)-S-lactoylglutathionate(1-),in_recon,lgt__S,stereo_or_ion,0.02009,lgt__S,0.97880,Sfglutth,0.00032,HC02121,0.00025
+(S)-(-)-Perillyl alcohol,in_recon,perillyl,stereo_or_ion,0.00113,perillyl,0.99885,glyc,0.00001,etoh,0.00000
+"(S)-2,3-Epoxysqualene",in_recon,Ssq23epx,stereo_or_ion,0.05492,Ssq23epx,0.94190,sql,0.00292,C14826,0.00005
+(S)-3-hydroxybutyrylcarnitine,in_recon,3bcrn,lipid_other,0.08412,3bcrn,0.83523,c4crn,0.04133,ivcrn,0.01017
+(S)-3-Sulfonatolactate,in_recon,sl__L,stereo_or_ion,0.52989,3spyr,0.25473,sl__L,0.13938,ca3s,0.01979
+(S)-lactic acid,in_recon,lac__L,stereo_or_ion,0.00778,lac__L,0.82404,lac__D,0.16792,lald__L,0.00011
+.beta.-glycerophosphate,in_recon,glyc2p,lipid_other,0.07315,glyc3p,0.57470,glyc2p,0.19743,dhap,0.05554
+".beta.-nicotinamide adenine dinucleotide, reduced(NADH)",in_recon,nadh,other,0.00141,nadh,0.97487,nad,0.00919,nadph,0.00660
+"1,2-Dihydroxy-3-keto-5-methylthiopentene",in_recon,dhmtp,other,0.13715,dhmtp,0.43584,M00245,0.41554,dkmpp,0.00869
+"1,4-diaminobutane",in_recon,ptrc,other,0.59156,ptrc,0.24889,spmd,0.04301,sprm,0.03651
+1-Deoxy-1-(N6-lysino)-D-fructose,in_recon,asp__L,other,0.88579,fru,0.08810,f1p,0.00450,f6p,0.00422
+1-Piperideine-2-carboxylate,in_recon,1pipdn2c,other,0.00166,1pipdn2c,0.99287,thp2c,0.00386,Lpipecol,0.00139
+1-pyrroline,in_recon,CE1944,other,0.01898,CE1944,0.96847,pro__L,0.00589,1pyr5c,0.00531
+"10,11-dihydro-20-trihydroxy-leukotriene B4",in_recon,CE5946,other,0.00107,CE5946,0.98279,CE3554,0.00832,CE5945,0.00623
+10-Formyltetrahydrofolate,in_recon,10fthf,other,0.00016,10fthf,0.98873,10fthf7glu,0.00401,10fthf5glu,0.00381
+11-Dehydro-thromboxane B2,in_recon,CE1447,other,0.01310,CE1447,0.93429,HC02180,0.04971,txb2,0.00221
+12-Keto-leukotriene B4,in_recon,CE4990,other,0.00053,CE4990,0.99781,CE2053,0.00071,CE5178,0.00042
+12s-hht,in_recon,CE1243,other,0.00063,CE1243,0.99937,C04849,0.00000,HC00576,0.00000
+"12s-hydroxy-5z,8e,10e-heptadecatrienoic acid",in_recon,CE1243,other,0.00060,CE1243,0.99937,C04849,0.00000,12harachd,0.00000
+"15-Hydroperoxyeicosa-8Z,11Z,13E-trienoate",in_recon,CE6230,other,0.00024,CE6230,0.99962,15HPET,0.00006,CE2537,0.00005
+18r-hepe,in_recon,CE7090,other,0.00050,CE7090,0.99945,CE7081,0.00003,CE7082,0.00001
+2'-deoxyadenosine 5'-diphosphate,in_recon,dadp,other,0.00625,dadp,0.97607,dgdp,0.00634,dcdp,0.00403
+2'-Deoxycytidine 5'-monophosphate (dCMP),in_recon,dcmp,other,0.00017,dcmp,0.99888,dump,0.00056,dtmp,0.00014
+2'-Deoxyguanosine 5'-monophosphate,in_recon,dgmp,other,0.00138,dgmp,0.99246,damp,0.00210,gmp,0.00122
+2'-deoxyguanosine 5'-triphosphate,in_recon,dgtp,other,0.00175,dgtp,0.99437,datp,0.00083,dctp,0.00065
+2'-Deoxyuridine 5'-monophosphate,in_recon,dump,other,0.00022,dump,0.99788,dtmp,0.00059,dgmp,0.00057
+"2,3,4,5-Tetrahydro-2-pyridinecarboxylic acid",in_recon,thp2c,other,0.01549,thp2c,0.96314,nac,0.00616,1pipdn2c,0.00507
+"2,3-bisphospho-D-glycerate",in_recon,23dpg,other,0.39042,23dpg,0.40984,13dpg,0.11192,3pg,0.03192
+"2,3-diphospho-d-glyceric acid",in_recon,23dpg,other,0.30203,23dpg,0.56775,2pg,0.04773,3pg,0.04434
+"2,5-Dihydroxybenzaldehyde",in_recon,HC01522,other,0.78386,HC00460,0.07369,pacald,0.03038,HC01522,0.01828
+2-(1h-indol-3-yl)acetaldehyde,in_recon,id3acald,other,0.00725,id3acald,0.71505,5hoxindact,0.14153,acald,0.13047
+2-(Formamido)-N1-(5-phospho-D-ribosyl)acetamidine,in_recon,fpram,other,0.00012,fpram,0.99976,fgam,0.00004,fprica,0.00003
+2-Aminoethanethiol,in_recon,cysam,other,0.15714,cysam,0.82537,etha,0.01374,taur,0.00193
+2-Aminoethyl dihydrogen phosphate,in_recon,ethamp,other,0.37743,ethamp,0.41320,HC00718,0.07046,HC01842,0.06034
+2-Aminomuconic acid,in_recon,amuco,other,0.00078,amuco,0.99913,am6sa,0.00007,2amac,0.00000
+2-Deoxy-D-ribofuranose 5-phosphate,in_recon,2dr5p,other,0.01803,2dr5p,0.95455,r5p,0.00880,2dr1p,0.00674
+2-Deoxyribose-5-phosphate,in_recon,2dr5p,other,0.05001,2dr5p,0.81786,r5p,0.02806,dump,0.02472
+2-Hydroxyestradiol,in_recon,C05301,other,0.01529,C05301,0.95617,C05302,0.01329,C05298,0.00507
+2-keto-4-methylthiobutyric acid,in_recon,2kmb,other,0.00201,2kmb,0.99763,4mtob,0.00013,met__L,0.00007
+2-Keto-glutaramic acid,in_recon,HC00591,other,0.04031,HC00591,0.89753,akg,0.04934,glutar,0.00562
+2-Ketobutyrate,in_recon,2obut,other,0.00184,2obut,0.99655,2aobut,0.00097,acac,0.00028
+2-ketoglutaric acid,in_recon,akg,other,0.00345,akg,0.90521,HC00591,0.06284,4h2oglt,0.02572
+2-Ketoisocaproic acid mo-tms,in_recon,4mop,other,0.60425,4mop,0.37111,3mob,0.01159,2obut,0.00357
+2-Methoxyestrone,in_recon,C05299,other,0.00043,C05299,0.99942,C05302,0.00010,C05298,0.00004
+2-oxo-4-methylvaleric acid,in_recon,4mop,other,0.18110,4mop,0.63356,2kmb,0.06741,leu__L,0.03229
+2-oxo-5-amino-pentanoic acid,in_recon,5a2opntn,other,0.00130,5a2opntn,0.99795,5g2oxpt,0.00038,HC00591,0.00011
+2-oxobutanoic acid,in_recon,2obut,other,0.00146,2obut,0.99472,3mob,0.00191,oaa,0.00094
+2-phenylethylamine,in_recon,peamn,other,0.18221,peamn,0.59856,tym,0.16590,mma,0.01266
+2-Phospho-D-Glyceric Acid,in_recon,2pg,other,0.00680,2pg,0.98809,3pg,0.00299,glyc2p,0.00060
+20-Trihydroxy-leukotriene-B4,in_recon,CE3554,other,0.00046,CE3554,0.99088,CE5946,0.00781,CE2056,0.00059
+2s-Amino-Butanoic Acid,in_recon,C02356,other,0.37355,C02356,0.24180,4abut,0.07191,met__L,0.06969
+3'-Monoiodo-L-thyronine 4'-O-sulfate,in_recon,CE2875,other,0.00013,CE2875,0.99950,CE2870,0.00021,CE2873,0.00015
+3'-Uridylic acid,in_recon,3ump,other,0.00890,3ump,0.98608,dump,0.00411,ump,0.00069
+"3,4,5,6-Tetrahydropyridine-2-carboxylic acid",in_recon,1pipdn2c,other,0.01960,1pipdn2c,0.96841,thp2c,0.00954,Lpipecol,0.00066
+"3,4-Dihydroxybenzeneacetic acid",in_recon,34dhpha,other,0.08612,34dhpha,0.75111,2hyoxplac,0.08754,34dhmald,0.02533
+"3,4-dihydroxyphenylacetic acid",in_recon,34dhpha,other,0.00288,34dhpha,0.99446,34dhpac,0.00069,pac,0.00038
+"3,4-dihydroxyphenylglycol",in_recon,34dhoxpeg,other,0.19614,34dhoxpeg,0.38380,34dhmald,0.35265,34dhpe,0.02691
+3-(4-hydroxyphenyl)lactate (HPLA),in_recon,34hpl,other,0.00384,34hpl,0.99324,lac__L,0.00142,vanillac,0.00105
+3-Creatinine,in_recon,creat,other,0.06053,crtn,0.88811,creat,0.05056,pcreat,0.00056
+3-hydroxy-3-methyl-butanoic acid,in_recon,CE2028,other,0.01685,CE2028,0.93766,3h3mglt,0.02323,2m3hbu,0.00943
+3-hydroxyhexadecanoyl carnitine,in_recon,3hexdcrn,lipid_other,0.00490,3hexdcrn,0.91293,3hdececrn,0.05855,3tdcrn,0.01137
+3-Hydroxyhexadecanoylcarnitine,in_recon,3hexdcrn,lipid_other,0.00009,3hexdcrn,0.99328,3hdececrn,0.00652,3deccrn,0.00006
+3-hydroxylauroylcarnitine,in_recon,3ddcrn,lipid_other,0.57787,3deccrn,0.09665,3hexdcrn,0.05844,3octdec2crn,0.05214
+3-hydroxypropanoyl-CoA(4-),in_recon,3hpcoa,lipid_other,0.04704,3hpcoa,0.91054,CE2249,0.00712,M00797,0.00711
+3-Hydroxytetradecanoyl carnitine,in_recon,3tdcrn,lipid_other,0.06453,3tdcrn,0.69400,3tetd7ecoacrn,0.06870,3octdeccrn,0.05766
+3-hydroxytetradecanoylcarnitine,in_recon,3tdcrn,lipid_other,0.16867,3deccrn,0.27909,3tdcrn,0.17152,M02973,0.12057
+3-Indoleacetic acid,in_recon,ind3ac,other,0.26571,CE1918,0.34908,ind3ac,0.29024,5hoxindoa,0.05099
+3-ketosphinganine,in_recon,3dsphgn,lipid_other,0.18068,3dsphgn,0.77014,sphgn,0.04277,sph1p,0.00336
+3-methyl pyruvic acid,in_recon,2obut,other,0.39077,3mob,0.39694,pyr,0.06937,3mglutac,0.04777
+3-methyl-2-oxobutyric acid,in_recon,3mob,other,0.00258,3mob,0.99623,2obut,0.00027,2mop,0.00026
+3-Methylthiopropionic acid,in_recon,3mtp,other,0.00015,3mtp,0.99985,cys__L,0.00000,3hmp,0.00000
+3-Oxohexadecanoyl-CoA,in_recon,3ohdcoa,lipid_other,0.00040,3ohdcoa,0.99806,M00875,0.00045,3ohxccoa,0.00023
+3-Oxotetradecanoyl-CoA,in_recon,3otdcoa,lipid_other,0.00046,3otdcoa,0.99766,CE2253,0.00077,M00909,0.00040
+3-phosphoglyceraldehyde,in_recon,g3p,other,0.27873,g3p,0.55732,3pg,0.10541,glyald,0.03494
+3-phosphonato-D-glyceroyl Phosphate(4-),in_recon,13dpg,lipid_other,0.38656,13dpg,0.35960,3pg,0.16327,2pg,0.05719
+3-Phosphoserine,in_recon,pser__L,other,0.05370,pser__L,0.94131,phom,0.00320,13dpg,0.00051
+3-Sulfopyruvic acid,in_recon,3spyr,other,0.00034,3spyr,0.99914,3snpyr,0.00051,mercppyr,0.00001
+4'-Phosphopantothenoylcysteine,in_recon,4ppcys,other,0.02375,4ppcys,0.93437,4ppan,0.04063,pan4p,0.00120
+4-(2-Hydroxyethyl)-1-piperazine ethanesulfonic acid,in_recon,CE7091,other,0.85406,CE7091,0.14029,Lcyst,0.00100,so3,0.00094
+4-(2-Hydroxyethyl)-1-piperazineethanesulfonic acid,in_recon,CE7091,other,0.68126,CE7091,0.31387,Lcyst,0.00085,so3,0.00077
+4-(Methylthio)-2-oxobutyric acid,in_recon,2kmb,other,0.02053,2kmb,0.91154,4mtob,0.04521,2obut,0.01082
+4-Aminobutyric Acid,in_recon,4abut,other,0.00927,4abut,0.97293,4aabutn,0.01397,C02356,0.00174
+4-Aminobutyric acid(GABA),in_recon,4abut,other,0.00372,4abut,0.98751,4aabutn,0.00689,4abutn,0.00087
+4-fumarylacetoacetate(2-),in_recon,4fumacac,other,0.00050,4fumacac,0.99949,4mlacac,0.00000,sucacetat,0.00000
+4-hydroxy-proline,in_recon,4hpro_LT,other,0.00114,4hpro_LT,0.99880,pro__L,0.00004,CE5869,0.00000
+4-Hydroxynonenal,in_recon,CE2006,other,0.06916,CE2006,0.89810,CE2576,0.02157,CE2577,0.00733
+4-Hydroxyphenyllactate,in_recon,34hpl,other,0.12926,34hpl,0.79302,4hphac,0.06012,phlac,0.01173
+4-Maleylacetoacetic acid,in_recon,4mlacac,other,0.00030,4mlacac,0.99969,4fumacac,0.00000,sucacetat,0.00000
+4-Nitrophenyl phosphate,in_recon,HC01104,other,0.00121,HC01104,0.99865,4nph,0.00008,4nphsf,0.00005
+4-oxobutanoic acid,in_recon,sucsal,other,0.08490,sucsal,0.86461,2obut,0.01414,oaa,0.01046
+4-piperidinecarboxamide,in_recon,glutar,other,0.75672,ncam,0.13565,Lpipecol,0.06163,1pipdn2c,0.01785
+4-Trimethylammoniobutanoic acid,in_recon,4tmeabutn,other,0.00100,4tmeabutn,0.98980,4tmeabut,0.00911,4abut,0.00004
+5'-Cytidylic acid,in_recon,cmp,other,0.01218,cmp,0.98289,ump,0.00231,dcmp,0.00124
+5'-xanthylate(2-),in_recon,xmp,other,0.08475,xmp,0.91513,C02470,0.00002,orot5p,0.00002
+"5(S),15(S)-DiHETE",in_recon,CE7096,other,0.00068,CE7096,0.99875,CE7172,0.00051,C04805,0.00005
+"5,10-Methenyltetrahydrofolic acid",in_recon,methf,other,0.00049,methf,0.99345,mlthf,0.00597,5mthf,0.00004
+"5,10-Methylene-THF",in_recon,mlthf,other,0.04779,mlthf,0.94653,methf,0.00261,5mthf,0.00185
+"5,6-Dihydroxyprostaglandin F1a",in_recon,HC02214,other,0.44394,HC02214,0.31288,CE0955,0.06051,HC02203,0.01947
+"5,6-EET",in_recon,C14768,other,0.00048,C14768,0.99951,C14769,0.00000,C14770,0.00000
+5-amino-1-(5-phosphonato-D-ribosyl)imidazol-3-ium,in_recon,air,other,0.03499,air,0.72822,aicar,0.14921,5aizc,0.04914
+5-Methoxytryptophol,in_recon,CE6205,other,0.00043,CE6205,0.99950,CE1918,0.00006,srtn,0.00000
+5-methylthioadenosine (MTA),in_recon,5mta,other,0.00112,5mta,0.99885,M00245,0.00001,ametam,0.00001
+5-O-phosphonato-alpha-D-ribofuranosyl Diphosphate(5-),in_recon,prpp,other,0.02869,prpp,0.96190,adp,0.00321,r5p,0.00207
+5-Phospho-beta-D-ribosylamine,in_recon,pram,other,0.00041,pram,0.99921,air,0.00011,gar,0.00009
+5-phospho-beta-D-ribosylaminium(1-),in_recon,pram,other,0.00632,pram,0.98763,aicar,0.00156,air,0.00137
+5-Thymidylic acid,in_recon,dtmp,other,0.14273,dtmp,0.71511,ump,0.06696,dump,0.02898
+"5a-Pregnane-3,20-dione",in_recon,C03681,other,0.00664,C03681,0.97588,M02760,0.01480,CE2211,0.00191
+"5alpha-Androstane-3alpha,17beta-diol",in_recon,CE2209,other,0.00059,CE2209,0.99927,andrstandn,0.00010,ahandrostan,0.00003
+5alpha-dihydroprogesterone,in_recon,C03681,other,0.05037,C03681,0.84252,CE2211,0.08166,5adtststerone,0.01810
+5beta-Androsterone-2alpha-ol-17-one,in_recon,ahandrostan,other,0.60924,ahandrostan,0.25348,dhea,0.11614,andrstandn,0.00425
+6-hydroxy-2-aminopurine,in_recon,gua,other,0.65693,ade,0.22421,hxan,0.05355,gua,0.05306
+6-Hydroxysandoricin,in_recon,tyr__L,other,0.97461,C04849,0.00495,HC00460,0.00295,6ohfvs,0.00219
+6-Keto-prostaglandin F1a,in_recon,CE0955,other,0.01441,CE0955,0.94346,HC02214,0.03448,15kprostgf2,0.00147
+6-ketoprostaglandin f1.alpha.,in_recon,CE0955,other,0.00916,CE0955,0.82070,HC02214,0.16675,prostgf2,0.00052
+6-Ketoprostaglandin F1alpha,in_recon,CE0955,other,0.00169,CE0955,0.97169,HC02214,0.02577,prostgf2,0.00011
+6-Phosphonoglucono-D-lactone,in_recon,6pgl,other,0.15171,6pgl,0.83439,6pgc,0.00511,g6p,0.00314
+"8,9-EET",in_recon,C14769,other,0.00191,C14769,0.99805,C14768,0.00001,C14770,0.00001
+9-cis-Retinoic acid,in_recon,CE1617,other,0.00315,CE1617,0.99196,retinol_9_cis,0.00216,retn,0.00192
+"9Z,12Z-octadecadienoic acid",in_recon,lnlc,other,0.00967,lnlc,0.98602,lnlccoa,0.00326,lnlnca,0.00043
+"[(2R,3S,5R)-5-(2-amino-6-oxo-3H-purin-9-yl)-3-hydroxyoxolan-2-yl]methyl phosphono hydrogen phosphate",in_recon,dgdp,other,0.83522,gmp,0.05028,dgmp,0.04397,2dr5p,0.04377
+acetylcarnitine (C2),in_recon,acrn,lipid_other,0.00155,acrn,0.99825,crn,0.00008,M01727,0.00003
+Acrasin,in_recon,camp,other,0.99639,CE2917,0.00105,taxol,0.00040,andrstrn,0.00039
+"adenosine 3',5'-cyclic monophosphate (cAMP)",in_recon,camp,other,0.00083,camp,0.99637,amp,0.00186,35cgmp,0.00085
+Adenosine 5'-Diphosphate¡ê¡§ADP¡ê?,in_recon,adp,other,0.01661,adp,0.89608,adpman,0.03904,idp,0.01732
+Adenosine 5'-phosphosulfate (aps),in_recon,aps,other,0.00017,aps,0.99907,paps,0.00073,amp,0.00002
+Adenosine 5'-triphosphate (atp),in_recon,atp,other,0.00017,atp,0.99883,datp,0.00041,itp,0.00023
+Adenosine diphosphate ribose,in_recon,adprib,other,0.04029,adprib,0.54619,adp,0.38173,adpman,0.00844
+Adenosine monophosphate (AMP),in_recon,amp,other,0.00017,amp,0.99819,camp,0.00119,gmp,0.00011
+Adenosine phosphosulfate,in_recon,aps,other,0.01742,aps,0.95466,paps,0.01943,amp,0.00754
+Adenosine-3'-5'-diphosphate,in_recon,pap,other,0.14348,adp,0.47814,pap,0.09902,dadp,0.08410
+Adenylocuccinic Acid,in_recon,dcamp,other,0.73902,dcamp,0.24114,succ,0.00751,succoa,0.00282
+AICA ribonucleotide,in_recon,aicar,other,0.79299,nicrnt,0.08882,rnam,0.07785,nicrns,0.01795
+aKG,in_recon,akg,other,0.00962,akg,0.99036,magarachi_hs,0.00001,HC00591,0.00000
+Ala-Ala,in_recon,trypta,other,0.06039,alaala,0.56855,ala__L,0.29827,ala_B,0.03775
+All trans decaprenyl diphosphate,in_recon,decdp,other,0.00007,decdp,0.99991,dmpp,0.00001,frdp,0.00000
+all-trans-Retinoic acid,in_recon,retn,other,0.00361,retn,0.98775,retinol,0.00533,retinal,0.00159
+Alloepipregnanolone,in_recon,CE2211,other,0.71604,CE2211,0.21142,CE5072,0.03881,M00605,0.00858
+Alpha-Amino isobutyric acid,in_recon,3aib,other,0.34773,3aib__D,0.17550,3aib,0.11911,4abut,0.11109
+Alpha-Aminobutyric Acid,in_recon,C02356,other,0.01732,4abut,0.97381,C02356,0.00644,2aobut,0.00058
+Alpha-CEHC glucuronide,in_recon,CE5853,other,0.00026,CE5853,0.99767,CE5854,0.00207,andrstrnglc,0.00000
+Alpha-GPC,in_recon,g3pc,other,0.98587,g3pc,0.00921,HC01444,0.00117,acgagbside_hs,0.00048
+Aminoadipate,in_recon,L2aadp,other,0.01501,L2aadp,0.95720,HC01496,0.02497,2oxoadp,0.00111
+Aminolevulinic acid,in_recon,5aop,other,0.11291,5aop,0.88257,ala__L,0.00161,4abut,0.00150
+Anandamide,in_recon,C11695,other,0.00013,C11695,0.99987,ncam,0.00000,oleth,0.00000
+Anthranilic acid (Vitamin L1),in_recon,anth,other,0.02829,anth,0.96776,3hanthrn,0.00189,nformanth,0.00188
+arachidate (20:0),in_recon,arach,lipid_other,0.01232,arach,0.95513,arachd,0.02072,eicostet,0.00880
+ascorbate (Vitamin C),in_recon,ascb__L,other,0.00097,ascb__L,0.99844,dhdascb,0.00046,C01041,0.00012
+Beta-Glycerophosphoric Acid,in_recon,glyc2p,lipid_other,0.22874,glyc3p,0.76060,glyc__S,0.00481,glyc__R,0.00423
+beta-Lactose,in_recon,lcts,other,0.00807,lcts,0.99100,lac__L,0.00028,gal,0.00026
+beta-Nicotinamide Mononucleotide(NMN),in_recon,nmn,other,0.00031,nmn,0.99847,nicrnt,0.00049,ncam,0.00032
+Butyryl-L-carnitine,in_recon,c4crn,lipid_other,0.00023,c4crn,0.99780,3bcrn,0.00168,crn,0.00015
+butyrylcarnitine (C4),in_recon,c4crn,lipid_other,0.00087,c4crn,0.99841,3bcrn,0.00038,ivcrn,0.00016
+CA,in_recon,cholate,abbreviation,0.69337,ca2,0.26735,cynt,0.00928,ocdca,0.00555
+Caproic acid,in_recon,hxa,other,0.00011,caproic,0.99705,hxa,0.00278,5ohhexa,0.00003
+caprylate (8:0),in_recon,octa,lipid_other,0.00956,octa,0.98803,subeac,0.00096,ocdca,0.00041
+Carbamoylaspartate,in_recon,cbasp,other,0.14206,cbasp,0.75838,cala,0.03812,Nacasp,0.03220
+CDCA,in_recon,C02528,abbreviation,0.94477,ocdca,0.01740,cdca3g,0.01433,cdca24g,0.00998
+Chenodeoxycholoyl-CoA,in_recon,dcholcoa,lipid_other,0.00008,dcholcoa,0.99847,dgcholcoa,0.00134,CE1589,0.00008
+"Chitobiose (N,N'-diacetylchitobiose)",in_recon,HC00822,other,0.01299,HC00822,0.98671,n5m2masn,0.00009,acgam,0.00007
+"Cis,cis-2-amino-3-(3-oxoprop-1-enyl)but-2-enedioate",in_recon,cmusa,other,0.07646,cmusa,0.92188,2aobut,0.00035,HC01496,0.00034
+CoA,in_recon,coa,other,0.00020,coa,0.99909,accoa,0.00037,ppcoa,0.00014
+Coenzyme Q10,in_recon,q10,other,0.05793,q10,0.65826,q10h2,0.28065,coa,0.00224
+Coproporphyrinogen III,in_recon,cpppg3,other,0.00014,cpppg3,0.99551,C05770,0.00324,uppg3,0.00096
+Coronaric acid,in_recon,C14825,other,0.94889,M03045,0.01008,ocdca,0.00841,subeac,0.00531
+Coumaric acid/4-Hydroxycinnamic acid,in_recon,T4hcinnm,other,0.74612,T4hcinnm,0.22500,coumarin,0.01505,hcoumarin,0.00377
+cyano-alanine,in_recon,HC00955,other,0.24907,HC00955,0.71183,ala__L,0.01624,ala_B,0.00619
+Cyclic GMP,in_recon,35cgmp,other,0.10822,35cgmp,0.87556,gmp,0.01062,camp,0.00405
+cytidine 5'-monophospho-N-acetylneuraminic acid,in_recon,cmpacna,other,0.01251,cmpacna,0.97900,acnam,0.00454,cmp,0.00310
+D-(+)-Mannopyranos,in_recon,man,stereo_or_ion,0.07740,man,0.91327,man6p,0.00300,acmana,0.00199
+D-(-)-3-Phosphoglyceric acid disodium salt,in_recon,3pg,stereo_or_ion,0.73913,3pg,0.13592,2pg,0.07011,23dpg,0.01162
+"D-(-)-Tagatose, pentakis(trimethylsilyl) ether, methyloxime (anti)",in_recon,tag__D,stereo_or_ion,0.91615,tag__D,0.07533,tag1p__D,0.00640,egme,0.00034
+D-1-Piperideine-2-carboxylic acid,in_recon,1pipdn2c,stereo_or_ion,0.00896,1pipdn2c,0.98455,Lpipecol,0.00422,thp2c,0.00168
+D-2-phosphoglyceric acid,in_recon,2pg,stereo_or_ion,0.01215,2pg,0.98361,3pg,0.00212,23dpg,0.00084
+D-chiro-Inositol,in_recon,inost,stereo_or_ion,0.03439,inost,0.96546,sbt__D,0.00003,galt,0.00002
+D-Glucopyranos,in_recon,glc__D,stereo_or_ion,0.19304,malt,0.22045,isomal,0.14122,gam,0.12565
+D-Glucopyranose,in_recon,glc__D,stereo_or_ion,0.05658,glc__D,0.62484,gam,0.13336,isomal,0.03647
+D-Glucuronic acid 1-phosphate,in_recon,glcur1p,stereo_or_ion,0.00717,glcur1p,0.98481,g1p,0.00512,tag1p__D,0.00046
+D-Glycerate 3-Phosphate,in_recon,3pg,stereo_or_ion,0.09624,g3p,0.39797,3pg,0.30513,glyc3p,0.09537
+D-Homocysteine,in_recon,hcys__L,stereo_or_ion,0.09920,hcys__L,0.87953,CE1401,0.00817,Lhcystin,0.00648
+D-Lactic acid,in_recon,lac__D,stereo_or_ion,0.00064,lac__D,0.99219,lac__L,0.00672,lald__D,0.00042
+D-Lysine,in_recon,lys__L,stereo_or_ion,0.13163,lys__L,0.86428,lyslyslys,0.00169,aclys,0.00039
+D-Myoinositol 4-Phosphate,in_recon,mi4p__D,stereo_or_ion,0.02890,mi4p__D,0.82859,mi1p__D,0.06861,mi3p__D,0.05438
+D-Pyroglutamic acid,in_recon,5oxpro,stereo_or_ion,0.14057,5oxpro,0.85466,glu__L,0.00196,gluglu,0.00097
+D-ribosylnicotinic acid,in_recon,nicrns,stereo_or_ion,0.07763,nicrns,0.72795,rnam,0.13907,nicrnt,0.02477
+D-Tyrosine,in_recon,tyr__L,stereo_or_ion,0.11627,tyr__L,0.84346,tyrtyr,0.03538,tyrphetyr,0.00131
+dADP,in_recon,dadp,other,0.00022,dadp,0.99977,adp,0.00000,dad_2,0.00000
+DCA,in_recon,dchac,abbreviation,0.03221,dca,0.96731,dchac,0.00012,dcyt,0.00007
+Debrisoquine,in_recon,debrisoquine,other,0.00041,debrisoquine,0.99951,4hdebrisoquine,0.00008,CE2172,0.00000
+dehydroepiandrosterone sulfate (DHEA-S),in_recon,dheas,other,0.00011,dheas,0.99939,dhea,0.00036,CE6031,0.00012
+Deoxycytidine diphosphate,in_recon,dcdp,other,0.00093,dcdp,0.99589,dudp,0.00108,cdp,0.00063
+Deoxyribose 1-phosphate,in_recon,2dr1p,other,0.14244,2dr1p,0.56778,r1p,0.08885,drib,0.07035
+Deoxythymidine 5'-phosphate (dTMP),in_recon,dtmp,other,0.00045,dtmp,0.99755,dump,0.00067,dttp,0.00040
+Dephosphocoenzyme A (Dephospho-CoA),in_recon,dpcoa,lipid_other,0.00024,dpcoa,0.99926,coa,0.00046,decdicoa,0.00001
+dIDP,in_recon,didp,other,0.17202,didp,0.82682,idp,0.00106,ditp,0.00002
+Dihydro-3-coumaric acid,in_recon,3hpppn,other,0.87311,T4hcinnm,0.09140,dhor__S,0.01950,succ,0.00479
+Dihydrolipoamide,in_recon,dhlam,other,0.00011,dhlam,0.99819,2mpdhl,0.00062,HC01376,0.00055
+Dimethylallyl diphosphate,in_recon,dmpp,other,0.00027,dmpp,0.99968,ppi,0.00001,ipdp,0.00001
+Dipivefrin,in_recon,biliverd,other,0.98339,adrnl,0.00249,ser__L,0.00230,dopa,0.00179
+"DL-3,4-Dihydroxyphenyl glycol",in_recon,34dhoxpeg,other,0.27990,34dhoxpeg,0.63120,34dhpe,0.02241,34dhmald,0.02118
+DL-Citrulline,in_recon,citr__L,other,0.00199,citr__L,0.99764,hmcr,0.00037,pro__L,0.00000
+DL-Glutamate,in_recon,glu__L,other,0.00198,glu__L,0.98968,gluglu,0.00815,acglu,0.00007
+DL-Glutamine,in_recon,glu__L,other,0.00252,gln__L,0.99520,glu__L,0.00162,gluglu,0.00033
+Dl-Glyceric Acid,in_recon,glyc__R,other,0.00905,glyc__S,0.69004,glyc__R,0.29954,glyclt,0.00034
+DL-Homocysteine,in_recon,hcys__L,other,0.00091,hcys__L,0.99782,ahcys,0.00073,CE1401,0.00021
+Dl-lactate,in_recon,lac__D|lac__L,other,0.00100,lac__L,0.99892,vanillac,0.00007,34hpl,0.00001
+DL-Methionine,in_recon,met__L,other,0.00172,met__L,0.99733,selmeth,0.00049,amet,0.00015
+DL-Ornithine,in_recon,orn,other,0.00044,orn,0.74847,orn__D,0.25101,citr__L,0.00006
+DL-Phenylalanine,in_recon,phe__L,other,0.00419,phe__L,0.98241,phephe,0.01158,pheglnphe,0.00075
+DL-threonine,in_recon,thr__L,other,0.00136,thr__L,0.99789,thrnt,0.00046,tyrthr,0.00017
+DL-β-Leucine,in_recon,leu__L,other,0.00767,leu__L,0.99061,leuleu,0.00102,leugly,0.00035
+Dopamine quinone,in_recon,CE5276,other,0.01295,CE5276,0.71948,6hddopaqn,0.24885,dopaqn,0.01335
+dopaminoquinone,in_recon,CE5276,other,0.25526,CE5276,0.46338,dopaqn,0.22991,CE4888,0.02713
+Dulcitol,in_recon,galt,other,0.57601,galt,0.41846,sbt__D,0.00242,xylt,0.00059
+Ebastine,in_recon,ebastine,other,0.00046,ebastine,0.99811,ebastineoh,0.00143,C14825,0.00000
+eicosanoic acid,in_recon,arach,other,0.00484,arach,0.79549,eicostet,0.12571,arachd,0.07202
+erucate (22:1n9),in_recon,doco13ac,lipid_other,0.54782,doco13ac,0.45084,M01235,0.00034,elaid,0.00025
+Etiocholanolone,in_recon,ahandrostan,other,0.51231,ahandrostan,0.47907,ahandrostanglc,0.00197,C02528,0.00164
+Fa(9:0),in_recon,C01601,lipid_shorthand,0.97520,hdca,0.00473,M00127,0.00345,ocdcea,0.00317
+Faicar,in_recon,fprica,other,0.97802,aicar,0.01638,fol,0.00202,M02560,0.00057
+Farnesyl pyrophosphate,in_recon,frdp,other,0.00127,frdp,0.99846,grdp,0.00013,ppi,0.00004
+Flavin mononucleotide,in_recon,fmn,other,0.02494,fmn,0.96431,ribflv,0.00420,fad,0.00349
+Flavin Single Nucleotide(FMN),in_recon,fmn,other,0.37730,fmn,0.53230,ribflv,0.03574,nmn,0.01828
+Flavine mononucleotide,in_recon,fmn,other,0.07339,fmn,0.88995,nmn,0.01498,fad,0.01087
+Formiminoglutamic acid,in_recon,forglu,other,0.03395,forglu,0.95876,gln__L,0.00255,5forthf,0.00230
+"Fructose-2,6-diphosphate",in_recon,f26bp,other,0.68571,f26bp,0.14766,ppi,0.05912,f6p,0.05100
+g-Glutamylcysteine,in_recon,glucys,other,0.12128,glucys,0.87017,cys__L,0.00140,gluglu,0.00120
+GABA,in_recon,4abut,abbreviation,0.97190,4abut,0.01478,3uib,0.00321,M01111,0.00217
+Galactose-uridine-5'-diphosphate,in_recon,udpgal,other,0.41196,udp,0.40812,udpgal,0.05971,udpg,0.04716
+Gama-glutamylalanine,in_recon,gluala,other,0.28574,gluala,0.66140,HC01577,0.02293,glucys,0.00714
+gamma-aminobutyrate,in_recon,4abut,other,0.00318,4abut,0.98888,4aabutn,0.00635,C02356,0.00140
+GDP-D-mannose,in_recon,gdpmann,other,0.00084,gdpmann,0.99886,gdpddman,0.00023,adpman,0.00004
+Gentisaldehyde,in_recon,HC01522,other,0.00992,HC01522,0.98173,HC00460,0.00703,glyald,0.00037
+GLCA,in_recon,HC02193,abbreviation,0.92286,malt,0.03457,gam,0.01582,acgam,0.00714
+Glucaric acid,in_recon,glcr,other,0.00474,glcr,0.99491,glutar,0.00011,glcn,0.00010
+Glucitol,in_recon,sbt__D,other,0.39596,sbt__D,0.59466,galt,0.00132,inost,0.00116
+"glutathione, oxidized (GSSG)",in_recon,gthox,other,0.00547,gthox,0.99154,gthrd,0.00170,HC02121,0.00041
+Gly-Leu,in_recon,glyleu,other,0.00009,glyleu,0.99989,leuleu,0.00001,glygly,0.00000
+Glycerophosphate(2),in_recon,glyc3p,lipid_other,0.05408,glyc2p,0.80948,2pg,0.04982,glyc3p,0.03414
+Glycerophosphorylcholine,in_recon,g3pc,lipid_other,0.15187,g3pc,0.72062,cholp,0.03857,pcholpalm_hs,0.02734
+Glycolaldehyde,in_recon,gcald,other,0.00016,gcald,0.99975,glyald,0.00005,acald,0.00001
+Glycyl-Glycine,in_recon,glygly,other,0.00270,glygly,0.85233,argglygly,0.12773,gly,0.00834
+Glycyl-leucine,in_recon,glyleu,other,0.06250,glyleu,0.88784,leu__L,0.00992,trpglyleu,0.00963
+Glycyl-Phenylalanine,in_recon,glyphe,other,0.00872,glyphe,0.54215,trpglyphe,0.22836,glylysphe,0.21085
+Glycyleucine,in_recon,glyleu,other,0.75601,glyleu,0.13251,glygly,0.03716,leu__L,0.02517
+GSSG,in_recon,gthox,abbreviation,0.94243,gthrd,0.03799,gthox,0.00806,HC02201,0.00298
+Guanosine 5'-diphospho-.alpha.-d-mannose,in_recon,gdpmann,other,0.32986,gdpmann,0.49352,gdp,0.06045,adpman,0.05322
+guanosine 5'-diphospho-fucose,in_recon,gdpfuc,other,0.75082,gdp,0.16295,gdpfuc,0.03697,gsn,0.01114
+Guanosine 5'-monophosphate (GMP),in_recon,gmp,other,0.00028,gmp,0.99787,dgmp,0.00115,damp,0.00028
+Guanosine diphosphate,in_recon,gdp,other,0.00336,gdp,0.98263,dgdp,0.00703,gdpmann,0.00369
+Guanosine diphosphate mannose,in_recon,gdpmann,other,0.00450,gdpmann,0.99297,adpman,0.00169,gdp,0.00042
+Guanosine-5'-diphosphate,in_recon,gdp,other,0.00225,gdp,0.99103,dgdp,0.00440,idp,0.00050
+Guanosine-5'-triphosphate,in_recon,gtp,other,0.00032,gtp,0.99672,dgtp,0.00172,atp,0.00034
+GUDCA,in_recon,HC02196,abbreviation,0.93846,gudac,0.04752,gudca3s,0.00780,dca,0.00124
+Gulonic acid,in_recon,guln__L,other,0.00373,guln__L,0.99595,23doguln,0.00016,3dhguln,0.00010
+His-Lys,in_recon,gsn,other,0.04554,hishislys,0.48308,hisglylys,0.40097,hisprolys,0.03881
+His-ser,in_recon,thymd,other,0.45057,hisargser,0.17934,hisasp,0.07083,hishislys,0.05982
+Homocysteine thiolactone,in_recon,CE1401,other,0.00008,CE1401,0.99991,hcys__L,0.00001,Lhcystin,0.00000
+Homoharringtonine,in_recon,4abut,other,0.97711,HC00576,0.00522,hmcarn,0.00515,hmcr,0.00321
+Hydrogen sulfite,in_recon,so3,other,0.01415,so3,0.97495,so4,0.00588,HC00250,0.00243
+Hydroxidodioxidosulfidosulfate,in_recon,tsul,other,0.00009,HC01501,0.99735,tsul,0.00225,so3,0.00025
+Hydroxyacetic acid,in_recon,glyclt,other,0.02135,glyclt,0.97557,2hyoxplac,0.00076,acac,0.00044
+Hydroxyacetone,in_recon,acetol,other,0.08825,dha,0.87991,dhap,0.01295,gcald,0.01273
+Hydroxypropionic Acid,in_recon,3hpp,other,0.01411,3hpp,0.73648,3hpppn,0.19612,lac__L,0.03412
+Hydroxypyruvic acid,in_recon,hpyr,other,0.00032,hpyr,0.99903,3php,0.00035,34hpp,0.00013
+Ile-Pro,in_recon,duri,other,0.68486,ileargile,0.07665,ileprolys,0.06345,pro__L,0.03934
+"Inosine 2',3'-cyclic phosphate",in_recon,cpppg1,other,0.74917,35cgmp,0.08742,23cump,0.06932,imp,0.06847
+Iodide,in_recon,i,other,0.15690,i,0.73542,iodine,0.10617,thyox__L,0.00023
+isovalerylcarnitine (C5),in_recon,ivcrn,lipid_other,0.15014,ivcrn,0.81697,3ivcrn,0.01664,c4crn,0.00439
+Ketoisocaproic acid,in_recon,4mop,other,0.29271,4mop,0.63935,caproic,0.03804,3mob,0.01376
+Ketovaline,in_recon,3mob,other,0.86944,3mob,0.11146,4mop,0.00422,valval,0.00306
+L(-)-Glutathione,in_recon,gthox,other,0.00911,gthrd,0.98388,HC02121,0.00343,gthox,0.00172
+L-2-Aminoadipic acid,in_recon,L2aadp,stereo_or_ion,0.00270,L2aadp,0.99546,HC01496,0.00161,L2aadp6sa,0.00010
+L-2-aminobutyric acid,in_recon,C02356,stereo_or_ion,0.06332,C02356,0.88317,4abut,0.02536,2aobut,0.00936
+L-3-Cyanoalanine,in_recon,HC00955,stereo_or_ion,0.00049,HC00955,0.99948,HC01577,0.00002,3sala,0.00000
+"L-5-Oxoproline,",in_recon,5oxpro,stereo_or_ion,0.00205,5oxpro,0.99789,pro__L,0.00003,pro__D,0.00002
+L-alpha-Aminobutyric acid,in_recon,C02356,stereo_or_ion,0.03272,4abut,0.94619,C02356,0.01157,val__L,0.00278
+L-Ascorbic acid,in_recon,ascb__L,stereo_or_ion,0.00178,ascb__L,0.99529,dhdascb,0.00273,C01041,0.00018
+L-Cysteine-S-sulfate,in_recon,slfcys,stereo_or_ion,0.00930,slfcys,0.98895,3sala,0.00112,cyscys,0.00012
+L-fucopyranose 1-phosphate,in_recon,fuc1p__L,stereo_or_ion,0.00579,fuc1p__L,0.98815,g1p,0.00375,gal1p,0.00058
+L-gamma-Glutamyl-L-alanine,in_recon,gluala,stereo_or_ion,0.17524,gluala,0.42596,HC01577,0.31177,glucys,0.04037
+L-Glutamic acid 5-phosphate,in_recon,glu5p,stereo_or_ion,0.00027,glu5p,0.99971,5pmev,0.00001,glu5sa,0.00000
+"L-glutamic acid-13C5,15N",in_recon,glu__L,isotope_label,0.96922,glu__L,0.02077,forglu,0.00226,gluglu,0.00141
+L-Glutamic gamma-semialdehyde,in_recon,glu5sa,stereo_or_ion,0.02630,glu5sa,0.96579,sucsal,0.00231,4hglusa,0.00192
+L-Gulonic gamma-lactone,in_recon,gullac,stereo_or_ion,0.01515,gullac,0.98220,guln__L,0.00208,3dhguln,0.00022
+L-Gulonolactone,in_recon,gullac,stereo_or_ion,0.33350,gullac,0.60451,guln__L,0.05252,23doguln,0.00371
+L-Homocysteine,in_recon,hcys__L,stereo_or_ion,0.00019,hcys__L,0.99847,ahcys,0.00083,Lhcystin,0.00040
+L-Sarcosine,in_recon,sarcs,stereo_or_ion,0.00035,sarcs,0.99962,dmgly,0.00002,glysar,0.00001
+L-SelenoMethionine,in_recon,selmeth,stereo_or_ion,0.00032,selmeth,0.99963,met__L,0.00004,amet,0.00000
+"L-Tryptophan, N(1)-(trimethylsilyl)-, trimethylsilyl ester",in_recon,trp__L,stereo_or_ion,0.06539,trp__L,0.88830,leutrp,0.02035,5htrp,0.00628
+Lanosterin,in_recon,lanost,other,0.51747,lanost,0.44646,C05109,0.01713,chsterol,0.01104
+LCA,in_recon,HC02191,abbreviation,0.99370,Lcyst,0.00098,HC02191,0.00094,malt,0.00074
+Leu-Gly,in_recon,glyleu|leugly,other,0.00009,leugly,0.99989,leuleu,0.00001,glygly,0.00000
+Leukoaminochrome,in_recon,CE5665,other,0.00011,CE5665,0.99988,CE4888,0.00001,ficytC,0.00000
+Leukotriene C4,in_recon,leuktrC4,other,0.01912,leuktrC4,0.94392,leuktrA4,0.01092,leuktrB4,0.00541
+Levocarnitine,in_recon,crn,lipid_other,0.37520,crn,0.51611,c4crn,0.03285,c101crn,0.01534
+Levomefolic acid,in_recon,5mthf,other,0.03798,5mthf,0.96154,5fthf,0.00020,fol,0.00014
+Linolic acid,in_recon,lnlc,other,0.15448,lnlc,0.69508,lnlnca,0.11303,lnlncg,0.02488
+Lipoxin B4,in_recon,C06315,other,0.00015,C06315,0.99983,C06314,0.00002,CE2445,0.00000
+Lithocholylglycine,in_recon,HC02193,other,0.39172,HC02197,0.48540,HC02191,0.07902,HC02193,0.01512
+Lithocholyltaurine,in_recon,HC02192,other,0.46653,tchola,0.24923,HC02191,0.16020,HC02195,0.06641
+Lys-Pro,in_recon,CE5869,other,0.01220,CE5869,0.95745,prolyspro,0.02783,pro__L,0.00109
+Lysylproline,in_recon,CE5869,other,0.01220,CE5869,0.95745,prolyspro,0.02783,pro__L,0.00109
+Maltohexaose,in_recon,malthx,other,0.00009,malthx,0.51101,M02447,0.48838,malthp,0.00024
+Maltopentaose,in_recon,maltpt,other,0.00009,maltpt,0.51125,M02449,0.48860,malthp,0.00002
+Mevalonate-PP,in_recon,5dpmev,other,0.19679,mev__R,0.73959,mvlac,0.05804,5dpmev,0.00321
+molecular iodine,in_recon,iodine,other,0.60328,iodine,0.26164,i,0.07325,o2,0.04912
+Myo-inositol hexakisphosphate,in_recon,minohp,other,0.00153,minohp,0.99815,mi1p__D,0.00008,mi4p__D,0.00003
+"Myo-Inositol, 1,3,4,5,6-pentakis-O-(trimethylsilyl)-, bis(trimethylsilyl) phosphate",in_recon,inost,other,0.01945,mi4p__D,0.29496,mi1p__D,0.28009,mi3p__D,0.27145
+Myristoyl-l-carnitine,in_recon,ttdcrn,lipid_other,0.01297,ttdcrn,0.93187,ddeccrn,0.02487,tetdece1crn,0.01340
+"N,N'-diacetylchitobiose",in_recon,HC00822,other,0.17583,HC00822,0.80782,n5m2masn,0.00962,acgam,0.00507
+N-Acetyl-D-galactosamine,in_recon,acgal,other,0.00206,acgal,0.98339,udpacgal,0.00807,acgal1p,0.00582
+N-Acetyl-glutamic acid,in_recon,acglu,other,0.00043,acglu,0.99945,acgam,0.00003,glu__L,0.00002
+N-acetyl-methionine,in_recon,C02712,other,0.01090,C02712,0.98496,met__L,0.00156,amet,0.00060
+N-acetylglucosamine 6-phosphate,in_recon,acgam6p,other,0.00570,acgam6p,0.95769,acmanap,0.01497,acgam1p,0.01478
+N-Acetylneuraminic Acid(SA),in_recon,acnam,other,0.00558,acnam,0.98672,cmpacna,0.00419,acnamp,0.00331
+N-carbamoyl-beta-alaninate,in_recon,cala,other,0.03534,cala,0.95870,cbasp,0.00295,ala__L,0.00120
+N-carbamoyl-L-aspartic acid,in_recon,cbasp,other,0.00092,cbasp,0.99877,asp__L,0.00014,Nacasp,0.00007
+n-Eicosanoic acid,in_recon,arach,other,0.00425,arach,0.98268,arachd,0.00750,eicostet,0.00418
+N-Methylethanolaminium phosphate,in_recon,HC00718,other,0.00016,HC00718,0.99981,ethamp,0.00002,HC01842,0.00001
+N-Phenylacetylglycine,in_recon,pheacgly,other,0.00060,pheacgly,0.50336,phacgly,0.49581,pheacgln,0.00011
+N2-Acetylornithine,in_recon,acorn,other,0.00757,acorn,0.99100,orn,0.00042,orn__D,0.00027
+Nadide,in_recon,nad,other,0.70217,nad,0.24947,ncam,0.02138,rnam,0.00967
+Neocasomorphin (1-5),in_recon,CE4723,other,0.00015,CE4723,0.91683,CE2916,0.08294,CE2915,0.00008
+Neuromedin N,in_recon,CE5797,other,0.00012,CE5797,0.67374,CE5798,0.32614,nmn,0.00000
+Neuromedin N (1-4),in_recon,CE5798,other,0.00020,CE5798,0.89570,CE5797,0.10411,nmn,0.00000
+NIACIN,in_recon,nac,abbreviation,0.02502,nac,0.78152,ncam,0.18880,rnam,0.00312
+Niacin acid VB3,in_recon,nac,other,0.85664,nac,0.09530,ncam,0.02684,rnam,0.00873
+Nicotinamide ribotide,in_recon,nmn,other,0.02197,rnam,0.46590,nmn,0.32632,ncam,0.10851
+Nicotinate D-ribonucleoside,in_recon,nicrns,other,0.00176,nicrns,0.98375,nicrnt,0.01398,rnam,0.00041
+Nicotine amide,in_recon,ncam,other,0.16538,ncam,0.62959,nac,0.07269,rnam,0.05151
+Nicotinic acid adenine dinucleotide,in_recon,dnad,other,0.01136,nad,0.88754,nadp,0.03182,ncam,0.02467
+Nicotinic acid adenine dinucleotide (NAAD),in_recon,dnad,other,0.02535,nad,0.87836,ncam,0.03272,dnad,0.02539
+Nicotinic acid ribonucleoside,in_recon,nicrns,other,0.00594,nicrns,0.91486,nicrnt,0.05156,rnam,0.02581
+Nicotinic acid riboside,in_recon,nicrns,other,0.03901,nicrnt,0.64833,rnam,0.16847,nicrns,0.08499
+Norepinephrine,in_recon,nrpphr,other,0.00024,nrpphr,0.99969,mepi,0.00003,normete__L,0.00003
+N~2~-Acetyl-L-ornithine,in_recon,acorn,other,0.01928,acorn,0.97277,orn,0.00419,citr__L,0.00165
+O-Acetylcholine,in_recon,ach,other,0.00783,ach,0.99081,acrn,0.00063,chol,0.00059
+o-Phosphohomoserine,in_recon,phom,other,0.00431,phom,0.97499,pser__L,0.02027,hom__L,0.00024
+O2'-4a-cyclic-tetrahydrobiopterin,in_recon,CE5236,other,0.00020,CE5236,0.99977,thbpt4acam,0.00001,thbpt,0.00001
+Octanoic acid,in_recon,octa,other,0.01545,octa,0.91508,ocdcea,0.04583,caproic,0.00787
+octanoylcarnitine (C8),in_recon,c8crn,lipid_other,0.00205,c8crn,0.99543,M02637,0.00045,M02638,0.00035
+Ortho-Hydroxyphenylacetic acid,in_recon,2hyoxplac,other,0.03464,4hphac,0.70788,2hyoxplac,0.19601,hgentis,0.03208
+Oxalacetic Acid,in_recon,oaa,other,0.00044,oaa,0.99876,oxa,0.00062,HC01434,0.00006
+oxalate (ethanedioate),in_recon,oxa,other,0.01580,oxa,0.98195,glx,0.00126,oaa,0.00045
+Oxalosuccinic acid,in_recon,HC01434,other,0.11880,HC01434,0.31598,oaa,0.26512,succ,0.22565
+Oxiglutatione,in_recon,gthox,other,0.36499,gthox,0.62615,gluglu,0.00160,gluthr,0.00158
+P-DMEA,in_recon,HC01842,abbreviation,0.98710,etha,0.00295,peamn,0.00193,cysam,0.00161
+p-hydroxyphenylpyruvate,in_recon,34hpp,other,0.00557,34hpp,0.98862,phpyr,0.00328,hpyr,0.00142
+Paclitaxel,in_recon,taxol,other,0.00015,taxol,0.99985,pac,0.00000,htaxol,0.00000
+Pantetheine 4'-phosphate,in_recon,pan4p,other,0.00009,pan4p,0.99990,ptth,0.00001,4ppan,0.00000
+pantothenate (Vitamin B5),in_recon,pnto__R,other,0.00128,pnto__R,0.99825,4ppan,0.00042,ptth,0.00001
+PEP,in_recon,pep,abbreviation,0.00558,pep,0.99434,peplys,0.00004,propropro,0.00003
+Perillyl alcohol,in_recon,perillyl,other,0.00014,perillyl,0.99985,meoh,0.00000,glyc,0.00000
+Phenaceturic acid,in_recon,pheacgly,other,0.44609,pheacgly,0.38727,pacald,0.11133,pac,0.02208
+Phenylethylamine,in_recon,peamn,other,0.15481,peamn,0.65217,tym,0.15870,mma,0.01189
+Phosphoadenosine phosphosulfate,in_recon,paps,other,0.07501,aps,0.59369,paps,0.32694,amp,0.00224
+Phosphoenolpyruvate,in_recon,pep,other,0.00011,pep,0.99969,pyr,0.00018,3php,0.00001
+phosphoethanolamine (PE),in_recon,ethamp,other,0.34594,ethamp,0.49735,pe_hs,0.12534,pe12_hs,0.00507
+Phosphoribosyl formamidocarboxamide,in_recon,fprica,other,0.25507,fprica,0.48766,fpram,0.17491,aicar,0.03601
+Phosphoribosyl pyrophosphate,in_recon,prpp,other,0.05707,prpp,0.85137,ppi,0.04044,adprib,0.02625
+"Phosphoric acid, 2-(trimethylsiloxy)-1-[(trimethylsiloxy)methyl]ethyl bis(trimethylsilyl) ester",in_recon,pi,other,0.79060,glyc2p,0.20302,2h3mv,0.00127,CE2028,0.00079
+phosphoryl choline,in_recon,cholp,other,0.29494,cholp,0.55396,g3pc,0.09773,ethamp,0.03873
+Phytonadiol,in_recon,phllqne,other,0.41210,phllqne,0.58547,C05301,0.00040,phyt,0.00039
+Prolin,in_recon,pro__L,other,0.04346,pro__L,0.90486,propropro,0.03643,progly,0.00673
+Prostaglandin F2beta,in_recon,HC02216,other,0.00019,HC02216,0.99969,prostgf2,0.00002,HC02203,0.00002
+Prostaglandin-c2,in_recon,HC02207,other,0.00022,HC02207,0.99946,HC02203,0.00007,HC02206,0.00003
+Pyridoxal (Vitamin B6),in_recon,pydx,other,0.00018,pydx,0.99947,pydxn,0.00021,pydam,0.00008
+Pyridoxamine phosphate,in_recon,pyam5p,other,0.00540,pyam5p,0.95434,pydx5p,0.02371,pdx5p,0.00862
+Pyridoxine 5'-phosphate,in_recon,pdx5p,other,0.00078,pdx5p,0.97614,pydx5p,0.01736,pyam5p,0.00560
+Pyrophosphate(4-),in_recon,ppi,other,0.00149,ppi,0.99631,thmpp,0.00142,idp,0.00023
+Retinal,in_recon,retinal,other,0.00084,retinal,0.99396,retinal_11_cis,0.00302,retinal_cis_9,0.00099
+S-(2-Methylbutanoyl)-dihydrolipoamide,in_recon,HC01376,stereo_or_ion,0.00008,HC01376,0.58653,2mpdhl,0.40885,HC01377,0.00447
+S-(2-Methylpropionyl)-dihydrolipoamide-E,in_recon,2mpdhl,stereo_or_ion,0.00886,2mpdhl,0.75961,HC01376,0.19366,HC01377,0.02727
+S-(3-Methylbutanoyl)-dihydrolipoamide-E,in_recon,HC01377,stereo_or_ion,0.00102,HC01377,0.98160,2mpdhl,0.00931,HC01376,0.00663
+S-(5-Adenosy)-L-Homocysteine,in_recon,ahcys,stereo_or_ion,0.05910,ahcys,0.86086,hcys__L,0.06894,Lhcystin,0.00427
+S-methyl-5-thio-D-ribulose 1-phosphate(2-),in_recon,5mdru1p,stereo_or_ion,0.06440,5mdr1p,0.66631,5mdru1p,0.26471,ru5p__D,0.00236
+S-Sulfocysteine,in_recon,slfcys,stereo_or_ion,0.19482,slfcys,0.73986,hcys__L,0.03208,cysam,0.01085
+SAICAR,in_recon,25aics,abbreviation,0.90847,aicar,0.05009,25aics,0.03442,sarcs,0.00103
+stearate (18:0),in_recon,ocdca,lipid_other,0.10125,ocdca,0.85757,ocdcea,0.00726,lnlc,0.00719
+Suberate,in_recon,subeac,other,0.01094,subeac,0.98862,3ohsubac,0.00027,subgly,0.00011
+suberate (C8-DC),in_recon,subeac,other,0.58014,subeac,0.41758,3ohsubac,0.00104,subgly,0.00040
+succinic acid-d4,in_recon,succ,isotope_label,0.71737,succ,0.22321,methsucc,0.01087,oaa,0.01020
+succinylcarnitine (C4-DC),in_recon,c4dc,lipid_other,0.00129,c4dc,0.99861,M01727,0.00001,M01724,0.00001
+Sulfoglycolithocholate(2-),in_recon,HC02197,other,0.00007,HC02197,0.99992,HC02193,0.00001,HC02191,0.00000
+Sulfuric acid,in_recon,so4,other,0.02589,so3,0.66360,tsul,0.24922,so4,0.04124
+Sulfurous acid,in_recon,so3,other,0.02651,so3,0.89380,tsul,0.06713,CE1950,0.00742
+Tagatose,in_recon,tag__D,other,0.00025,tag__D,0.99805,tag1p__D,0.00170,tag_hs,0.00000
+TAURODEHYDROCHOLATE,in_recon,acnam,other,0.14308,tdechola,0.63678,tchola,0.13814,HC02192,0.02696
+TCA,in_recon,tchola,abbreviation,0.97761,cit,0.00739,acac,0.00543,M02977,0.00264
+TCDCA,in_recon,tdchola,abbreviation,0.96163,ttdca,0.01516,ocdca,0.01171,ddca,0.00302
+TDCA,in_recon,tdechola,abbreviation,0.93664,ttdca,0.04019,ptdca,0.00697,dca,0.00391
+Tetradecanoyl-CoA,in_recon,tdcoa,lipid_other,0.00321,tdcoa,0.95922,ttdceacoa,0.01710,c14dccoa,0.00846
+Thiamine pyrophosphate,in_recon,thmpp,other,0.00295,thmpp,0.99605,ppi,0.00033,idp,0.00022
+Thiamine pyrophosphate (tpp),in_recon,thmpp,other,0.00389,thmpp,0.99173,ppi,0.00277,idp,0.00092
+thiopentane,in_recon,dkmpp,other,0.97748,tcynt,0.00768,glutar,0.00280,glu__L,0.00164
+Thymidine 5'-triphosphate,in_recon,dttp,other,0.00340,dttp,0.98255,ctp,0.00289,dctp,0.00204
+Thymidine-5'-phosphate(dTMP),in_recon,dtmp,other,0.00057,dtmp,0.99844,dttp,0.00028,dump,0.00019
+Tolbutamide,in_recon,tolbutamide,other,0.00089,tolbutamide,0.99894,4mtolbutamide,0.00016,tmd,0.00001
+trans-brassidic acid,in_recon,doco13ac,other,0.95428,hpdece,0.01845,elaid,0.00506,eic21114tr,0.00335
+TRIA-662,in_recon,1mncam,abbreviation,0.99156,M03051,0.00223,M03045,0.00175,crvs,0.00128
+UDCA,in_recon,HC02194,abbreviation,0.70052,HC02195,0.25502,udca3s,0.02223,HC02194,0.00785
+UDP-acetylglucosamine,in_recon,uacgam,other,0.01052,uacgam,0.98685,udpacgal,0.00081,acgam,0.00047
+UDP-D-Galactose,in_recon,udpgal,other,0.00952,udpgal,0.98579,udpg,0.00321,udpacgal,0.00059
+UDP-D-galactose(2-),in_recon,udpgal,other,0.16063,udpgal,0.70104,udpg,0.10406,udpacgal,0.01068
+UDP-N-Acetyl-galactosamine,in_recon,udpacgal,other,0.00035,udpacgal,0.99943,uacgam,0.00017,acgal,0.00004
+Ureidopropionic acid,in_recon,cala,other,0.04408,cala,0.95248,ala__L,0.00163,pyr,0.00049
+"Uridine 2',3'-cyclic phosphate",in_recon,23cump,other,0.29956,23cump,0.63774,ump,0.03237,35cgmp,0.01322
+Uridine 5'-diphosphate (UDP),in_recon,udp,other,0.00021,udp,0.99797,udpg,0.00085,dudp,0.00061
+Uridine 5'-monophosphate (UMP),in_recon,ump,other,0.00022,ump,0.99673,dump,0.00129,amp,0.00087
+URIDINE 5-MONOPHOSPHATE FREE ACID,in_recon,ump,other,0.25083,ump,0.50817,dump,0.13467,cmp,0.03771
+uridine diphosphate galactose,in_recon,udpgal,other,0.12924,udpgal,0.67545,udp,0.10880,udpg,0.04092
+Uridine diphosphate glucose(UDP-D-Glucose),in_recon,udpg,other,0.00161,udpg,0.99312,udp,0.00484,udpglcur,0.00014
+Uridine Diphosphate Glucuronic Acid,in_recon,udpglcur,other,0.04854,udpglcur,0.69364,udp,0.14212,udpg,0.09789
+Uridine diphosphategalactose,in_recon,udpgal,other,0.04715,udpgal,0.82562,udp,0.08742,udpxyl,0.01586
+Uridine-5'-diphosphogalactose disodium salt,in_recon,udpgal,other,0.73973,udpgal,0.22606,udp,0.01562,uri,0.00752
+Uridine-5'-diphosphoglucuronic Acid (sodium salt hydrate),in_recon,udpglcur,stereo_or_ion,0.79217,udpglcur,0.12144,udp,0.05169,udpg,0.01315
+uridine-diphosphate,in_recon,udp,other,0.00075,udp,0.98984,dudp,0.00556,udpg,0.00282
+Uroporphyrinogen III,in_recon,uppg3,other,0.00011,uppg3,0.99943,cpppg3,0.00034,HC01609,0.00005
+Vernolic acid,in_recon,C14826,other,0.60268,C14826,0.38901,hexdtr,0.00133,M01238,0.00080
+Vitamin b7,in_recon,btn,other,0.26178,ribflv,0.20165,fol,0.16247,thm,0.10869
+Vitamin E,in_recon,avite1,other,0.60837,ribflv,0.20384,ascb__L,0.09675,mqn7,0.02100
+Vitamin K,in_recon,phllqne,other,0.51156,phllqne,0.12307,mqn7,0.10535,ribflv,0.09849
+Xanthosine 5'-monophosphate,in_recon,xmp,other,0.00841,xmp,0.98153,amp,0.00638,xtsn,0.00182
+Xanthylic acid,in_recon,xmp,other,0.71278,xmp,0.16959,C02470,0.06890,xtsn,0.03343
+Zymosterol intermediate 2,in_recon,zymst,other,0.00010,zym_int2,0.99982,4mzym_int2,0.00005,4mzym_int1,0.00002
+"{[(2R,3S,4R,5S)-3,4,5,6-tetrahydroxy-6-(hydroxymethyl)oxan-2-yl]methoxy}phosphonic acid",in_recon,s7p,other,0.94996,5pmev,0.01546,acgam6p,0.01302,6pgl,0.00543
+¦Á-Ketoglutaric Acid (¦Á-KG),in_recon,akg,other,0.02101,akg,0.57659,glutar,0.25510,HC00591,0.12812
+N-palmitoyl-sphingosine (d18:1/16:0),id_not_in_recon,,lipid_other,0.67957,sphmyln18116_hs,0.21219,sphmyln181161_hs,0.04200,hdca,0.02978
+N-Eicosapentaenoyl Leucine,id_not_in_recon,,other,0.97006,leu__L,0.01118,CE7090,0.00460,leuleu,0.00314
+"Methyl 3,4,6-tri-O-galloyl-beta-D-glucopyranoside",id_not_in_recon,,other,0.94984,HC01446,0.02847,isomal,0.00886,lcts,0.00286
+LPC(19:0),id_not_in_recon,,lipid_shorthand,0.86324,pcholn19_hs,0.13235,pcholn15_hs,0.00085,pcholn1836_hs,0.00045
+DL-Methionine sulfone,id_not_in_recon,,other,0.90955,met__L,0.05870,selmeth,0.00790,slfcys,0.00506
+Moricizine,id_not_in_recon,,other,0.98855,HC00576,0.00198,HC02198,0.00151,hmcr,0.00108
+Lys-Glu,id_not_in_recon,,other,0.00433,lysgluglu,0.99324,glu__L,0.00070,hislysglu,0.00038
+Gentamicin A sulfate,id_not_in_recon,,other,0.98738,so4,0.00432,tymsf,0.00139,csasulp,0.00124
+"1-(5-Hydroxy-2-oxo-2,3-dihydroimidazol-4-yl)urea",id_not_in_recon,,other,0.01630,alltn,0.98252,urea,0.00056,C11821,0.00027
+N-nitrosopyrrolidine,id_not_in_recon,,other,0.95256,no,0.02565,CE1944,0.00615,CE5643,0.00240
+Molybdenum cofactor (sulfide),id_not_in_recon,,other,0.99024,HC00250,0.00300,so3,0.00113,tcynt,0.00107
+Gladiatoside C1,id_not_in_recon,,other,0.99137,glac,0.00139,gbside_hs,0.00104,gluside_hs,0.00083
+MG(PGF1alpha/0:0/0:0),id_not_in_recon,,lipid_other,0.98644,CE0955,0.00845,HC02214,0.00136,HC02216,0.00086
+PBD dimer,id_not_in_recon,,other,0.99776,no,0.00038,ppbng,0.00028,dhlam,0.00018
+4-Methoxybenzyl O-(2-sulfoglucoside),id_not_in_recon,,other,0.99550,3dpdhb_me,0.00114,s3meacmp,0.00066,M00658,0.00066
+(2R)-2-Acetamido-3-[[(2R)-2-acetamido-2-carboxyethyl]disulfanyl]propanoic acid,id_not_in_recon,,other,0.75392,CE1310,0.12808,C02712,0.05360,glygly,0.01837
+Genipic acid,id_not_in_recon,,other,0.96832,adpoh,0.00982,3hadpac,0.00329,caproic,0.00248
+13(S)-Hydroperoxylinolenic acid,id_not_in_recon,,other,0.65646,C04717,0.30684,lnlnca,0.00940,15HPET,0.00666
+Sulfapyridine,id_not_in_recon,,other,0.97452,ncam,0.01002,uri,0.00345,pydam,0.00309
+1-palmitoleoyl-GPC* (16:1)*,id_not_in_recon,,lipid_other,0.84775,pcholpalme_hs,0.06049,pcholpalm_hs,0.03282,magpalm_hs,0.01846
+2-Mercaptoethanol,id_not_in_recon,,other,0.10722,cysam,0.87957,cys__L,0.00648,meoh,0.00321
+TG(14:1(9Z)/16:0/20:0)[iso6],id_not_in_recon,,lipid_shorthand,0.99526,hdca,0.00129,ttdcea,0.00081,arach,0.00024
+Descladinose roxithromycin,id_not_in_recon,,other,0.99450,HC02198,0.00166,11docrtsl,0.00028,1531tacr,0.00027
+(3-Methyl-2-butenyl)-benzene,id_not_in_recon,,other,0.90246,peamn,0.02855,pacald,0.02584,pac,0.02064
+3-Aminopropionaldehyde,id_not_in_recon,,other,0.01136,bamppald,0.97661,lald__L,0.00425,glyald,0.00331
+cholesterol-d7,id_not_in_recon,,isotope_label,0.84726,M01479,0.09378,M01477,0.02672,xolest_hs,0.00802
+Catechin 7-glucoside,id_not_in_recon,,other,0.99270,CE1926,0.00170,cynt,0.00072,quln,0.00057
+Aegeline,id_not_in_recon,,other,0.96063,CE4724,0.02166,HC01700,0.00270,chol,0.00232
+Phthaldialdehyde,id_not_in_recon,,other,0.77574,CE0737,0.06979,pacald,0.03690,fald,0.03086
+neuraminic acid,id_not_in_recon,,other,0.24061,acnam,0.70403,nrvnc,0.03778,nac,0.00413
+Methyl-[12]-gingerdiol,id_not_in_recon,,other,0.98921,C04849,0.00311,CE4890,0.00193,M01165,0.00094
+Protoisoeruboside B,id_not_in_recon,,other,0.98189,C04849,0.00688,rnam,0.00255,M00658,0.00222
+Galantamine,id_not_in_recon,,other,0.98117,galam,0.00718,HC01444,0.00219,galt,0.00157
+(10E)-8-Hydroxydodec-10-enoylcarnitine,id_not_in_recon,,lipid_other,0.68623,3ddcrn,0.18127,3deccrn,0.02990,M01729,0.02777
+Polymyxin B Sulfate,id_not_in_recon,,other,0.84359,so4,0.12524,4nphsf,0.00662,pcs,0.00462
+1-palmitoleoyl-2-linolenoyl-GPC (16:1/18:3)*,id_not_in_recon,,lipid_other,0.96801,pcholpalme_hs,0.01626,magpalm_hs,0.00898,pchollinl_hs,0.00205
+Linalool oxide D 3-[apiosyl-(1->6)-glucoside],id_not_in_recon,,other,0.99627,apnnox,0.00062,isomal,0.00058,h2o,0.00027
+Cyprodime,id_not_in_recon,,other,0.99178,pheme,0.00136,C05769,0.00132,C05770,0.00103
+beta-dibutyrin,id_not_in_recon,,other,0.96914,CE2028,0.01382,caro,0.00502,3uib,0.00208
+Huajiaosimuline,id_not_in_recon,,other,0.98032,C04849,0.00834,M01165,0.00378,M00658,0.00250
+(7Z)-Tetradec-7-enoylcarnitine,id_not_in_recon,,lipid_other,0.13265,M02973,0.49792,ttdcrn,0.09454,M02976,0.08511
+Alanylarginine,id_not_in_recon,,other,0.36799,alaarggly,0.39885,alaala,0.08251,aspalaarg,0.04466
+Phe-Hyp,id_not_in_recon,,other,0.77740,4hpro_LT,0.19403,phe__L,0.01455,hxan,0.00392
+Hexoprenaline,id_not_in_recon,,other,0.96095,adrnl,0.02567,HC02228,0.00449,nrpphr,0.00329
+"1,2-Dihydroxyanthraquinone-3-methylamine-N,N-diacetic acid",id_not_in_recon,,other,0.97449,3hanthrn,0.00459,dmgly,0.00274,mqn7,0.00228
+2-Hydroxy-6-ketononatrienedioate,id_not_in_recon,,other,0.96311,oretn,0.00678,adpoh,0.00502,akg,0.00391
+Quercitrin,id_not_in_recon,,other,0.97063,C04849,0.00909,CE1562,0.00535,CE1925,0.00534
+PG(14:0/14:0),id_not_in_recon,,lipid_shorthand,0.97298,ttdca,0.01676,whttdca,0.00147,tetdecaeth,0.00123
+Xanthoxylin,id_not_in_recon,,other,0.84299,xtsn,0.09837,C02470,0.02662,xan,0.01665
+Cadinene-gamma,id_not_in_recon,,other,0.98345,CE5586,0.00476,CE6246,0.00339,4abut,0.00135
+1-Stearoylglycerophosphoserine,id_not_in_recon,,lipid_other,0.00924,pcholste_hs,0.43880,peste_hs,0.36703,pailste_hs,0.14023
+Carboprost,id_not_in_recon,,other,0.95788,coprost,0.01025,HC02203,0.00419,HC02207,0.00368
+Tuliposide A,id_not_in_recon,,other,0.97903,C04849,0.00827,rnam,0.00234,M00753,0.00207
+Frenolicin B,id_not_in_recon,,other,0.98331,ribflv,0.00417,3dpdhb,0.00226,retn,0.00163
+N-(1-Deoxy-1-fructosyl)leucine,id_not_in_recon,,other,0.78625,leu__L,0.12419,leuleu,0.06961,leugly,0.00716
+Pyrimethanil,id_not_in_recon,,other,0.98574,ura,0.00710,CE0074,0.00146,peamn,0.00078
+TG(54:1),id_not_in_recon,,lipid_shorthand,0.99501,ttdcea,0.00206,gtocophe,0.00040,M01872,0.00033
+3-Hydroxymethyl-picumast,id_not_in_recon,,other,0.98652,CE2028,0.00367,hmbil,0.00261,3h3mglt,0.00247
+Ethyl alpha-linolenate,id_not_in_recon,,other,0.56189,lnlnca,0.32464,lnlncg,0.04498,lnlncacoa,0.02732
+"cis-4,7,10,13,16-Docosapentaenoic acid",id_not_in_recon,,other,0.26052,dcsptn1,0.71563,tetpent3,0.00604,tetpent6,0.00416
+"Pa(18:4(6z,9z,12z,15z)/14:0)",id_not_in_recon,,lipid_shorthand,0.97794,ttdca,0.01015,lnlnca,0.00465,M00315,0.00143
+3-epi-6-deoxocathasterone,id_not_in_recon,,other,0.97429,dhea,0.01042,crtstrn,0.00369,CE2211,0.00290
+"trans-p-Menthane-1,8-diol",id_not_in_recon,,other,0.18193,carveol,0.43936,perillyl,0.22339,limnen,0.14614
+"5alpha-Ergosta-7,22-diene-3beta,5-diol",id_not_in_recon,,other,0.86102,zymst,0.09239,lanost,0.00967,CE2209,0.00795
+Pg(40:8),id_not_in_recon,,lipid_shorthand,0.99552,M00315,0.00081,M00265,0.00072,M00260,0.00032
+"(24R)-5b,8b-Epidioxyergosta-6,22E-dien-3b-ol 3-glucoside",id_not_in_recon,,other,0.99245,estradiolglc,0.00132,HC02217,0.00111,chsterol,0.00094
+Tyrosyl-Phenylalanine,id_not_in_recon,,other,0.00974,tyralaphe,0.73366,tyrtrpphe,0.16015,asntyrphe,0.05882
+13-hydroxyoctadecanoic acid,id_not_in_recon,,other,0.54379,CE2049,0.40326,CE2047,0.01786,3hodcoa,0.00744
+"6-Methyl-5-pyridin-4-yl-3,6-dihydro-1,3,4-thiadiazin-2-one",id_not_in_recon,,other,0.96599,pydam,0.01018,pydxn,0.00829,56dthm,0.00428
+Glucose isomerase from streptomyces rubiginosus,id_not_in_recon,,other,0.99691,glc__D,0.00034,glygn4,0.00033,glygn2,0.00029
+Meta-Tyrosine,id_not_in_recon,,other,0.25910,tyr__L,0.52335,tyrtyr,0.15813,CE2176,0.02395
+25-Acetylvulgaroside,id_not_in_recon,,other,0.99524,nacvanala,0.00158,vacc,0.00041,actyr,0.00031
+Lubiminol,id_not_in_recon,,other,0.96959,CE5629,0.00926,M00770,0.00542,maglinl_hs,0.00301
+(8Z)-10-Hydroxyhexadecenoylcarnitine,id_not_in_recon,,lipid_other,0.28961,3hdececrn,0.47027,3hexdcrn,0.13073,hdcecrn,0.02337
+"Bis(2-methylpropanoyloxy)-9,10-epoxy-p-mentha-1,3,5-triene",id_not_in_recon,,other,0.90206,C14825,0.05670,perillyl,0.01420,limnen,0.01182
+Ethylenediamine tetraacetate,id_not_in_recon,,other,0.94910,ptrc,0.01339,ac,0.01316,spmd,0.01007
+Cadalene,id_not_in_recon,,other,0.96924,CE6247,0.00731,sql,0.00615,CE7096,0.00459
+"6-Pentyl-1,4-dioxan-2-one",id_not_in_recon,,other,0.98221,tag__D,0.00282,subeac,0.00278,vacc,0.00259
+"(ent-2b,4S,9a)-2,4,9-Trihydroxy-10(14)-oplopen-3-one 2-(2-methylbutanoate) 9-(3-methyl-2E-pentenoate)",id_not_in_recon,,other,0.98574,CE2028,0.00407,C04849,0.00196,C14825,0.00121
+"LysoPE(0:0/18:3(9Z,12Z,15Z))",id_not_in_recon,,lipid_other,0.96538,pcholn28_hs,0.00835,pcholn281_hs,0.00742,pcholn261_hs,0.00688
+Lys-Ser,id_not_in_recon,,other,0.88688,ser__L,0.03878,lyslyslys,0.03791,CE5869,0.01056
+"4,7-Dihydroxy-2H-1-benzopyran-2-one",id_not_in_recon,,other,0.45304,coumarin,0.33035,hcoumarin,0.20797,bvite,0.00159
+Norethindrone acetate,id_not_in_recon,,other,0.84635,ac,0.13675,ach,0.00544,pac,0.00296
+"1,9-Pyrazoloanthrone",id_not_in_recon,,other,0.98750,C02470,0.00465,coumarin,0.00126,allop,0.00079
+Cholyl-L-dopa,id_not_in_recon,,other,0.98808,CE2176,0.00551,dopa,0.00193,HC02196,0.00135
+Eicosatetraenoic acid,id_not_in_recon,,other,0.00106,arachd,0.99075,eicostet,0.00430,CE2084,0.00237
+Demethylzeylasteral,id_not_in_recon,,other,0.99139,HC02110,0.00171,44mzym,0.00115,4mzym_int2,0.00075
+Isoleucyl-Glutamine,id_not_in_recon,,other,0.58702,ileglnglu,0.22362,gluilelys,0.05315,ileargile,0.04167
+Dibenzyl carbonate,id_not_in_recon,,other,0.86142,h2co3,0.08434,hco3,0.03746,bz,0.00495
+5-methyl furfural,id_not_in_recon,,other,0.98359,5mthf,0.00596,mthgxl,0.00203,dhdascb,0.00135
+"3-(3,4-Dihydroxyphenyl)lactic acid",id_not_in_recon,,other,0.12632,34hpl,0.78487,34dhpha,0.03961,lac__L,0.02786
+Pr dipeptide,id_not_in_recon,,other,0.95255,leuleu,0.01952,glygly,0.01323,peplys,0.00542
+"3,4-Dimethyl-5-pentyl-2-furanpentanoic acid",id_not_in_recon,,other,0.98022,5dpmev,0.00273,M03117,0.00260,4mop,0.00200
+Methyl methylthio selenide,id_not_in_recon,,other,0.88021,5mta,0.02808,selmeth,0.02592,M00245,0.02052
+Perindopril Acyl-beta-D-glucuronide,id_not_in_recon,,lipid_other,0.92522,ibupgluc,0.01384,simvgluc,0.01146,retnglc,0.00897
+N-Feruloylserotonin,id_not_in_recon,,other,0.97151,Nacsertn,0.02327,srtn,0.00323,forglu,0.00031
+Dodecanoic acid (FFA(12:0)),id_not_in_recon,,lipid_other,0.10525,ddca,0.85797,dodecanac,0.01180,dca,0.00679
+3-Mercaptolactate-cysteine disulfide,id_not_in_recon,,other,0.00019,mercplaccys,0.99978,mercplac,0.00002,mercppyr,0.00000
+Bencyclane,id_not_in_recon,,other,0.98423,acetone,0.00387,npthl,0.00260,csa,0.00199
+N-Glycosyl-L-asparagine,id_not_in_recon,,other,0.64061,asn__L,0.15619,CE1556,0.06794,n5m2masn,0.05269
+"3beta-3,24-Dihydroxy-9(11),12-oleanadien-30-oic acid",id_not_in_recon,,other,0.96151,HC02191,0.00882,M02053,0.00737,lanost,0.00609
+Phenylalanylthreonine,id_not_in_recon,,other,0.05449,phephethr,0.80093,phethrlys,0.07788,phetrpleu,0.01947
+Keracyanin,id_not_in_recon,,other,0.98761,cynt,0.00209,melanin,0.00173,tcynt,0.00159
+PE(19:0/18:1(9Z)),id_not_in_recon,,lipid_shorthand,0.99592,pe_hs,0.00156,ocdcea,0.00034,sphmyln181181_hs,0.00031
+Methionyl-Arginine,id_not_in_recon,,other,0.00344,metglyarg,0.50375,metphearg,0.25356,thrmetarg,0.19656
+Alpha-Eudesmol,id_not_in_recon,,other,0.98918,ddsmsterol,0.00444,34dhpe,0.00091,CE2314,0.00063
+"Dg(20:3(8z,11z,14z)-2oh(5,6)/0:0/8:0)",id_not_in_recon,,lipid_shorthand,0.99556,pedh203_hs,0.00081,pe203_hs,0.00039,C11695,0.00034
+"2-(3,6-Diaminoxanthylium-9-yl)benzoate",id_not_in_recon,,other,0.89746,bz,0.04027,anth,0.03354,3hanthrn,0.01769
+Diisobutyl adipate,id_not_in_recon,,other,0.95868,3hadpac,0.02253,adpac,0.00365,CE4969,0.00248
+8-Gingerol,id_not_in_recon,,other,0.97933,C04849,0.01191,zymst,0.00147,HC02110,0.00136
+3-Methylthiofentanyl,id_not_in_recon,,other,0.91411,3mtp,0.04192,M00245,0.01741,dhmtp,0.00682
+Perfluoroheptanoic acid,id_not_in_recon,,other,0.97634,M03045,0.00585,caproic,0.00345,M02613,0.00291
+"6-(2,4-Dihydroxyphenyl)-2-[3-[3-(2,4-dihydroxyphenyl)propanoyl]-2,6-dihydroxyphenyl]-4-(hydroxymethyl)cyclohex-3-ene-1-carboxylic acid",id_not_in_recon,,other,0.90790,34dhpe,0.04358,34hpl,0.01797,T4hcinnm,0.00803
+PC(PGF1alpha/P-16:0),id_not_in_recon,,lipid_other,0.99527,CE0955,0.00351,hdca,0.00017,f1a,0.00015
+Hycanthone,id_not_in_recon,,other,0.99372,M00245,0.00084,CE6506,0.00066,prgnlone,0.00057
+Diflunisal,id_not_in_recon,,other,0.99423,C09642,0.00093,subeac,0.00046,vanilpyr,0.00045
+(S)-N-Methylcoclaurine,id_not_in_recon,,stereo_or_ion,0.98986,sarcs,0.00329,mhista,0.00262,CE2026,0.00096
+"5beta-Pregnane-3alpha,20alpha-diol",id_not_in_recon,,other,0.67815,CE2211,0.22044,ahandrostan,0.03559,C03681,0.02500
+Methylmalonyl carnitine,id_not_in_recon,,lipid_other,0.33463,c3dc,0.51425,crn,0.02318,pcrn,0.02030
+Sonchuionoside C,id_not_in_recon,,other,0.98205,C04849,0.00605,hnifedipine,0.00325,M02053,0.00232
+[(2R)-1-pentadecanoyloxy-3-phosphonooxypropan-2-yl] (Z)-docos-13-enoate,id_not_in_recon,,other,0.97869,3pg,0.00455,3php,0.00357,glyc2p,0.00305
+LysoPC(20:2/0:0),id_not_in_recon,,lipid_other,0.90107,pcholn28_hs,0.03048,pcholn281_hs,0.02473,pcholn261_hs,0.02382
+Pro-tyr,id_not_in_recon,,other,0.73772,prohistyr,0.15483,protrpthr,0.02235,tyr__L,0.01512
+C-Mannosyl Valine,id_not_in_recon,,other,0.93780,valval,0.01757,val__L,0.01571,leuval,0.00791
+"3-[3-(3,5-Dihydroxy-4-sulooxybenzoyl)oxy-4,5-dihydroxybenzoyl]oxy-4,5-dihydroxybenzoic acid",id_not_in_recon,,other,0.78497,3dpdhb,0.06355,HC00460,0.04133,4hbz,0.04119
+4-(Phenylamino)benzoic acid,id_not_in_recon,,other,0.51846,anth,0.20489,bz,0.16233,4hbz,0.04305
+(S)-2-Methyl-1-butanol O-beta-D-Glucopyranoside,id_not_in_recon,,stereo_or_ion,0.94732,malt,0.01184,isomal,0.01064,maltttr,0.00809
+Peonidin 3-rutinoside,id_not_in_recon,,other,0.99391,CE1925,0.00142,hnifedipine,0.00081,quln,0.00062
+4-tert-butylcatechol,id_not_in_recon,,other,0.98976,pcresol,0.00219,4tmeabut,0.00179,dopa,0.00133
+Farmocaine,id_not_in_recon,,other,0.96763,coke,0.01942,HC00576,0.00284,CE4969,0.00145
+Albendazole,id_not_in_recon,,other,0.98929,3mlda,0.00205,omeprazole,0.00183,mhista,0.00110
+Endalin,id_not_in_recon,,other,0.95593,nrpphr,0.01155,taxol,0.00934,CE4724,0.00911
+Melibiitol,id_not_in_recon,,other,0.98832,CE2056,0.00186,melatn,0.00177,M00658,0.00173
+"PE(PGF1alpha/22:4(7Z,10Z,13Z,16Z))",id_not_in_recon,,lipid_other,0.99568,CE0955,0.00141,pe224_hs,0.00048,docteteth,0.00035
+Arginylalanine,id_not_in_recon,,other,0.00946,argalaphe,0.61183,argalaala,0.14651,argphearg,0.14608
+"xi-2,5-Dihydro-2,4-dimethylthiazole",id_not_in_recon,,other,0.98045,M00245,0.00671,dhmtp,0.00308,mhista,0.00281
+Shoyuflavone B,id_not_in_recon,,other,0.99169,M00658,0.00140,CE2056,0.00094,3dpdhb,0.00089
+Glyceryl palmitate,id_not_in_recon,,other,0.62234,hdca,0.17944,M02837,0.08563,hdcea,0.05045
+2-Thiophenethiol,id_not_in_recon,,other,0.98085,CE1401,0.00527,cysam,0.00468,tym,0.00189
+"LysoPE(0:0/18:3(6Z,9Z,12Z))",id_not_in_recon,,lipid_other,0.97057,pcholn28_hs,0.00863,pcholn281_hs,0.00734,pcholn261_hs,0.00684
+phenyl glucuronide,id_not_in_recon,,other,0.79953,acmpglu,0.06044,CE5853,0.03938,ibupgluc,0.03080
+ser-asp,id_not_in_recon,,other,0.53116,CE5868,0.13327,asp__L,0.12649,serargala,0.10578
+Digitogenin,id_not_in_recon,,other,0.98343,C04849,0.00962,ade,0.00101,M02683,0.00095
+Doranidazole,id_not_in_recon,,other,0.95670,mdz,0.01620,4ohmdz,0.00477,14hmdz,0.00387
+Polyoxyethylene dioleate,id_not_in_recon,,other,0.98350,ocdcea,0.00632,glyclt,0.00297,34dhoxpeg,0.00156
+"PE(18:3(9Z,12Z,15Z)/22:2(13Z,16Z))",id_not_in_recon,,lipid_shorthand,0.99566,pe_hs,0.00064,M00315,0.00051,M00260,0.00045
+Eugenyl acetate,id_not_in_recon,,other,0.95449,ac,0.02133,2hyoxplac,0.00665,pac,0.00549
+Prulaurasin,id_not_in_recon,,other,0.98723,uri,0.00370,hxan,0.00134,gsn,0.00131
+Pentoxyl,id_not_in_recon,,other,0.94674,xyl__D,0.01480,o2s,0.00473,xylt,0.00397
+2-lauroleic acid,id_not_in_recon,,other,0.67722,ocdcea,0.12868,lnlc,0.09740,ddca,0.05678
+"DG(22:1(13Z)/18:3(9Z,12Z,15Z)/0:0)",id_not_in_recon,,lipid_shorthand,0.99475,M00315,0.00116,dca,0.00104,lnlnca,0.00054
+S-Ethyl dipropylthiocarbamate,id_not_in_recon,,stereo_or_ion,0.98282,3mtp,0.00384,urea,0.00271,cysam,0.00252
+taurochenodeoxycholic acid 3-sulfate,id_not_in_recon,,other,0.00013,tcdca3s,0.99841,tdca3s,0.00111,tca3s,0.00014
+LPE (22:5-w3),id_not_in_recon,,lipid_shorthand,0.97396,pcholn225_hs,0.01887,pcholn2254_hs,0.00166,pe226_hs,0.00140
+Gibberellin A97,id_not_in_recon,,other,0.99672,1mncam,0.00065,HC02203,0.00044,retn,0.00043
+"PE-NMe2(18:3(9Z,12Z,15Z)/24:1(15Z))",id_not_in_recon,,lipid_other,0.98453,M02686,0.01249,pe_hs,0.00150,lnlnca,0.00025
+Epoxyeremopetasinorol,id_not_in_recon,,other,0.98644,C04849,0.00523,epoxtac,0.00161,C14825,0.00152
+Lysyl-Lysine,id_not_in_recon,,other,0.00292,lyslyslys,0.92781,glnlyslys,0.04966,hisglylys,0.00963
+Dehydroisocoproporphyrinogen,id_not_in_recon,,other,0.53381,cpppg1,0.21374,HC01609,0.06811,cpppg3,0.04725
+"Sucrose 1',4'-(4,4'-dihydroxy-3,3'-dimethoxy-b-truxinate)",id_not_in_recon,,other,0.20879,sucr,0.78918,CE2839,0.00047,M02451,0.00025
+Raspberry ketone glucoside,id_not_in_recon,,other,0.98893,HC01446,0.00372,CE1926,0.00180,M02683,0.00111
+S-(2-Hydroxy-3-buten-1-yl)glutathione,id_not_in_recon,,stereo_or_ion,0.02081,HC02121,0.97225,gthrd,0.00452,gthox,0.00072
+Shikimic acid 3-phosphate,id_not_in_recon,,other,0.94688,pser__L,0.01328,3php,0.00752,dhap,0.00634
+Petunidin,id_not_in_recon,,other,0.95794,M02035,0.00992,spmd,0.00721,M01165,0.00405
+Asparaginyl-Gamma-glutamate,id_not_in_recon,,other,0.13378,aspasnglu,0.72644,aspglu,0.06428,glnasngln,0.02210
+Ezetimibe,id_not_in_recon,,other,0.99352,HC02198,0.00161,crvs,0.00062,ptvst,0.00043
+D-Erythroascorbic acid 1'-a-D-glucoside,id_not_in_recon,,stereo_or_ion,0.92821,dhdascb,0.03434,C01041,0.02221,ascb__L,0.01030
+Clorgyline,id_not_in_recon,,other,0.98958,coke,0.00256,CE4633,0.00216,cl,0.00213
+PE(17:0/20:1(11Z)),id_not_in_recon,,lipid_shorthand,0.99547,pe_hs,0.00115,CE5151,0.00088,pe17_hs,0.00068
+CerP(d18:1/20:0),id_not_in_recon,,lipid_other,0.68432,sphmyln18120_hs,0.30062,sphmyln181201_hs,0.01216,arach,0.00075
+Jujuboside B,id_not_in_recon,,other,0.97341,C04849,0.00710,rnam,0.00583,M01165,0.00469
+Tetrahydrocoptisine,id_not_in_recon,,other,0.93271,CE2172,0.03023,thbpt,0.00799,HC01254,0.00604
+Methylisocitric acid,id_not_in_recon,,other,0.47135,2mcit,0.40926,icit,0.04274,methsucc,0.03399
+"Dg(20:1(11z)/18:4(6z,9z,12z,15z)/0:0)",id_not_in_recon,,lipid_shorthand,0.99601,dca,0.00091,lnlnca,0.00051,M00315,0.00023
+Pectolinarigenin,id_not_in_recon,,other,0.94839,pect,0.03396,C04849,0.00868,pectingchol,0.00151
+Arginylaspartic acid,id_not_in_recon,,other,0.45651,arglysasp,0.41332,proargasp,0.03106,argarg,0.01820
+Putreanine,id_not_in_recon,,other,0.74477,ptrc,0.24265,aprut,0.00363,sprm,0.00154
+PE(PGF1alpha/P-18:1(11Z)),id_not_in_recon,,lipid_other,0.99409,CE0955,0.00332,HC02216,0.00074,HC02214,0.00031
+Hexanethioic acid S-propyl ester,id_not_in_recon,,other,0.99308,pac,0.00171,caproic,0.00100,hxa,0.00088
+Americine,id_not_in_recon,,other,0.97232,amet,0.00674,CE5586,0.00562,ametam,0.00270
+"Tetrahydro-2,5-dimethyl-2H-pyranmethanol",id_not_in_recon,,other,0.98346,CE4890,0.00838,rib__D,0.00113,xyl__D,0.00109
+1-Hydroxy-3-methoxy-N-methylacridone,id_not_in_recon,,other,0.96858,3mox4hpac,0.00645,3h3mglt,0.00430,2h3mv,0.00382
+6-Acetoxydihydrotheaspirane,id_not_in_recon,,other,0.99582,HC00682,0.00076,56dthm,0.00037,pheasp,0.00034
+7-Methylinosine,id_not_in_recon,,other,0.93184,ins,0.01946,mma,0.00939,HC00576,0.00730
+Avobenzone,id_not_in_recon,,other,0.98373,anth,0.00414,M01165,0.00151,3dpdhb,0.00123
+"3-[3,4-dihydroxy-5-(2,3,4,5-tetrahydroxybenzoyloxy)benzoyloxy]-4,5-dihydroxybenzoic acid",id_not_in_recon,,other,0.71756,HC00460,0.20925,4hbz,0.01814,3dpdhb,0.01476
+8-hdohe,id_not_in_recon,,other,0.97193,C04849,0.02104,HC02228,0.00197,CE6504,0.00134
+Allocryptopine,id_not_in_recon,,other,0.97617,CE0074,0.00458,trpalapro,0.00196,trp__L,0.00158
+6-Dimethylaminopurine,id_not_in_recon,,other,0.78901,ade,0.12675,mma,0.02338,hxan,0.02149
+"PE-NMe(15:0/20:4(8Z,11Z,14Z,17Z))",id_not_in_recon,,lipid_other,0.92459,M02686,0.07036,pe_hs,0.00316,pe15_hs,0.00052
+gamma-Glutamylarginine,id_not_in_recon,,other,0.71995,gluala,0.09789,glucys,0.04269,HC01577,0.04129
+N-Formyl-Met-Leu-Phe,id_not_in_recon,,other,0.96947,Lfmkynr,0.00567,nformanth,0.00542,10fthf,0.00451
+Norclozapine,id_not_in_recon,,other,0.98656,coke,0.00593,nrpphr,0.00091,nifedipine,0.00091
+Acetylleucine,id_not_in_recon,,other,0.00717,acleu__L,0.98569,acile__L,0.00572,acorn,0.00051
+indole-3-glycol,id_not_in_recon,,other,0.89798,ind3ac,0.03641,CE1918,0.02280,id3acald,0.02051
+LysoPA(18:2/0:0),id_not_in_recon,,lipid_other,0.95906,alpa_hs,0.01171,pcholn28_hs,0.01014,pcholn281_hs,0.00684
+Ovalicin,id_not_in_recon,,other,0.98717,retn,0.00414,3dpdhb,0.00153,val__L,0.00124
+6-Thioguanosine-5'- O- triphosphate,id_not_in_recon,,other,0.59304,gtp,0.18378,itp,0.10770,dgtp,0.06000
+GlcCer(d18:2/22:0),id_not_in_recon,,lipid_other,0.99660,galacglc13galacglcgal14acglcgalgluside_hs,0.00071,lnlc,0.00025,gam,0.00021
+Linoleylanilide,id_not_in_recon,,other,0.96817,lineth,0.00905,lnlccrn,0.00645,lnlnca,0.00454
+Beta-N-Acetylglucosamine,id_not_in_recon,,other,0.08904,acgam,0.46648,acgam1p,0.17893,m2mn,0.12679
+Tricosanoic acid (FFA(23:0)),id_not_in_recon,,lipid_other,0.03308,M03045,0.96403,M03047,0.00121,M03051,0.00073
+Thr-Ala,id_not_in_recon,,other,0.57731,thr__L,0.11605,thrthrarg,0.07360,thrphearg,0.06500
+"Methanol, (methyl-ONN-azoxy)-",id_not_in_recon,,other,0.03943,meoh,0.95958,etoh,0.00034,for,0.00024
+Griseofulvin,id_not_in_recon,,other,0.98991,ribflv,0.00597,fmn,0.00074,rsvlac,0.00062
+Agrocybenine,id_not_in_recon,,other,0.99710,apnnox,0.00041,ade,0.00029,antipyrene,0.00028
+Demethylbellidifolin,id_not_in_recon,,other,0.98802,M00770,0.00374,M01165,0.00214,mlthf,0.00088
+Clomazone,id_not_in_recon,,other,0.99363,CE4633,0.00206,fum,0.00078,cl,0.00069
+18E-20-Oxo-20-CoA-LTE4,id_not_in_recon,,lipid_other,0.99554,CE2251,0.00069,HC01406,0.00051,HC01408,0.00049
+13-Acetylphorbol,id_not_in_recon,,other,0.99220,pac,0.00218,aprut,0.00149,CE2049,0.00063
+Vanillyl mandelate,id_not_in_recon,,other,0.78641,vanillac,0.13347,34dhoxmand,0.01984,3mox4hoxm,0.01906
+"[2,2'-Biquinoline]-4,4'-dicarboxylic acid",id_not_in_recon,,other,0.83542,kynate,0.05837,C02470,0.03941,quln,0.02471
+Lucideric acid A,id_not_in_recon,,other,0.98564,lgnc,0.00215,subeac,0.00132,M03045,0.00118
+Uralenneoside,id_not_in_recon,,other,0.99450,M02683,0.00097,gbside_hs,0.00076,uri,0.00072
+Hederagenin,id_not_in_recon,,other,0.96643,C04849,0.00978,CE1926,0.00571,CE1925,0.00484
+Jasmine ketolactone,id_not_in_recon,,other,0.97926,HC01446,0.00859,CE7096,0.00249,mvlac,0.00166
+"2-Butyne-1,4-diol",id_not_in_recon,,other,0.95287,gcald,0.01742,ptrc,0.00895,12ppd__R,0.00324
+Indapamide,id_not_in_recon,,other,0.95513,C11695,0.02049,tmd,0.00944,23dh1i56dio,0.00282
+Dezocine,id_not_in_recon,,other,0.98709,M00265,0.00287,HC02198,0.00200,CE5788,0.00152
+Leucopelargonidin,id_not_in_recon,,other,0.94747,C01601,0.03032,leuleutrp,0.00593,leuproarg,0.00238
+5-(4-Carboxybutylperoxy)pentanoic acid,id_not_in_recon,,other,0.75596,lipoate,0.13929,caproic,0.04677,5aop,0.01678
+Momordicoside K,id_not_in_recon,,other,0.98205,C04849,0.00479,M01165,0.00435,CE2915,0.00230
+Betamethasone 17 Valerate,id_not_in_recon,,other,0.96758,M03134,0.01513,2h3mv,0.00372,2m3ovac,0.00350
+N-Palmitoylsphingomyelin,id_not_in_recon,,lipid_other,0.43778,sphmyln_hs,0.14960,sphmyln181181_hs,0.06588,sphmyln181221_hs,0.03687
+N-acetylsphingosine,id_not_in_recon,,lipid_other,0.35688,N1aspmd,0.42552,n8aspmd,0.13865,sphgn,0.01646
+Carbonyl cyanide p-trifluoromethoxyphenylhydrazone,id_not_in_recon,,other,0.99127,cyan,0.00264,dcmp,0.00083,phpyr,0.00079
+Pentacarboxyl porphyrinogen III,id_not_in_recon,,other,0.56303,uppg3,0.24411,cpppg3,0.12603,C05770,0.01935
+"Hexadeca-7,10,13-trienoic acid",id_not_in_recon,,other,0.21549,hexdtr,0.52516,hdcea,0.11528,hdca,0.09815
+N-ethylmaleimide,id_not_in_recon,,other,0.91442,ethmalac,0.06092,HC00900,0.00781,egme,0.00402
+4-O-(Indole-3-acetyl)-D-glucopyranose,id_not_in_recon,,other,0.71683,tre,0.10815,acgam,0.07249,malt,0.03256
+Disialosyl galactosyl globoside,id_not_in_recon,,other,0.16568,acnacngalgbside_hs,0.75552,acngalgbside_hs,0.01986,fucgalgbside_hs,0.01102
+N-Monodesmethyl-rizatriptan,id_not_in_recon,,other,0.94426,ndersv,0.03508,tmdm3,0.00340,protein,0.00278
+"4',5,7-Trihydroxy-3-methoxyflavanone",id_not_in_recon,,other,0.98433,3mox4hpac,0.00301,3mox4hoxm,0.00188,3m4hpga,0.00182
+2R-Hydroxymethyl-3S-hydroxypyrolidine,id_not_in_recon,,other,0.95007,hmbil,0.02273,4hpro_LT,0.01055,pydxn,0.00619
+"11-Hydroxy-5Z,8Z,11E,14Z-eicosatetraenoic acid",id_not_in_recon,,other,0.38501,CE2084,0.18303,wharachd,0.14124,CE7172,0.06819
+"1-(2,6-Dihydroxy-4-methoxyphenyl)-3-phenyl-1-propanone",id_not_in_recon,,other,0.69386,CE2176,0.18417,dha,0.02763,3mox4hpac,0.02718
+"(2S)-2-(3,8-Dimethylazulen-5-yl)propanoic acid",id_not_in_recon,,other,0.93470,acetone,0.02129,ala__L,0.01036,pyr,0.00945
+"5-Ethynyl-5'-(1-propynyl)-2,2'-bithiophene",id_not_in_recon,,other,0.97818,C14768,0.00315,ebastine,0.00272,C14771,0.00254
+Glutamyl-s-methylcysteine,id_not_in_recon,,other,0.80859,glumet,0.08929,glucys,0.06676,gluglu,0.00687
+Todatriol glucoside,id_not_in_recon,,other,0.99527,tststeroneglc,0.00106,malt,0.00054,glc__D,0.00042
+"(3,5-Dimethoxy-benzoylamino)-acetic acid",id_not_in_recon,,other,0.52487,ac,0.41502,bgly,0.01588,dmgly,0.01468
+25-Hydroxyvitamin D2,id_not_in_recon,,other,0.00050,25hvitd2,0.99778,1a2425thvitd2,0.00114,25hvitd3,0.00020
+Epinepetalactone,id_not_in_recon,,other,0.98606,nrpphr,0.00258,gullac,0.00161,CE1401,0.00161
+4-Methyldibenzothiophene,id_not_in_recon,,other,0.99264,4mtob,0.00167,2kmb,0.00166,2dp6mobq_me,0.00068
+Anastrozole,id_not_in_recon,,other,0.98046,M01075,0.00425,C11695,0.00234,3mlda,0.00227
+4a-Hydroxytetrahydrobiopterin,id_not_in_recon,,other,0.65282,thbpt,0.14414,CE2705,0.06693,CE5236,0.05054
+Estriol-17-glucuronide,id_not_in_recon,,other,0.85034,estriolglc,0.06653,CE5853,0.02859,ahandrostanglc,0.02005
+N-(3-(Dimethylamino)propyl)acrylamide,id_not_in_recon,,other,0.89438,N1aspmd,0.03656,2amac,0.02196,dmgly,0.01684
+"(3R, 6'Z)-3,4-Dihydro-8-hydroxy-3-(6-pentadecenyl)-1H-2-benzopyran-1-one",id_not_in_recon,,other,0.97409,coumarin,0.01207,hcoumarin,0.00556,clpnd,0.00168
+Urothion,id_not_in_recon,,other,0.95992,urcan,0.01224,met__L,0.00727,ptrc,0.00329
+Arachidonoyl Serinol,id_not_in_recon,,other,0.70851,C13856,0.09838,arachd,0.05392,magarachi_hs,0.04649
+Valylarginine,id_not_in_recon,,other,0.53638,valserarg,0.19274,valphearg,0.16812,valarggly,0.05484
+Pipercitine,id_not_in_recon,,other,0.97321,pail_hs,0.00669,Lpipecol,0.00507,4abut,0.00308
+Cholylserine,id_not_in_recon,,other,0.98027,tchola,0.00644,ser__L,0.00474,hom__L,0.00263
+pyrrolostatin,id_not_in_recon,,other,0.97362,pro__L,0.00675,1pyr5c,0.00390,CE1944,0.00257
+Dimethyl fukiic acid,id_not_in_recon,,other,0.98798,dmgly,0.00545,acetone,0.00149,3mglutac,0.00106
+3-phenylpropionic acid,id_not_in_recon,,other,0.12263,3hpppn,0.41729,phe__L,0.22827,phpyr,0.08423
+sebacate (C10-DC),id_not_in_recon,,other,0.60473,sebacid,0.37307,3ohsebac,0.01904,dca,0.00107
+"2,4,6-trihydroxyacetophenone",id_not_in_recon,,other,0.90717,dha,0.07094,dhap,0.00379,HC01522,0.00303
+"PE-NMe(18:3(6Z,9Z,12Z)/24:1(15Z))",id_not_in_recon,,lipid_other,0.96766,M02686,0.02965,pe_hs,0.00159,pe14_hs,0.00019
+(2R)-2-Hydroxy-3-[(9Z)-9-octadecenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate,id_not_in_recon,,other,0.63799,cholp,0.16160,g3pc,0.13191,HC00718,0.06337
+(S)-Angelicain,id_not_in_recon,,stereo_or_ion,0.99534,HC00576,0.00060,CE1925,0.00055,coke,0.00041
+"13,14-Dihydro-15-oxo-lipoxin A4",id_not_in_recon,,other,0.76866,C06314,0.20928,CE2084,0.00726,C06315,0.00378
+Vildagliptin,id_not_in_recon,,other,0.99381,argtyrval,0.00094,trpvalasp,0.00060,ptvst,0.00055
+3-hydroxy-cis-5-octenoylcarnitine,id_not_in_recon,,lipid_other,0.55080,3deccrn,0.06550,c81crn,0.05350,3octdec2crn,0.05251
+Succimer,id_not_in_recon,,other,0.92192,succ,0.03335,succoa,0.02140,sucsal,0.00670
+Chenodeoxycholylhistidine,id_not_in_recon,,other,0.83515,C02528,0.10337,dcholcoa,0.02041,dgchol,0.01214
+(6Z)-Pentadec-6-enoylcarnitine,id_not_in_recon,,lipid_other,0.34882,stcrn,0.21564,M01727,0.13039,M01724,0.09971
+"PE(18:2(10E,12Z)+=O(9)/P-16:0)",id_not_in_recon,,lipid_shorthand,0.99384,pe_hs,0.00248,hdca,0.00217,pe161_hs,0.00020
+2-ketocaprylate,id_not_in_recon,,other,0.79673,2obut,0.11326,2oxoadp,0.02348,octa,0.01702
+PA(18:1(9Z)/5-iso PGF2VI),id_not_in_recon,,lipid_shorthand,0.99329,HC02216,0.00151,CE0955,0.00082,CE4876,0.00045
+Simvastatin acid,id_not_in_recon,,other,0.13641,6hsmvacid,0.70922,smvacid,0.03694,smv,0.02791
+(S)-2-Propylpiperidine,id_not_in_recon,,stereo_or_ion,0.97861,Lpipecol,0.00911,1pipdn2c,0.00246,12ppd__S,0.00203
+Beta-Mercaptoethanol,id_not_in_recon,,other,0.16189,cysam,0.82193,meoh,0.00540,cys__L,0.00523
+"PC(20:2(11Z,14Z)/18:1(11Z))",id_not_in_recon,,lipid_shorthand,0.99684,ocdcea,0.00093,C14826,0.00041,pcholn205_hs,0.00028
+(+/-)-Sphaerosin,id_not_in_recon,,other,0.99330,sphgn,0.00171,sphings,0.00116,spc_hs,0.00064
+Cis-3-Hexenyl b-primeveroside,id_not_in_recon,,other,0.98343,C04849,0.00603,M02683,0.00293,gbside_hs,0.00167
+Valerenolic acid,id_not_in_recon,,other,0.71368,M03134,0.27168,val__L,0.00170,hexdtr,0.00170
+LPE (20:3-w3w6),id_not_in_recon,,lipid_shorthand,0.99184,pe203_hs,0.00239,pedh203_hs,0.00154,pe226_hs,0.00064
+4-Aminoisoxazolidin-3-one,id_not_in_recon,,other,0.98627,alltn,0.00655,CE0074,0.00282,creat,0.00059
+Remikiren,id_not_in_recon,,other,0.97900,tmd,0.00397,mev__R,0.00395,tmdm1,0.00303
+"(2S,3R,4S,5R,6R)-6-Ethyloxane-2,3,4,5-tetrol",id_not_in_recon,,other,0.96368,man,0.01879,C14768,0.00269,xyl__D,0.00231
+Isoleucyl-Valine,id_not_in_recon,,other,0.62972,leuval,0.24255,val__L,0.03483,ileargile,0.02862
+Glucitol-lysine,id_not_in_recon,,other,0.89227,lys__L,0.03422,glnlyslys,0.01530,sbt__D,0.00836
+"PE(P-16:0/22:2(13Z,16Z))",id_not_in_recon,,lipid_shorthand,0.99339,pe_hs,0.00169,M00021,0.00165,M00260,0.00058
+Daumone,id_not_in_recon,,other,0.96676,M01075,0.00679,CE2209,0.00515,CE5276,0.00360
+"(2R)-3-(Phosphonooxy)-1,2-propanediyl bis(22-methyltetracosanoate)",id_not_in_recon,,other,0.95003,2pg,0.01526,3pg,0.01179,13dpg,0.00748
+"PC(22:2(13Z,16Z)/16:1(9Z))",id_not_in_recon,,lipid_shorthand,0.99283,hdcea,0.00505,pcholn224_hs,0.00022,pcholn226_hs,0.00020
+SM(d17:1/24:0),id_not_in_recon,,lipid_other,0.91575,sphmyln1824_hs,0.01483,sphmyln180241_hs,0.01197,sphmyln18117_hs,0.00570
+TetraHCA,id_not_in_recon,,other,0.00012,M02977,0.99987,ttdca,0.00000,M00615,0.00000
+Benzyl-6-O-beta-D-xylopyranosyl-beta-D-glucopyranoside,id_not_in_recon,,other,0.81872,isomal,0.08548,HC01446,0.04797,lcts,0.01458
+1-Hydroxyepiacorone,id_not_in_recon,,other,0.94973,CE5072,0.00798,C05300,0.00687,C05298,0.00634
+"PC(18:1(11Z)/22:6(4Z,7Z,10Z,13Z,16Z,19Z))",id_not_in_recon,,lipid_shorthand,0.99426,M00260,0.00258,M00341,0.00109,pe226_hs,0.00063
+3-O-beta-D-glucosyl-brassicasterol,id_not_in_recon,,other,0.98918,chsterol,0.00205,HC01444,0.00183,HC01446,0.00154
+"(2E,4Z)-2-Amino-2,4-hexadienedioic acid",id_not_in_recon,,other,0.01676,amuco,0.98221,asp__L,0.00029,am6sa,0.00025
+"PE(P-16:0/20:5(5Z,8Z,11Z,14Z,17Z))",id_not_in_recon,,lipid_shorthand,0.99753,C13856,0.00042,CE7090,0.00025,tmndnc,0.00025
+Nicotine glucuronide,id_not_in_recon,,other,0.85429,andrstrnglc,0.03509,retnglc,0.02192,CE5853,0.01918
+Ser-Leu,id_not_in_recon,,other,0.66609,leuleu,0.23859,glyleu,0.04479,leu__L,0.01651
+Caffeic acid 3-glucoside,id_not_in_recon,,other,0.98524,estroneglc,0.00317,tststeroneglc,0.00246,M02683,0.00211
+ala-ser,id_not_in_recon,,other,0.54393,alaala,0.28581,ala__L,0.05650,ser__L,0.05015
+"2,3- Dimethoxyphenol sulfate",id_not_in_recon,,other,0.95636,pcs,0.01345,so4,0.00583,4nphsf,0.00396
+Decanoyl-L-carnitine,id_not_in_recon,,lipid_other,0.00009,c10crn,0.99919,c101crn,0.00021,ttdcrn,0.00020
+Manumycin A,id_not_in_recon,,other,0.97988,M01165,0.00484,M00658,0.00196,HC02198,0.00149
+"TG(18:2(9Z,12Z)/18:3(9Z,12Z,15Z)/18:3(9Z,12Z,15Z))",id_not_in_recon,,lipid_shorthand,0.96325,lnlc,0.00791,M00315,0.00741,ocdcea,0.00532
+Decarbamoylneosaxitoxin,id_not_in_recon,,other,0.99356,aflatoxin,0.00162,eaflatoxin,0.00092,asn__L,0.00064
+"7,8-Dihydro-3b,6a-dihydroxy-alpha-ionol 9-glucoside",id_not_in_recon,,other,0.99372,HC01361,0.00121,2c23dh56dhoxin,0.00116,C04849,0.00087
+Alpha-[3-(Nitrosoamino)propyl]-3-pyridinemethanol,id_not_in_recon,,other,0.92566,ncam,0.04362,pydxn,0.00822,nac,0.00756
+"15-Deoxy-delta12,14 -Prostaglandin J2",id_not_in_recon,,other,0.06971,CE4877,0.68144,CE4876,0.10405,C05957,0.09302
+Cysteinyl-Isoleucine,id_not_in_recon,,other,0.68873,ile__L,0.12936,acile__L,0.06375,ileargile,0.05798
+5-Chloro-6-methoxy-2(3H)-benzoxazolone,id_not_in_recon,,other,0.99304,CE4633,0.00092,C05299,0.00079,M01165,0.00074
+Lupeoside,id_not_in_recon,,other,0.97884,C04849,0.00831,M02683,0.00272,gbside_hs,0.00213
+1-Oleoyl-sn-glycero-3-phospho-D-myo-inositol(1-),id_not_in_recon,,lipid_other,0.73504,mi3p__D,0.07115,pail3p_hs,0.06014,mi1p__D,0.05245
+"cis,trans-5'-Hydroxythalidomide",id_not_in_recon,,other,0.98995,CE1918,0.00177,C11821,0.00124,5htrp,0.00111
+Chlophedianol,id_not_in_recon,,other,0.99059,CE4633,0.00235,cl,0.00228,meoh,0.00113
+4-hydroxybutanoic acid lactone,id_not_in_recon,,other,0.85003,4ohbut,0.04933,2hb,0.04061,bhb,0.04033
+Trp-Ile,id_not_in_recon,,other,0.13421,trpthrile,0.68834,trpiletrp,0.07636,trpilelys,0.04740
+"3,4-Dihydrocoumarin",id_not_in_recon,,other,0.86934,coumarin,0.09982,hcoumarin,0.02752,T4hcinnm,0.00114
+SULFAMETHOXYPYRIDAZINE,id_not_in_recon,,other,0.99052,dimp,0.00155,pydxn,0.00124,56dura,0.00093
+PE(18:1(9Z)/16:1(9Z)),id_not_in_recon,,lipid_shorthand,0.97782,hdcea,0.00860,pe_hs,0.00560,sphmyln181161_hs,0.00373
+Met-Pro,id_not_in_recon,,other,0.82610,asnmetpro,0.04185,pro__L,0.02995,metmetile,0.02759
+"DG(i-13:0/0:0/22:6(4Z,7Z,10Z,13E,15E,19Z)-OH(17))",id_not_in_recon,,lipid_other,0.99675,no2,0.00031,h2o2,0.00027,glc__D,0.00026
+"cis-7,10,13,16,19-Docosapentaenoic acid",id_not_in_recon,,other,0.86416,dcsptn1,0.05497,CE4852,0.02492,tetpent3,0.01211
+N-(5-Adamant-1-yl methoxy)pentyl deoxynojirimycin,id_not_in_recon,,other,0.99686,M00658,0.00057,ametam,0.00052,dmantipyrine,0.00017
+Valylserine,id_not_in_recon,,other,0.81216,valval,0.08774,ser__L,0.06552,valserarg,0.00956
+"(E,6R)-6-[(5R,7R,10S,13R,14R,15S,17R)-15-acetyloxy-7-hydroxy-4,4,10,13,14-pentamethyl-3-oxo-1,2,5,6,7,11,12,15,16,17-decahydrocyclopenta[a]phenanthren-17-yl]-2-methylhept-2-enoic acid",id_not_in_recon,,other,0.92585,HC02213,0.02324,4mop,0.00674,3mop,0.00636
+Histidylleucine,id_not_in_recon,,other,0.63676,hishislys,0.09528,hismet,0.05400,hisglu,0.03007
+LysoPC(16:1(9Z)/0:0),id_not_in_recon,,lipid_other,0.94065,pcholn28_hs,0.02348,pcholn261_hs,0.01554,pcholn281_hs,0.01451
+Trp-Tyr,id_not_in_recon,,other,0.04193,trptyrtyr,0.87392,trpthrtyr,0.04644,trpsertyr,0.00798
+TG(i-21:0/8:0/i-12:0),id_not_in_recon,,lipid_other,0.99669,12dgr120,0.00043,ddca,0.00032,acgalfucgalacglcgalgluside_hs,0.00026
+"PA(18:3(6Z,9Z,12Z)/22:2(13Z,16Z))",id_not_in_recon,,lipid_shorthand,0.98762,M00260,0.00165,M00265,0.00162,M00341,0.00157
+N-Formyl-L-glutamic acid,id_not_in_recon,,other,0.54080,forglu,0.18682,10fthf,0.07108,5fthf,0.05280
+Hydroxyhexanoycarnitine,id_not_in_recon,,lipid_other,0.64350,3hexdcrn,0.19254,3hdececrn,0.08495,c6crn,0.02613
+Mellein,id_not_in_recon,,other,0.95205,melatn,0.01942,met__L,0.00894,CE6205,0.00450
+Imrecoxib,id_not_in_recon,,other,0.97734,tmd,0.00294,caribup__R,0.00276,ibup__R,0.00266
+O-Methylsterigmatocystin,id_not_in_recon,,other,0.98456,Lhcystin,0.00225,cysi__L,0.00217,M00245,0.00201
+"2,6-Dimethylocta-3,7-diene-1,6-diol",id_not_in_recon,,other,0.96746,CE4890,0.01047,grdp,0.00706,perillyl,0.00295
+Glutamyltyrosine,id_not_in_recon,,other,0.84011,trpglutyr,0.03969,gluthr,0.02372,tyr__L,0.01506
+1-(9Z-tetradecenoyl)-2-eicosanoyl-glycero-3-phosphocholine,id_not_in_recon,,lipid_other,0.37050,g3pc,0.36501,pcholar_hs,0.19154,pcholet_hs,0.02064
+Rhodamine B,id_not_in_recon,,other,0.98363,tcynt,0.01066,pheme,0.00138,CE5665,0.00111
+Bis(2-ethylhexyl) hydrogen phosphate,id_not_in_recon,,other,0.86857,ethamp,0.06507,HC01842,0.02017,HC00718,0.01740
+M2X-RT150MZ697,id_not_in_recon,,other,0.99467,m2mn,0.00145,n2m2nmasn,0.00097,n2m2nm,0.00030
+Gly-pro-arg-pro,id_not_in_recon,,other,0.94309,CE2917,0.03888,glypro,0.01018,glyphe,0.00156
+Diphthamide,id_not_in_recon,,other,0.96748,urea,0.00596,M00673,0.00576,CE5586,0.00433
+(2S)-2-Amino-7-(1-aminoethylideneamino)-5-sulfanylideneheptanoic acid,id_not_in_recon,,other,0.96561,alpam,0.00916,cys__L,0.00655,met__L,0.00472
+Clitocine,id_not_in_recon,,other,0.99138,CE2026,0.00107,leugly,0.00098,leuleu,0.00083
+Pentetic acid,id_not_in_recon,,other,0.87390,asp__L,0.03388,ac,0.02125,pac,0.02099
+Nordihydrocapsiate,id_not_in_recon,,other,0.97916,urcan,0.00644,hgentis,0.00354,dhor__S,0.00342
+"tris(2,4-di-tert-butylphenyl) phosphate",id_not_in_recon,,other,0.98404,dtmp,0.00493,thmmp,0.00418,cholp,0.00125
+Isoprenaline,id_not_in_recon,,other,0.63036,adrnl,0.32377,nrpphr,0.02829,normete__L,0.00839
+Angiotensin I,id_not_in_recon,,other,0.98997,CE4724,0.00135,nifedipine,0.00133,CE5788,0.00102
+Androstanediol-17g,id_not_in_recon,,other,0.96927,CE2209,0.01175,dhea,0.00388,ahandrostan,0.00343
+1-linoleoyl-GPE,id_not_in_recon,,other,0.60448,maglinl_hs,0.28957,pelinl_hs,0.06202,pchollinl_hs,0.02832
+cis-10-Pentadecenoic acid,id_not_in_recon,,other,0.86647,ttdcea,0.01966,M00003,0.01948,M00115,0.01542
+"1R-cis-3,3,5-Trimethylcyclohexyl ester5-oxo-L-proline",id_not_in_recon,,other,0.96532,5oxpro,0.02029,pro__L,0.00321,4hpro_LT,0.00166
+Guanidinoethyl sulfonate,id_not_in_recon,,other,0.92332,M02035,0.03380,gudac,0.03279,HC02198,0.00314
+Polyglycerol esters of fatty acids,id_not_in_recon,,lipid_other,0.98227,Rtotal,0.00361,Rtotal3,0.00306,Rtotal2,0.00279
+"1,25-Dihydroxyvitamin D3-26,23-lactone",id_not_in_recon,,isotope_label,0.77384,1a25dhvitd3,0.09735,1a25dhvitd2,0.04678,2425dhvitd3,0.03221
+Nelfinavir,id_not_in_recon,,other,0.99372,crvs,0.00106,desfvs,0.00098,thrfvs,0.00056
+"1,2-Dihydroxy-3,4-epoxy-1,2,3,4-tetrahydronaphthalene",id_not_in_recon,,other,0.69586,onpthl,0.16491,C09642,0.03966,CE4890,0.03151
+Ala-Lys,id_not_in_recon,,other,0.49179,alaglylys,0.21320,alalysthr,0.09549,alaala,0.08177
+2-Hydroxy-4-carboxybutyrylhistidylprolinamide,id_not_in_recon,,other,0.99006,4hpro_LT,0.00215,hisprolys,0.00134,1p3h5c,0.00130
+Antibiotic G-418,id_not_in_recon,,other,0.99000,ptrc,0.00158,rbt,0.00132,antipyrene,0.00067
+9-beta-d-Arabinofuranosylguanine,id_not_in_recon,,other,0.82573,gsn,0.12641,gua,0.01012,adn,0.00885
+Salicin,id_not_in_recon,,other,0.87201,HC00460,0.08060,4hbz,0.02811,retn,0.00407
+1-tetradecyl-2-[(9Z)-hexadecenoyl]-sn-glycero-3-phosphocholine,id_not_in_recon,,lipid_other,0.53530,g3pc,0.29456,pcholpalme_hs,0.08212,paf_hs,0.03037
+Creatine glutamate,id_not_in_recon,,other,0.85845,creat,0.06027,crtn,0.03470,glu__L,0.01831
+Mayzent,id_not_in_recon,,other,0.97677,tmd,0.00369,tmdm1,0.00268,taxol,0.00252
+Pyrroline hydroxycarboxylic acid,id_not_in_recon,,other,0.71583,1pyr5c,0.11269,1p3h5c,0.07430,4hpro_LT,0.04547
+Harmine,id_not_in_recon,,other,0.96094,sprm,0.00984,23dh1i56dio,0.00548,arg__L,0.00517
+Soyasapogenol B,id_not_in_recon,,other,0.98401,C04849,0.00675,CE2056,0.00194,C05109,0.00170
+beta-Alanyl-L-lysine,id_not_in_recon,,other,0.08553,alaglylys,0.75576,alalysthr,0.11712,lys__L,0.01708
+6-(2-Hydroxyethoxy)-6-oxohexanoylcarnitine,id_not_in_recon,,lipid_other,0.72573,M02051,0.07085,c6crn,0.06443,c8crn,0.02529
+Deoxycholylphenylalanine,id_not_in_recon,,other,0.88596,glyphe,0.02650,prophe,0.01837,phephe,0.01796
+11-Keto-beta-boswellic acid,id_not_in_recon,,other,0.95087,CE1447,0.01622,CE2510,0.01167,CE2084,0.00930
+SM(d19:0/20:3-2OH),id_not_in_recon,,lipid_other,0.95790,sphmyln18120_hs,0.00499,sphmyln1824_hs,0.00407,sphmyln1825_hs,0.00368
+"(23S,24S)-17,23-Epoxy-24,29-dihydroxy-27-norlanost-8-ene-3,15-dione",id_not_in_recon,,other,0.95706,C05109,0.02149,clpnd,0.00465,hnifedipine,0.00384
+sphingomyelin (d18:2/24:2)*,id_not_in_recon,,lipid_other,0.05463,sphmyln_hs,0.58892,sphmyln1824_hs,0.10817,sphmyln180241_hs,0.03577
+Confertifolin,id_not_in_recon,,other,0.98142,CE1918,0.00366,C11695,0.00294,taxol,0.00231
+"PC(18:1(9Z)/20:3(8Z,11Z,14Z))",id_not_in_recon,,lipid_shorthand,0.99678,pe203_hs,0.00080,pcholn201_hs,0.00055,pcholn205_hs,0.00045
+Deoxycholylthreonine,id_not_in_recon,,other,0.92754,CE1589,0.02362,dchac,0.02096,HC02195,0.00964
+1-(9Z-Nonadecenoyl)-glycero-3-phosphoethanolamine,id_not_in_recon,,lipid_other,0.69370,pear_hs,0.16678,ethamp,0.03385,peole_hs,0.01999
+De(carboxymethoxy) cetirizine acetic acid,id_not_in_recon,,other,0.99200,ac,0.00271,ach,0.00080,acac,0.00073
+Ginkgolic Acid (C13:0),id_not_in_recon,,lipid_other,0.97649,C04849,0.00682,trideceth,0.00275,CE6246,0.00216
+Perindoprilat,id_not_in_recon,,other,0.99184,octa,0.00313,perillyl,0.00091,lstn,0.00071
+"5-Phenyl-1,3-oxazinane-2,4-dione",id_not_in_recon,,other,0.98297,alltn,0.00841,allop,0.00129,phacgly,0.00088
+palmitoleoylcarnitine (C16:1)*,id_not_in_recon,,lipid_other,0.12373,pmtcrn,0.53968,hdcecrn,0.25491,hdcea,0.02827
+Bitopertin,id_not_in_recon,,other,0.99038,42A3HP24DB,0.00234,3dpdhb,0.00140,btn,0.00132
+Elarofiban,id_not_in_recon,,other,0.98684,band,0.00525,ribflv,0.00239,elaid,0.00083
+Gentamicin C1a,id_not_in_recon,,other,0.99106,HC00460,0.00450,HC01522,0.00164,no,0.00039
+sphingomyelin (d18:2/23:1)*,id_not_in_recon,,lipid_other,0.08100,sphmyln_hs,0.63492,sphmyln18123_hs,0.02414,sphmyln181221_hs,0.02228
+Tazarotene,id_not_in_recon,,other,0.96110,caro,0.03204,CE2445,0.00091,appnn,0.00081
+"(3b,5a,6b,25R)-3,6-Dihydroxyspirostane-2,12-dione 3-[4'-(2''-glucosyl-3''-xylosyl)-galactoside]",id_not_in_recon,,other,0.99314,C04849,0.00221,34dhoxpeg,0.00096,andrstandn,0.00056
+Squamostanal A,id_not_in_recon,,other,0.98560,sql,0.00466,pristanal,0.00259,Ssq23epx,0.00171
+Mezerein,id_not_in_recon,,other,0.96376,CE1926,0.00651,met__L,0.00612,CE6205,0.00515
+Pubescenol,id_not_in_recon,,other,0.98269,CE2006,0.00360,CE5629,0.00285,34dhpe,0.00202
+"13-Nor-6-eremophilene-8,11-dione",id_not_in_recon,,other,0.99151,C05300,0.00148,retinal_cis_13,0.00068,C14770,0.00064
+3-Bromosulfolane,id_not_in_recon,,other,0.99796,sl__L,0.00034,3sala,0.00024,CE1950,0.00022
+"2,4,6-Tri-tert-butylphenol",id_not_in_recon,,other,0.97891,pac,0.01024,pcresol,0.00248,perillyl,0.00217
+"5alpha-androstan-3beta,17beta-diol monosulfate (2)",id_not_in_recon,,other,0.93578,CE2209,0.03582,5adtststerones,0.00731,dheas,0.00722
+6-O-beta-D-Xylopyranosyl-D-glucose,id_not_in_recon,,other,0.53618,isomal,0.30020,HC01446,0.06025,xyl__D,0.03741
+Demissidin,id_not_in_recon,,other,0.96514,spmd,0.01225,M01165,0.00397,din,0.00355
+nonanoylcarnitine (C9),id_not_in_recon,,lipid_other,0.25298,M02611,0.22628,M02976,0.13802,M01777,0.09910
+"sphingomyelin (d18:1/25:0, d19:0/24:1, d20:1/23:0, d19:1/24:0)*",id_not_in_recon,,lipid_other,0.07891,sphmyln_hs,0.56558,sphmyln1825_hs,0.07380,sphmyln18123_hs,0.03144
+"3alpha,7alpha,12alpha-trihydroxy-5beta-cholestanate",id_not_in_recon,,other,0.00393,xoltriol,0.25081,thcholstoic,0.22192,CE4872,0.17874
+Isoprenyl alcohol,id_not_in_recon,,other,0.53344,meoh,0.23594,perillyl,0.08178,etoh,0.07378
+Astringin,id_not_in_recon,,other,0.99380,estrone,0.00105,CE2915,0.00084,aspglu,0.00069
+Nordeoxycholic acid,id_not_in_recon,,other,0.75191,HC02194,0.08040,C02528,0.04960,M01989,0.02811
+11-Maleimidoundecanoic acid,id_not_in_recon,,other,0.99177,CE2510,0.00162,dca,0.00104,M03051,0.00065
+"3,5-Dihydroxyphenylglyoxylate",id_not_in_recon,,other,0.77982,glx,0.16383,hgentis,0.01390,34dhpha,0.01133
+Corchorusoside E,id_not_in_recon,,other,0.98495,C04849,0.00745,M02683,0.00186,gbside_hs,0.00097
+Pinolidoxin,id_not_in_recon,,other,0.95080,pydxn,0.01767,apnnox,0.00755,C04849,0.00651
+"3,4-Dihydro-2H-pyrimido[1,2-c][1,3]benzothiazin-6-imine",id_not_in_recon,,other,0.95031,CE1944,0.02405,56dura,0.00928,ura,0.00642
+5-[11-Hydroxy-11-[5-[5-(1-hydroxyundecyl)oxolan-2-yl]oxolan-2-yl]undecyl]-3-(2-oxopropyl)oxolan-2-one,id_not_in_recon,,other,0.94862,M03117,0.02443,C04849,0.01155,gullac,0.00249
+1-(9Z-tetradecenoyl)-2-octadecanoyl-sn-glycerol,id_not_in_recon,,lipid_other,0.33049,magste_hs,0.39159,dag_hs,0.07625,12dgr120,0.07171
+Lysyl-Gamma-glutamate,id_not_in_recon,,other,0.03244,lysgluglu,0.95400,M01111,0.00221,hislysglu,0.00203
+"cis-7,10,13,16-Docosic acidtraenoic acid",id_not_in_recon,,other,0.94058,dcsptn1,0.02377,doco13ac,0.00984,hexdtr,0.00816
+Rosamicin,id_not_in_recon,,other,0.98014,rsv,0.00420,retn,0.00351,rsvlac,0.00339
+"Trans-2-all-cis-6,9,12,15,18,21-tetracosaheptaenoyl-CoA",id_not_in_recon,,lipid_other,0.21130,CE4838,0.37867,CE4855,0.16320,CE4853,0.08938
+Aprindine,id_not_in_recon,,other,0.97515,23dh1i56dio,0.00748,CE1562,0.00511,56dihindlcrbxlt,0.00433
+Piperettine,id_not_in_recon,,other,0.98544,Lpipecol,0.00264,4abut,0.00211,CE1944,0.00178
+1-Methylpyrrolidine-2-carboxylic acid,id_not_in_recon,,other,0.74863,5oxpro,0.07742,pro__L,0.04888,1pyr5c,0.02416
+2(R)-hydroxyicosanoic acid,id_not_in_recon,,other,0.89232,M02053,0.02329,glyclt,0.01841,M03045,0.01304
+Corchoionol C 9-glucoside,id_not_in_recon,,other,0.99582,CE1926,0.00087,prgnlone,0.00051,malt,0.00032
+2-ethyl-1-hexanol,id_not_in_recon,,other,0.92524,etoh,0.01743,perillyl,0.01492,hxa,0.01199
+Leu-Leu-Leu,id_not_in_recon,,other,0.00476,leuleu,0.99055,leugly,0.00273,glyleu,0.00090
+Chlorothiazide,id_not_in_recon,,other,0.94114,cl,0.03509,CE4633,0.00822,glz,0.00334
+Silidianin,id_not_in_recon,,other,0.97383,C04849,0.01081,CE1925,0.00440,M02053,0.00258
+Protriptyline,id_not_in_recon,,other,0.96085,M02108,0.01954,23dh1i56dio,0.00433,protrpthr,0.00216
+(25S)-26-Hydroxy-24-methylenecycloartan-3-one,id_not_in_recon,,other,0.99582,M00245,0.00061,dhmtp,0.00052,CE2028,0.00042
+"Cholesta-4,6-dien-3-one",id_not_in_recon,,other,0.86351,M01067,0.03771,7dhchsterol,0.01386,M00966,0.01232
+"(1beta,2beta,5beta)-p-Menth-3-ene-1,2,5-triol",id_not_in_recon,,other,0.73396,carveol,0.13780,perillyl,0.08988,limnen,0.01942
+Cinncassiol E,id_not_in_recon,,other,0.98544,CE2006,0.00657,HC02110,0.00137,2dpmhobq,0.00092
+Gln-Phe,id_not_in_recon,,other,0.00955,pheglnphe,0.97900,lysglnphe,0.00572,glyphe,0.00271
+Finasteride,id_not_in_recon,,other,0.98824,tmd,0.00198,tolbutamide,0.00174,CE2211,0.00110
+Polyporusterone F,id_not_in_recon,,other,0.97978,CE2211,0.00342,crtstrn,0.00328,CE5072,0.00312
+2-[(2R)-2-Aminopropyl]-5-hydroxybenzoic acid,id_not_in_recon,,other,0.91562,HC00460,0.01828,3hanthrn,0.01324,4hbz,0.01047
+Leucyl-Aspartate,id_not_in_recon,,other,0.01562,leuasnasp,0.63827,pheleuasp,0.32271,asp__L,0.01105
+Docebenone,id_not_in_recon,,other,0.99259,docosdiac,0.00152,docosac,0.00152,3dhdchol,0.00081
+9-Fluorenylmethyl chloroformate,id_not_in_recon,,other,0.99487,for,0.00221,CE4633,0.00055,bz,0.00042
+6-methyl-5-hepten-2-ol,id_not_in_recon,,other,0.96641,carveol,0.01622,perillyl,0.00316,M01165,0.00283
+Sayanedin,id_not_in_recon,,other,0.97540,ptrc,0.00628,CE4970,0.00356,CE4969,0.00299
+Kenposide B,id_not_in_recon,,other,0.98244,rnam,0.00441,CE2915,0.00258,CE2056,0.00248
+4-Hydroxydodecanoylcarnitine,id_not_in_recon,,lipid_other,0.07528,3ddcrn,0.82464,3deccrn,0.03370,M01729,0.02273
+Carbovir Triphosphate,id_not_in_recon,,other,0.94249,pppi,0.01518,gtp,0.00655,ahdt,0.00491
+Nefazodone,id_not_in_recon,,other,0.96609,M02560,0.01162,M02561,0.01055,CE1562,0.00492
+14-oxo-DoHE(1-),id_not_in_recon,,other,0.98460,C04849,0.00420,CE2084,0.00301,oretn,0.00144
+FA (17:1),id_not_in_recon,,lipid_shorthand,0.96743,hdca,0.00619,ocdcea,0.00566,M01197,0.00337
+N-Linoleoyl Histidine,id_not_in_recon,,other,0.81646,his__L,0.06826,glnhishis,0.02757,thrhishis,0.02700
+PE-NMe(16:0/22:1(13Z)),id_not_in_recon,,lipid_other,0.93753,M02686,0.05789,pe_hs,0.00274,hdca,0.00031
+Acetylsulfamethoxazole,id_not_in_recon,,other,0.99291,C02712,0.00249,N1aspmd,0.00087,ametam,0.00065
+Orphenadrine,id_not_in_recon,,other,0.97340,adrnl,0.01118,peamn,0.00288,mepi,0.00202
+MG(0:0/i-15:0/0:0),id_not_in_recon,,lipid_shorthand,0.99494,HC02198,0.00081,arach,0.00043,15dmt,0.00037
+Rimcazole,id_not_in_recon,,other,0.97088,mdz,0.00663,3mlda,0.00351,omeprazole,0.00327
+Irigenin,id_not_in_recon,,other,0.97533,CE1925,0.00488,34dhpe,0.00302,galacglcgal14acglcgalgluside_hs,0.00276
+Threonyllysine,id_not_in_recon,,other,0.33506,thrthrarg,0.55037,gluthrlys,0.02742,thrserarg,0.02239
+Morin,id_not_in_recon,,other,0.98559,3mlda,0.00209,ser__L,0.00207,hgentis,0.00156
+Serratol,id_not_in_recon,,other,0.98692,ser__L,0.00298,CE1273,0.00157,M01076,0.00123
+Isocorydine,id_not_in_recon,,other,0.97528,CE4968,0.00492,CE1562,0.00348,HC00576,0.00216
+(E)-2-Butyl-2-octenal,id_not_in_recon,,other,0.98216,HC02228,0.00682,CE2006,0.00265,CE2577,0.00194
+Schradan,id_not_in_recon,,other,0.97177,rsv,0.00887,3dhdchol,0.00335,tcynt,0.00303
+Phenoperidine,id_not_in_recon,,other,0.98042,peamn,0.00633,pac,0.00262,Lpipecol,0.00219
+Isoproturon,id_not_in_recon,,other,0.98261,CE4968,0.00621,CE4969,0.00394,3mob,0.00193
+Ala-Thr-Trp-Leu-Pro-Pro-Arg,id_not_in_recon,,other,0.98214,CE2917,0.00939,leutrparg,0.00099,argprothr,0.00079
+N-Phenylacetylphenylalanine,id_not_in_recon,,other,0.34149,pheacgly,0.31568,phephe,0.08445,phacgly,0.05971
+Tetrahydrofolyl-[Glu](2),id_not_in_recon,,other,0.90747,thf,0.05275,10fthf6glu,0.01224,10fthf5glu,0.01133
+5-Hydroxy-2-furoic acid,id_not_in_recon,,other,0.90911,5ohhexa,0.03308,C11821,0.02897,C02470,0.00475
+"2,4-Dimethylpimelic acid",id_not_in_recon,,other,0.95361,HC00900,0.01721,2mcit,0.01226,4mop,0.00348
+"CPA(18:2(9Z,12Z)/0:0)",id_not_in_recon,,lipid_other,0.99520,ocdcea,0.00084,lnlnca,0.00083,ocdca,0.00044
+Famprofazone,id_not_in_recon,,other,0.98883,CE0955,0.00286,HC02214,0.00157,fpram,0.00104
+"DG(20:5(5Z,8Z,11Z,14Z,17Z)/20:4(5Z,8Z,11Z,14Z)/0:0)",id_not_in_recon,,lipid_shorthand,0.98389,M00010,0.00425,C11695,0.00259,C13856,0.00254
+DG(5-iso PGF2VI/a-13:0/0:0),id_not_in_recon,,lipid_other,0.99644,HC02216,0.00068,CE4876,0.00033,CE2567,0.00019
+Dibutyl sulfide,id_not_in_recon,,other,0.93375,HC00250,0.05725,tcynt,0.00273,so3,0.00163
+Argatroban,id_not_in_recon,,other,0.97295,argarg,0.01155,C01601,0.00252,M02683,0.00155
+"6-(Hydroxymethyl)-2,4(1H,3H)-pteridinedione",id_not_in_recon,,other,0.89779,thym,0.02222,56dthm,0.01603,thbpt,0.01514
+Spinorphin,id_not_in_recon,,other,0.89375,CE2916,0.03764,CE2915,0.02750,CE4723,0.02172
+Kinocoumarin,id_not_in_recon,,other,0.77699,coumarin,0.16630,hcoumarin,0.04807,T4hcinnm,0.00189
+Schidigeragenin B,id_not_in_recon,,other,0.98794,CE2056,0.00277,CE2915,0.00260,limnen,0.00124
+Terodiline hydrochloride,id_not_in_recon,,stereo_or_ion,0.93067,cl,0.02987,nifedipine,0.02178,thm,0.01006
+"[(2S)-2-pentadecanoyloxy-3-tetradecanoyloxypropyl] (4Z,7Z,10Z,13Z,16Z,19Z)-docosa-4,7,10,13,16,19-hexaenoate",id_not_in_recon,,other,0.90848,M00260,0.02903,dcsptn1,0.02789,M00265,0.00493
+Licochalcone B,id_not_in_recon,,other,0.98224,C04849,0.00900,CE2056,0.00290,limnen,0.00076
+Isopropylmaleic acid,id_not_in_recon,,other,0.94415,3mob,0.02525,HC00900,0.01052,ethmalac,0.00578
+"2,4,6,8,10,12-Docosahexaenoic acid, ethyl ester",id_not_in_recon,,other,0.94996,docohxeth,0.02247,docosac,0.00734,nrvnc,0.00321
+5-Aminoimidazole-4-carboxamide,id_not_in_recon,,other,0.40980,aicar,0.50892,fprica,0.02423,5aizc,0.02075
+"PC(20:2(11Z,14Z)/16:0)",id_not_in_recon,,lipid_shorthand,0.99164,hdca,0.00572,pchol_hs,0.00080,pcholn205_hs,0.00023
+Tryptophyl-Asparagine,id_not_in_recon,,other,0.87414,trpaspasp,0.04879,asn__L,0.02488,trpglyasp,0.01504
+Flavokawain B,id_not_in_recon,,other,0.95392,ribflv,0.02556,C04849,0.00545,CE1926,0.00455
+Ajocysteine,id_not_in_recon,,other,0.67978,hcys__L,0.15849,cys__L,0.06562,CE2089,0.02010
+Argentine,id_not_in_recon,,other,0.95759,HC00460,0.01904,arg__L,0.00750,ebastine,0.00228
+Incadronic acid,id_not_in_recon,,other,0.90310,idour,0.06354,nrvnc,0.01248,hxa,0.00939
+Osmundalin,id_not_in_recon,,other,0.99568,retinol,0.00065,dolichol_U,0.00063,dolichol__L,0.00056
+Bilobetin,id_not_in_recon,,other,0.97856,bilirub,0.01261,for,0.00174,biliverd,0.00148
+Adenosine tetraphosphate,id_not_in_recon,,other,0.23493,amp,0.56972,damp,0.08928,atp,0.06965
+"N-Acetyl-9-aminominocycline, (4R)-",id_not_in_recon,,other,0.90481,acgam,0.01706,CE1556,0.01080,acglu,0.00915
+Thiomorpholine 3-carboxylate,id_not_in_recon,,other,0.98135,nac,0.00405,quln,0.00322,thp2c,0.00270
+(+/-)-Decursinol,id_not_in_recon,,other,0.99511,M00658,0.00085,M01165,0.00063,retinol,0.00035
+Deoxycholyllysine,id_not_in_recon,,other,0.91346,dchac,0.04844,HC02196,0.01123,CE1589,0.00484
+1-(9Z-hexadecenoyl)-2-pentadecanoyl-glycero-3-phosphocholine,id_not_in_recon,,lipid_other,0.67428,pcholar_hs,0.11570,g3pc,0.08790,paf_hs,0.02172
+"4-(2,6,6-Trimethyl-1-cyclohexen-1-yl)-2-butanone",id_not_in_recon,,other,0.83699,retn,0.05117,carveol,0.03189,CE1617,0.02390
+(R)-Higenamine,id_not_in_recon,,stereo_or_ion,0.97235,tym,0.00654,peamn,0.00327,mma,0.00268
+Malvidin,id_not_in_recon,,other,0.98468,HC10859,0.00384,CE1925,0.00279,CE4888,0.00179
+HC-toxin,id_not_in_recon,,other,0.93469,aflatoxin,0.04892,C04849,0.00468,eaflatoxin,0.00375
+Ethacrynic acid,id_not_in_recon,,other,0.36062,HC02201,0.62735,ethmalac,0.00555,ac,0.00179
+Geranylgeraniol,id_not_in_recon,,other,0.77056,ttc_ggdp,0.16058,grdp,0.06364,CE6247,0.00211
+Isobarbituric Acid,id_not_in_recon,,other,0.80739,CE0074,0.17296,CE4969,0.00429,subeac,0.00428
+Swertiajaponin,id_not_in_recon,,other,0.98366,C04849,0.00870,CE1925,0.00260,34dhoxpeg,0.00083
+"PC(20:3(8Z,11Z,14Z)/16:1(9Z))",id_not_in_recon,,lipid_shorthand,0.99243,hdcea,0.00553,pedh203_hs,0.00031,pcholn205_hs,0.00020
+4-Carboxyphenylglycine,id_not_in_recon,,other,0.92526,pheacgly,0.01886,phacgly,0.01504,progly,0.00801
+Bromodiphenhydramine,id_not_in_recon,,other,0.99544,tym,0.00080,dopa,0.00063,CE5586,0.00062
+"2,3-Phenazinediamine",id_not_in_recon,,other,0.95011,ptrc,0.02085,sprm,0.00599,tym,0.00477
+"(5Z,8Z)-1,5,8-Heptadecatriene",id_not_in_recon,,other,0.81542,hpdece,0.08540,lnlncg,0.06974,M02457,0.00766
+bHDCA,id_not_in_recon,,other,0.98683,hdca,0.00605,whhdca,0.00116,dca,0.00093
+"6-(4-{5,7-dihydroxy-4-oxo-6-[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]-4H-chromen-2-yl}-2,5-dihydroxyphenoxy)-3,4,5-trihydroxyoxane-2-carboxylic acid",id_not_in_recon,,other,0.99293,thp2c,0.00110,56dihindlcrbxlt,0.00110,1pipdn2c,0.00093
+"1,3,7,12-Tetrahydroxycholan-24-oic acid",id_not_in_recon,,other,0.85985,HC02194,0.05937,HC02191,0.05677,M02155,0.00990
+PC(20:1(11Z)/16:1(9Z)),id_not_in_recon,,lipid_shorthand,0.99201,hdcea,0.00552,pchol_hs,0.00076,pcholn201_hs,0.00039
+"7,8-diaminopelargonate",id_not_in_recon,,other,0.96657,C01601,0.02165,orn,0.00309,dhf,0.00298
+"1H-1,2,4-Triazole-3-carboxamide",id_not_in_recon,,other,0.96363,ncam,0.00943,tmd,0.00539,tmdm1,0.00387
+L-Aspartyl-L-phenylalanine,id_not_in_recon,,stereo_or_ion,0.02946,cysaspphe,0.93915,asntyrphe,0.00597,asnpheasp,0.00530
+2-Propyl-2-pentenoic acid,id_not_in_recon,,other,0.92368,caproic,0.02649,urcan,0.01085,itacon,0.01008
+Granisetron,id_not_in_recon,,other,0.97524,23dh1i56dio,0.00694,tmd,0.00353,h,0.00283
+Trandolapril,id_not_in_recon,,other,0.98537,CE1918,0.00337,HC02198,0.00131,tmd,0.00130
+Petroselaidic acid(C18-1T),id_not_in_recon,,other,0.92050,elaid,0.04937,lneldc,0.02420,lnlnca,0.00153
+Benzquinamide,id_not_in_recon,,other,0.98650,rnam,0.00203,M00673,0.00192,urea,0.00141
+3-Pyridinecarboxaldehyde,id_not_in_recon,,other,0.61110,ncam,0.19038,pydx,0.09997,nac,0.07174
+2'-Apo-beta-carotenal,id_not_in_recon,,other,0.95553,caro,0.04185,HC02228,0.00056,Tyr_ggn,0.00032
+"(2S,6R,10R)-Trimethyl-2E-hendecenoyl-CoA",id_not_in_recon,,lipid_other,0.50693,M00069,0.13929,hdd2coa,0.08108,M00044,0.06787
+Cyclandelate,id_not_in_recon,,other,0.97919,34dhoxmand,0.00525,cynt,0.00361,3mox4hoxm,0.00217
+"3,5,5-Trimethyl-2-cyclohexen-1-one",id_not_in_recon,,other,0.56728,carveol,0.36287,perillyl,0.04129,retinol,0.01024
+2-(4-Methoxyphenyl)acetic acid,id_not_in_recon,,other,0.63339,hgentis,0.14687,2hyoxplac,0.04654,pac,0.04434
+"3,4-Dihydroxyphenylvaleric acid",id_not_in_recon,,other,0.55713,34dhpha,0.17552,34dhpe,0.05685,34dhpac,0.04250
+Ketoace,id_not_in_recon,,other,0.87612,acac,0.05096,glx,0.02338,4mop,0.00978
+(2E)-hexenedioylcarnitine,id_not_in_recon,,lipid_other,0.75965,M02051,0.02737,c12dc,0.02410,M01727,0.02291
+1-stearoyl-2-linoleoyl-sn-glycero-3-phosphatidylcholine,id_not_in_recon,,lipid_other,0.65706,pcholste_hs,0.18618,magste_hs,0.03397,pchol2ste_hs,0.03161
+Acorafloxacin,id_not_in_recon,,other,0.99564,acorn,0.00058,CE0074,0.00051,5ohfvs,0.00030
+Glucaron,id_not_in_recon,,other,0.90886,glcr,0.05129,glcn,0.00913,gam,0.00664
+"PC(18:0/20:3(8Z,11Z,14Z))",id_not_in_recon,,lipid_shorthand,0.99881,C11695,0.00016,C13856,0.00014,C04805,0.00013
+Isepamicine,id_not_in_recon,,other,0.97745,CE4969,0.00567,adrnl,0.00357,CE5788,0.00249
+Lincomycin,id_not_in_recon,,other,0.98441,lpam,0.00551,HC02198,0.00144,gal14acglcgalgluside_hs,0.00086
+Monochlorobimane,id_not_in_recon,,other,0.97688,cl,0.01194,CE4881,0.00335,CE4633,0.00252
+Lysylglycine,id_not_in_recon,,other,0.71818,lyslyslys,0.05896,lysgluglu,0.04752,leugly,0.03543
+5-Methylpyrogallol sulfate,id_not_in_recon,,other,0.98612,pcs,0.00425,tsacmsul,0.00172,chsterols,0.00137
+"3,4-Methylenedioxyamphetamine",id_not_in_recon,,other,0.96206,dopa,0.01018,spmd,0.01013,mma,0.00612
+GPCho(20:3/20:3),id_not_in_recon,,lipid_other,0.37222,g3pc,0.62725,pedh203_hs,0.00014,pcholn205_hs,0.00006
+"2,6-Dihydroxyacetophenone",id_not_in_recon,,other,0.84107,dha,0.13351,dhap,0.00679,hgentis,0.00632
+Asparaginyl-Tryptophan,id_not_in_recon,,other,0.62418,trp__L,0.07900,serargtrp,0.04987,aspglutrp,0.04852
+"PC(20:2(11Z,14Z)/18:1(9Z))",id_not_in_recon,,lipid_shorthand,0.99682,ocdcea,0.00089,pcholn1836_hs,0.00042,C14826,0.00039
+Carcinine,id_not_in_recon,,other,0.94957,crtstrn,0.01040,adrnl,0.00924,creat,0.00463
+21-Hydroxypregnenolone,id_not_in_recon,,other,0.00050,M00605,0.61033,21hprgnlone,0.38885,CE5072,0.00011
+"16, 17-dihydro-16alpha, 17-dihydroxy GA9",id_not_in_recon,,other,0.99593,C05300,0.00109,hestratriol,0.00091,CE2172,0.00046
+Tridihexethyl,id_not_in_recon,,other,0.97375,M03051,0.00536,chol,0.00301,CE7096,0.00226
+3-Hydroxy-4-butanolide,id_not_in_recon,,other,0.94453,4ohbut,0.01223,CE2028,0.00999,bhb,0.00969
+Metaraminol,id_not_in_recon,,other,0.94102,mepi,0.02993,tym,0.00609,dopa,0.00269
+N'-Hydroxybenzenecarboximidamide,id_not_in_recon,,other,0.98179,bz,0.00330,nwharg,0.00294,tolbutamide,0.00261
+Sulfuric acid 4-methoxyphenyl ester,id_not_in_recon,,other,0.98645,so3,0.00306,pac,0.00224,3mox4hpac,0.00186
+Polydatin,id_not_in_recon,,other,0.99722,crvs,0.00067,ncam,0.00039,ha,0.00027
+Pancuronium,id_not_in_recon,,other,0.96517,i,0.00769,CE5586,0.00612,1mncam,0.00286
+glycosyl-N-palmitoyl-sphingosine (d18:1/16:0),id_not_in_recon,,lipid_other,0.89903,sphmyln18116_hs,0.07187,sphmyln181161_hs,0.01185,sphmyln181181_hs,0.00355
+Glyphosate,id_not_in_recon,,other,0.88089,glyphe,0.04002,glx,0.03717,glyc__R,0.01565
+N-Acetylaspartylglutamic acid (NAAG),id_not_in_recon,,other,0.13677,acglu,0.66911,Nacasp,0.14819,CE1556,0.01895
+Lorlatinib,id_not_in_recon,,other,0.99596,lstn,0.00043,lipoate,0.00035,thrfvs,0.00031
+Norzolmitripan,id_not_in_recon,,other,0.98473,argtyrval,0.00324,C11695,0.00264,CE5789,0.00186
+Isovalerylsarcosine,id_not_in_recon,,other,0.55974,CE4968,0.25090,ivcrn,0.07469,ivcoa,0.06007
+Glutaminylphenylalanine,id_not_in_recon,,other,0.00955,pheglnphe,0.97900,lysglnphe,0.00572,glyphe,0.00271
+Dehydro-4-methoxycyclobrassinin,id_not_in_recon,,other,0.98949,M00658,0.00354,CE2915,0.00148,3mox4hoxm,0.00077
+7alpha-Hydroxy-3-oxo-4-cholestenoate isomer,id_not_in_recon,,other,0.86537,xol7aone,0.04305,xol7ah,0.01764,xol7a,0.00982
+TG(10:0/20:0/15:0),id_not_in_recon,,lipid_shorthand,0.99271,dca,0.00214,pendecaeth,0.00098,pcholn15_hs,0.00077
+Notoginsenoside R10,id_not_in_recon,,other,0.99094,C04849,0.00500,rnam,0.00136,gsn,0.00046
+"4beta,7alpha-dihydroxycholesterol",id_not_in_recon,,lipid_other,0.47189,xoltri27,0.19630,xoltri25,0.08268,xoltri24,0.04425
+Tamibarotene,id_not_in_recon,,other,0.97619,caro,0.01885,protein,0.00088,CE2915,0.00060
+Elemicin,id_not_in_recon,,other,0.97011,C04849,0.00751,mev__R,0.00451,CE0347,0.00432
+"1,4-D-Gulonolactone",id_not_in_recon,,other,0.83031,gullac,0.15597,guln__L,0.00472,3dhguln,0.00194
+4-Amino-5-hydroxymethyl-2-methylpyrimidine,id_not_in_recon,,other,0.68507,pydam,0.09052,pydxn,0.06249,thym,0.05766
+"(3Z,6Z)-3,6-Nonadienal",id_not_in_recon,,other,0.95368,HC02228,0.01056,CE2006,0.00777,CE2577,0.00655
+beta-Geraniol,id_not_in_recon,,other,0.97305,grdp,0.01296,CE6247,0.00300,CE2006,0.00252
+"5,7-Dihydro-2-methylthieno[3,4-d]pyrimidine",id_not_in_recon,,other,0.95434,thym,0.01158,56dura,0.00988,ura,0.00682
+3-Hydroxyphenyllactate,id_not_in_recon,,other,0.13730,34hpl,0.78886,phlac,0.03908,3hpppn,0.02601
+Maleamic acid,id_not_in_recon,,other,0.94896,mal__L,0.01643,glu__L,0.01206,forglu,0.00496
+Famciclovir,id_not_in_recon,,other,0.96518,gua,0.03045,fpram,0.00068,csn,0.00060
+"1-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-sn-glycero-3-phosphate",id_not_in_recon,,lipid_other,0.63464,pear_hs,0.14922,glyc3p,0.14599,g3pc,0.02667
+"5,6-Dihydro-5-fluorouracil",id_not_in_recon,,other,0.15438,56dura,0.79428,56dthm,0.02471,ura,0.01911
+Selenomethionine se-oxide,id_not_in_recon,,other,0.42369,selmeth,0.57365,amet,0.00073,met__L,0.00058
+Robenacoxib,id_not_in_recon,,other,0.98705,CE5022,0.00280,HC02198,0.00196,ribflv,0.00132
+"N-(2R-Hydroxytricosanoyl)-2S-amino-1,3S,4R-octadecanetriol",id_not_in_recon,,other,0.97523,M03045,0.00861,M00802,0.00289,CE1243,0.00286
+"[4-(5,7-dihydroxy-6,8-dimethyl-4-oxo-3,4-dihydro-2H-1-benzopyran-2-yl)phenyl]oxidanesulfonic acid",id_not_in_recon,,other,0.95844,hcoumarin,0.02371,Lcyst,0.00409,so3,0.00247
+"cis-5,6-Dihydro-5,6-dihydroxy-carotene",id_not_in_recon,,other,0.79887,caro,0.09607,CE5665,0.07255,2c23dh56dhoxin,0.02035
+[(2R)-2-(14-methylhexadecanoyloxy)-3-phosphonooxypropyl] 22-methyltricosanoate,id_not_in_recon,,other,0.98267,dkmpp,0.00375,3pg,0.00296,3php,0.00246
+Methyl 4-amino-5-ethyl-3-thiophenecarboxylate,id_not_in_recon,,other,0.98605,bz,0.00202,ac,0.00169,4mtob,0.00153
+"PC(18:1(9Z)/20:5(5Z,8Z,11Z,14Z,17Z))",id_not_in_recon,,lipid_shorthand,0.99582,pcholn205_hs,0.00219,tmndnc,0.00029,C11695,0.00025
+1-oleoyl-2-linoleyl-sn-glycero-3-phosphoethanolamine,id_not_in_recon,,lipid_other,0.74135,pear_hs,0.11564,pe2linl_hs,0.05041,peole_hs,0.03366
+Tyrosol 4-sulfate,id_not_in_recon,,other,0.94244,tymsf,0.01674,pcs,0.00985,4nphsf,0.00549
+alpha-AMINO-3-HYDROXY-5-METHYL-4-ISOXAZOLEPROPIONIC ACID,id_not_in_recon,,other,0.95758,trp__L,0.01402,ser__L,0.01105,C11821,0.00259
+myristoylcarnitine (C14),id_not_in_recon,,lipid_other,0.07294,ttdcrn,0.90472,tetdece1crn,0.00418,pmtcrn,0.00379
+O-Nornuciferine,id_not_in_recon,,other,0.98996,HC00576,0.00180,nrpphr,0.00136,normete__L,0.00127
+Methylpyrogallol sulfate 1,id_not_in_recon,,other,0.99391,pcs,0.00264,so4,0.00051,tsacmsul,0.00037
+Fosfluconazole,id_not_in_recon,,other,0.99247,omeprazole,0.00160,HC02198,0.00144,5homeprazole,0.00092
+"(25R)-3beta,4beta-dihydroxycholest-5-en-26-oate(1-)",id_not_in_recon,,other,0.92520,M00606,0.02273,M00979,0.00914,xol25oh,0.00835
+Nigellic acid,id_not_in_recon,,other,0.98391,nrvnc,0.00320,M03045,0.00178,M00117,0.00156
+"PC(20:1(11Z)/18:2(9Z,12Z))",id_not_in_recon,,lipid_shorthand,0.99634,pchol_hs,0.00087,pcholn1836_hs,0.00045,pcholn183_hs,0.00045
+D-Erythrose,id_not_in_recon,,stereo_or_ion,0.16009,e4p,0.79466,rbl__D,0.02897,drib,0.00785
+P-Hydroxyubenimex,id_not_in_recon,,other,0.98771,4hoxpacd,0.00236,4hbz,0.00171,4ohmdz,0.00092
+L-DOPA 3'-glucoside,id_not_in_recon,,stereo_or_ion,0.97662,L_dpchrm,0.00444,dopa,0.00404,tststeroneglc,0.00343
+QH2,id_not_in_recon,,abbreviation,0.98932,q10h2,0.00361,CE5021,0.00099,h2o,0.00086
+Methyl salicylate,id_not_in_recon,,other,0.50446,HC00460,0.33674,4hbz,0.11443,methsucc,0.01746
+Glutamylisoleucine,id_not_in_recon,,other,0.39866,gluleu,0.51948,gluilelys,0.03784,glumet,0.00891
+FFA(11:0),id_not_in_recon,,lipid_other,0.98478,M02613,0.00288,hdca,0.00260,ocdcea,0.00169
+"2-(Diethylamino)-3,6-dinitro-4H-1-benzopyran-4-one",id_not_in_recon,,other,0.95570,coumarin,0.02797,hcoumarin,0.00694,CE4888,0.00384
+Arginylisoleucine,id_not_in_recon,,other,0.58075,ileargile,0.20071,ile__L,0.06922,lysargleu,0.03346
+Erucic acid (FFA(22:1n9)),id_not_in_recon,,lipid_other,0.08018,doco13ac,0.91960,elaid,0.00004,M01235,0.00003
+"5-(3',4',5'-Trihydroxyphenyl)-gamma-valerolactone-O-methyl-O-sulphate",id_not_in_recon,,other,0.98733,tymsf,0.00371,tsacmsul,0.00268,csasulp,0.00211
+PE-NMe2(18:1(9Z)/20:1(11Z)),id_not_in_recon,,lipid_other,0.98140,M02686,0.01531,pe_hs,0.00159,CE5151,0.00032
+Campestanol,id_not_in_recon,,other,0.94563,camp,0.02541,coprost,0.01852,zymstnl,0.00196
+Malathion monocarboxylic acid,id_not_in_recon,,other,0.93329,mal__L,0.03073,Rtotal,0.01102,Rtotal3,0.01007
+16-DHPS,id_not_in_recon,,abbreviation,0.99338,CE2211,0.00171,C05300,0.00149,eandrstrn,0.00095
+"PA(18:0/22:4(7Z,10Z,13Z,16Z))",id_not_in_recon,,lipid_shorthand,0.97249,M00265,0.01585,M00260,0.00433,M00021,0.00160
+xi-p-Menth-3-ene,id_not_in_recon,,other,0.94616,perillyl,0.02026,appnn,0.00688,limnen,0.00684
+4-Hydroxynonenal glutathione,id_not_in_recon,,other,0.91958,HC02121,0.02743,gthrd,0.01106,CE2006,0.00607
+Goshonoside F5,id_not_in_recon,,other,0.99329,M02491,0.00143,gbside_hs,0.00082,M02683,0.00072
+"(2R,3Z)-Phycocyanobilin",id_not_in_recon,,other,0.98115,ppbng,0.01254,HC00955,0.00071,biliverd,0.00069
+LysoPE(16:1(9Z)/0:0),id_not_in_recon,,lipid_other,0.98451,pcholn28_hs,0.00438,pcholn261_hs,0.00306,pcholn281_hs,0.00283
+Monoglyceride citrate,id_not_in_recon,,other,0.01283,cit,0.98612,glyc__S,0.00028,glyc__R,0.00027
+"TG(14:0/18:2(9Z,12Z)/20:0)[iso6]",id_not_in_recon,,lipid_shorthand,0.99677,ttdca,0.00061,M00315,0.00040,arach,0.00025
+4-Coumaryl alcohol,id_not_in_recon,,other,0.94117,T4hcinnm,0.02665,etoh,0.00757,meoh,0.00704
+Agaritinal,id_not_in_recon,,other,0.98946,retinal,0.00224,HC00591,0.00099,4izp,0.00090
+Dihydroceramide,id_not_in_recon,,lipid_other,0.00006,dhcrm_hs,0.99993,crm_hs,0.00000,phcrm_hs,0.00000
+"4,7-Dihydro-5-(4-methyl-3-pentenyl)-1,2,3-trithiepin",id_not_in_recon,,other,0.97125,M00245,0.01164,dhmtp,0.00611,CE4890,0.00469
+Cystathione,id_not_in_recon,,other,0.22662,cyst__L,0.74833,cysam,0.00848,Lcyst,0.00433
+"(E)-5,8-Megastigmadien-4-one",id_not_in_recon,,other,0.98770,zymst,0.00320,lanost,0.00213,phllqne,0.00093
+Fargesin,id_not_in_recon,,other,0.98255,2hibup__R,0.00219,4izp,0.00215,2hibup__S,0.00183
+Asp-Ala,id_not_in_recon,,other,0.71369,cysaspphe,0.10999,aspglu,0.02418,asp__L,0.02041
+Delapril,id_not_in_recon,,other,0.98651,CE1944,0.00350,octa,0.00239,HC02198,0.00130
+Lenalidomide,id_not_in_recon,,other,0.99505,adrnl,0.00072,protein,0.00038,nh4,0.00031
+Astromicin,id_not_in_recon,,other,0.98406,CE5788,0.00206,retn,0.00200,HC02198,0.00182
+N1-Acetylspermine,id_not_in_recon,,other,0.00191,N1aspmd,0.98505,n8aspmd,0.01270,sprm,0.00015
+Fructosyl isoleucine,id_not_in_recon,,other,0.74749,ile__L,0.13104,acile__L,0.04194,ileargile,0.02353
+8-Hydroxyluteolin 8-glucoside 3'-sulfate,id_not_in_recon,,other,0.98586,estrones,0.00192,ca3s,0.00173,gca3s,0.00136
+N-Myristoyl Arginine,id_not_in_recon,,other,0.83946,arg__L,0.07575,argarg,0.03868,metglyarg,0.00994
+"DG(22:6(4Z,7Z,10Z,13Z,16Z,19Z)/22:5(4Z,7Z,10Z,13Z,16Z)/0:0)",id_not_in_recon,,lipid_shorthand,0.96174,M00260,0.01717,M01466,0.00766,M00341,0.00492
+Xanthosine 5-triphosphate,id_not_in_recon,,other,0.41311,xmp,0.40256,itp,0.05617,atp,0.03748
+isograndidentatin A,id_not_in_recon,,other,0.97519,C04849,0.00713,HC02203,0.00332,M00658,0.00257
+"(7Z,11Z,14Z)-Hexadeca-7,11,14-trienoylcarnitine",id_not_in_recon,,lipid_other,0.26824,hdcecrn,0.25166,M02637,0.10291,M02973,0.09487
+Pe(pgd2/p-16:0),id_not_in_recon,,lipid_other,0.99516,pe_hs,0.00147,CE5304,0.00072,pe161_hs,0.00037
+Caldiamide,id_not_in_recon,,other,0.96126,urea,0.01404,nifedipine,0.00534,nfd,0.00338
+Cucurbitacin B,id_not_in_recon,,other,0.96828,ribflv,0.00960,C04849,0.00708,M01165,0.00504
+Monobenzyl phthalate,id_not_in_recon,,other,0.97091,C01601,0.00759,HC00460,0.00590,anth,0.00339
+L-N-(1H-Indol-3-ylacetyl)aspartic acid,id_not_in_recon,,stereo_or_ion,0.37846,Nacasp,0.21943,ind3ac,0.19401,asp__L,0.06882
+Faropenem,id_not_in_recon,,other,0.98978,HC02198,0.00170,rsv,0.00129,crvs,0.00106
+Allyl hexanoate,id_not_in_recon,,other,0.53733,caproic,0.30647,hxa,0.11455,hdca,0.01401
+"Cyclohexanol, 4-methyl-3-[(2E)-2-[(1R,3aS,7aR)-octahydro-7a-methyl-1-[(1R,2E,4R)-1,4,5-trimethyl-2-hexen-1-yl]-4H-inden-4-ylidene]ethylidene]-, (1S,3E,4S)-",id_not_in_recon,,other,0.88758,limnen,0.05729,carveol,0.01154,mhista,0.00920
+N-(N-Glycyl-3-phenyl-L-alanyl)-3-phenyl-L-alanine,id_not_in_recon,,other,0.53667,glyphe,0.33433,phe__L,0.06291,phelysala,0.01144
+"3-(L-Menthoxy)-2-methylpropane-1,2-diol",id_not_in_recon,,other,0.38638,12ppd__S,0.32454,12ppd__R,0.25027,2mcit,0.00903
+SN1-LPC (20:5),id_not_in_recon,,lipid_shorthand,0.85833,pcholn205_hs,0.03593,pcholn201_hs,0.01634,pcholn204_hs,0.01310
+SN1-LPC (22:4),id_not_in_recon,,lipid_shorthand,0.87145,pcholn224_hs,0.03332,pcholn201_hs,0.01256,pcholn204_hs,0.01243
+Austalide H,id_not_in_recon,,other,0.99212,CE2915,0.00321,3dpdhb_me,0.00054,prgnlone,0.00039
+7'-Carboxy-gamma-chromanol,id_not_in_recon,,other,0.82758,CE1925,0.14336,CE1926,0.02572,C02470,0.00163
+OR-1855,id_not_in_recon,,abbreviation,0.98166,CE7096,0.00670,CE6508,0.00200,5a2opntn,0.00193
+Tetramethylsilane,id_not_in_recon,,other,0.97449,hmbil,0.00632,mma,0.00576,ptrc,0.00441
+"1,2,3-Trimethoxy-5-ethylbenzene",id_not_in_recon,,other,0.94590,peamn,0.02480,normete__L,0.00843,C05299,0.00459
+"14,19-Dihydroaspidospermatine",id_not_in_recon,,other,0.97759,CE5586,0.01021,spmd,0.00367,sprm,0.00281
+"1,2-Benzisothiazole",id_not_in_recon,,other,0.99162,coumarin,0.00120,tcynt,0.00096,bgly,0.00089
+2-Amino-a-carboline,id_not_in_recon,,other,0.98031,citr__L,0.00510,his__L,0.00260,HC00576,0.00174
+omega-hydroxyfinasteride,id_not_in_recon,,other,0.97706,whttdca,0.00846,whhdca,0.00529,whddca,0.00274
+"5alpha-androstan-3alpha,17beta-diol monosulfate (1)",id_not_in_recon,,other,0.86963,CE2209,0.09863,5adtststerones,0.01058,dheas,0.00694
+2-Methyl-5-hydroxytryptamine,id_not_in_recon,,other,0.59083,srtn,0.32366,CE1918,0.03859,trypta,0.01977
+DG(PGJ2/i-12:0/0:0),id_not_in_recon,,lipid_other,0.98859,CE4876,0.00528,C05957,0.00227,12dgr120,0.00063
+"(11E,13Z)-10-Hydroxyoctadeca-11,13-dienoylcarnitine",id_not_in_recon,,lipid_other,0.46647,3octdec2crn,0.20139,M02637,0.09391,M01727,0.04881
+(S)-3-Hydroxyisobutyric acid,id_not_in_recon,,stereo_or_ion,0.05955,3hmp,0.54477,3hibutcoa,0.38416,HC01223,0.00333
+Alpha-Trisaccharide,id_not_in_recon,,other,0.97855,glcr,0.00679,sucr,0.00416,tre,0.00308
+Histidine glutamate,id_not_in_recon,,other,0.01484,hisglu,0.97256,his__L,0.00399,hislysglu,0.00226
+Asp-Val,id_not_in_recon,,other,0.59736,aspvalasn,0.27565,asp__L,0.04266,aspglu,0.01613
+Ethyl 2-benzylacetoacetate,id_not_in_recon,,other,0.92359,acac,0.04015,glx,0.01290,sucacetat,0.01218
+Tyr-Gly-Ser-Trp,id_not_in_recon,,other,0.99115,tyrargser,0.00111,serargtrp,0.00099,leusertrp,0.00086
+Heptaminol,id_not_in_recon,,other,0.98008,etha,0.00703,HC00576,0.00204,7thf,0.00144
+"(2,5-Dihydroxy-1H-pyrrol-3-yl) prop-2-enoate",id_not_in_recon,,other,0.86168,2amac,0.04763,ppbng,0.02524,T4hcinnm,0.02182
+2-(Carboxymethylamino)Acetic Acid,id_not_in_recon,,other,0.50849,dmgly,0.13054,gly,0.09604,sarcs,0.09013
+[(2R)-1-pentadecanoyloxy-3-phosphonooxypropan-2-yl] tetracosanoate,id_not_in_recon,,other,0.97687,3pg,0.00639,5pmev,0.00421,pser__L,0.00299
+"17,23-Epoxy-29-hydroxy-27-norlanost-8-ene-3,15,24-trione",id_not_in_recon,,other,0.97366,clpnd,0.00727,CE2006,0.00540,hnifedipine,0.00291
+16-Hydroxyhexadecanoic acid (FFA(16:0-OH)),id_not_in_recon,,lipid_other,0.59135,whhdca,0.09842,hdca,0.09778,5ohhexa,0.06043
+Ethenyl acetate,id_not_in_recon,,other,0.67711,ac,0.17886,pac,0.03179,2hyoxplac,0.02062
+DEHP,id_not_in_recon,,abbreviation,0.99262,CE5586,0.00228,3hpppnoh,0.00077,3hpppn,0.00071
+Epinephrine glucuronide,id_not_in_recon,,other,0.88243,CE5853,0.02161,andrstrnglc,0.02065,acmpglu,0.01730
+2-hydroxyphenylpropionylglycine,id_not_in_recon,,other,0.78404,ppiogly,0.12176,pheacgly,0.01442,3hpppn,0.01421
+Litcubinine,id_not_in_recon,,other,0.97729,coke,0.00878,CE2916,0.00439,HC00576,0.00234
+"(7Z,9E)-Dodeca-7,9-dienoylcarnitine",id_not_in_recon,,lipid_other,0.13094,M01729,0.46641,ddece1crn,0.12012,M01727,0.07295
+LysoPC(20:1/0:0),id_not_in_recon,,lipid_other,0.90169,pcholn28_hs,0.02757,pcholn281_hs,0.02638,pcholn261_hs,0.02473
+"2-(1,2,3,4-Tetrahydroxybutyl)-6-(2,3,4-trihydroxybutyl)pyrazine",id_not_in_recon,,other,0.88253,C09642,0.05274,CE4890,0.03468,CE2172,0.01704
+"PC(18:3(9Z,12Z,15Z)/20:0)",id_not_in_recon,,lipid_shorthand,0.99514,arach,0.00163,pcholn183_hs,0.00075,pcholn201_hs,0.00048
+Mannosyl-(N-acetylglucosaminyl)2-diphosphodolichol,id_not_in_recon,,other,0.64519,m2mn,0.25216,n2m2nmasn,0.04568,n5m2masn,0.01494
+Trifluoromethanesulfonic acid,id_not_in_recon,,other,0.96955,so3,0.01365,fald,0.00467,taur,0.00421
+Gly Leu Phe,id_not_in_recon,,other,0.94216,glyphe,0.03966,leugly,0.00611,leuleu,0.00255
+(-)-menthyl beta-D-glucoside,id_not_in_recon,,other,0.96622,HC01446,0.00929,malt,0.00886,tre,0.00813
+3-Epipapyriferic acid,id_not_in_recon,,other,0.99179,M03134,0.00127,adrn,0.00066,4pyrdx,0.00063
+N-[2-(1H-Indol-3-yl)ethyl]docosanamide,id_not_in_recon,,other,0.85207,trp__L,0.04268,trypta,0.03257,ind3ac,0.01807
+3-Aminopentanoic acid,id_not_in_recon,,other,0.23038,orn,0.19099,glu__L,0.13909,ala__L,0.11886
+19-Noretiocholanolone,id_not_in_recon,,other,0.85845,ahandrostan,0.13113,and19one,0.00492,CE2211,0.00313
+"PC(20:5(5Z,8Z,11Z,14Z,17Z)/18:3(6Z,9Z,12Z))",id_not_in_recon,,lipid_shorthand,0.99749,pcholn205_hs,0.00035,tmndnc,0.00028,M00010,0.00024
+Xylene,id_not_in_recon,,other,0.84652,fald,0.04806,xylt,0.03494,npthl,0.02087
+Amuvatinib,id_not_in_recon,,other,0.99554,amuco,0.00081,fvs,0.00039,rsv,0.00039
+9-hepe,id_not_in_recon,,other,0.92287,CE7090,0.03030,CE7082,0.02085,CE7081,0.01989
+PC(18:1(6Z)/18:1(6Z)),id_not_in_recon,,lipid_shorthand,0.80995,ocdcea,0.12894,sphmyln181181_hs,0.03087,pchol_hs,0.01990
+L-homoarginine,id_not_in_recon,,stereo_or_ion,0.83634,arg__L,0.05134,5g2oxpt,0.02725,arg__D,0.02151
+PE(PGF1alpha/P-18:1(9Z)),id_not_in_recon,,lipid_other,0.99526,CE0955,0.00261,HC02216,0.00059,HC02214,0.00026
+FPH,id_not_in_recon,,abbreviation,0.99198,4nph,0.00216,CE6234,0.00131,frdp,0.00053
+Medicagol,id_not_in_recon,,other,0.98833,CE6252,0.00326,magole_hs,0.00271,HC02203,0.00060
+Mono-trans-p-coumaroylmesotartaric acid,id_not_in_recon,,other,0.92430,T4hcinnm,0.07091,M03045,0.00119,coumarin,0.00055
+Pregnenolone carbonitrile,id_not_in_recon,,other,0.73933,prgnlone,0.19017,M00605,0.02453,prgnlones,0.01333
+1-Octadecanoyl-sn-glycero-3-phospho-(1'-myo-inositol),id_not_in_recon,,lipid_other,0.68716,pail3p_hs,0.08768,mi3p__D,0.07075,pailste_hs,0.04829
+Glutaminyllysine,id_not_in_recon,,other,0.04512,glnlyslys,0.90817,glnhislys,0.02148,gln__L,0.00768
+GPCho(18:3/22:4),id_not_in_recon,,lipid_other,0.80220,g3pc,0.19717,lnlnca,0.00011,docteteth,0.00009
+Sorbose 1-phosphate,id_not_in_recon,,other,0.64942,r1p,0.11062,2dr1p,0.04115,g1p,0.03797
+4-Anilino-4-oxobutanoic acid,id_not_in_recon,,other,0.72412,sucsal,0.04943,asn__L,0.04845,4abut,0.03999
+"2-Amino-3-methylimidazo[4,5-f]quinoline",id_not_in_recon,,other,0.97456,3mlda,0.00639,mhista,0.00494,3mldz,0.00304
+Ingenol,id_not_in_recon,,other,0.98063,retinol_cis_11,0.00251,retinol_cis_13,0.00234,M03117,0.00187
+"13,14-dihydro-PGF2alpha",id_not_in_recon,,other,0.93342,HC02216,0.03005,CE4876,0.01536,prostgf2,0.00718
+25-Hydroxyvitamin D2-25-glucuronide,id_not_in_recon,,isotope_label,0.88252,25hvitd2,0.04867,25hvitd3,0.02012,5ohfvsglu,0.01879
+C17 Sphingosine,id_not_in_recon,,lipid_other,0.91348,sphgn,0.03058,phsphings,0.01604,sphings,0.01007
+Erythro-Pentonic acid,id_not_in_recon,,other,0.94897,drib,0.01311,e4hglu,0.01111,rbl__D,0.00950
+Calcium Gluceptate,id_not_in_recon,,other,0.96544,ca2,0.02818,glcn,0.00297,glutcon,0.00089
+2-Acetylaminofluorene,id_not_in_recon,,other,0.97068,aact,0.00652,n4abutn,0.00497,acglu,0.00311
+3-(4-(4-Chlorophenyl-4-hydroxypiperidino)methyl)indole,id_not_in_recon,,other,0.85291,trypta,0.08179,CE1918,0.05345,mhista,0.00722
+Egtazic acid,id_not_in_recon,,other,0.99464,glutar,0.00072,M03051,0.00065,HC01700,0.00057
+"1,4,7,10,13,16-Hexaoxacyclooctadecane",id_not_in_recon,,other,0.97307,ocdca,0.00690,hxdcal,0.00424,ocdcea,0.00420
+Dimercaprol,id_not_in_recon,,other,0.96408,cysam,0.01340,CE1310,0.00574,cys__L,0.00272
+"{4-[3-(5-hydroxy-2,2-dimethyl-2H-chromen-6-yl)prop-2-enoyl]phenyl}oxidanesulfonic acid",id_not_in_recon,,other,0.98125,T4hcinnm,0.00554,Lcyst,0.00242,oh1,0.00157
+"PE(P-16:0/18:4(6Z,9Z,12Z,15Z))",id_not_in_recon,,lipid_shorthand,0.99664,pe_hs,0.00121,hdca,0.00035,pe161_hs,0.00023
+Carboxyethyllysine,id_not_in_recon,,other,0.92399,tmlys,0.05873,lys__L,0.00721,CE1926,0.00133
+Nigakihemiacetal B,id_not_in_recon,,other,0.98066,C04849,0.00825,CE1926,0.00484,M00753,0.00124
+Lauryl diethanolamide,id_not_in_recon,,other,0.59149,didecaeth,0.32073,ddca,0.02628,tetdecaeth,0.01176
+Herniarin,id_not_in_recon,,other,0.98526,2hibup__R,0.00275,3hibup__R,0.00229,3hpppn,0.00213
+"L-Alaninamide, N-acetyl-L-tyrosyl-L-valyl-N-((1S)-2-carboxy-1-formylethyl)-",id_not_in_recon,,stereo_or_ion,0.98017,CE2088,0.00514,fna5moxam,0.00342,actyr,0.00237
+Petasinoside,id_not_in_recon,,other,0.98039,C04849,0.01087,34dhoxpeg,0.00238,M02683,0.00167
+Aurachin B,id_not_in_recon,,other,0.98585,CE1925,0.00382,arach,0.00124,limnen,0.00098
+5b-Cyprinol sulfate,id_not_in_recon,,other,0.98683,chsterols,0.00298,pcs,0.00270,CE6031,0.00185
+"(11R,16S)-misoprostol",id_not_in_recon,,other,0.95163,HC02217,0.00735,CE6232,0.00695,HC02207,0.00626
+Leustroducsin B,id_not_in_recon,,other,0.97807,leuleutrp,0.00338,leugly,0.00290,leupro,0.00277
+"2',3'-Didehydro-2',3'-dideoxyguanosine",id_not_in_recon,,other,0.51943,dgsn,0.42903,gsn,0.01244,dgmp,0.00795
+Arachidyl carnitine,id_not_in_recon,,lipid_other,0.00008,arachcrn,0.99975,arachdcrn,0.00010,odecrn,0.00001
+Ganoderic acid D2,id_not_in_recon,,other,0.99033,C04849,0.00348,23dpg,0.00077,glyc__S,0.00049
+Valerylcarnitine,id_not_in_recon,,lipid_other,0.55454,ivcrn,0.12402,c4crn,0.06560,M02973,0.04719
+Clethodim,id_not_in_recon,,other,0.99502,1531tacr,0.00073,1331tacr,0.00065,dcyt,0.00049
+Soyasaponin III,id_not_in_recon,,other,0.99467,M02683,0.00109,C05770,0.00087,fe3,0.00052
+Leptin F,id_not_in_recon,,other,0.99627,CE2917,0.00066,lnlc,0.00031,taxol,0.00027
+Mono(1-ethylhexyl) phthalate,id_not_in_recon,,other,0.98871,hxa,0.00441,npthl,0.00168,retinal,0.00097
+TG(10:0/16:0/i-13:0),id_not_in_recon,,lipid_shorthand,0.99437,hdca,0.00123,dca,0.00102,trideceth,0.00086
+PISCIDIC ACID,id_not_in_recon,,other,0.95612,elaid,0.01659,4abut,0.00606,hexdtr,0.00228
+Metaproterenol,id_not_in_recon,,other,0.98964,nrpphr,0.00352,ocdca,0.00083,M00245,0.00058
+"1,2-dipalmitoyl-GPC (16:0/16:0)",id_not_in_recon,,lipid_other,0.96820,magpalm_hs,0.00917,pcholpalm_hs,0.00663,pchol2palm_hs,0.00520
+"5-Methoxy-3,4-methylenedioxyamphetamine",id_not_in_recon,,other,0.96946,CE2176,0.01027,3moxtyr,0.00507,CE6205,0.00361
+Steviol,id_not_in_recon,,other,0.98463,CE5629,0.00500,M02053,0.00193,chsterol,0.00125
+Inosine pyruvate,id_not_in_recon,,other,0.88738,imp,0.03158,ins,0.03132,pyr,0.02342
+Ethyl-4-hydroxymethyl-3(2H)-Furanone,id_not_in_recon,,other,0.97490,hmbil,0.00957,2m3hbu,0.00326,CE2006,0.00292
+"1-(2-Methoxy-3,4-methylenedioxyphenyl)-1-propanone",id_not_in_recon,,other,0.78113,CE2176,0.14540,acetone,0.03028,aact,0.00997
+"PE-NMe(18:0/20:3(5Z,8Z,11Z))",id_not_in_recon,,lipid_other,0.89623,M02686,0.09906,pe_hs,0.00367,pe14_hs,0.00017
+Val-Met,id_not_in_recon,,other,0.77614,met__L,0.05505,amet,0.05125,C02712,0.03329
+Dapiprazole,id_not_in_recon,,other,0.95321,5homeprazole,0.01464,omeprazole,0.01176,3mlda,0.00530
+Aspidospermatine,id_not_in_recon,,other,0.91948,CE5586,0.02373,sprm,0.01606,spmd,0.01174
+Met-val,id_not_in_recon,,other,0.52454,metmetile,0.34396,trpmetval,0.08576,met__L,0.03089
+"PC(16:1(9Z)/22:5(7Z,10Z,13Z,16Z,19Z))",id_not_in_recon,,lipid_shorthand,0.98905,M00260,0.00393,M00341,0.00170,M01475,0.00138
+10-Piperazinylpropylphenothiazine,id_not_in_recon,,other,0.99437,dimp,0.00121,CE1944,0.00110,CE7091,0.00088
+beta-D-glucosyl-N-octadecanoylsphingosine,id_not_in_recon,,lipid_other,0.82251,sphgn,0.09470,phsphings,0.04176,C01747,0.01434
+"25-Hydroxyvitamin D3-26,23-lactol",id_not_in_recon,,isotope_label,0.84273,25hvitd3,0.06615,25hvitd2,0.03271,2425dhvitd3,0.02622
+epsilon-Caprolactone,id_not_in_recon,,other,0.97457,tmlys,0.00473,lvst,0.00357,lys__L,0.00245
+D-altro-D-manno-Heptose,id_not_in_recon,,stereo_or_ion,0.88969,man,0.06960,malthp,0.00775,M02446,0.00764
+1-carboxyethylleucine,id_not_in_recon,,other,0.91908,acleu__L,0.02770,leuleu,0.02356,leu__L,0.00865
+N-[2-(5-Methoxy-3H-indol-3-yl)ethyl]acetamide,id_not_in_recon,,other,0.43095,CE6205,0.39455,srtn,0.07849,trp__L,0.02243
+L-Aspartyl-4-phosphate,id_not_in_recon,,stereo_or_ion,0.95647,aspglu,0.01225,dcamp,0.01109,mi4p__D,0.00429
+PE(PGF1alpha/P-16:0),id_not_in_recon,,lipid_other,0.99359,CE0955,0.00428,HC02214,0.00033,pe_hs,0.00021
+3-(4-Methoxyphenyl)-2-propenal,id_not_in_recon,,other,0.93357,3mox4hpac,0.01460,CE2176,0.00980,3m4hpga,0.00768
+N-Acetylprocainamide,id_not_in_recon,,other,0.81570,acorn,0.03707,CE1556,0.03324,aprut,0.01941
+2-Hydroxynicotinic acid,id_not_in_recon,,other,0.58042,nac,0.24770,ncam,0.11806,quln,0.02312
+Vitamin A2,id_not_in_recon,,other,0.18921,retinol,0.44370,ribflv,0.24975,retn,0.05531
+Afalanine,id_not_in_recon,,other,0.45416,ala__L,0.31987,phe__L,0.10551,ala_B,0.07275
+Threonylmethionine,id_not_in_recon,,other,0.25927,thrtyrmet,0.58579,thr__L,0.04115,met__L,0.02851
+"PC(20:1(11Z)/18:3(9Z,12Z,15Z))",id_not_in_recon,,lipid_shorthand,0.99600,pcholn183_hs,0.00102,pcholn1836_hs,0.00091,pcholn201_hs,0.00036
+Sapanisertib,id_not_in_recon,,other,0.98739,tmd,0.00137,CE5789,0.00137,tmdm1,0.00125
+Ganoderic acid I,id_not_in_recon,,other,0.98390,M03045,0.00401,M03134,0.00345,M03153,0.00127
+1-Tetracosanoyl-sn-glycero-3-phosphocholine,id_not_in_recon,,lipid_other,0.59858,g3pc,0.20462,pcholar_hs,0.06949,paf_hs,0.06651
+2-Imidazolidone,id_not_in_recon,,other,0.90328,alltn,0.04707,im4ac,0.01595,creat,0.00628
+Dihydrocortisol,id_not_in_recon,,other,0.92135,crtstrn,0.03576,M00429,0.01625,M00603,0.00940
+Dihydroxyethyldithiocarbamate,id_not_in_recon,,other,0.99199,urea,0.00282,etha,0.00124,glyclt,0.00098
+Ribonic acid + Xylonate,id_not_in_recon,,other,0.98583,xyl__D,0.00302,h2co3,0.00285,hco3,0.00260
+(4E)-3-Hydroxyhex-4-enoylcarnitine,id_not_in_recon,,lipid_other,0.55913,3hdececrn,0.17142,3hexdcrn,0.15201,3deccrn,0.03094
+"PC(18:4(6Z,9Z,12Z,15Z)/20:0)",id_not_in_recon,,lipid_shorthand,0.99616,arach,0.00150,pcholn201_hs,0.00042,pcholn205_hs,0.00034
+Apabetalone,id_not_in_recon,,other,0.98182,CE5586,0.00690,prgnlone,0.00189,CE2211,0.00181
+Lys-Asp,id_not_in_recon,,other,0.82613,arglysasp,0.08365,Nacasp,0.01724,asp__L,0.01708
+PE(21:0/16:1(9Z)),id_not_in_recon,,lipid_shorthand,0.99626,pe161_hs,0.00068,sphmyln18121_hs,0.00048,hdcea,0.00037
+PC(18:1(9Z)/16:0),id_not_in_recon,,lipid_shorthand,0.98963,hdca,0.00737,sphmyln18116_hs,0.00057,ocdcea,0.00045
+Vericiguat,id_not_in_recon,,other,0.99460,3m4hpga,0.00085,C14826,0.00051,biocyt,0.00038
+Ganglioside GM1 (d18:0/14:0),id_not_in_recon,,lipid_other,0.10102,gm1_hs,0.88514,gm2_hs,0.00701,gm3_hs,0.00645
+3-Methylcytosine,id_not_in_recon,,other,0.85406,csn,0.08924,cytd,0.02395,3mhis,0.01894
+Flurandrenolide,id_not_in_recon,,other,0.98899,CE5072,0.00277,adrnl,0.00176,adrn,0.00149
+Kaempferol 3-rhamnoside-7-glucoside,id_not_in_recon,,other,0.99556,estradiolglc,0.00079,CE5853,0.00057,gbside_hs,0.00048
+5-dodecenoylcarnitine (C12:1),id_not_in_recon,,lipid_other,0.18694,M01729,0.34679,ddece1crn,0.13600,M01727,0.09670
+SN1-LPC (20:3-w3w6),id_not_in_recon,,lipid_shorthand,0.88608,pcholn201_hs,0.01507,pcholn205_hs,0.01218,pcholn15_hs,0.01217
+Butoconazole,id_not_in_recon,,other,0.98868,omeprazole,0.00200,tmd,0.00148,epoxtac,0.00125
+Peldesine,id_not_in_recon,,other,0.98938,CE2916,0.00339,3dpdhb,0.00127,C01601,0.00094
+Chlorbenside,id_not_in_recon,,other,0.85722,cl,0.11382,CE4881,0.01475,CE4633,0.00815
+Lupenone,id_not_in_recon,,other,0.99239,C05109,0.00104,prist,0.00081,coprost,0.00076
+Ile-Val,id_not_in_recon,,other,0.52558,ileargile,0.26193,ile__L,0.10891,ileasnhis,0.06680
+Cilastatin,id_not_in_recon,,other,0.91780,crvs,0.02798,rsv,0.01893,lvst,0.01152
+TG(52:2),id_not_in_recon,,lipid_shorthand,0.99261,C13856,0.00384,mag_hs,0.00054,12dgr120,0.00035
+Androsterone sulfate isomer 1,id_not_in_recon,,other,0.14402,CE6031,0.84069,dheas,0.00902,5adtststerones,0.00442
+all-trans-Carophyll yellow,id_not_in_recon,,other,0.94303,caro,0.02040,retinal,0.01348,ribflv,0.01198
+Indisulam,id_not_in_recon,,other,0.96530,mdz,0.01479,14hmdz,0.00413,ribflv,0.00406
+Docosapentaenoic acid (FFA(22:5n6)),id_not_in_recon,,lipid_other,0.59008,tetpent6,0.16429,dcsptn1,0.11583,tetpent3,0.06190
+"{[3-(6,7-dimethoxy-2H-1,3-benzodioxol-5-yl)prop-2-en-1-yl]oxy}sulfonic acid",id_not_in_recon,,other,0.94346,HC02198,0.04445,3spyr,0.00292,so3,0.00233
+"PC(18:3(6Z,9Z,12Z)/18:1(9Z))",id_not_in_recon,,lipid_shorthand,0.98344,pcholn1836_hs,0.01030,ocdcea,0.00155,pcholn183_hs,0.00098
+Moringyne,id_not_in_recon,,other,0.98458,M01165,0.00286,CE6205,0.00228,hmbil,0.00157
+"9alpha,11alpha,15R-Trihydroxy-17-phenyl-18,19,20-trinor-prost-5Z-en-1-oic acid, isopropyl ester",id_not_in_recon,,other,0.46664,HC02214,0.10955,HC02216,0.05955,HC02213,0.05938
+Deoxyspergualin,id_not_in_recon,,other,0.99393,dimp,0.00166,dgsn,0.00074,din,0.00051
+Thiodiacetic acid,id_not_in_recon,,other,0.96002,glx,0.00792,acac,0.00748,gly,0.00748
+2-Hydroxy-4-methylthiobutyric acid,id_not_in_recon,,other,0.61352,2kmb,0.29329,met__L,0.02533,CE2028,0.02078
+Ile-Ile,id_not_in_recon,,other,0.05439,ileargile,0.52458,ile__L,0.40497,acile__L,0.00527
+Salutaridinol,id_not_in_recon,,other,0.96192,C09642,0.01705,CE5629,0.00770,CE5626,0.00339
+"PE(22:6(4Z,7Z,10Z,13Z,16Z,19Z)/20:2(11Z,14Z))",id_not_in_recon,,lipid_shorthand,0.99063,M00260,0.00300,M01466,0.00165,M00341,0.00135
+"LysoPC(22:6(4Z,7Z,10Z,13Z,16Z,19Z)/0:0)",id_not_in_recon,,lipid_other,0.94032,pcholn28_hs,0.02265,pcholn281_hs,0.01384,pcholn261_hs,0.01328
+TG(52:3),id_not_in_recon,,lipid_shorthand,0.99680,tag_hs,0.00066,tmndnc,0.00024,12dgr120,0.00023
+Thiolutin,id_not_in_recon,,other,0.99350,M00245,0.00088,trdox,0.00081,CE1401,0.00073
+Asp-Asp,id_not_in_recon,,other,0.02060,aspmetasp,0.40016,asp__L,0.32908,aspglu,0.14631
+Carbocysteine,id_not_in_recon,,other,0.47849,cys__L,0.18842,hcys__L,0.12160,cyscys,0.05657
+Gosogliptin,id_not_in_recon,,other,0.99415,tmd,0.00166,ileglnglu,0.00055,trpglngln,0.00033
+"PGP(18:1(12Z)-O(9S,10R)/i-12:0)",id_not_in_recon,,lipid_other,0.99744,ddca,0.00067,pydxn,0.00028,C14825,0.00017
+"Pa(2:0/20:3(8z,11z,14z)-2oh(5,6))",id_not_in_recon,,lipid_shorthand,0.99021,C13856,0.00377,C11695,0.00117,pedh203_hs,0.00081
+1-(D-3-Mercapto-2-methyl-1-oxopropyl)-L-proline,id_not_in_recon,,other,0.72790,pro__L,0.08732,pro__D,0.06648,mercppyr,0.04882
+5-Hydroxyhexadecanoic acid (FFA(16:0-OH)),id_not_in_recon,,lipid_other,0.46573,5ohhexa,0.39027,hdca,0.03722,3hexdcoa,0.03478
+Ceranapril,id_not_in_recon,,other,0.98563,crvs,0.00353,CE2089,0.00174,CE2088,0.00156
+Didemethylcitalopram,id_not_in_recon,,other,0.97973,1531tacr,0.00494,2mcit,0.00488,1331tacr,0.00388
+Mono-isopropyl-disopyramide,id_not_in_recon,,other,0.99297,desfvs,0.00177,HC01444,0.00067,fvstet,0.00062
+Aspartyl-Isoleucine,id_not_in_recon,,other,0.57260,ile__L,0.10944,acile__L,0.09157,ileasp,0.08510
+Pgf2alpha,id_not_in_recon,,other,0.70553,prostgf2,0.14413,HC02216,0.07677,HC02203,0.04676
+1-oleoyl-GPE (18:1),id_not_in_recon,,lipid_other,0.95635,magole_hs,0.01619,ocdcea,0.01050,pcholn1836_hs,0.00602
+7beta-Hydroxycholesterol,id_not_in_recon,,lipid_other,0.05316,xol7a,0.84848,M00625,0.02632,xol27oh,0.01835
+Adenosine-2'-monophosphate,id_not_in_recon,,other,0.01976,amp,0.82234,damp,0.09837,camp,0.03415
+Lansimide 3,id_not_in_recon,,other,0.98654,protein,0.00288,tmdm3,0.00233,CE5787,0.00107
+Salicylanilide,id_not_in_recon,,other,0.76173,HC00460,0.19713,4hbz,0.03267,nformanth,0.00116
+GPCho(15:0/15:0),id_not_in_recon,,lipid_other,0.40961,g3pc,0.58931,pcholn15_hs,0.00049,pendecaeth,0.00018
+Ganoderic acid G,id_not_in_recon,,other,0.99302,M03045,0.00176,M03153,0.00049,glyc__R,0.00047
+Methylisopelletierine,id_not_in_recon,,other,0.98359,metmetile,0.00360,M01165,0.00304,mma,0.00188
+"1,3-Bis(tetrahydro-2-furanyl)-5-fluoro-2,4-pyrimidinedione",id_not_in_recon,,other,0.81934,ura,0.15610,56dura,0.01268,CE0074,0.00413
+3[N-Morpholino]propane sulfonic acid,id_not_in_recon,,other,0.98876,3spyr,0.00646,slfcys,0.00101,3mtp,0.00062
+Fenbendazole,id_not_in_recon,,other,0.99413,omeprazole,0.00119,5homeprazole,0.00072,im4ac,0.00061
+GroPIns,id_not_in_recon,,other,0.95375,glyc,0.02173,inost,0.00754,ins,0.00436
+"5beta-Cholestane-3alpha,7alpha,12alpha,23-tetrol",id_not_in_recon,,other,0.21443,M01077,0.16239,CE1273,0.10170,M01079,0.08711
+"TG(18:2(9Z,12Z)/20:1(11Z)/18:2(9Z,12Z))",id_not_in_recon,,lipid_shorthand,0.99462,M00315,0.00076,pcholn201_hs,0.00063,pe203_hs,0.00046
+2-Methyl-4-isothiazolin-3-one,id_not_in_recon,,other,0.98977,dhmtp,0.00164,mhista,0.00144,metmetile,0.00107
+Miproxifene phosphate,id_not_in_recon,,other,0.98666,imp,0.00736,cholp,0.00125,ump,0.00112
+"PC(PGF1alpha/20:2(11Z,14Z))",id_not_in_recon,,lipid_other,0.99622,CE0955,0.00225,HC02216,0.00043,HC02050,0.00013
+Epilincomycin,id_not_in_recon,,other,0.99309,HC02198,0.00196,isolvstacid,0.00048,lvst,0.00044
+Chenodeoxycholylisoleucine,id_not_in_recon,,other,0.77625,C02528,0.13426,dcholcoa,0.03395,dgchol,0.02217
+Lepidimoic acid,id_not_in_recon,,other,0.98510,lgnc,0.00223,M00315,0.00175,lnlncg,0.00151
+"Octa-2,6-dienoylcarnitine",id_not_in_recon,,lipid_other,0.43033,M02637,0.20793,c8crn,0.06957,M01727,0.06291
+Xi-7-Hydroxyhexadecanedioic acid,id_not_in_recon,,other,0.94039,5ohhexa,0.01313,hhxdcal,0.01306,dodecanac,0.01106
+Succinylcholine,id_not_in_recon,,other,0.56591,c4dc,0.35675,succoa,0.02888,sucaceto,0.01522
+Isofloxythepin,id_not_in_recon,,other,0.98922,CE2172,0.00446,CE0074,0.00098,nfdoh,0.00064
+PC(O-36:2),id_not_in_recon,,lipid_shorthand,0.97658,pchol_hs,0.01919,lpchol_hs,0.00136,pchol2palm_hs,0.00071
+Nerolidol,id_not_in_recon,,other,0.99134,5oxpro,0.00133,glyb,0.00109,nrvnc,0.00080
+Leu-Val,id_not_in_recon,,other,0.02183,leuval,0.96210,leupro,0.00706,trpleuval,0.00203
+"alpha,alpha'-Diethyl-3,4,3',4'-stilbenetetraol",id_not_in_recon,,other,0.98563,34dhoxpeg,0.00493,CE5253,0.00184,CE5629,0.00143
+N2-(2-Carboxymethyl-2-hydroxysuccinoyl)arginine,id_not_in_recon,,other,0.83802,arg__L,0.07830,argarg,0.03751,nwharg,0.01759
+"PC(16:0/18:2(9E,11Z))",id_not_in_recon,,lipid_shorthand,0.99838,hdca,0.00062,hdcea,0.00014,pchol_hs,0.00011
+Stearaldehyde,id_not_in_recon,,other,0.85161,ocdca,0.04496,lald__L,0.02089,hxdcal,0.01916
+Hydroxyprolyl-Threonine,id_not_in_recon,,other,0.53608,protrpthr,0.18646,argprothr,0.11105,thr__L,0.06056
+N-(6-Aminohexyl)-5-chloro-1-naphthalenesulfonamide,id_not_in_recon,,other,0.98460,npthl,0.00648,CE4633,0.00273,onpthl,0.00194
+"CE(22:6(4Z,7Z,10Z,13Z,16Z,19Z))",id_not_in_recon,,lipid_shorthand,0.86085,M00260,0.05406,M00265,0.02673,M01466,0.02667
+"2-methoxy-4-(3,6,7-trihydroxy-5-sulfino-3,4-dihydro-2H-1-benzopyran-2-yl)benzen-1-olate",id_not_in_recon,,other,0.94987,coumarin,0.01145,hcoumarin,0.01081,M00658,0.00964
+"1-(2,6,6-Trimethyl-2-cyclohexen-1-yl)-1,6-heptadien-3-one",id_not_in_recon,,other,0.72400,carveol,0.12854,retinol,0.06591,retn,0.02583
+"(3S,5R,6R,6'S)-6,7-Didehydro-5,6-dihydro-3,5,6'-trihydroxy-13,14,20-trinor-3'-oxo-beta,epsilon-caroten-19',11'-olide 3-acetate",id_not_in_recon,,other,0.96606,CE2916,0.00664,CE2172,0.00560,CE5787,0.00301
+"1-(2,3-Dihydro-1H-pyrrolizin-5-yl)-1,4-pentanedione",id_not_in_recon,,other,0.89991,CE1944,0.06069,23dh1i56dio,0.02193,HC02206,0.00287
+"(2R,4S)-1-(Tert-butoxycarbonyl)-4-phenylpyrrolidine-2-carboxylic acid",id_not_in_recon,,other,0.68577,pro__L,0.16333,Lpipecol,0.06241,5oxpro,0.03178
+3beta-hydroxy-4beta-methyl-5alpha-cholest-7-ene-4alpha-carbaldehyde,id_not_in_recon,,other,0.88097,M00964,0.04169,M00940,0.02093,M00939,0.01579
+"(8alpha,10beta,11beta)-3-Hydroxy-4,15-dinor-1(5)-xanthen-12,8-olide",id_not_in_recon,,other,0.96853,CE5629,0.00701,C02470,0.00603,dedol__L,0.00466
+6-Dehydrotestosterone glucuronide,id_not_in_recon,,other,0.21286,5adtststeroneglc,0.52756,andrstrnglc,0.25407,dopa3glcur,0.00125
+Epinephrine sulfate,id_not_in_recon,,other,0.71456,nrpphrsf,0.24596,tymsf,0.00560,mepi,0.00492
+"[(3S,4S,5S,6R)-3,4,5-Trihydroxy-6-(hydroxymethyl)oxan-2-yl] octadec-9-enoate",id_not_in_recon,,other,0.87452,man,0.03425,ocdcea,0.03321,CE2049,0.02431
+guaiacol sulfate,id_not_in_recon,,other,0.94060,pcs,0.02590,so4,0.01554,4nphsf,0.00371
+"2',4',6'-Trihydroxydihydrochalcone 2'-glucoside",id_not_in_recon,,other,0.99489,M02683,0.00195,dha,0.00035,CE5946,0.00032
+Brivaracetam,id_not_in_recon,,other,0.97240,rsv,0.00589,M00673,0.00380,crvs,0.00299
+Dihydrocapsaicin,id_not_in_recon,,other,0.97155,C04849,0.00467,CE2705,0.00385,HC01361,0.00329
+N-Lactoylisoleucine,id_not_in_recon,,other,0.92410,ile__L,0.02643,acile__L,0.01641,leu__L,0.01423
+4-Quinolinecarboxylic acid,id_not_in_recon,,other,0.04117,kynate,0.94155,quln,0.01125,C02470,0.00201
+Notoginsenoside M,id_not_in_recon,,other,0.98297,C04849,0.00906,M02683,0.00260,rnam,0.00147
+"6-Hydroxy-3,4-dihydro-2(1H)-quinolinone",id_not_in_recon,,other,0.71621,6hddopaqn,0.17596,CE2172,0.05375,kynate,0.02950
+Procaterol hydrochloride hemihydrate,id_not_in_recon,,stereo_or_ion,0.98675,cl,0.00607,CE4633,0.00281,nifedipine,0.00119
+"5-hydroxy-2-oxo-4-ureido-2,5-dihydro-1H-imidazole-5-carboxylate",id_not_in_recon,,other,0.60295,alltn,0.27670,C11821,0.06533,4izp,0.01465
+Phenylalanine-13C9,id_not_in_recon,,isotope_label,0.89879,phe__L,0.03367,phephe,0.02256,pheglnphe,0.00890
+Cholylcitrulline,id_not_in_recon,,other,0.91097,hmcr,0.05817,citr__L,0.02364,chol,0.00306
+lactosyl-N-behenoyl-sphingosine (d18:1/22:0)*,id_not_in_recon,,lipid_other,0.92367,sphmyln18122_hs,0.03765,C01747,0.01056,sphmyln181221_hs,0.00748
+SM(d16:1/PGJ2),id_not_in_recon,,lipid_other,0.95349,sphmyln181161_hs,0.00974,C05957,0.00324,sphmyln18116_hs,0.00314
+1-hexadecanoyl-2-(11Z-eicosenoyl)-sn-glycero-3-phosphoethanolamine,id_not_in_recon,,lipid_other,0.60462,pear_hs,0.19477,pepalm_hs,0.14287,pe161_hs,0.01755
+1-pentadecanoyl-2-(9Z-hexadecenoyl)-sn-glycero-3-phosphocholine,id_not_in_recon,,lipid_other,0.55345,g3pc,0.19368,paf_hs,0.09149,pcholar_hs,0.04253
+17alpha-Hydroxypregnenolone,id_not_in_recon,,other,0.00147,17ahprgnlone,0.98942,CE1352,0.00630,17ahprgstrn,0.00138
+Laurylaldehyde,id_not_in_recon,,other,0.73653,lald__L,0.16349,gcald,0.02901,acald,0.02079
+VPGPR Enterostatin,id_not_in_recon,,other,0.99495,CE2917,0.00052,ptvstlac,0.00050,ptvstm3,0.00043
+O-propanoyl-carnitine,id_not_in_recon,,lipid_other,0.32157,pcrn,0.21445,ttdcrn,0.07046,c101crn,0.06493
+2-Hydroxyisobutyrate,id_not_in_recon,,other,0.14123,3hmp,0.49823,2hb,0.25611,CE2028,0.03218
+fluticasone 17beta-carboxylic acid,id_not_in_recon,,other,0.95288,subeac,0.01990,Rtotal,0.00661,nac,0.00524
+DG(PGF2alpha/0:0/2:0),id_not_in_recon,,lipid_other,0.98912,HC02216,0.00619,prostgf2,0.00106,CE0955,0.00063
+"L-Homocysteine, S-(2-((1-iminoethyl)amino)ethyl)-",id_not_in_recon,,stereo_or_ion,0.32985,hcys__L,0.48817,Lhcystin,0.05572,cyst__L,0.03568
+N-(1-Naphthyl)ethylenediamine,id_not_in_recon,,other,0.81247,ptrc,0.11878,npthl,0.02680,spmd,0.01155
+N-Oleoyl Isoleucine,id_not_in_recon,,other,0.71312,ile__L,0.15630,acile__L,0.08273,ileargile,0.02700
+Cucurbitacin B 2-sulfate,id_not_in_recon,,other,0.98565,HC02198,0.00489,so4,0.00186,csasulp,0.00136
+"(1R,16Z,24E,26E,28Z)-1,18,30-trihydroxy-12-[1-(4-hydroxy-3-methoxycyclohexyl)propan-2-yl]-19-methoxy-15,17,21,23,29,35-hexamethyl-11,36-dioxa-4-azatricyclo[30.3.1.0,]hexatriaconta-16,24,26,28-tetraene-2,3,10,14,20-pentone",id_not_in_recon,,other,0.92432,limnen,0.02233,hmbil,0.01056,CE2176,0.00987
+1-(9Z-hexadecenoyl)-2-(9Z-octadecenoyl)-glycero-3-phosphoethanolamine,id_not_in_recon,,lipid_other,0.75004,pear_hs,0.16362,peste_hs,0.02541,peole_hs,0.02067
+Enrasentan,id_not_in_recon,,other,0.97122,tmd,0.01005,tmdm1,0.00444,lstn,0.00229
+CPA(16:0/0:0),id_not_in_recon,,lipid_other,0.98680,hdca,0.00720,pmtcoa,0.00115,dca,0.00089
+(R)-Skyrin 2-xyloside,id_not_in_recon,,stereo_or_ion,0.99483,l2xser,0.00148,M02683,0.00054,xyl__D,0.00053
+17beta-hydroxy-5beta-estran-3-one,id_not_in_recon,,other,0.87996,ahandrostan,0.04554,C05301,0.01624,xol7ah,0.01417
+Esmolol,id_not_in_recon,,other,0.98663,adrnl,0.00283,mepi,0.00170,CE5626,0.00149
+Ophiopogonin C,id_not_in_recon,,other,0.96588,C04849,0.01035,6hoxmelatn,0.00535,aflatoxin,0.00399
+"1,2-Cyclohexanedicarboxylic acid",id_not_in_recon,,other,0.43044,subeac,0.39888,succ,0.05941,glutar,0.03226
+Isovalerylurea,id_not_in_recon,,other,0.49976,CE4968,0.26008,ivcoa,0.20922,2hiv,0.00948
+Adrenochrome o-semiquinone,id_not_in_recon,,other,0.92017,CE5665,0.01850,CE4888,0.01591,CE5253,0.01390
+Hydroxylated lecithin,id_not_in_recon,,other,0.98929,ebastineoh,0.00518,htaxol,0.00173,oh1,0.00053
+Nordihydrocapsaicin,id_not_in_recon,,other,0.99050,HC00576,0.00179,M03153,0.00164,1pipdn2c,0.00105
+"(5,7)-Decadienoylcarnitine",id_not_in_recon,,lipid_other,0.04180,decdicrn,0.86534,3octdec2crn,0.01574,M01727,0.01284
+PC(O-44:5),id_not_in_recon,,lipid_shorthand,0.97672,pchol_hs,0.01986,lpchol_hs,0.00128,HC02050,0.00030
+2-Ethoxy-3-methylpyrazine,id_not_in_recon,,other,0.98636,M01165,0.00176,pydam,0.00163,C05299,0.00158
+dihomo-linolenoyl-choline,id_not_in_recon,,other,0.48258,dlnlcgcrn,0.25088,diholineth,0.15185,dlnlcg,0.05348
+2-Benzoxazolol,id_not_in_recon,,other,0.98921,coumarin,0.00233,bgly,0.00143,CE5629,0.00139
+Caproylcholine,id_not_in_recon,,other,0.91159,ach,0.03071,c10crn,0.02425,chol,0.01607
+Tetraxetan,id_not_in_recon,,other,0.98225,CE2172,0.00321,M02977,0.00305,lipoate,0.00254
+His-Trp,id_not_in_recon,,other,0.10906,histrphis,0.77211,hismet,0.04886,hisprolys,0.03642
+Oleanolic aldehyde,id_not_in_recon,,other,0.68288,acald,0.14136,gcald,0.07312,CE0737,0.02447
+Leupeptin,id_not_in_recon,,other,0.90184,peplys,0.05249,leu__L,0.01518,leupro,0.01013
+Oxolinic acid,id_not_in_recon,,other,0.82367,oaa,0.07598,akg,0.03685,5fthf,0.01784
+Nonivamide,id_not_in_recon,,other,0.96578,M02613,0.00703,ncam,0.00695,C01601,0.00582
+Tyrosyl-Alanine,id_not_in_recon,,other,0.00074,tyrala,0.99874,tyralaphe,0.00038,ala__L,0.00004
+10'-Apo-beta-carotenal,id_not_in_recon,,other,0.97884,caro,0.01899,HC02228,0.00029,Tyr_ggn,0.00023
+Phosphomethylphosphonic acid adenosyl ester,id_not_in_recon,,other,0.96178,HC01842,0.01852,5pmev,0.00417,amp,0.00381
+Gly-Glu,id_not_in_recon,,other,0.18471,glygly,0.51701,serglyglu,0.12490,glu__L,0.06825
+PE(36:4),id_not_in_recon,,lipid_shorthand,0.98332,pe_hs,0.01358,M02686,0.00041,pe13_hs,0.00039
+Benzyl butyl phthalate,id_not_in_recon,,other,0.96321,bz,0.01006,C01601,0.00790,npthl,0.00401
+Mandrax,id_not_in_recon,,other,0.97379,34dhoxmand,0.00370,man,0.00340,HC00460,0.00334
+alpha-Pyrrolidinopentiophenone,id_not_in_recon,,other,0.98063,CE1944,0.00775,pro__L,0.00310,5oxpro,0.00250
+Alpha-Linolenic acid (FFA(18:3n3)),id_not_in_recon,,lipid_other,0.00844,lnlnca,0.98948,lnlncg,0.00071,lnlncacoa,0.00033
+"PC(18:3(6Z,9Z,12Z)/18:1(11Z))",id_not_in_recon,,lipid_shorthand,0.99199,pcholn1836_hs,0.00379,ocdcea,0.00129,pcholn183_hs,0.00084
+Gly-Arg,id_not_in_recon,,other,0.50006,argglygly,0.15376,metglyarg,0.11979,glygly,0.07309
+Mangostin,id_not_in_recon,,other,0.99011,ebastine,0.00141,CE6205,0.00119,man,0.00099
+27-Deoxy-5b-cyprinol,id_not_in_recon,,other,0.99708,M01083,0.00023,M01084,0.00022,M01081,0.00021
+1-O-Sinapoyl-beta-D-glucose,id_not_in_recon,,other,0.97966,malt,0.00386,isomal,0.00372,HC01446,0.00292
+Retrocalamin,id_not_in_recon,,other,0.98348,CE2916,0.00342,cala,0.00204,thm,0.00180
+N-Desmethylrosuvastatin,id_not_in_recon,,other,0.00798,ndersv,0.99060,rsv,0.00090,desfvs,0.00022
+2-Hexenoylcholine,id_not_in_recon,,other,0.83785,ach,0.11726,chol,0.03494,spc_hs,0.00465
+(R)-Roemerine,id_not_in_recon,,stereo_or_ion,0.99054,mepi,0.00284,normete__L,0.00101,mhista,0.00071
+Salicyl-6-hydroxy-2-cyclohexene-on-oyl,id_not_in_recon,,other,0.98648,perillyl,0.00419,carveol,0.00248,HC00460,0.00182
+Phe-Ser,id_not_in_recon,,other,0.05206,phephe,0.65725,pheproarg,0.06168,pheleu,0.04047
+"PE(18:2(9Z,12Z)/18:1(11Z))",id_not_in_recon,,lipid_shorthand,0.99079,pe_hs,0.00519,ocdcea,0.00107,C14826,0.00102
+Fusidic Acid,id_not_in_recon,,other,0.94170,elaid,0.02708,caproic,0.00796,i,0.00406
+N-Arachidonoyl Threonine,id_not_in_recon,,other,0.79107,C11695,0.07930,thr__L,0.04200,acthr__L,0.02426
+8-(5-Butylfuran-2-yl)octanoylcarnitine,id_not_in_recon,,lipid_other,0.52083,c8crn,0.18308,M02637,0.06170,M01729,0.04348
+"PE(5-iso PGF2VI/18:2(9Z,12Z))",id_not_in_recon,,lipid_other,0.99816,HC02216,0.00030,56eppvs,0.00019,pe_hs,0.00018
+Acetaldehyde butyl phenethyl acetal,id_not_in_recon,,other,0.81946,acald,0.08320,pacald,0.04421,4hoxpacd,0.01260
+"18-Nitrooctadeca-9,12-dienoic acid",id_not_in_recon,,other,0.97691,lnlc,0.00634,ocdca,0.00427,ocdcea,0.00418
+3-(Methylsulfonyl)-2-oxoimidazolidine-1-carbonyl chloride,id_not_in_recon,,other,0.98673,CE4881,0.00390,cl,0.00329,tolbutamide,0.00159
+"1,2-Epoxy-1,2,7,7',8,8',11,12-octahydro-psi,psi-carotene",id_not_in_recon,,other,0.95357,caro,0.02259,C09642,0.00505,C14825,0.00447
+"18-Hydroperoxyoctadeca-2,4-dienoic acid",id_not_in_recon,,other,0.91119,CE7090,0.02461,18harachd,0.01481,CE7091,0.00688
+Iberin,id_not_in_recon,,other,0.98434,ser__L,0.00492,trpiletrp,0.00227,glyc,0.00101
+N-Desmethyl imatinib,id_not_in_recon,,other,0.96200,ndersv,0.01977,1513tacr,0.00231,1531tacr,0.00229
+Chloral hydrate,id_not_in_recon,,other,0.72448,CE4633,0.18857,cl,0.07458,i,0.00425
+Neosaxitoxin,id_not_in_recon,,other,0.97626,aflatoxin,0.00781,C04849,0.00486,eaflatoxin,0.00236
+5alpha-Cholestanone,id_not_in_recon,,other,0.30469,M01068,0.41109,M01067,0.11716,lthstrl,0.03827
+Glyzarin,id_not_in_recon,,other,0.95640,glyc,0.01684,gly,0.00887,CE2089,0.00268
+Morpholino,id_not_in_recon,,other,0.97619,CE2916,0.00996,CE2915,0.00375,CE4723,0.00218
+6-Deoxyhexose,id_not_in_recon,,other,0.89661,man,0.06137,glc__D,0.01440,drib,0.00908
+Hydromorphone-3-sulphate,id_not_in_recon,,other,0.93377,estrones,0.02136,dopasf,0.00827,dopa4sf,0.00749
+Tetradecadienyl-carnitine,id_not_in_recon,,lipid_other,0.02885,tetdec2crn,0.73160,tetdece1crn,0.09763,ttdcrn,0.08709
+Rutinose,id_not_in_recon,,other,0.98449,CE1925,0.00403,man,0.00254,rib__D,0.00210
+4-(4-Guanidinobenzoyloxy)phenylacetate,id_not_in_recon,,other,0.75373,pac,0.09210,pheacgly,0.02885,4hphac,0.02207
+4-Methoxyphenylethanol sulfate,id_not_in_recon,,other,0.96563,pcs,0.01359,4nphsf,0.00640,so4,0.00383
+Lappaol B,id_not_in_recon,,other,0.99076,isolvstacid,0.00127,lnlc,0.00125,56dhpvs,0.00099
+Levofuraltadone,id_not_in_recon,,other,0.98668,5fthf,0.00840,5mthf,0.00128,gln__L,0.00041
+"4-Amino-1-[(2R,3S,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]oxypyrimidin-2-one",id_not_in_recon,,other,0.78825,dcyt,0.14716,csn,0.02789,ura,0.00991
+"2,2'-Dithenyl sulfide",id_not_in_recon,,other,0.99034,HC00250,0.00597,trdox,0.00064,12dgr120,0.00046
+oxalosuccinate,id_not_in_recon,,other,0.09103,HC01434,0.51670,oaa,0.18171,succ,0.14434
+Severin,id_not_in_recon,,other,0.98963,ser__L,0.00602,HC02187,0.00145,chsterol,0.00094
+Tazobactam,id_not_in_recon,,other,0.99086,HC02198,0.00163,CE2567,0.00080,thm,0.00079
+"(Z)-7-[(2R)-3,5-dihydroxy-2-[(E)-3-hydroxy-5-phenylpent-1-enyl]cyclopentyl]-N-ethylhept-5-enamide",id_not_in_recon,,other,0.87667,HC02203,0.03952,HC02210,0.03318,HC02216,0.03233
+(S)-3-Octanol glucoside,id_not_in_recon,,stereo_or_ion,0.98842,octa,0.00530,7ohocata,0.00233,malt,0.00091
+Soyasapogenol A,id_not_in_recon,,other,0.98394,C04849,0.00645,C05109,0.00120,CE2056,0.00115
+Geranylfarnesyl diphosphate,id_not_in_recon,,other,0.07598,grdp,0.57171,ttc_ggdp,0.22592,frdp,0.12083
+Pegdinetanib,id_not_in_recon,,other,0.99683,tmd,0.00043,tmdm1,0.00035,ptvst,0.00019
+Beta-Carboline,id_not_in_recon,,other,0.93779,caro,0.02141,CE2915,0.01734,nac,0.00482
+Imatinib,id_not_in_recon,,other,0.99309,HC02198,0.00116,agm,0.00075,HC01577,0.00058
+Cavipetin D,id_not_in_recon,,other,0.98657,3dpdhb,0.00200,CE5789,0.00141,CE5791,0.00120
+3-Phenylpropionate,id_not_in_recon,,other,0.20995,3hpppn,0.48693,ppa,0.07881,3hpp,0.06299
+"LysoPE(22:4(7Z,10Z,13Z,16Z)/0:0)",id_not_in_recon,,lipid_other,0.98172,pcholn28_hs,0.00503,pcholn281_hs,0.00317,pcholn261_hs,0.00312
+Glutamylthreonine,id_not_in_recon,,other,0.06453,gluthr,0.90275,glumet,0.01741,gluthrlys,0.00622
+"2-(2-Thienylmethylene)-1,6-dioxaspiro[4.4]non-3-ene",id_not_in_recon,,other,0.98346,CE1447,0.00273,thrfvs,0.00257,CE7047,0.00253
+Debenzoylzucchini factor B,id_not_in_recon,,other,0.99446,3dpdhb,0.00074,CE2056,0.00061,4abut,0.00057
+Iloperidone,id_not_in_recon,,other,0.99203,lstn,0.00194,5oxpro,0.00104,crvs,0.00059
+Lipoyllysine,id_not_in_recon,,other,0.50712,lpro,0.45118,tmlys,0.01212,lys__L,0.00725
+Landiolol,id_not_in_recon,,other,0.97861,perillyl,0.00448,12ppd__R,0.00378,lanost,0.00232
+Dukunolide A,id_not_in_recon,,other,0.97243,C04849,0.00695,M01165,0.00421,CE6232,0.00279
+E-10-Hydroxydesmethylnortriptyline,id_not_in_recon,,other,0.98929,ndersv,0.00359,C11695,0.00214,srtn,0.00059
+tremulacin,id_not_in_recon,,other,0.98458,C04849,0.00772,HC02198,0.00174,lpam,0.00065
+2-(4-Methyl-5-thiazolyl)ethyl formate,id_not_in_recon,,other,0.90949,for,0.07510,5mta,0.00227,glx,0.00192
+Cyprodinil,id_not_in_recon,,other,0.98933,1531tacr,0.00189,1331tacr,0.00179,hnifedipine,0.00110
+3-Hydroxy-beta-ionol 3-[glucosyl-(1->6)-glucoside],id_not_in_recon,,other,0.97911,isomal,0.00530,estradiolglc,0.00423,estroneglc,0.00281
+Isomultiflorenyl acetate,id_not_in_recon,,other,0.99149,ac,0.00157,pac,0.00100,2hyoxplac,0.00089
+Canavalioside,id_not_in_recon,,other,0.99246,M02683,0.00132,M02013,0.00075,isomal,0.00057
+"2,4-Dimethoxyquinazoline",id_not_in_recon,,other,0.98300,C02470,0.00739,M00658,0.00163,2dp6mobq,0.00097
+Lipid,id_not_in_recon,,other,0.80700,fuc14galacglcgalgluside_hs,0.02779,acgalfucgalacglcgalgluside_hs,0.02766,fucfuc12gal14acglcgalgluside_hs,0.02653

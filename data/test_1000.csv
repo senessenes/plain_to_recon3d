@@ -1,0 +1,1001 @@
+query,true_base_id,recon_name,source,has_external_db
+2-(4-Hydroxyphenyl)acetaldehyde,4hoxpacd,4-Hydroxyphenylacetaldehyde,kegg_real_diff,true
+"2,5-Diaminovaleric acid",orn,Ornithine,kegg_real_diff,true
+NADH,nadh,Nicotinamide adenine dinucleotide - reduced,kegg_real_diff,true
+Prolyl Leucyl Arginine,proleuarg,Prolyl-Leucyl-Arginine,nodb_perturbed:dehyphen,false
+Nitrite,no2,Nitrite,kegg_real_same,true
+Betaine aldehyde,betald,Betaine aldehyde,kegg_real_same,true
+PGA1,HC02202,Prostaglandin A1(1-),kegg_real_diff,true
+5'-Phosphoribosylglycinamide,gar,N1-(5-Phospho-D-ribosyl)glycinamide,kegg_real_diff,true
+Phenylalanyl Phenylalaninyl Asparagine,phepheasn,Phenylalanyl-Phenylalaninyl-Asparagine,nodb_perturbed:dehyphen,false
+Delta-12-PGJ2,CE4876,Delta12-Prostaglandin J2,kegg_real_diff,true
+phenylalanylleucine,pheleu,Phenylalanyl-Leucine,nodb_perturbed:case+dehyphen,false
+2-Aminoethanesulfonic acid,taur,Taurine C2H7NO3S,kegg_real_diff,true
+Ubidecarenone,q10,Ubiquinone-10,kegg_real_diff,true
+cholesterol ester 11 docose,M01457,Cholesterol-Ester-11-Docose,nodb_perturbed:dehyphen+case,false
+Hydroxybenzenecarboxylic acid,4hbz,4-Hydroxybenzoate,kegg_real_diff,true
+Glutaryl-Carnitine,c5dc,Glutaryl Carnitine,nodb_perturbed:hyphenate,false
+arginylhistidylthreonine,arghisthr,Arginyl-Histidyl-Threonine,nodb_perturbed:case+dehyphen,false
+D-Glucosamine phosphate,gam6p,D-Glucosamine 6-phosphate,kegg_real_diff,true
+Glutaric acid,glutar,Glutarate,kegg_real_diff,true
+3HydroxyIsovaleryl Carnitine,3ivcrn,3-Hydroxy-Isovaleryl Carnitine,nodb_perturbed:dehyphen,false
+Meftormin,M02467,Metformin,nodb_perturbed:typo,false
+Fatty Acid Ld Sm Pool,HC02070,Fatty-Acid-Ld-Sm-Pool,nodb_perturbed:dehyphen,false
+2-Pyrrolidinecarboxylic acid,pro__L,L-Proline,kegg_real_diff,true
+asparaginyl cysteinyl cysteine,asncyscys,Asparaginyl-Cysteinyl-Cysteine,nodb_perturbed:case+dehyphen,false
+Glcodeoxycholic acid 3sulfate,gdca3s,Glycodeoxycholic acid 3-sulfate,nodb_perturbed:typo+dehyphen,false
+D-erythro-2-Pentulose,rbl__D,D-Ribulose,kegg_real_diff,true
+Spinacene,sql,Squalene C30H50,kegg_real_diff,true
+HO-,oh1,Hydroxide ion HO,kegg_real_diff,true
+Serine,ser__L,L-Serine,kegg_real_diff,true
+2-Amino-4-hydroxybutyric acid,hom__L,L-Homoserine,kegg_real_diff,true
+Formic acid,for,Formate,kegg_real_diff,true
+D-threo-Pentulose,xylu__D,D-Xylulose,kegg_real_diff,true
+L-1-Pyrroline-3-hydroxy-5-carboxylate,1p3h5c,L 1 Pyrroline 3 hydroxy 5 carboxylate C5H6NO3,kegg_real_diff,true
+Retinoic acid,retn,Retinoate,kegg_real_diff,true
+TryptophanylThreonylTyrosine,trpthrtyr,Tryptophanyl-Threonyl-Tyrosine,nodb_perturbed:dehyphen,false
+Crotonyl-CoA,b2coa,Crotonoyl-CoA,kegg_real_diff,true
+N-Acetylornithine,acorn,N2-Acetyl-L-ornithine,kegg_real_diff,true
+PRPP,prpp,5-Phospho-alpha-D-ribose 1-diphosphate,kegg_real_diff,true
+Leucyl-leucine,leuleu,Leucylleucine,kegg_real_diff,true
+Cysteine,cys__L,L-Cysteine,kegg_real_diff,true
+L-1-Pyrroline-5-carboxylate,1pyr5c,1-Pyrroline-5-carboxylate,kegg_real_diff,true
+cerivastatin m1 glucuronide,cvm1gluc,Cerivastatin-M1-glucuronide,nodb_perturbed:case+dehyphen,false
+(S)-Hydroxydecanoyl-CoA,3hdcoa,(S)-3-Hydroxydecanoyl-CoA,kegg_real_diff,true
+Glycerophosphocholine,g3pc,Sn-Glycero-3-phosphocholine,kegg_real_diff,true
+"3,4-Dihydroxyphenylethyleneglycol",34dhoxpeg,"3,4-Dihydroxyphenylethyleneglycol",kegg_real_same,true
+6'-β-hydroxy simvastatin lacone,6hsmv,6'-beta-hydroxy simvastatin lactone,nodb_perturbed:typo+greek,false
+Thiocyanic acid,tcynt,Thiocyanate,kegg_real_diff,true
+"3,5diiodolthyronine 4osulfate",CE2873,"3,5-Diiodo-L-Thyronine 4-O-Sulfate",nodb_perturbed:dehyphen+case,false
+"(9R,10S)-(12Z)-9,10-Epoxyoctadecenoic acid",C14825,9(10)-EpOME,kegg_real_diff,true
+L-2-Aminoadipate,L2aadp,L 2 Aminoadipate C6H10NO4,kegg_real_diff,true
+o-Aminomuconate,amuco,2-Aminomuconate,kegg_real_diff,true
+(S)-3-Hydroxy-2-methylpropanoyl-CoA,3hibutcoa,(S)-3-Hydroxyisobutyryl-CoA,kegg_real_diff,true
+4-Hydroxyphenylpyruvate,34hpp,3-(4-Hydroxyphenyl)pyruvate,kegg_real_diff,true
+L-Allysine,L2aadp6sa,L 2 Aminoadipate 6 semialdehyde C6H11NO3,kegg_real_diff,true
+Methylmalonic acid,HC00900,Methylmalonate,kegg_real_diff,true
+"4,4DIMETHYL14ALPHAFORMYL5ALPHACHOLEST8EN3BETAOL",M00938,"4,4-Dimethyl-14Alpha-Formyl-5Alpha-Cholest-8-En-3Beta-Ol",nodb_perturbed:case+dehyphen,false
+4-Nitrophenyl phosphate,HC01104,4-nitrophenyl phosphate(2-),kegg_real_diff,true
+Bisulfite,so3,Sulfite,kegg_real_diff,true
+"N6-(L-1,3-Dicarboxypropyl)-L-lysine",saccrp__L,L Saccharopine C11H19N2O6,kegg_real_diff,true
+"Cia5,8, Tetradecadienoate",tetdeca511ac,"Cia-5,8, Tetradecadienoic Acid",nodb_perturbed:dehyphen+acid_to_ate,false
+2-Methoxy-17beta-estradiol,C05302,2-Methoxyestradiol-17beta,kegg_real_diff,true
+2-Acetamido-2-deoxy-D-mannose,acmana,N-Acetyl-D-mannosamine,kegg_real_diff,true
+CerivastatinM31,crvsm31,Cerivastatin-M31,nodb_perturbed:dehyphen,false
+(R)-Pantetheine,ptth,Pantetheine,kegg_real_diff,true
+3Oxononanoyl CoASH,M00889,3-Oxononanoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen,false
+Tetradecadienoyl-Carnitine,tetdec2crn,Tetradecadienoyl Carnitine,nodb_perturbed:hyphenate,false
+D-Glucose alpha-1-phosphate,g1p,D-Glucose 1-phosphate,kegg_real_diff,true
+Brachiose,isomal,Isomaltose C12H22O11,kegg_real_diff,true
+L-Xylulose 1-phosphate,xu1p__D,D-Xylulose 1-phosphate,kegg_real_diff,true
+5-Hydroxyeicosatetraenoate,C04805,5(S)-HETE,kegg_real_diff,true
+sulphateconjugate of thiomethylacetaminophen,stacmp,Sulphate-conjugate of thiomethyl-acetaminophen,nodb_perturbed:case+dehyphen,false
+1heptadecanoylglycerophosphoethanolamine (c17:0 pe),pe17_hs,1-Heptadecanoylglycerophosphoethanolamine (C17:0 Pe),nodb_perturbed:dehyphen+case,false
+"N6,N6,N6-Trimethyl-L-lysine",tmlys,"N6,N6,N6-Trimethyl-L-lysine",kegg_real_same,true
+THREOISOMER OF FLUVASTAIN,thrfvs,Threo-isomer of fluvastain,nodb_perturbed:dehyphen+case,false
+9z eicosenoyl coenzyme a,M01236,9Z-Eicosenoyl Coenzyme A,nodb_perturbed:dehyphen+case,false
+Oxygen,o2,O2 O2,kegg_real_diff,true
+"13Z,16Z,19ZDocosatrienoate",M00341,"13Z,16Z,19Z-Docosatrienoic Acid",nodb_perturbed:acid_to_ate+dehyphen,false
+11 Octadecenoyl CoA SH,octd11ecoa,11-Octadecenoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen,false
+2-Oxobutyrate,2obut,2-Oxobutanoate,kegg_real_diff,true
+"Indole 5,6 Quinone",ind56qn,"Indole-5,6-Quinone",nodb_perturbed:dehyphen,false
+"Sm-(D18:1/22:1), Sphingomyelin",sphmyln181221_hs,"Sm (D18:1/22:1), Sphingomyelin",nodb_perturbed:hyphenate,false
+Xanthosine,xtsn,Xanthosine,kegg_real_same,true
+5-Methyluracil,thym,Thymine C5H6N2O2,kegg_real_diff,true
+cholesterolester7tetrade,M01479,Cholesterol-Ester-7-Tetrade,nodb_perturbed:dehyphen+case,false
+TyrosylLeucylArginine,tyrleuarg,Tyrosyl-Leucyl-Arginine,nodb_perturbed:dehyphen,false
+3 Oxopentanoyl CoA,M00899,3-Oxopentanoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen,false
+PhenylalanylLysylProline,phelyspro,Phenylalanyl-Lysyl-Proline,nodb_perturbed:dehyphen,false
+Cytidine diphosphate ethanolamine,cdpea,CDPethanolamine C11H19N4O11P2,kegg_real_diff,true
+4-Hydroxy-2-oxoglutaric acid,4h2oglt,4 Hydroxy 2 oxoglutarate C5H4O6,kegg_real_diff,true
+Glycyl-L-leucine,glyleu,Glycylleucine,kegg_real_diff,true
+()-pristanoyl CoA,CE5125,(2S)-Pristanoyl Coenzyme A,nodb_perturbed:case+drop_stereo+coa_style,false
+Threonyl Tyrosyl Methinoine,thrtyrmet,Threonyl-Tyrosyl-Methionine,nodb_perturbed:dehyphen+typo,false
+TorasemideM1,tmdm1,Torasemide-M1,nodb_perturbed:dehyphen,false
+"(12S,5Z,8E,10E)-12-Hydroxy-5,8,10-heptadecatrienoic acid",CE1243,12S-HHT,kegg_real_diff,true
+Carbamoyl phosphate,cbp,Carbamoyl phosphate,kegg_real_same,true
+AlanylHistidylAlaninne,alahisala,Alanyl-Histidyl-Alanine,nodb_perturbed:dehyphen+typo,false
+Protoporphyrinogen IX,pppg9,Protoporphyrinogen IX,kegg_real_same,true
+D-Mannose 6-phosphate,man6p,D-Mannose 6-phosphate,kegg_real_same,true
+"7Alpha,12Alpha,26 Trihydroxycholest 4 En 3 One",M00977,"7Alpha,12Alpha,26-Trihydroxycholest-4-En-3-One",nodb_perturbed:dehyphen,false
+Bilirubin,bilirub,Bilirubin cytosol,kegg_real_diff,true
+7Ketolithocholic acid,7klitchol,7-Ketolithocholate,nodb_perturbed:ate_to_acid+dehyphen,false
+2-(p-Hydroxyphenyl)ethylamine,tym,Tyramine,kegg_real_diff,true
+P Cresol,pcresol,P-Cresol,nodb_perturbed:dehyphen,false
+Thiosulfuric acid,tsul,Thiosulfate,kegg_real_diff,true
+3beta-Hydroxyandrost-5-en-17-one,dhea,Dehydroepiandrosterone,kegg_real_diff,true
+asparaginylphenylalanylaspartic acid,asnpheasp,Asparaginyl-Phenylalanyl-Aspartate,nodb_perturbed:dehyphen+ate_to_acid+case,false
+1-Piperideine-2-carboxylate,1pipdn2c,Delta1-Piperideine-2-carboxylate,kegg_real_diff,true
+"2,3-Diketo-5-methylthiopentyl-1-phosphate",dkmpp,"2,3-diketo-5-methylthio-1-phosphopentane",kegg_real_diff,true
+"N-(3-Aminopropyl)-1,4-butane-diamine",spmd,Spermidine,kegg_real_diff,true
+L-Noradrenaline,nrpphr,Norepinephrine,kegg_real_diff,true
+2-Methylacetoacetyl-CoA,2maacoa,2-Methyl-3-acetoacetyl-CoA,kegg_real_diff,true
+N-[(R)-4'-Phosphopantothenoyl]-L-cysteine,4ppcys,N-((R)-4-Phosphopantothenoyl)-L-cysteine,kegg_real_diff,true
+3(s) hydroxy 3 oxo eicosadienoyl coenzyme a,M00704,3(S)-Hydroxy-3-Oxo-Eicosadienoyl Coenzyme A,nodb_perturbed:dehyphen+case,false
+"1 Dhiomo Linolenoylglycerophosphoethanolamine (20:3, Δ 8, 11, 14)",pedh203_hs,"1-Dihomo-Linolenoylglycerophosphoethanolamine (20:3, Delta 8, 11, 14)",nodb_perturbed:dehyphen+typo+greek,false
+D-Ornithine,orn__D,D-Ornithine,kegg_real_same,true
+3-Phosphoglycerate,3pg,3-Phospho-D-glycerate,kegg_real_diff,true
+3Hydroxyisobutyryl CoA,HC01223,3-Hydroxyisobutyryl Coenzyme A,nodb_perturbed:dehyphen+coa_style,false
+alpha-Maltose,malt,Maltose C12H22O11,kegg_real_diff,true
+Sodium aspartylasparaginylglutamate,aspasnglu,Aspartyl-Asparaginyl-Glutamate,nodb_perturbed:dehyphen+salt,false
+alpha-Tubulin,CE5853,Alpha-CEHC-glucuronide,kegg_real_diff,true
+"3,6,9,12 Octadecatetraenoyl coenzyme A",3octdectecoa,"3,6,9,12-Octadecatetraenoyl Coenzyme A",nodb_perturbed:coa_style+dehyphen,false
+[Glycine-cleavage complex H protein]-N6-lipoyl-L-lysine,lpro,Lipoylprotein S2X,kegg_real_diff,true
+Cerivasattin M22,crvsm22,Cerivastatin-M22,nodb_perturbed:dehyphen+typo,false
+9z heptadecenoyl coenzyme a,M01237,9Z-Heptadecenoyl Coenzyme A,nodb_perturbed:dehyphen+case,false
+AsparaginylTyrosylPhenylalanine,asntyrphe,Asparaginyl-Tyrosyl-Phenylalanine,nodb_perturbed:dehyphen,false
+"2,7,10,13,16,19Docosahexenoyl coenzyme-A",2docohexecoa,"2,7,10,13,16,19-Docosahexenoyl Coenzyme A",nodb_perturbed:dehyphen+coa_style,false
+3' s hydroxy pravastatin tetranor,3hpvstet,3'-S-hydroxy-pravastatin-tetranor,nodb_perturbed:case+dehyphen,false
+"2',3'-Cyclic UMP",23cump,"2',3'-Cyclic UMP",kegg_real_same,true
+"di-trans,poly-cis-Decaprenyl diphosphate",decdp,All trans Decaprenyl diphosphate,kegg_real_diff,true
+5Z Tetradecenoyl coenzyme-A,M01141,5Z-Tetradecenoyl Coenzyme A,nodb_perturbed:dehyphen+coa_style,false
+N1-Acetylspermidine,N1aspmd,N1-Acetylspermidine,kegg_real_same,true
+D-Ala-D-Ala,alaala,D-Alanyl-D-alanine,kegg_real_diff,true
+Tetradecenoyl-Carnitine,tetdece1crn,Tetradecenoyl Carnitine,nodb_perturbed:hyphenate,false
+Succinyl Acetoacetic acid,sucacetat,Succinyl-Acetoacetate,nodb_perturbed:ate_to_acid+dehyphen,false
+AspartylLysylHistidine,asplyshis,Aspartyl-Lysyl-Histidine,nodb_perturbed:dehyphen,false
+Tauroursodeoxycholic acid,HC02195,Tauroursodeoxycholate,kegg_real_diff,true
+2'-Deoxyuridine 5'-diphosphate,dudp,DUDP C9H11N2O11P2,kegg_real_diff,true
+Melanin,melanin,Melanin c,kegg_real_diff,true
+Fe3+,fe3,Iron (Fe3+),kegg_real_diff,true
+Ethanedioic acid,oxa,Oxalate,kegg_real_diff,true
+"Cis,Cis,Cis-2,11,14,17-Eicosatetraenoyl CoA",M03005,"Trans,Cis,Cis,Cis-2,11,14,17-Eicosatetraenoyl Coenzyme A",nodb_perturbed:coa_style+drop_stereo,false
+H2O2,h2o2,Hydrogen peroxide,kegg_real_diff,true
+Lysyl Phneylalanyl Isoleucine,lyspheile,Lysyl-Phenylalanyl-Isoleucine,nodb_perturbed:dehyphen+typo,false
+Uridine 3'-monophosphate,3ump,3  UMP C9H11N2O9P,kegg_real_diff,true
+"10z,13z,16zdocosatrienoylcarnitine",M00263,"10Z,13Z,16Z-Docosatrienoylcarnitine",nodb_perturbed:dehyphen+case,false
+Dehydrospermidine,CE5586,"N-[(E)-4-ammoniobutylidene]propane-1,3-diaminium",kegg_real_diff,true
+N-Acetyl-beta-D-glucosaminyl-(1->3)-N-acetyl-D-galactosaminyl-R,core3,Core3 g,kegg_real_diff,true
+Oxalosuccinate,HC01434,Oxalatosuccinate(3-),kegg_real_diff,true
+Grape sugar,glc__D,D-Glucose,kegg_real_diff,true
+PGA2,HC02203,Prostaglandin A2,kegg_real_diff,true
+AM4N9-(cyclosporine),am4n9cs,AM4N9 (cyclosporine),nodb_perturbed:hyphenate,false
+"cholest5en3betayl (13z,16zdocosadienoate)",M01461,"Cholest-5-En-3Beta-Yl (13Z,16Z-Docosadienoate)",nodb_perturbed:case+dehyphen,false
+3hydroxyglutarate,3ohglutac,3-Hydroxy-Glutarate,nodb_perturbed:dehyphen+case,false
+"5alpha-Androstan-3alpha,17beta-diol",CE2209,"5alpha-androstane-3alpha,17beta-diol",kegg_real_diff,true
+2-Oxo-6-aminocaproate,6a2ohxnt,6-Amino-2-oxohexanoate,kegg_real_diff,true
+Methylacrylyl-CoA,2mp2coa,2-Methylprop-2-enoyl-CoA,kegg_real_diff,true
+4alphaformyl5alphacholesta8en3betaol,M00960,4Alpha-Formyl-5Alpha-Cholesta-8-En-3Beta-Ol,nodb_perturbed:dehyphen+case,false
+2-trans-Dodecenoyl-CoA,dd2coa,Trans-Dodec-2-enoyl-CoA,kegg_real_diff,true
+3(S)-Hydroxy-13-Eicosenoyl CoA,M00702,3(S)-Hydroxy-13-Cis-Eicosenoyl Coenzyme A,nodb_perturbed:coa_style+drop_stereo,false
+"7Z,10ZHexadecadienoate",thexdd,"7Z,10Z-Hexadecadienoic Acid",nodb_perturbed:acid_to_ate+dehyphen,false
+5'-Phosphoribosyl-5-formamido-4-imidazolecarboxamide,fprica,5-Formamido-1-(5-phospho-D-ribosyl)imidazole-4-carboxamide,kegg_real_diff,true
+Sodium aspartyl glutamate,aspglu,Aspartyl-Glutamate,nodb_perturbed:salt+dehyphen,false
+L-Pipecolate,Lpipecol,L-pipecolic acid; piperidine-2-carboxylic acid,kegg_real_diff,true
+HO-,h2o,H2O H2O,kegg_real_diff,true
+Uridine triphosphate,utp,UTP C9H11N2O15P3,kegg_real_diff,true
+tacrolimus,tacr,Tacrolimus,nodb_perturbed:case,false
+dIDP,didp,DIDP; 2'-deoxyinosine-5'-diphosphate(3-),kegg_real_diff,true
+"1VaccenoylCholesterol, CholesterolEster (18:1, Δ 11)",xolest181_hs,"1-Vaccenoyl-Cholesterol, Cholesterol-Ester (18:1, Delta 11)",nodb_perturbed:greek+dehyphen,false
+TetraCHA,M02977,TetraHCA,nodb_perturbed:typo,false
+Isopregnanolone,CE2211,Allopregnanolone,kegg_real_diff,true
+N-Acetyl-beta-D-glucosaminyl-(1->6)-[N-acetyl-beta-D-glucosaminyl-(1->3)]-N-acetyl-D-galactosaminyl-R,core4,Core4 g,kegg_real_diff,true
+Cork acid,subeac,Suberic acid,kegg_real_diff,true
+ThreonylGlutaminylGlutamic acid,thrglnglu,Threonyl-Glutaminyl-Glutamate,nodb_perturbed:dehyphen+ate_to_acid,false
+D-Sedoheptulose 7-phosphate,s7p,Sedoheptulose 7-phosphate,kegg_real_diff,true
+Propionyl-CoA,ppcoa,Propanoyl-CoA,kegg_real_diff,true
+Sulphate conjugate acetmainophen,sulpacmp,Sulphate-conjugate-acetaminophen,nodb_perturbed:dehyphen+typo,false
+Midazzolam,mdz,Midazolam,nodb_perturbed:typo,false
+Deoxyguanosine triphosphate,dgtp,DGTP C10H12N5O13P3,kegg_real_diff,true
+S-Methyl-5-thio-5-deoxy-D-ribose 1-phosphate,5mdr1p,5-Methylthio-5-deoxy-D-ribose 1-phosphate,kegg_real_diff,true
+"1Docosapentenoylglycerophosphocholine (Δ 7, 10, 13, 16, 19), Sn1Lpc (22:5)W3",pcholn225_hs,"1-Docosapentenoylglycerophosphocholine (Delta 7, 10, 13, 16, 19), Sn1-Lpc (22:5)-W3",nodb_perturbed:dehyphen+greek,false
+"5,6 epoxy 3 α iso pravastatin",56eppvs,"5,6-epoxy-3-alpha-iso-pravastatin",nodb_perturbed:greek+dehyphen,false
+aspartyl histidyl proline,asphispro,Aspartyl-Histidyl-Proline,nodb_perturbed:case+dehyphen,false
+"Lithocholic acid3glucuronide, CDCA3G",lca3g,"Lithocholic acid-3glucuronide, CDCA-3G",nodb_perturbed:dehyphen,false
+CO,co,Carbon monoxide,kegg_real_same,true
+L-Glutamic acid,glu__L,L-Glutamate,kegg_real_diff,true
+"24,25 dihydrolanosterol",C05109,"24,25-Dihydrolanosterol",nodb_perturbed:case+dehyphen,false
+Uridine 5'-diphosphate,udp,UDP C9H11N2O12P2,kegg_real_diff,true
+D-Lactic acid,lac__D,D-Lactate,kegg_real_diff,true
+alpha-Linolenate,lnlnca,"Alpha-Linolenic acid, C18:3, n-3",kegg_real_diff,true
+5-Hydroxyisourate,C11821,5-Hydroxyisourate,kegg_real_same,true
+Indole-3-acetaldehyde,id3acald,Indole 3 acetaldehyde C10H9NO,kegg_real_diff,true
+16alpha-Hydroxyestrone,C05300,16alpha-Hydroxyestrone,kegg_real_same,true
+"Trans2,3Dehydropristanoyl Coennzyme A",CE2038,"Trans-2,3-Dehydropristanoyl Coenzyme A",nodb_perturbed:typo+dehyphen,false
+Potassium-phenyllactate,phlac,Phenyllactate,nodb_perturbed:salt+hyphenate,false
+Ethanoic acid,ac,Acetate,kegg_real_diff,true
+D-Ala,ala__D,D-Alanine,kegg_real_diff,true
+"6,7-Isoquinolinediol, 1,2,3,4-tetrahydro-1-methyl-, (S)-",C09642,(-)-Salsolinol,kegg_real_diff,true
+Hepoxilin A3,C04849,"(5Z,9E,14Z)-(8xi,11R,12S)-11,12-epoxy-8-hydroxyicosa-5,9,14-trienoate",kegg_real_diff,true
+"TRANS,CIS LAURO 2,6 DIENOYL COENZYME A",C05279,"Trans,Cis-Lauro-2,6-Dienoyl Coenzyme A",nodb_perturbed:dehyphen+case,false
+trans-4-Hydroxycinnamate,T4hcinnm,Trans 4 Hydroxycinnamate C9H7O3,kegg_real_diff,true
+am1c4n9-(cyclosporine),am1c4n9cs,AM1c4N9 (cyclosporine),nodb_perturbed:case+hyphenate,false
+N-(4-Amino-1-oxobutyryl)histidine,HC00576,Homocarnosine,kegg_real_diff,true
+stearoyl-ethanoamide,steeth,Stearoyl Ethanolamide,nodb_perturbed:typo+hyphenate+case,false
+S carboxy ibuprofen,caribup_s,S-carboxy ibuprofen,nodb_perturbed:dehyphen,false
+2'-Deoxyinosine,din,Deoxyinosine,kegg_real_diff,true
+cGMP,35cgmp,"3',5'-Cyclic GMP",kegg_real_diff,true
+Ferrocytochrome-B5,HC00619,Ferrocytochrome B5,nodb_perturbed:hyphenate,false
+alpha-Ketoisocaproate,4mop,4-Methyl-2-oxopentanoate,kegg_real_diff,true
+Guanosine 5'-triphosphate,gtp,GTP C10H12N5O14P3,kegg_real_diff,true
+"2,3-Oxidosqualene",Ssq23epx, S  Squalene 2 3 epoxide C30H50O,kegg_real_diff,true
+"2,7decadienoyl coenzyme-a",2decdicoa,"2,7-Decadienoyl Coenzyme A",nodb_perturbed:dehyphen+coa_style+case,false
+Delta3-Methyl-3-butenyl diphosphate,ipdp,Isopentenyl diphosphate,kegg_real_diff,true
+"1 Octadeca Trienoylglycerophosphocholine, Sn1 Lpc (18:3, Δ 9, 12, 15)",pcholn183_hs,"1-Octadeca-Trienoylglycerophosphocholine, Sn1-Lpc (18:3, Delta 9, 12, 15)",nodb_perturbed:dehyphen+greek,false
+5'-Inosinic acid,imp,IMP C10H11N4O8P,kegg_real_diff,true
+3 Oxo 7 Hexadecenoyl coenzyme A,M00849,3-Oxo-7-Hexadecenoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen,false
+Choelsterol Ester Hexecose,M01497,Cholesterol-Ester-Hexecose,nodb_perturbed:dehyphen+typo,false
+"1,3-Bisphospho-D-glycerate",13dpg,3-Phospho-D-glyceroyl phosphate,kegg_real_diff,true
+Guanosine,gsn,Guanosine,kegg_real_same,true
+"Cholest5En3BetaYl (7Z,10Z,13Z,16ZDocosatetraenoate)",M01476,"Cholest-5-En-3Beta-Yl (7Z,10Z,13Z,16Z-Docosatetraenoate)",nodb_perturbed:dehyphen,false
+SerylLysylHistiddine,serlyshis,Seryl-Lysyl-Histidine,nodb_perturbed:dehyphen+typo,false
+"7Alpha,24Alpha Dihydroxy 5Beta Cholestan 3 One",M01083,"7Alpha,24Alpha-Dihydroxy-5Beta-Cholestan-3-One",nodb_perturbed:dehyphen,false
+TPNH,nadph,Nicotinamide adenine dinucleotide phosphate - reduced,kegg_real_diff,true
+4 Decenoyl Coenzymme A,dece4coa,4-Decenoyl Coenzyme A,nodb_perturbed:dehyphen+typo,false
+ADP-D-ribose,adprib,ADPribose C15H21N5O14P2,kegg_real_diff,true
+PRESQUALENE-DIPHOSPHATE,HC01118,Presqualene Diphosphate,nodb_perturbed:case+hyphenate,false
+Fluvastatin Coenzyme A form,fvscoa,Fluvastatin-CoA form,nodb_perturbed:coa_style+dehyphen,false
+(S)-Malate,mal__L,L-Malate,kegg_real_diff,true
+gamma-Glutamyl-beta-cyanoalanine,HC01577,Gamma-Glutamyl-beta-cyanoalanine,kegg_real_same,true
+LeucylTryptophan,leutrp,Leucyl-Tryptophan,nodb_perturbed:dehyphen,false
+Lactaldehyde,lald__L,L-Lactaldehyde,kegg_real_diff,true
+LeucylLeucylTryptophan,leuleutrp,Leucyl-Leucyl-Tryptophan,nodb_perturbed:dehyphen,false
+L-Cysteinesulfinic acid,3sala,3-Sulfino-L-alanine,kegg_real_diff,true
+hexadecanedocacid,hexdiac,Hexadecanediocacid,nodb_perturbed:typo+case,false
+D-Pantetheine 4'-phosphate,pan4p,Pantetheine 4'-phosphate,kegg_real_diff,true
+Itaconic acid,itacon,Itaconate C5H4O4,kegg_real_diff,true
+"1 Docosahexenoylglycerophosphocholine (Δ 4, 7, 10, 13, 16, 19), Sn1 Lpc (22:6)",pcholn226_hs,"1-Docosahexenoylglycerophosphocholine (Delta 4, 7, 10, 13, 16, 19), Sn1-Lpc (22:6)",nodb_perturbed:greek+dehyphen,false
+7ZOCTADECENOate,M00115,7Z-Octadecenoic Acid,nodb_perturbed:case+acid_to_ate+dehyphen,false
+"19Hydroxyandrost4Ene3,17Dione",and19one,"19-Hydroxyandrost-4-Ene-3,17-Dione",nodb_perturbed:dehyphen,false
+Homogentisic acid,hgentis,Homogentisate C8H7O4,kegg_real_diff,true
+Octanoyl-CoA,occoa,Octanoyl-CoA (n-C8:0CoA),kegg_real_diff,true
+"2,6-dodecadienoyl CoA",2ddecdicoa,"2,6-Dodecadienoyl Coenzyme A",nodb_perturbed:case+coa_style,false
+Vitamin E,avite1,Alpha-Tocopherol,kegg_real_diff,true
+TXB2,HC02180,Thromboxane-b2,kegg_real_diff,true
+CMP-N-acetyl-beta-neuraminate,cmpacna,CMP-N-acetylneuraminate,kegg_real_diff,true
+(R)-beta-Aminoisobutyrate,3aib,L-3-Amino-isobutanoate,kegg_real_diff,true
+Benzoylaminoacetic acid,bgly,N-Benzoylglycine,kegg_real_diff,true
+Simvastatin acyl glucuronide,simvgluc,Simvastatin-acyl-glucuronide,nodb_perturbed:dehyphen,false
+Malonaldehyde,CE0737,Malonic dialdehyde,kegg_real_diff,true
+10-Formyl-THF,10fthf,10-Formyltetrahydrofolate,kegg_real_diff,true
+cholest5en3byl (9ztetradecenoate),M01487,Cholest-5-En-3B-Yl (9Z-Tetradecenoate),nodb_perturbed:dehyphen+case,false
+Potassium lysylgluatmylglutamate,lysgluglu,Lysyl-Glutamyl-Glutamate,nodb_perturbed:case+salt+dehyphen+typo,false
+Thiamine triphosphate,thmtp,Thiamin triphosphate C12H16N4O10P3S,kegg_real_diff,true
+ferricytochrome-b5,HC00617,Ferricytochrome B5,nodb_perturbed:case+hyphenate,false
+histidyllysylisoleucine,hislysile,Histidyl-Lysyl-Isoleucine,nodb_perturbed:dehyphen+case,false
+GLUTAMINYLHISTIDYLLYSINE,glnhislys,Glutaminyl-Histidyl-Lysine,nodb_perturbed:case+dehyphen,false
+(R)-Lactaldehyde,lald__D,D-Lactaldehyde,kegg_real_diff,true
+cysteine conjugate acetaminophen,cysacmp,Cysteine-conjugate-acetaminophen,nodb_perturbed:dehyphen+case,false
+2-Deoxyuridine,duri,Deoxyuridine,kegg_real_diff,true
+N8-Acetylspermidine,n8aspmd,N8-Acetylspermidine,kegg_real_same,true
+6-Aminopurine,ade,Adenine,kegg_real_diff,true
+XMP,xmp,Xanthosine 5'-phosphate,kegg_real_diff,true
+3OxoOctanoyl CoA,HC01406,3-Oxo-Octanoyl Coenzyme A,nodb_perturbed:dehyphen+coa_style,false
+4-Hydroxyphenyllactate,34hpl,3  4 Hydroxyphenyl lactate C9H9O4,kegg_real_diff,true
+Alanine,ala__L,L-Alanine,kegg_real_diff,true
+3beta-Hydroxypregn-5-en-20-one,prgnlone,Prgnlone c,kegg_real_diff,true
+5'-Methylthioadenosine,5mta,5-Methylthioadenosine,kegg_real_diff,true
+Uracil-6-carboxylic acid,orot,Orotate C5H3N2O4,kegg_real_diff,true
+Dimethylglycine,dmgly,"N,N-Dimethylglycine",kegg_real_diff,true
+[Glycine cleavage system H]-N6-[(R)-dihydrolipoyl]-L-lysine,dhlpro,Dihydrolipolprotein H2S2X,kegg_real_diff,true
+FADH2,fadh2,Flavin adenine dinucleotide reduced,kegg_real_diff,true
+4AlphaHydroxymethyl5AlphaCholesta8En3BetaOl,M00964,4Alpha-Hydroxymethyl-5Alpha-Cholesta-8-En-3Beta-Ol,nodb_perturbed:dehyphen,false
+Tetradecenoylcarnitine(9),M02976,Tetradecenoylcarnitine(9),nodb_perturbed:typo,false
+S-Formylglutathione,Sfglutth,S-Formylglutathione,kegg_real_same,true
+6' beta hydroxy methyl simvastatin lactoen form,6hmsmv,6'-beta-hydroxy-methyl-simvastatin-lactone form,nodb_perturbed:dehyphen+typo,false
+3 dehydro Lithocholic acid,3dhlchol,3-dehydro-Lithocholate,nodb_perturbed:ate_to_acid+dehyphen,false
+"2-Amino-4-hydroxy-6-(D-erythro-1,2,3-trihydroxypropyl)-7,8-dihydropteridine",HC01361,Dihydroneopterin,kegg_real_diff,true
+"Trans3,6Dodecadienoyl-coenzyme-A",tddedicoa,"Trans3,6Dodecadienoyl Coenzyme A",nodb_perturbed:hyphenate+coa_style,false
+5AlphaCholest8En3One,M01068,5Alpha-Cholest-8-En-3-One,nodb_perturbed:dehyphen,false
+Lithocholic acid,HC02191,Lithocholate,kegg_real_diff,true
+UDP-N-acetyl-alpha-D-galactosamine,udpacgal,UDP-N-acetyl-D-galactosamine,kegg_real_diff,true
+benzoyl coash,bzcoa,Benzoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen+case,false
+Tryptophanyl Threonyl Isoleucnie,trpthrile,Tryptophanyl-Threonyl-Isoleucine,nodb_perturbed:dehyphen+typo,false
+3 oxo 4 methyl pentanoyl coenzyme A,CE4804,3-Oxo-4-Methyl-Pentanoyl Coenzyme A,nodb_perturbed:case+coa_style+dehyphen,false
+Lysine acid,lys__L,L-Lysine,kegg_real_diff,true
+NONANOYL-COENZYME A,noncoa,Nonanoyl Coenzyme A,nodb_perturbed:hyphenate+case,false
+Phosphodimethylethanolamine,HC01842,Phosphodimethylethanolamine,kegg_real_same,true
+(S)-3-Methyl-2-oxopentanoic acid,3mop,(S)-3-Methyl-2-oxopentanoate,kegg_real_diff,true
+"3(S)Hydroxy6Z,9Z,12ZOctadecatrienoyl CoA",CE2438,"3(S)-Hydroxy-6Z,9Z,12Z-Octadecatrienoyl Coenzyme A",nodb_perturbed:coa_style+dehyphen,false
+2 hydroxy atorvastatin lactone / ortho hydroxy atorvastatin lacotne,2hatvlac,2-hydroxy-atorvastatin-lactone / ortho-hydroxy-atorvastatin lactone,nodb_perturbed:dehyphen+typo+case,false
+Cyanide ion,cyan,Hydrogen cyanide,kegg_real_diff,true
+Hydron,h,H+,kegg_real_diff,true
+Glycerone,dha,Dihydroxyacetone,kegg_real_diff,true
+Orotidylic acid,orot5p,Orotidine 5'-phosphate,kegg_real_diff,true
+docosanedioicacid,docosdiac,Docosanedioicacid,nodb_perturbed:case,false
+D-Fructose 1-phosphate,f1p,D-Fructose 1-phosphate,kegg_real_same,true
+"1-Hydroxypropane-1,2,3-tricarboxylic acid",icit,Isocitrate,kegg_real_diff,true
+4-Aminobutyraldehyde,4abutn,4-Aminobutanal,kegg_real_diff,true
+Thioredoxin,trdrd,Reduced thioredoxin,kegg_real_diff,true
+"11Z,14ZEicosadienoylcarnitine",M01770,"11Z,14Z-Eicosadienoylcarnitine",nodb_perturbed:dehyphen,false
+3-(3-Hydroxyphenyl)propanoic acid,3hpppn,3-(3-hydroxy-phenyl)propionate,kegg_real_diff,true
+"Sm-(D18:1/17:0), Sphingomyeliin",sphmyln18117_hs,"Sm (D18:1/17:0), Sphingomyelin",nodb_perturbed:hyphenate+typo,false
+(S)-2-Aminobutanoic acid,C02356,(S)-2-Aminobutanoate,kegg_real_diff,true
+3 hydroxy acetaminophen,3ohacmp,3-hydroxy-acetaminophen,nodb_perturbed:dehyphen,false
+Diacetylchitobiose,HC00822,Chitobiose,kegg_real_diff,true
+GDP-beta-L-fucose,gdpfuc,GDP-L-fucose,kegg_real_diff,true
+Hydroxyacetone,acetol,Acetol cytosol,kegg_real_diff,true
+3-Hydroxy-3-methylbutyrate,CE2028,Beta-hydroxy-beta-methylbutyrate,kegg_real_diff,true
+Triphosphoric acid,pppi,Inorganic triphosphate,kegg_real_diff,true
+12-Keto-LTB4,CE4990,12-oxo-leukotriene B4,kegg_real_diff,true
+Ndesmethylrosuvastatin,ndersv,N-desmethyl-rosuvastatin,nodb_perturbed:dehyphen,false
+AdoMet,amet,S-Adenosyl-L-methionine,kegg_real_diff,true
+phenylalanyl tyrosinyl glutamine,phetyrgln,Phenylalanyl-Tyrosinyl-Glutamine,nodb_perturbed:case+dehyphen,false
+Cholest 5 En 3B Yl (13Z Docosenoate),M01462,Cholest-5-En-3B-Yl (13Z-Docosenoate),nodb_perturbed:dehyphen,false
+Imidazole acetaldehyde,im4act,Imidazole-4-acetaldehyde,kegg_real_diff,true
+3Oxopropionyl Coenzymme A,M03168,3-Oxopropionyl Coenzyme A,nodb_perturbed:dehyphen+typo,false
+Enteramine,srtn,Serotonin,kegg_real_diff,true
+3-Hydroxypropanoic acid,3hpp,3-Hydroxypropanoate,kegg_real_diff,true
+Acetoacetyl coenzyme A,aacoa,Acetoacetyl-CoA,kegg_real_diff,true
+S-(3-Methylbutanoyl)-dihydrolipoamide,HC01377,S-(3-Methylbutanoyl)-dihydrolipoamide,kegg_real_same,true
+Eicosanoic acid,arach,Arachidic acid,kegg_real_diff,true
+"C14:0ETHANOLAMIDE, TETRADECANOYL ETHANOLAMIDE",tetdecaeth,"C14:0-Ethanolamide, Tetradecanoyl Ethanolamide",nodb_perturbed:case+dehyphen,false
+TyrosylAlanine,tyrala,Tyrosyl-Alanine,nodb_perturbed:dehyphen,false
+Sodium cation,na1,Sodium,kegg_real_diff,true
+cystyl aspartyl phenylalanine,cysaspphe,Cystyl-Aspartyl-Phenylalanine,nodb_perturbed:case+dehyphen,false
+Δ-2-Heptadecanoyl Coenzyme A,hpdececoa,Trans-Delta-2-Heptadecanoyl Coenzyme A,nodb_perturbed:greek+drop_stereo,false
+L-Formylkynurenine,Lfmkynr,L Formylkynurenine C11H12N2O4,kegg_real_diff,true
+"2,5-Dihydroxybenzoic acid",HC00460,"2,5-dihydroxybenzoate",kegg_real_diff,true
+Fe2+,fe2,Fe2+ mitochondria,kegg_real_diff,true
+"4' Formyl 5' Cholesta 8,24 Dien 3' Ol",M00959,"4'-Formyl-5'-Cholesta-8,24-Dien-3'-Ol",nodb_perturbed:dehyphen,false
+(S)-3-Hydroxytetradecanoyl-CoA,3htdcoa,(S)-3-Hydroxytetradecanoyl-CoA,kegg_real_same,true
+3 Hyrdoxytricosanoyl coenzyme-A,M00802,3-Hydroxytricosanoyl Coenzyme A,nodb_perturbed:dehyphen+coa_style+typo,false
+"1,2-Dihydroxy-5-(methylsulfanyl)pent-1-en-3-one",dhmtp,"1,2-Dihydroxy-5-(methylthio)pent-1-en-3-one",kegg_real_diff,true
+L-Cysteinylglycine,cgly,Cys Gly C5H10N2O3S,kegg_real_diff,true
+beta-Nicotinamide ribonucleotide,nmn,NMN C11H14N2O8P,kegg_real_diff,true
+L-Cystine,cysi__L,L Cystine C6H12N2O4S2,kegg_real_diff,true
+asparaginyl mehionyl proline,asnmetpro,Asparaginyl-Methionyl-Proline,nodb_perturbed:case+dehyphen+typo,false
+1 stearoylglycerol,magste_hs,1-Stearoylglycerol,nodb_perturbed:case+dehyphen,false
+Cytosine,csn,Cytosine,kegg_real_same,true
+PGC2,HC02207,Prostaglandin-c2,kegg_real_diff,true
+2-Amino-2-deoxy-D-glucose,gam,D-Glucosamine,kegg_real_diff,true
+"1Eicosadienoylglycerophosphocholine (Δ 11,14)",pcholeic_hs,"1-Eicosadienoylglycerophosphocholine (Delta 11,14)",nodb_perturbed:greek+dehyphen,false
+losaartan m2,lstnm2,Losartan-M2,nodb_perturbed:dehyphen+case+typo,false
+6'-β-carboxy-simvastatin-acid form,6csmvacid,6'-beta-carboxy-simvastatin-acid form,nodb_perturbed:case+greek,false
+"5Z,8Z,11Z Eicosatrienoyl coenzyme A",M00101,"5Z,8Z,11Z-Eicosatrienoyl Coenzyme A",nodb_perturbed:coa_style+dehyphen,false
+2Methyl3HydroxyButyric acid,2m3hbu,2-Methyl-3-Hydroxy-Butyrate,nodb_perturbed:dehyphen+ate_to_acid,false
+TRYPTOPHANYLGLUTAMINYLGLUTAMINE,trpglngln,Tryptophanyl-Glutaminyl-Glutamine,nodb_perturbed:dehyphen+case,false
+N-Methylglycine,sarcs,Sarcosine C3H7NO2,kegg_real_diff,true
+(3S)Hydroxytetradec5Enoyl Coenzyme A,M01573,Cis-(3S)-Hydroxytetradec-5-Enoyl Coenzyme A,nodb_perturbed:dehyphen+drop_stereo,false
+cerivastatinm1,crvsm1,Cerivastatin-M1,nodb_perturbed:case+dehyphen,false
+"trans,cis-2,13-eicosadienoyl coenzyme-A",M03014,"Trans,Cis-2,13-Eicosadienoyl Coenzyme A",nodb_perturbed:case+coa_style,false
+Formyl-CoA,forcoa,Formyl-CoA(4-),kegg_real_diff,true
+2'-Deoxyadenosine,dad_2,Deoxyadenosine,kegg_real_diff,true
+Cytidine,cytd,Cytidine,kegg_real_same,true
+Cholesterol Ester 13 Eicose,M01463,Cholesterol-Ester-13-Eicose,nodb_perturbed:dehyphen,false
+menaquinone10,mqn10,Menaquinone-10,nodb_perturbed:case+dehyphen,false
+2-Phospho-D-glycerate,2pg,D-Glycerate 2-phosphate,kegg_real_diff,true
+2-Deoxy-D-ribose 5-phosphate,2dr5p,2-Deoxy-D-ribose 5-phosphate,kegg_real_same,true
+sn-Glycerol 3-phosphate,glyc3p,Glycerol 3-phosphate,kegg_real_diff,true
+3-Ketolactose,HC01446,3-Ketolactose,kegg_real_same,true
+ASPARTYL-LYSYL-GLUTAMic acid,asplysglu,Aspartyl-Lysyl-Glutamate,nodb_perturbed:case+ate_to_acid,false
+4-Maleylacetoacetic acid,4mlacac,4 Maleylacetoacetate C8H6O6,kegg_real_diff,true
+Inosine,ins,Inosine,kegg_real_same,true
+3-Ureidopropionate,cala,N-Carbamoyl-beta-alanine,kegg_real_diff,true
+Octadecanoic acid,ocdca,Octadecanoate (n-C18:0),kegg_real_diff,true
+3-Methoxytyramine,3moxtyr,3-Methoxytyramine,kegg_real_same,true
+GDP-mannose,gdpmann,GDP-D-mannose,kegg_real_diff,true
+AM1c9-(cyclosporine),am1c9cs,AM1c9 (cyclosporine),nodb_perturbed:hyphenate,false
+dITP,ditp,DITP(4-),kegg_real_diff,true
+PhenylalanylSerylTryptoophan,phesertrp,Phenylalanyl-Seryl-Tryptophan,nodb_perturbed:dehyphen+typo,false
+Retinene,retinal,All-trans-Retinal,kegg_real_diff,true
+Estriol,estriol,Estriol c,kegg_real_diff,true
+Cholest-5-En-3Beta-Yl Eicosanoaic acid,M01492,Cholest-5-En-3Beta-Yl Eicosanoate,nodb_perturbed:typo+ate_to_acid,false
+"1,2 Dihydroxy 5 (Methylthio)Pent 1 En 3 One",M00245,"1,2-Dihydroxy-5-(Methylthio)Pent-1-En-3-One",nodb_perturbed:dehyphen,false
+Succinate semialdehyde,sucsal,Succinic semialdehyde,kegg_real_diff,true
+APS,aps,Adenosine 5'-phosphosulfate,kegg_real_diff,true
+1-Phospho-alpha-D-glucuronate,glcur1p,D-Glucuronate 1-phosphate,kegg_real_diff,true
+D-Serine,ser__D,D-Serine,kegg_real_same,true
+valyl leucyl phenylalanine,valleuphe,Valyl-Leucyl-Phenylalanine,nodb_perturbed:dehyphen+case,false
+Zn(II),zn2,Zinc,kegg_real_diff,true
+am1al-(cyclosporine),am1alcs,AM1AL (cyclosporine),nodb_perturbed:case+hyphenate,false
+Imidazoleacetic acid,im4ac,Imidazole-4-acetate,kegg_real_diff,true
+Homocysteine,hcys__L,L-Homocysteine,kegg_real_diff,true
+2-Aminoprop-2-enoate,2amac,2-Aminoacrylate,kegg_real_diff,true
+(S)-alpha-Amino-1H-imidazole-4-propionic acid,his__L,L-Histidine,kegg_real_diff,true
+Bilineurine,chol,Choline C5H14NO,kegg_real_diff,true
+Isovalerylcarnitine,ivcrn,Isovaleryl carnitine,kegg_real_diff,true
+1 Palmitoleoylglycerophosphocholinne (Delta 9),pcholpalme_hs,1-Palmitoleoylglycerophosphocholine (Delta 9),nodb_perturbed:dehyphen+typo,false
+HistidylGlutaminylAlanine,hisglnala,Histidyl-Glutaminyl-Alanine,nodb_perturbed:dehyphen,false
+3-Ureidoisobutyrate,3uib,3-Ureidoisobutyrate,kegg_real_same,true
+Nicotinic acid ribonucleotide,nicrnt,Nicotinate D-ribonucleotide,kegg_real_diff,true
+1 arachidonoyl glycero 3 phosphocholine,pcholar_hs,1-Arachidonoyl-Glycero-3-Phosphocholine,nodb_perturbed:dehyphen+case,false
+"CisPalmito7,10Dienoyl CoA-SH",CE0849,"Cis,Cis-Palmito-7,10-Dienoyl Coenzyme A",nodb_perturbed:dehyphen+drop_stereo+coa_style,false
+beta-Ketostearoyl-CoA,3ohodcoa,3-Oxooctadecanoyl-CoA,kegg_real_diff,true
+D-Ribose 1-phosphate,r1p,Alpha-D-Ribose 1-phosphate,kegg_real_diff,true
+D-Galactopyranose,gal,D-Galactose,kegg_real_diff,true
+Stearoyl-CoA,stcoa,Stearoyl-CoA (n-C18:0CoA),kegg_real_diff,true
+Dephosphocoenzyme A,dpcoa,Dephospho-CoA,kegg_real_diff,true
+"17Alpha,21 Dihydroxypregnenolone",M00406,"17Alpha,21-Dihydroxypregnenolone",nodb_perturbed:dehyphen,false
+Dodecanoyl-CoA,ddcacoa,Dodecanoyl-CoA (n-C12:0CoA),kegg_real_diff,true
+2-Aminosuccinamic acid,asn__L,L-Asparagine,kegg_real_diff,true
+Neuromedin N,CE5797,Neuromedin N,kegg_real_same,true
+Alanyl Lysine Threonine,alalysthr,Alanyl-Lysine-Threonine,nodb_perturbed:dehyphen,false
+HOMOCARNOSINNE,hmcarn,Homocarnosine,nodb_perturbed:case+typo,false
+Pyruvic aldehyde,mthgxl,Methylglyoxal,kegg_real_diff,true
+LeucylTryptophanylArginine,leutrparg,Leucyl-Tryptophanyl-Arginine,nodb_perturbed:dehyphen,false
+1-(5'-Phosphoribosyl)-5-amino-4-imidazolecarboxylate,5aizc,5-amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxylate,kegg_real_diff,true
+2'-Deoxyuridine 5'-triphosphate,dutp,DUTP C9H11N2O14P3,kegg_real_diff,true
+Cytidine-5'-monophosphate,cmp,CMP C9H12N3O8P,kegg_real_diff,true
+N(1)-Methylnicotinamide,1mncam,1 Methylnicotinamide C7H9N2O,kegg_real_diff,true
+"OCTADECENOYL-CARNITINE (HYPOTHETICAL, POSITION OF DOUBLE BOND UNKNOWN)",octdececrn,"Octadecenoyl Carnitine (Hypothetical, Position Of Double Bond Unknown)",nodb_perturbed:hyphenate+case,false
+UDP-glucose,udpg,UDPglucose,kegg_real_diff,true
+L-Methylmalonyl-CoA,mmcoa__R,(R)-Methylmalonyl-CoA,kegg_real_diff,true
+1Heptadecanoylglycerophosphocholine,pcholhep_hs,1-Heptadecanoylglycerophosphocholine,nodb_perturbed:dehyphen,false
+Estradiol-17beta,estradiol,Estradiol c,kegg_real_diff,true
+Thioredoxin disulfide,trdox,Oxidized thioredoxin,kegg_real_diff,true
+()Heptadecenoyl Ceonzyme A,M00046,(2E)-Heptadecenoyl Coenzyme A,nodb_perturbed:drop_stereo+dehyphen+typo,false
+arabino-Hexulose,fru,D-Fructose,kegg_real_diff,true
+5 hydroxy fluvastatin,5ohfvs,5-hydroxy-fluvastatin,nodb_perturbed:dehyphen,false
+Thiomethylsulphoxideconjugateacetaminophen,thsacmp,Thiomethyl-sulphoxide-conjugate-acetaminophen,nodb_perturbed:dehyphen,false
+L-4-Hydroxyglutamate semialdehyde,4hglusa,L 4 Hydroxyglutamate semialdehyde C5H9NO4,kegg_real_diff,true
+1 Pentadecanoylglycerophosphoethanolamine (C15:0 Pe),pe15_hs,1-Pentadecanoylglycerophosphoethanolamine (C15:0 Pe),nodb_perturbed:dehyphen,false
+2-Oxoadipate,2oxoadp,2 Oxoadipate C6H6O5,kegg_real_diff,true
+Carboxylate,Rtotal,Rtotal c,kegg_real_diff,true
+"Sm-(D18:0/24:1), Sphingomyeliin",sphmyln180241_hs,"Sm (D18:0/24:1), Sphingomyelin",nodb_perturbed:typo+hyphenate,false
+N-Acetylputrescine,aprut,N Acetylputrescine C6H15N2O,kegg_real_diff,true
+3oxo(2s)methylisocapryloyl coash,CE4796,3-Oxo-(2S)-Methylisocapryloyl Coenzyme A,nodb_perturbed:coa_style+case+dehyphen,false
+2'-Deoxycytidine,dcyt,Deoxycytidine,kegg_real_diff,true
+"4,4Dimethyl14AlphaHydroxymethyl5AlphaCholest8En3BetaOl",M00940,"4,4-Dimethyl-14Alpha-Hydroxymethyl-5Alpha-Cholest-8-En-3Beta-Ol",nodb_perturbed:dehyphen,false
+D-Arabinitol,abt__D,D-Arabitol,kegg_real_diff,true
+Potassium 3 hydroxy adipate,3hadpac,3-Hydroxy-Adipate,nodb_perturbed:salt+dehyphen,false
+N-Formimino-L-glutamate,forglu,N-Formimidoyl-L-glutamate,kegg_real_diff,true
+1Tridecanoylglycerophosphoethanolamine (C13:0 Pe),pe13_hs,1-Tridecanoylglycerophosphoethanolamine (C13:0 Pe),nodb_perturbed:dehyphen,false
+"6Methoxy3Methyl2AllTransDecaprenyl1,4Benzoquinol",M01165,"6-Methoxy-3-Methyl-2-All-Trans-Decaprenyl-1,4-Benzoquinol",nodb_perturbed:dehyphen,false
+2'-Deoxyguanosine 5'-phosphate,dgmp,DGMP C10H12N5O7P,kegg_real_diff,true
+Gulonic acid,guln__L,L-gulonate,kegg_real_diff,true
+"5Beta Cholestaen 3Alpha,7Alpha,24,26 Tetrol",M01079,"5Beta-Cholestane-3Alpha,7Alpha,24,26-Tetrol",nodb_perturbed:dehyphen+typo,false
+L-Selenomethionine,selmeth,Selenomethionine,kegg_real_diff,true
+3'hydroxysimvastatinlactone form,3hsmv,3'-hydroxy-simvastatin-lactone form,nodb_perturbed:dehyphen,false
+coproporphyrin-iii,C05770,Coproporphyrin Iii,nodb_perturbed:case+hyphenate,false
+2-Hydroxyphenylacetic acid,2hyoxplac,2-Hydroxyphenylacetate,kegg_real_diff,true
+2-Deoxy-alpha-D-ribose 1-phosphate,2dr1p,2-Deoxy-D-ribose 1-phosphate,kegg_real_diff,true
+"2-Amino-1,3-dihydroxyoctadecane",sphgn,Sphinganine C18H40NO2,kegg_real_diff,true
+3-Methylthiopropanoic acid,3mtp,3 Methylthiopropionate C4H7O2S,kegg_real_diff,true
+pentadecanoyl-thanolamide (c15:0),pendecaeth,Pentadecanoyl Thanolamide (C15:0),nodb_perturbed:case+hyphenate,false
+D-myo-Inositol 3-phosphate,mi3p__D,1D-myo-Inositol 3-phosphate,kegg_real_diff,true
+LTC4,leuktrC4,Leukotriene C4 ER,kegg_real_diff,true
+Quinolinic acid,quln,Quinolinate,kegg_real_diff,true
+3(S) Hydroxy Hexacosenoyl CoA SH,M00715,3(S)-Hydroxy-Hexacosenoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen,false
+alpha-D-Mannose 1-phosphate,man1p,D-Mannose 1-phosphate,kegg_real_diff,true
+Deoxycytidylic acid,dcmp,DCMP C9H12N3O7P,kegg_real_diff,true
+1Palmitoylglycerophosphoinositol,pailpalm_hs,1-Palmitoylglycerophosphoinositol,nodb_perturbed:dehyphen,false
+D-Glycerate,glyc__R,(R)-Glycerate,kegg_real_diff,true
+"9,10-DHOME",CE2047,"9,10-hydroxyoctadec-12(Z)-enoate",kegg_real_diff,true
+"CholesterolEster6,9,12,15,18,21Tetra",M01471,"Cholesterol-Ester-6,9,12,15,18,21-Tetra",nodb_perturbed:dehyphen,false
+2-Methylbut-2-enoyl-CoA,2mb2coa,Trans-2-Methylbut-2-enoyl-CoA,kegg_real_diff,true
+Adonitol,rbt,Ribitol,kegg_real_diff,true
+Tetradecanoyl-CoA,tdcoa,Tetradecanoyl-CoA (n-C14:0CoA),kegg_real_diff,true
+3-Oxo-2-methylpropanoate,2mop,2-Methyl-3-oxopropanoate,kegg_real_diff,true
+1acylglycerolldsmpool,HC02076,1-Acylglycerol-Ld-Sm-Pool,nodb_perturbed:dehyphen+case,false
+Dodecanedioyl-Carnitine,c12dc,Dodecanedioyl Carnitine,nodb_perturbed:hyphenate,false
+Phosphorylcholine,cholp,Choline phosphate C5H13NO4P,kegg_real_diff,true
+cholesterol ester tridec,M01510,Cholesterol-Ester-Tridec,nodb_perturbed:dehyphen+case,false
+"4 cholesten 7',12',24 triol 3 one",M00976,"4-Cholesten-7',12',24-Triol-3-One",nodb_perturbed:case+dehyphen,false
+N-Acetylchitosamine,acgam,N-Acetyl-D-glucosamine,kegg_real_diff,true
+D-Biotin,btn,Biotin,kegg_real_diff,true
+11-cis-Vitamin A aldehyde,retinal_11_cis,11-cis-Retinal,kegg_real_diff,true
+"(13E)-(15S)-15-Hydroxy-9-oxoprosta-11,13-dienoate",HC02206,Prostaglandin C1(1-),kegg_real_diff,true
+Apelin-13,CE2917,Apelin-13,kegg_real_same,true
+Xanthine,xan,Xanthine,kegg_real_same,true
+2-Oxo-3-phenylpropanoate,phpyr,Phenylpyruvate,kegg_real_diff,true
+3Hydroxynonadecanoyl CoASH,M00790,3-Hydroxynonadecanoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen,false
+4-Hydroxyphenyl acetate,4hphac,4-Hydroxyphenylacetate,kegg_real_diff,true
+Oxoglutaric acid,akg,2-Oxoglutarate,kegg_real_diff,true
+5-Methyltetrahydrofolate,5mthf,5-Methyltetrahydrofolate,kegg_real_same,true
+Dulcitol,galt,Galactitol,kegg_real_diff,true
+5'-Thymidylic acid,dtmp,DTMP C10H13N2O8P,kegg_real_diff,true
+tyrosyltyrosine,tyrtyr,Tyrosyl-Tyrosine,nodb_perturbed:dehyphen+case,false
+potassium cholest-5-en-3beta-yl octadecanoate,HC02022,Cholest-5-En-3Beta-Yl Octadecanoate,nodb_perturbed:salt+case,false
+GllutaminylProlylGlutamic acid,glnproglu,Glutaminyl-Prolyl-Glutamate,nodb_perturbed:dehyphen+ate_to_acid+typo,false
+Methanamine,mma,Methylamine,kegg_real_diff,true
+Deoxycholic acid,dchac,Deoxycholate,kegg_real_diff,true
+9zheptadecenoate,M01238,9Z-Heptadecenoic Acid,nodb_perturbed:acid_to_ate+case+dehyphen,false
+Ursodiol,HC02194,Ursodeoxycholate,kegg_real_diff,true
+trans-Butenedioic acid,fum,Fumarate,kegg_real_diff,true
+7βOHgliclazide,7bhglz,7-beta-OH-gliclazide,nodb_perturbed:greek+dehyphen,false
+N-Acetyl-alpha-D-galactosaminyl-polypeptide,Tn_antigen,Tn antigen g,kegg_real_diff,true
+17Z HEXACOSENOYL COENZMYE A,M02112,17Z-Hexacosenoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen+case+typo,false
+(galnac)1-(glcnac)1 (ser/thr)1,M01871,(GalNAc)1 (GlcNAc)1 (Ser/Thr)1,nodb_perturbed:case+hyphenate,false
+beta-Tocopherol,bvite,Beta-Tocopherol,kegg_real_same,true
+3-Hydroxy-L-kynurenine,hLkynr,3 Hydroxy L kynurenine C10H12N2O4,kegg_real_diff,true
+SuberylGlycine,subgly,Suberyl-Glycine,nodb_perturbed:dehyphen,false
+docosanoylcarnitine,M01724,Docosanoylcarnitine,nodb_perturbed:case,false
+1hydroxy Sibprofen,1hibup__S,1-hydroxy S-ibuprofen,nodb_perturbed:dehyphen+typo,false
+Cholestterol Ester 9 Octa,M01486,Cholesterol-Ester-9-Octa,nodb_perturbed:dehyphen+typo,false
+5-Formimidoyltetrahydrofolate,5forthf,5-Formiminotetrahydrofolate,kegg_real_diff,true
+PGJ2,C05957,Prostaglandin J2,kegg_real_diff,true
+"beta-D-Galactosyl-1,3-N-acetyl-alpha-D-galactosaminyl-R",T_antigen,T antigen (core 1),kegg_real_diff,true
+3-Phosphonooxypyruvate,3php,3-Phosphohydroxypyruvate,kegg_real_diff,true
+2'-Deoxyadenosine 5'-diphosphate,dadp,DADP C10H12N5O9P2,kegg_real_diff,true
+"Chholest 5 En 3Beta Yl (11Z,14Z Eicosadienoate)",M01456,"Cholest-5-En-3Beta-Yl (11Z,14Z-Eicosadienoate)",nodb_perturbed:dehyphen+typo,false
+Menaquinone11,mqn11,Menaquinone-11,nodb_perturbed:dehyphen,false
+11 Eicosenoyl CoA-SH,ei11ecoa,11-Eicosenoyl Coenzyme A,nodb_perturbed:dehyphen+coa_style,false
+paragloboside,M02683,Paragloboside,nodb_perturbed:case,false
+"(9Z,12Z,15Z)-Octadecatrienoyl-CoA",lnlncacoa,Alpha-Linolenoyl-CoA,kegg_real_diff,true
+Seryl Phenylalanyl Lyssine,serphelys,Seryl-Phenylalanyl-Lysine,nodb_perturbed:dehyphen+typo,false
+S-Sulfo-L-cysteine,slfcys,S-Sulfo-L-cysteine,kegg_real_same,true
+N-Carbamoyl-L-aspartate,cbasp,N-Carbamoyl-L-aspartate,kegg_real_same,true
+Adenosine 5'-diphosphate,adp,ADP C10H12N5O10P2,kegg_real_diff,true
+2-Methylpropanoyl-CoA,ibcoa,Isobutyryl-CoA,kegg_real_diff,true
+Vitamin K1,phllqne,Phylloquinone,kegg_real_diff,true
+"Cholest5En3Beta,22RDiol",M00606,"Cholest-5-En-3Beta,22R-Diol",nodb_perturbed:dehyphen,false
+Wood sugar,xyl__D,D-Xylose,kegg_real_diff,true
+S-(2-Methylbutanoyl)-dihydrolipoamide,HC01376,S-(2-Methylbutanoyl)-dihydrolipoamide,kegg_real_same,true
+MALTOHEXAOE,M02447,Maltohexaose,nodb_perturbed:typo+case,false
+3 Hydroxy Sebacate,3ohsebac,3-Hydroxy-Sebacic Acid,nodb_perturbed:acid_to_ate+dehyphen,false
+torasemide m3,tmdm3,Torasemide-M3,nodb_perturbed:dehyphen+case,false
+Lipoic acid,lipoate,Lipoate,kegg_real_diff,true
+3-Hydroxyisobutyrate,3hmp,3-Hydroxy-2-methylpropanoate,kegg_real_diff,true
+Aminoacetic acid,gly,Glycine,kegg_real_diff,true
+5-Aminoimidazole-4-carboxamide ribotide,aicar,5-Amino-1-(5-Phospho-D-ribosyl)imidazole-4-carboxamide,kegg_real_diff,true
+3-Cyano-L-alanine,HC00955,L-3-Cyanoalanine,kegg_real_diff,true
+(S)-3-Hydroxybutyryl-CoA,3hbcoa,(S)-3-Hydroxybutanoyl-CoA,kegg_real_diff,true
+Xylitol,xylt,Xylitol C5H12O5,kegg_real_same,true
+Propan-2-one,acetone,Acetone,kegg_real_diff,true
+Heneiccosanoate,M02053,Heneicosanoic Acid,nodb_perturbed:acid_to_ate+typo,false
+UDP-alpha-D-xylose,udpxyl,UDP-D-xylose,kegg_real_diff,true
+(R)-Mevalonic acid 5-phosphate,5pmev, R  5 Phosphomevalonate C6H10O7P,kegg_real_diff,true
+5-Phosphoribosyl-1-amine,pram,5-Phospho-beta-D-ribosylamine,kegg_real_diff,true
+"Cis,Cis-2,11,14-Eicosatrienoate",eic21114tr,"Trans,Cis,Cis-2,11,14-Eicosatrienoic Acid",nodb_perturbed:drop_stereo+acid_to_ate,false
+cholesterolester9heptade,M01485,Cholesterol-Ester-9-Heptade,nodb_perturbed:dehyphen+case,false
+N-Acetyl-L-methionine,C02712,N-Acetylmethionine,kegg_real_diff,true
+"(8Z,11Z,14Z)-5,6-Epoxyeicosa-8,11,14-trienoic acid",C14768,"5,6-EET",kegg_real_diff,true
+1 stearoylglycerophosphoinositol,pailste_hs,1-Stearoylglycerophosphoinositol,nodb_perturbed:dehyphen+case,false
+1-Organyl-2-lyso-sn-glycero-3-phosphocholine,ak2lgchol_hs,1-alkyl 2-lysoglycerol 3-phosphocholine,kegg_real_diff,true
+Linoleoyl-CoA,lnlccoa,Linoleic coenzyme A,kegg_real_diff,true
+3-beta-D-Galactosyl-4-beta-D-galactosyl-O-beta-D-xylosylprotein,l2xser,(Gal)2-Xyl-L-Ser (protein),kegg_real_diff,true
+PAP,pap,"Adenosine 3',5'-bisphosphate",kegg_real_diff,true
+Chenodeoxycholoyltaurine,tdchola,Taurochenodeoxycholate,kegg_real_diff,true
+"1 HEXADECENOYLGLYCEROPHOSPHOETHANOLAMINE (C16:1 PE, Δ 9)",pe161_hs,"1-Hexadecenoylglycerophosphoethanolamine (C16:1 Pe, Delta 9)",nodb_perturbed:greek+case+dehyphen,false
+3-Hydroxy-2-oxopropyl phosphate,dhap,Dihydroxyacetone phosphate,kegg_real_diff,true
+D-Ribulose 5-phosphate,ru5p__D,D-Ribulose 5-phosphate,kegg_real_same,true
+Zymostenol,zymstnl,5alpha-cholest-8-en-3beta-ol,kegg_real_diff,true
+trans-4-Coumaroyl-CoA,coucoa,P coumaroyl CoA C30H38N7O18P3S1,kegg_real_diff,true
+(2e)-octenoyl CoA,HC01415,(2E)-Octenoyl Coenzyme A,nodb_perturbed:case+coa_style,false
+Tolbutamide,tolbutamide,Tolbutamide c,kegg_real_diff,true
+S-(2-Methylpropionyl)-dihydrolipoamide,2mpdhl,S-(2-Methylpropanoyl)-dihydrolipoamide,kegg_real_diff,true
+ApoC1,HC00006,ApoC1,nodb_perturbed:typo,false
+Uroporphyrin-I,C05767,Uroporphyrin I,nodb_perturbed:hyphenate,false
+3 Oxoheptadecanoyl coenzyme A,M00875,3-Oxoheptadecanoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen,false
+Saccharose,sucr,Sucrose C12H22O11,kegg_real_diff,true
+Glycolithocholic acid,HC02193,Glycolithocholate,kegg_real_diff,true
+Taurodeoxycholic acid,tdechola,Taurodeoxycholate,kegg_real_diff,true
+Homovanillin,3mox4hpac,3-Methoxy-4-hydroxyphenylacetaldehyde,kegg_real_diff,true
+erythro-4-Hydroxy-L-glutamate,e4hglu,L erythro 4 Hydroxyglutamate C5H8NO5,kegg_real_diff,true
+Coumarin,coumarin,Coumarin; 2H-1-Benzopyran-2-one,kegg_real_diff,true
+Threonyl Isoleucyl Arginine,thrilearg,Threonyl-Isoleucyl-Arginine,nodb_perturbed:dehyphen,false
+Aspartyl Glutamyl Proline,aspglupro,Aspartyl-Glutamyl-Proline,nodb_perturbed:dehyphen,false
+SerylTryptophanylHistidine,sertrphis,Seryl-Tryptophanyl-Histidine,nodb_perturbed:dehyphen,false
+Acetaminophen/paracetamol,acmp,Acetaminophen/paracetamol,nodb_perturbed:typo,false
+"4,8,12Trimethyl Tridecanoyl CoASH",tmtrdcoa,"4,8,12-Trimethyl Tridecanoyl Coenzyme A",nodb_perturbed:coa_style+dehyphen,false
+(s)3hydroxy11octadecenoyl coash,M00170,(S)-3-Hydroxy-11-Cis-Octadecenoyl Coenzyme A,nodb_perturbed:coa_style+case+drop_stereo+dehyphen,false
+Matoheptaose,M02446,Maltoheptaose,nodb_perturbed:typo,false
+S-Methyl-5-thio-D-ribulose 1-phosphate,5mdru1p,5-Methylthio-5-deoxy-D-ribulose 1-phosphate,kegg_real_diff,true
+alpha-Tolualdehyde,pacald,Phenylacetaldehyde,kegg_real_diff,true
+"N6-(1,2-Dicarboxyethyl)AMP",dcamp,"N6-(1,2-Dicarboxyethyl)-AMP",kegg_real_diff,true
+3-Ketopalmitoyl-CoA,3ohdcoa,3-Oxohexadecanoyl-CoA,kegg_real_diff,true
+Phenylethylamine,peamn,Phenethylamine,kegg_real_diff,true
+Cholic acid 3 sulfate,ca3s,Cholic acid 3-sulfate,nodb_perturbed:dehyphen,false
+5Tetradecenoyl CoA,tetde5coa,5-Tetradecenoyl Coenzyme A,nodb_perturbed:dehyphen+coa_style,false
+valylserylarginine,valserarg,Valyl-Seryl-Arginine,nodb_perturbed:case+dehyphen,false
+Phosphoenolpyruvic acid,pep,Phosphoenolpyruvate,kegg_real_diff,true
+7αOHgliclazide,7ahglz,7-alpha-OH-gliclazide,nodb_perturbed:greek+dehyphen,false
+AEA,C11695,Anandamide,kegg_real_diff,true
+Phenylalanyl Tyrosine,phetyr,Phenylalanyl-Tyrosine,nodb_perturbed:dehyphen,false
+Fuc alpha1 >2Gal beta1 >3GlcNAc beta1 >3Gal beta1 >4Glc beta1 1'Cer,M02195,Fuc-alpha1->2Gal-beta1->3GlcNAc-beta1->3Gal-beta1->4Glc-beta1-1'Cer,nodb_perturbed:dehyphen,false
+histidylmethionine,hismet,Histidyl-Methionine,nodb_perturbed:case+dehyphen,false
+3 Oxopristanoyl coenzyme A,C07297,3-Oxopristanoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen,false
+4'METHYLCHOLESTA8ENOL,M00967,4'-Methyl-Cholesta-8-Enol,nodb_perturbed:dehyphen+case,false
+2-Amino-5-ureidovaleric acid,citr__L,L-Citrulline,kegg_real_diff,true
+Xanthurenate,C02470,Xanthurenic acid,kegg_real_diff,true
+"2,4,7,10Hexadecatetraenoyl CoASH",hexdectecoa,"2,4,7,10-Hexadecatetraenoyl Coenzyme A",nodb_perturbed:coa_style+dehyphen,false
+arginylprolylthreonine,argprothr,Arginyl-Prolyl-Threonine,nodb_perturbed:case+dehyphen,false
+Acetoacetic acid,acac,Acetoacetate,kegg_real_diff,true
+(2E)-Octadecenoyl-CoA,od2coa,Trans-Octadec-2-enoyl-CoA,kegg_real_diff,true
+OLEOYL-ETHANOLAMIDE,oleth,Oleoyl Ethanolamide,nodb_perturbed:hyphenate+case,false
+3-Dehydro-L-gulonate,3dhguln,3-Dehydro-L-gulonate,kegg_real_same,true
+Glutaryl-CoA,glutcoa,Glutaryl-CoA mitochondria,kegg_real_diff,true
+3Methylhistidine,3mhis,3-Methylhistidine,nodb_perturbed:dehyphen,false
+"3-Carboxy-2-hydroxy-N,N,N-trimethyl-1-propanaminium hydroxide, inner salt",crn,L-Carnitine,kegg_real_diff,true
+AM1c glucuronide (cyclosporine),am1cglc,AM1c-glucuronide (cyclosporine),nodb_perturbed:dehyphen,false
+"(5Z,8Z,14Z)-11,12-Epoxyeicosa-5,8,14-trienoic acid",C14770,"11,12-EET",kegg_real_diff,true
+Hexylic acid,hxa,Hexanoate (n-C6:0),kegg_real_diff,true
+lysyl cysteinyl histidine,lyscyshis,Lysyl-Cysteinyl-Histidine,nodb_perturbed:case+dehyphen,false
+Uridylic acid,ump,UMP C9H11N2O9P,kegg_real_diff,true
+Peroxynitrite,CE5643,Peroxynitrite,kegg_real_same,true
+"1 Docosatetraenoyglycerophosphoethanolamine (22:4, Δ 7, 10, 13, 16)",pe224_hs,"1-Docosatetraenoyglycerophosphoethanolamine (22:4, Delta 7, 10, 13, 16)",nodb_perturbed:greek+dehyphen,false
+3-Hydroxypropanoyl-CoA,3hpcoa,3-Hydroxypropionyl-CoA,kegg_real_diff,true
+2-Oxoglutaramic acid,HC00591,2-oxoglutaramate,kegg_real_diff,true
+"1 linoleoylglycerophosphocholine (δ 9,12)",pchollinl_hs,"1-Linoleoylglycerophosphocholine (Delta 9,12)",nodb_perturbed:greek+case+dehyphen,false
+Delta1-Piperideine-6-L-carboxylate,thp2c,"2,3,4,5-Tetrahydropyridine-2-carboxylate",kegg_real_diff,true
+"L(-)-5-Formyl-5,6,7,8-tetrahydrofolic acid",5fthf,5-Formyltetrahydrofolate,kegg_real_diff,true
+Pyridoxal,pydx,Pyridoxal,kegg_real_same,true
+()-Heneicosenoyl Coennzyme A,M00044,(2E)-Heneicosenoyl Coenzyme A,nodb_perturbed:drop_stereo+typo,false
+Lysopc-A C28:0,pcholn28_hs,Lysopc A C28:0,nodb_perturbed:hyphenate,false
+3Hydroxypentanoyl CoA,M00797,3-Hydroxypentanoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen,false
+"Isochenodeoxycholic acid; 3beta,7alpha,12alphaTrihydroxy5betacholanate",isochol,"Isochenodeoxycholic acid; 3beta,7alpha,12alpha-Trihydroxy-5beta-cholanic acid",nodb_perturbed:dehyphen+acid_to_ate,false
+13Z-EICOSENOYL COA-SH,M00018,13Z-Eicosenoyl Coenzyme A,nodb_perturbed:coa_style+case,false
+"D-Fructose 1,6-bisphosphate",fdp,"D-Fructose 1,6-bisphosphate",kegg_real_same,true
+beta-D-Ribosylnicotinate,nicrns,Nicotinate D-ribonucleoside,kegg_real_diff,true
+2-(4-Imidazolyl)ethylamine,hista,Histamine extracellular,kegg_real_diff,true
+Nifedipine,nifedipine,Nifedipine c,kegg_real_diff,true
+ArginylGlutamylPorline,argglupro,Arginyl-Glutamyl-Proline,nodb_perturbed:dehyphen+typo,false
+Pyridoxol,pydxn,Pyridoxine,kegg_real_diff,true
+N-Methylethanolamine phosphate,HC00718,N-methylethanolaminium phosphate(1-),kegg_real_diff,true
+D-myo-Inositol 4-phosphate,mi4p__D,1D-myo-Inositol 4-phosphate,kegg_real_diff,true
+2-Amino-3-methylvaleric acid,ile__L,L-Isoleucine,kegg_real_diff,true
+"1LinoleoylCholesterol, CholesterolEster (18:2, Δ 9, 12)",xolest182_hs,"1-Linoleoyl-Cholesterol, Cholesterol-Ester (18:2, Delta 9, 12)",nodb_perturbed:dehyphen+greek,false
+(4-Aminobutyl) guanidine,agm,Agmatine,kegg_real_diff,true
+Cholesterol,chsterol,Chsterol c,kegg_real_diff,true
+5-Amino-4-oxovaleric acid,5aop,5-Amino-4-oxopentanoate,kegg_real_diff,true
+2-Methylbutyryl-CoA,2mbcoa,2-Methylbutanoyl-CoA,kegg_real_diff,true
+N-Acetyl-alpha-D-galactosamine 1-phosphate,acgal1p,N-Acetyl-D-galactosamine 1-phosphate,kegg_real_diff,true
+Dimethylallyl pyrophosphate,dmpp,Dimethylallyl diphosphate,kegg_real_diff,true
+3-Hydroxyanthranilate,3hanthrn,3 Hydroxyanthranilate C7H7NO3,kegg_real_diff,true
+"Trans,Cis,Cis2,9,12Octadecatrienoyl CoA",CE2434,"Trans,Cis,Cis-2,9,12-Octadecatrienoyl Coenzyme A",nodb_perturbed:coa_style+dehyphen,false
+Oxalacetic acid,oaa,Oxaloacetate,kegg_real_diff,true
+Thiamin diphosphate,thmpp,Thiamine diphosphate,kegg_real_diff,true
+2'-Deoxyuridine 5'-phosphate,dump,DUMP C9H11N2O8P,kegg_real_diff,true
+"4,4',14alpha-Trimethyl-5alpha-cholesta-8,24-dien-3beta-ol",lanost,Lanosterol C30H50O,kegg_real_diff,true
+()-undecenoyl coenzyme-a,M00071,(2E)-Undecenoyl Coenzyme A,nodb_perturbed:drop_stereo+coa_style+case,false
+"Cis-Octadeca-2,11-Dienoyl CoA",M03024,"Trans,Cis-Octadeca-2,11-Dienoyl Coenzyme A",nodb_perturbed:drop_stereo+coa_style,false
+"7,8-Dihydroneopterin 3'-triphosphate",ahdt,"2-Amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl)dihydropteridine triphosphate",kegg_real_diff,true
+11Z DOCOSENOYL COENZYME A,M00006,11Z-Docosenoyl Coenzyme A,nodb_perturbed:case+dehyphen,false
+Cytidine triphosphate,ctp,CTP C9H12N3O14P3,kegg_real_diff,true
+(S)-3-Hydroxydodecanoyl-CoA,3hddcoa,(S)-3-Hydroxydodecanoyl-CoA,kegg_real_same,true
+L-2-Aminoglutaramic acid,gln__L,L-Glutamine,kegg_real_diff,true
+N-Acetylneuraminic acid,acnam,N-Acetylneuraminate,kegg_real_diff,true
+Carboxylate,Rtotal3,R total 3 position,kegg_real_diff,true
+"3DEHYDROCHOLIC ACID; 3OXO7ALPHA,12ALPHADIHYDROXY5BETACHOLAN24OATE",3dhchol,"3-Dehydrocholic acid; 3oxo-7alpha,12alpha-Dihydroxy-5beta-cholan-24-oic acid",nodb_perturbed:acid_to_ate+dehyphen+case,false
+Chenodeoxycholic acid,C02528,Chenodeoxycholate,kegg_real_diff,true
+L-Lyxulose,xylu__L,L-Xylulose,kegg_real_diff,true
+"3-Hydroxy-1,3,5(10)-estratrien-17-one",estrone,Estrone cytosol,kegg_real_diff,true
+"Hexadecenol Ethanolamide, C16:1Ethanolamide (Delta 9)",hexdeceeth,"Hexadecenoyl Ethanolamide, C16:1-Ethanolamide (Delta 9)",nodb_perturbed:dehyphen+typo,false
+nifeidpine,nfd,Nifedipine,nodb_perturbed:typo+case,false
+TryptophanylProlylGlycine,trpprogly,Tryptophanyl-Prolyl-Glycine,nodb_perturbed:dehyphen,false
+5'-Acetylphosphoadenosine,HC01672,Acetyl adenylate,kegg_real_diff,true
+"1 EICOSATRIENOYLGLYCEROPHOSPHOETHANOLAMINE (Δ 11, 14, 17), LPE (20:3)",pe203_hs,"1-Eicosatrienoylglycerophosphoethanolamine (Delta 11, 14, 17), Lpe (20:3)",nodb_perturbed:dehyphen+case+greek,false
+Porphyrinogen IX,ppp9,Protoporphyrin,kegg_real_diff,true
+Ethylmalonyl-CoA,ethmalcoa,Ethylmalonyl Coenzyme A,nodb_perturbed:hyphenate+coa_style,false
+3 Oxo Hexanoyl Coenyzme A,HC01408,3-Oxo-Hexanoyl Coenzyme A,nodb_perturbed:typo+dehyphen,false
+Pelargonic acid,C01601,Nonanoate,kegg_real_diff,true
+(gal)4-(glc)1 (glcnac)3 (lfuc)2 (cer)1,M01881,(Gal)4 (Glc)1 (GlcNAc)3 (LFuc)2 (Cer)1,nodb_perturbed:hyphenate+case,false
+"HYODEOYXCHOLIC ACID 24GLUCURONIDE, HDCA 24G",hdca24g,"Hyodeoxycholic acid-24glucuronide, HDCA-24G",nodb_perturbed:typo+case+dehyphen,false
+2hydroxysibuprofen,2hibup__S,2-hydroxy-S-ibuprofen,nodb_perturbed:case+dehyphen,false
+Pantothenic acid,pnto__R,(R)-Pantothenate,kegg_real_diff,true
+2 hydroxy isovaleric acid,2hiv,2-Hydroxy-Isovalerate,nodb_perturbed:dehyphen+ate_to_acid+case,false
+3-Mercaptopyruvate,mercppyr,Mercaptopyruvate,kegg_real_diff,true
+1didecanoylglycerophosphoethanolamine (c12:0 pe),pe12_hs,1-Didecanoylglycerophosphoethanolamine (C12:0 Pe),nodb_perturbed:case+dehyphen,false
+Sulfuric acid,so4,Sulfate,kegg_real_diff,true
+2-Hydroxyestradiol,C05301,2-Hydroxyestradiol-17beta,kegg_real_diff,true
+LSARTAN,lstn,Losartan,nodb_perturbed:case+typo,false
+oxypurinol 1 riboside,oxy1rb,Oxypurinol-1-riboside,nodb_perturbed:dehyphen+case,false
+Diiodine,iodine,Iodine c,kegg_real_diff,true
+N-Acetyl-D-glucosamine 6-phosphate,acgam6p,N-Acetyl-D-glucosamine 6-phosphate,kegg_real_same,true
+Leucyl Asparaginyl Aspartic acid,leuasnasp,Leucyl-Asparaginyl-Aspartate,nodb_perturbed:ate_to_acid+dehyphen,false
+Carbonic acid,hco3,Bicarbonate,kegg_real_diff,true
+4-Methylthio-2-oxobutanoic acid,2kmb,2-keto-4-methylthiobutyrate,kegg_real_diff,true
+3-Oxodecanoyl-CoA,3odcoa,3-Oxodecanoyl-CoA,kegg_real_same,true
+Ammonia,nh4,Ammonium,kegg_real_diff,true
+"Cholest-5-ene-3beta,25-diol",xol25oh,25-Hydroxycholesterol,kegg_real_diff,true
+"3'alpha,5'betadihydroxypravastatin / 3'alpha5'beta6'betatrihydroxy pravastatn",35dhpvs,"3'-alpha,5'beta-dihydroxy-pravastatin / 3'-alpha5'beta6'beta-trihydroxy pravastatin",nodb_perturbed:dehyphen+typo,false
+glucuronideconjugate of 3methoxyacetaminophen,glc3meacp,Glucuronide-conjugate of 3-methoxy-acetaminophen,nodb_perturbed:case+dehyphen,false
+"5,10-Methenyltetrahydrofolate",methf,"5,10-Methenyltetrahydrofolate",kegg_real_same,true
+threonyl phenylalanyl arginine,thrphearg,Threonyl-Phenylalanyl-Arginine,nodb_perturbed:dehyphen+case,false
+Palmitoylethanoalmide,pmeth,Palmitoylethanolamide,nodb_perturbed:typo,false
+Potssium thiomethyl-sulphoxide-acetaminophen-sulphate,tsacmsul,Thiomethyl-sulphoxide-acetaminophen-sulphate,nodb_perturbed:salt+typo,false
+N4-Acetylaminobutanoate,4aabutn,4 Acetamidobutanoate C6H10NO3,kegg_real_diff,true
+"Adenosine 3',5'-phosphate",camp,CAMP C10H11N5O6P,kegg_real_diff,true
+Cholate,cholate,Cholate c,kegg_real_diff,true
+3-Oxotetradecanoyl-CoA,3otdcoa,3-Oxotetradecanoyl-CoA,kegg_real_same,true
+Deoxycytidine 5'-triphosphate,dctp,DCTP C9H12N3O13P3,kegg_real_diff,true
+Calcium cation,ca2,Calcium,kegg_real_diff,true
+"4' Hdyroxymethyl 4' Methyl 5' Cholesta 8,24 Dien 3' Ol",M00961,"4'-Hydroxymethyl-4'-Methyl-5'-Cholesta-8,24-Dien-3'-Ol",nodb_perturbed:dehyphen+typo,false
+Cytidine diphosphate,cdp,CDP C9H12N3O11P2,kegg_real_diff,true
+UDP-N-acetylglucosamine,uacgam,UDP-N-acetyl-D-glucosamine,kegg_real_diff,true
+Glutaminyl Lysyl Lysine,glnlyslys,Glutaminyl-Lysyl-Lysine,nodb_perturbed:dehyphen,false
+"13z,16z docosadienoic acid",M00021,"13Z,16Z-Docosadienoic Acid",nodb_perturbed:dehyphen+case,false
+MethinoylGlutaminylTyrosine,metglntyr,Methionyl-Glutaminyl-Tyrosine,nodb_perturbed:dehyphen+typo,false
+3-Methylcrotonoyl-CoA,3mb2coa,3-Methylbut-2-enoyl-CoA,kegg_real_diff,true
+"2,6 Dimethyl Trans 2 Heptenoyl coenzyme A",CE4799,"2,6-Dimethyl-Trans-2-Heptenoyl Coenzyme A",nodb_perturbed:coa_style+dehyphen,false
+Deoxythymidine 5'-diphosphate,dtdp,DTDP C10H13N2O11P2,kegg_real_diff,true
+Sodium 3 dehydro deoxycholate,3dhdchol,3-dehydro-Deoxycholate,nodb_perturbed:salt+dehyphen,false
+"Dihydro-2,4(1H,3H)-pyrimidinedione",56dura,"5,6-dihydrouracil",kegg_real_diff,true
+"(5Z,8Z,11Z)-14,15-Epoxyeicosa-5.8.11-trienoic acid",C14771,"14,15-EET",kegg_real_diff,true
+Acetyl coenzyme A,accoa,Acetyl-CoA,kegg_real_diff,true
+Heme,pheme,Protoheme C34H30FeN4O4,kegg_real_diff,true
+Erucic acid,doco13ac,13Z)-13-docosenoic acid,kegg_real_diff,true
+"18R-Hydroxy-5Z,8Z,11Z,14Z,16E-eicosapentaenoic acid",CE7090,18R-HEPE,kegg_real_diff,true
+3 Hydroxy Glutaryl Coeenzyme A,3hglutcoa,3-Hydroxy-Glutaryl Coenzyme A,nodb_perturbed:typo+dehyphen,false
+DOPEGAL,34dhmald,"3,4-Dihydroxymandelaldehyde",kegg_real_diff,true
+"D-Glucono-1,5-lactone 6-phosphate",6pgl,"6-phospho-D-glucono-1,5-lactone",kegg_real_diff,true
+7zhexadecenoic acid,M01197,7Z-Hexadecenoic Acid,nodb_perturbed:dehyphen+case,false
+tyrosylvalylmethionine,tyrvalmet,Tyrosyl-Valyl-Methionine,nodb_perturbed:case+dehyphen,false
+Chenodeoxycholoyl-CoA,dcholcoa,Chenodeoxycholoyl coenzyme a,kegg_real_diff,true
+CH3OH,meoh,Methanol,kegg_real_diff,true
+2-Hydroxyethylamine,etha,Ethanolamine,kegg_real_diff,true
+Lysyl Tryptophanyl Arginine,lystrparg,Lysyl-Tryptophanyl-Arginine,nodb_perturbed:dehyphen,false
+One-Carbon Unit,CE5049,One Carbon Unit,nodb_perturbed:hyphenate,false
+4-Imidazolone-5-propionic acid,4izp,4-Imidazolone-5-propanoate,kegg_real_diff,true
+trans-2-Hexadecenoyl-CoA,hdd2coa,Trans-Hexadec-2-enoyl-CoA,kegg_real_diff,true
+"Acetic acid,phenyl ester",pac,Phenylacetic acid,kegg_real_diff,true
+L-Arabitol,abt,L Arabinitol C5H12O5,kegg_real_diff,true
+cystylserylmethionine,cyssermet,Cystyl-Seryl-Methionine,nodb_perturbed:dehyphen+case,false
+Prostaglandin D3,HC02210,Prostaglandin-d3,kegg_real_diff,true
+DHEA sulfate,dheas,Dehydroepiandrosterone sulfate,kegg_real_diff,true
+Toasemide,tmd,Torasemide,nodb_perturbed:typo,false
+Acetl Threonine,acthr__L,Acetyl-Threonine ,nodb_perturbed:dehyphen+typo,false
+Robison ester,g6p,D-Glucose 6-phosphate,kegg_real_diff,true
+6-Pyruvoyltetrahydropterin,6pthp,"6-Pyruvoyl-5,6,7,8-tetrahydropterin",kegg_real_diff,true
+Pidolic acid,5oxpro,5-Oxoproline,kegg_real_diff,true
+"Trans,Cis Octadeca 2,9 Dienoyl CoA SH",HC10856,"Trans,Cis-Octadeca-2,9-Dienoyl Coenzyme A",nodb_perturbed:coa_style+dehyphen,false
+2'-Deoxyinosine 5'-phosphate,dimp,DIMP C10H12N4O7P,kegg_real_diff,true
+"1,2DiacylglycerolLdPePool",HC02057,"1,2-Diacylglycerol-Ld-Pe-Pool",nodb_perturbed:dehyphen,false
+(S)-Perillyl alcohol,perillyl,Perillyl alcohol,kegg_real_diff,true
+Leucine,leu__L,L-Leucine,kegg_real_diff,true
+(S)-alpha-Amino-beta-phenylpropionic acid,phe__L,L-Phenylalanine,kegg_real_diff,true
+L-Arginosuccinic acid,argsuc,N(omega)-(L-Arginino)succinate,kegg_real_diff,true
+Coproporphyrinogen III,cpppg3,Coproporphyrinogen III,kegg_real_same,true
+2-Aminomuconate semialdehyde,am6sa,2-Aminomuconate 6-semialdehyde,kegg_real_diff,true
+"3OxoeicosaCis,Cis11,14,17Trienoyl Coenzyme A",M00869,"3-Oxoeicosa-Cis,Cis,Cis-11,14,17-Trienoyl Coenzyme A",nodb_perturbed:drop_stereo+dehyphen,false
+GDP-4-dehydro-6-deoxy-D-talose,gdpddman,GDP-4-dehydro-6-deoxy-D-mannose,kegg_real_diff,true
+L-Glutamate gamma-semialdehyde,glu5sa,L-Glutamate 5-semialdehyde,kegg_real_diff,true
+Valyl Lysyl Tyrosine,vallystyr,Valyl-Lysyl-Tyrosine,nodb_perturbed:dehyphen,false
+5-L-Glutamyl-L-cysteine,glucys,Gamma-L-Glutamyl-L-cysteine,kegg_real_diff,true
+Tryptophanyl Threonyl Glutamic acid,trpthrglu,Tryptophanyl-Threonyl-Glutamate,nodb_perturbed:ate_to_acid+dehyphen,false
+2HydroxyGlutaric acid,2hydog,2-Hydroxy-Glutarate,nodb_perturbed:dehyphen+ate_to_acid,false
+"(5Z,11Z,14Z)-8,9-Epoxyicosa-5,11,14-trienoic acid",C14769,"8,9-EET",kegg_real_diff,true
+1Oleoylglycerophosphocholine (Δ 9),pcholole_hs,1-Oleoylglycerophosphocholine (Delta 9),nodb_perturbed:dehyphen+greek,false
+histidyl arginyl serine,hisargser,Histidyl-Arginyl-Serine,nodb_perturbed:case+dehyphen,false
+Malonyl-CoA,malcoa,Malonyl CoA C24H33N7O19P3S,kegg_real_diff,true
+Flavin adenine dinucleotide,fad,Flavin adenine dinucleotide oxidized,kegg_real_diff,true
+Octanoate,octa,Octanoate (n-C8:0),kegg_real_diff,true
+3-Sulfopyruvic acid,3spyr,3-Sulfopyruvate,kegg_real_diff,true
+"2,5-Dihydroxybenzaldehyde",HC01522,Gentisate aldehyde,kegg_real_diff,true
+6 α OH gliclazide,6ahglz,6-alpha-OH-gliclazide,nodb_perturbed:dehyphen+greek,false
+"Cholesterrol Ester 6,9,12,15 Octa",M01473,"Cholesterol-Ester-6,9,12,15-Octa",nodb_perturbed:dehyphen+typo,false
+3-Methyl-2-oxobutanoic acid,3mob,3-Methyl-2-oxobutanoate,kegg_real_diff,true
+L-Normetanephrine,normete__L,L-Normetanephrine,kegg_real_same,true
+Dihydrobiopterin,CE2705,"7,8-Dihydrobiopterin",kegg_real_diff,true
+Trimethylaminoacetate,glyb,Glycine betaine,kegg_real_diff,true
+Amylotriose,malttr,Maltotriose C18H32O16,kegg_real_diff,true
+low desnity lipoprotein,ldl_hs,Low Density Lipoprotein,nodb_perturbed:case+typo,false
+Coproporphyrinogen I,cpppg1,Coproporphyrinogen I,kegg_real_same,true
+(S)-Methylmalonyl-coenzyme A,mmcoa__S,(S)-Methylmalonyl-CoA,kegg_real_diff,true
+Pyridoxamine,pydam,Pyridoxamine,kegg_real_same,true
+L-Cystathionine,cyst__L,L-Cystathionine,kegg_real_same,true
+"4-(2-Aminoethyl)-1,2-benzenediol",dopa,Dopamine,kegg_real_diff,true
+1D-myo-Inositol 5-diphosphate pentakisphosphate,ppmi12346p,5 Diphosphoinositol pentakisphosphate C6H6O27P7,kegg_real_diff,true
+Prostaglandin D1,HC02208,Prostaglandin-d1,kegg_real_diff,true
+Hexadecylic acid,hdca,Hexadecanoate (n-C16:0),kegg_real_diff,true
+L-Gulonic acid gamma-lactone,gullac,"L-Gulono-1,4-lactone",kegg_real_diff,true
+Superoxide,o2s,Superoxide anion,kegg_real_diff,true
+"Isochnodeoxycholic acid; 3beta,7alphaDihydroxy5betacholanic acid",icdchol,"Isochenodeoxycholic acid; 3beta,7alpha-Dihydroxy-5beta-cholanic acid",nodb_perturbed:dehyphen+typo,false
+L-Cysteic acid,Lcyst,L-Cysteate,kegg_real_diff,true
+3 Hydroxynonanoyl Conezyme A,M00792,3-Hydroxynonanoyl Coenzyme A,nodb_perturbed:typo+dehyphen,false
+(S)3Hydroxyoleyleoyl CoA-SH,HC10857,(S)-3-Hydroxyoleyleoyl Coenzyme A,nodb_perturbed:dehyphen+coa_style,false
+valylvaline,valval,Valyl-Valine,nodb_perturbed:case+dehyphen,false
+3-Hydroxyoctadecanoyl-CoA,CE2248,3-hydroxyoctadecanoyl-CoA(4-),kegg_real_diff,true
+homocysine,Lhcystin,L-Homocystine,nodb_perturbed:dehyphen+case+drop_stereo+typo,false
+Methionyl Arginyl Leucine,metargleu,Methionyl-Arginyl-Leucine,nodb_perturbed:dehyphen,false
+"1,2diacylglycerolldsmpool",HC02060,"1,2-Diacylglycerol-Ld-Sm-Pool",nodb_perturbed:case+dehyphen,false
+"1 Timnodnoyl Cholesterol, Cholesterol Ester (20:5, Δ 5,8,11,14,17)",xolest205_hs,"1-Timnodnoyl-Cholesterol, Cholesterol-Ester (20:5, Delta 5,8,11,14,17)",nodb_perturbed:greek+dehyphen,false
+Succinyl coenzyme A,succoa,Succinyl-CoA,kegg_real_diff,true
+Tetradecadienoyl-CoA-SH,tetdec2coa,Tetradecadienoyl Coenzyme A,nodb_perturbed:hyphenate+coa_style,false
+1-Methylhistamine,mhista,N-Methylhistamine,kegg_real_diff,true
+Creatinine,creat,Creatine cytosol,kegg_real_diff,true
+"Cis,Cis 2,13,16 Docasatrienoyl CoA SH",M03008,"Trans,Cis,Cis-2,13,16-Docasatrienoyl Coenzyme A",nodb_perturbed:drop_stereo+coa_style+dehyphen,false
+3-Keto-beta-D-galactose,HC01440,3-Keto-beta-D-galactose,kegg_real_same,true
+"3',5' dihydrodiol simvastatin lactone form",35dsmv,"3',5'-dihydrodiol-simvastatin-lactone form",nodb_perturbed:dehyphen,false
+"2-Amino-6-(1,2-dihydroxypropyl)-5,6,7,8-tetrahydoro-4(1H)-pteridinone",thbpt,Tetrahydrobiopterin,kegg_real_diff,true
+2-Amino-3-hydroxybutyric acid,thr__L,L-Threonine,kegg_real_diff,true
+Adenosine,adn,Adenosine,kegg_real_same,true
+"2,4,7,10,13,16,19Docosaheptenoyl CoA-SH",docohepcoa,"2,4,7,10,13,16,19-Docosaheptenoyl Coenzyme A",nodb_perturbed:dehyphen+coa_style,false
+"(7E,9E,11Z,13E)-(5S,6R,15S)-5,6,15-Trihydroxyicosa-7,9,11,13-tetraenoic acid",C06314,Lipoxin A4(1-),kegg_real_diff,true
+"Cholesterol Ester 9,12,15,18,21 Tetra",M01482,"Cholesterol-Ester-9,12,15,18,21-Tetra",nodb_perturbed:dehyphen,false
+Deoxycholoyl-CoA,CE1589,Deoxycholoyl-CoA,kegg_real_same,true
+Methylcarbinol,etoh,Ethanol,kegg_real_diff,true
+2phenylacetamide,M00673,2-Phenylacetamide,nodb_perturbed:dehyphen+case,false
+"3,7,10,13,16 Docosapentenoyl coenzyme A",3docopencoa,"3,7,10,13,16-Docosapentenoyl Coenzyme A",nodb_perturbed:coa_style+dehyphen,false
+"3(S) Hydroxy Tetracosa 6,9,12,15,18 Pentaenoyl Coenzyme A",CE4832,"3(S)-Hydroxy-Tetracosa-6,9,12,15,18-All-Cis-Pentaenoyl Coenzyme A",nodb_perturbed:drop_stereo+dehyphen,false
+Uroporphyrinogen III,uppg3,Uroporphyrinogen III,kegg_real_same,true
+"5,6-Indolequinone-2-carboxylic acid",CE1562,"5,6-indolequinone-2-carboxylate",kegg_real_diff,true
+Palmitaldehyde,hxdcal,Hexadecanal C16H32O,kegg_real_diff,true
+"cis-12,13-Epoxy-cis-9-octadecenoic acid",C14826,12(13)-EpOME,kegg_real_diff,true
+Thiomethyl conjugate acetaminophen,tmacmp,Thiomethyl-conjugate-acetaminophen,nodb_perturbed:dehyphen,false
+"5,8,11,14Eicosatetraenoyl Conezyme A",eitetcoa,"5,8,11,14-Eicosatetraenoyl Coenzyme A",nodb_perturbed:dehyphen+typo,false
+"Hycoholic acid24glucuronide, HCA24G",hca24g,"Hyocholic acid-24glucuronide, HCA-24G",nodb_perturbed:typo+dehyphen,false
+Dihydrofolate,dhf,"7,8-Dihydrofolate",kegg_real_diff,true
+"3,6,9,12,15Octadecapentenoyl coenzyme-A",3octpencoa,"3,6,9,12,15-Octadecapentenoyl Coenzyme A",nodb_perturbed:dehyphen+coa_style,false
+(R)-5-Diphosphomevalonate,5dpmev, R  5 Diphosphomevalonate C6H10O10P2,kegg_real_diff,true
+ArginylGlutamylGlutamic acid,arggluglu,Arginyl-Glutamyl-Glutamate,nodb_perturbed:ate_to_acid+dehyphen,false
+AM1Ac-(cyclosporine),am1accs,AM1Ac (cyclosporine),nodb_perturbed:hyphenate,false
+Nicotinic acid amide,ncam,Nicotinamide,kegg_real_diff,true
+all-trans-beta-Carotene,caro,Beta-Carotene,kegg_real_diff,true
+Hydroxyacetic acid,glyclt,Glycolate C2H3O3,kegg_real_diff,true
+CoA-SH,coa,Coenzyme A,kegg_real_diff,true
+L-2-Amino-acetoacetate,2aobut,L-2-Amino-3-oxobutanoate,kegg_real_diff,true
+TXA2,txa2,Thromboxane A2,kegg_real_diff,true
+3-Oxododecanoyl-CoA,3oddcoa,3-Oxododecanoyl-CoA,kegg_real_same,true
+alpha-D-Ribose 5-phosphate,r5p,Alpha-D-Ribose 5-phosphate,kegg_real_same,true
+Oxomethylene,fald,Formaldehyde,kegg_real_diff,true
+3 Hydroxy Adipoyl CoA,3hadicoa,3-Hydroxy-Adipoyl Coenzyme A,nodb_perturbed:dehyphen+coa_style,false
+(S)-3-(p-Hydroxyphenyl)alanine,tyr__L,L-Tyrosine,kegg_real_diff,true
+Pyridoxal phosphate,pydx5p,Pyridoxal 5'-phosphate,kegg_real_diff,true
+5SCysteinyldopa,CE1261,5-S-Cysteinyldopa,nodb_perturbed:dehyphen,false
+"1Eicosenoylglycerophosphocholine (Δ 11) ,Sn1Lpc (20:1)",pcholn201_hs,"1-Eicosenoylglycerophosphocholine (Delta 11) ,Sn1-Lpc (20:1)",nodb_perturbed:greek+dehyphen,false
+"1,4-Butanediamine",ptrc,Putrescine,kegg_real_diff,true
+"Trans,Cis Myristo 2,5 Dienoyl coenzyme A",M03022,"Trans,Cis-Myristo-2,5-Dienoyl Coenzyme A",nodb_perturbed:coa_style+dehyphen,false
+"taurohyocholic acid; n (3alpha,6alpha,7alpha trihydroxy 5beta cholan 24 oyl)taurine",thyochol,"Taurohyocholic acid; N-(3alpha,6alpha,7alpha-Trihydroxy-5beta-cholan-24-oyl)taurine",nodb_perturbed:dehyphen+case,false
+(11Z)-Eicosenoyl-CoA,CE5151,11-cis-eicosenoyl-CoA,kegg_real_diff,true
+Behenoyl-CoA,docoscoa,Docosanoyl Coenzyme A,kegg_real_diff,true
+6epipravastatin,6epvs,6-epipravastatin,nodb_perturbed:dehyphen,false
+"1,2DiacylglycerolVLDLPool",M00241,"1,2-Diacylglycerol-VLDL-Pool",nodb_perturbed:dehyphen,false
+"3,4dihydroxyphenylethanol",34dhpe,"3,4-Dihydroxyphenylethanol",nodb_perturbed:case+dehyphen,false
+lyxo-Hexulose,tag__D,D-Tagatose,kegg_real_diff,true
+Tricosanoyl-CoA-SH,M03047,Tricosanoyl Coenzyme A,nodb_perturbed:hyphenate+coa_style,false
+D-2-Amino-5-guanidinovaleric acid,arg__D,D-Arginine,kegg_real_diff,true
+Meat sugar,inost,Myo-Inositol,kegg_real_diff,true
+"2,3-Bisphosphoglycerate",23dpg,2 3 Disphospho D glycerate C3H3O10P2,kegg_real_diff,true
+"beta-D-Fructose 2,6-bisphosphate",f26bp,D Fructose 2 6 bisphosphate C6H10O12P2,kegg_real_diff,true
+N DESISOPROPYL FLUVASTATIN,desfvs,N-desisopropyl-fluvastatin,nodb_perturbed:dehyphen+case,false
+Maltohexaose,malthx,Maltohexaose,kegg_real_same,true
+N-Formylglycinamide ribonucleotide,fgam,N2-Formyl-N1-(5-phospho-D-ribosyl)glycinamide,kegg_real_diff,true
+L-Glutamyl 5-phosphate,glu5p,L-Glutamate 5-phosphate,kegg_real_diff,true
+10ZHeptadecenoate,M00003,10Z-Heptadecenoic Acid,nodb_perturbed:dehyphen+acid_to_ate,false
+am1a4n-(cyclosporine),am1a4ncs,AM1A4N (cyclosporine),nodb_perturbed:case+hyphenate,false
+Nitropyridine-metabolite of nifedipine,nfdnpy,Nitropyridine metabolite of nifedipine,nodb_perturbed:hyphenate,false
+Midazolamglucuronide,mdzglc,Midazolam-glucuronide,nodb_perturbed:dehyphen,false
+Leukotriene A4,leuktrA4,Leukotriene A4 cytosol,kegg_real_diff,true
+TETRADECANEDIOYL COA,c14dccoa,Tetradecanedioyl Coenzyme A,nodb_perturbed:coa_style+case,false
+lysylarginylleucine,lysargleu,Lysyl-Arginyl-Leucine,nodb_perturbed:dehyphen+case,false
+glutamylmethionine,glumet,Glutamyl-Methionine,nodb_perturbed:dehyphen+case,false
+O-Acetyl-L-carnitine,acrn,O Acetylcarnitine C9H17NO4,kegg_real_diff,true
+"4,7,10,13 Hexadecatetraenoyl coenzyme-A",4hexdtetcoa,"4,7,10,13-Hexadecatetraenoyl Coenzyme A",nodb_perturbed:dehyphen+coa_style,false
+Heptadecenoylcarnitine(8),M02103,Heptadecenoylcarnitine(8),nodb_perturbed:typo,false
+ACETYL GLYCINE,acgly,Acetyl-Glycine,nodb_perturbed:case+dehyphen,false
+(2E)-Hexenoyl-CoA,hx2coa,Trans-Hex-2-enoyl-CoA,kegg_real_diff,true
+5-Guanidino-2-oxopentanoate,5g2oxpt,2-Oxoarginine,kegg_real_diff,true
+"2-trans,6-trans-Farnesyl diphosphate",frdp,Farnesyl diphosphate,kegg_real_diff,true
+Potassium cholest5en3betayl docosanoate,M01491,Cholest-5-En-3Beta-Yl Docosanoate,nodb_perturbed:salt+dehyphen,false
+2hydroxyadipate,adpoh,2-Hydroxyadipic Acid,nodb_perturbed:acid_to_ate+case+dehyphen,false
+Pyridoxine phosphate,pdx5p,Pyridoxine 5'-phosphate,kegg_real_diff,true
+"1,2 Diacylglycerol Chyylomicron Pool",M00234,"1,2-Diacylglycerol-Chylomicron-Pool",nodb_perturbed:dehyphen+typo,false
+Thioctic acid amide,lpam,Lipoamide C8H15NOS2,kegg_real_diff,true
+3HydoxySuberate,3ohsubac,3-Hydoxy-Suberic Acid,nodb_perturbed:dehyphen+acid_to_ate,false
+Prostaglandin E3,HC02213,Prostaglandin E3,kegg_real_same,true
+Phosphatidylethanolamine,pe_hs,Phosphatidylethanolamine (homo sapiens),kegg_real_diff,true
+TRYPTOPHANYL PROLYL LEUCINE,trpproleu,Tryptophanyl-Prolyl-Leucine,nodb_perturbed:case+dehyphen,false
+GlutaminylLysylTryptophan,glnlystrp,Glutaminyl-Lysyl-Tryptophan,nodb_perturbed:dehyphen,false
+(5-Deoxy-5-adenosyl)(3-aminopropyl)methylsulfonium cation,ametam,S-Adenosylmethioninamine,kegg_real_diff,true
+D-Erythrose 4-phosphate,e4p,D-Erythrose 4-phosphate,kegg_real_same,true
+"Trans,Cis,Cis 2,7,10 Hexadecatrienoyl CoA-SH",CE2433,"Trans,Cis,Cis-2,7,10-Hexadecatrienoyl Coenzyme A",nodb_perturbed:dehyphen+coa_style,false
+"(S)-1,2-Propanediol",12ppd__S,"(S)-Propane-1,2-diol",kegg_real_diff,true
+Phosphoric acid,pi,Phosphate,kegg_real_diff,true
+(R)-3-Hydroxybutanoic acid,bhb,(R)-3-Hydroxybutanoate,kegg_real_diff,true
+Tyroyl Tryptophanyl Phenylalanine,tyrtrpphe,Tyrosyl-Tryptophanyl-Phenylalanine,nodb_perturbed:dehyphen+typo,false
+"4Z,7Z,10Z Hexadecatetraenoyl CoA",CE2441,"2E,4Z,7Z,10Z-Hexadecatetraenoyl Coenzyme A",nodb_perturbed:coa_style+drop_stereo+dehyphen,false
+Butyryl-CoA,btcoa,Butanoyl-CoA,kegg_real_diff,true
+beta-D-Lactose,lcts,Lactose C12H22O11,kegg_real_diff,true
+Histidyl Cystyl Cysteine,hiscyscys,Histidyl-Cystyl-Cysteine,nodb_perturbed:dehyphen,false
+UDP-alpha-D-galactose,udpgal,UDPgalactose,kegg_real_diff,true
+Indole-3-acetic acid,ind3ac,Indole 3 acetate C10H8NO2,kegg_real_diff,true
+Phosphatidate Ld Sm Pool,HC02054,Phosphatidate-Ld-Sm-Pool,nodb_perturbed:dehyphen,false
+prolyl prolyl arginine,proproarg,Prolyl-Prolyl-Arginine,nodb_perturbed:case+dehyphen,false
+O-Acetylcholine,ach,Acetylcholine,kegg_real_diff,true
+PhenylalanylAsparaginylMethionine,pheasnmet,Phenylalanyl-Asparaginyl-Methionine,nodb_perturbed:dehyphen,false
+Hexadecanedioic Acid Mono Carnitine Ester,c16dc,Hexadecanedioic Acid Mono-L-Carnitine Ester,nodb_perturbed:drop_stereo+dehyphen,false
+2-Amino-3-methylbutyric acid,val__L,L-Valine,kegg_real_diff,true
+NADP+,nadp,Nicotinamide adenine dinucleotide phosphate,kegg_real_diff,true
+N4-Acetylaminobutanal,n4abutn,N4 Acetylaminobutanal C6H11NO2,kegg_real_diff,true
+"4,4 Dimthyl 14Alpha Hydroxymethyl 5Alpha Cholesta 8,24 Dien 3Beta Ol",M00939,"4,4-Dimethyl-14Alpha-Hydroxymethyl-5Alpha-Cholesta-8,24-Dien-3Beta-Ol",nodb_perturbed:dehyphen+typo,false
+Hydroxypyruvic acid,hpyr,Hydroxypyruvate,kegg_real_diff,true
+2-Descarboxy-cyclo-dopa,CE5665,Leukoaminochrome,kegg_real_diff,true
+GlutamylTryptophanylAlanine,glutrpala,Glutamyl-Tryptophanyl-Alanine,nodb_perturbed:dehyphen,false
+11-Dehydro-thromboxane B2,CE1447,11-dehydrothromboxane B2,kegg_real_diff,true
+O-Butanoylcarnitine,c4crn,Butyryl carnitine,kegg_real_diff,true
+"(3e,5z,8z)tetradecatrienoyl CoA",CE5117,"(3E,5Z,8Z)-Tetradecatrienoyl Coenzyme A",nodb_perturbed:case+dehyphen+coa_style,false
+Cerivasttatin,crvs,Cerivastatin,nodb_perturbed:typo,false
+1 hydroxy S ibuprofen glucuronide,1hibupglu__S,1-hydroxy S-ibuprofen-glucuronide,nodb_perturbed:dehyphen,false
+UDP-alpha-D-glucuronate,udpglcur,UDP-D-glucuronate,kegg_real_diff,true
+Sulfoglycolithocholate,HC02197,Sulfoglycolithocholate(2-),kegg_real_diff,true
+Oxiglutatione,gthox,Oxidized glutathione,kegg_real_diff,true
+Dopamine quinone,CE5276,Dopamine o-quinone,kegg_real_diff,true
+histidyl histidyl lsyine,hishislys,Histidyl-Histidyl-Lysine,nodb_perturbed:dehyphen+typo+case,false
+4 OH midazolam glucuronide,4hmdgluc,4-OH-midazolam-glucuronide,nodb_perturbed:dehyphen,false
+"2,3-Diketo-L-gulonic acid",23doguln,"2,3-Dioxo-L-gulonate",kegg_real_diff,true
+Thiamine monophosphate,thmmp,Thiamin monophosphate,kegg_real_diff,true
+2'-Deoxyguanosine 5'-diphosphate,dgdp,DGDP C10H12N5O10P2,kegg_real_diff,true
+Amino acid(Arg-),arg__L,L-Arginine,kegg_real_diff,true
+Adenosine 5'-triphosphate,atp,ATP C10H12N5O13P3,kegg_real_diff,true
+3-Pyridinecarboxylic acid,nac,Nicotinate,kegg_real_diff,true
+3OxoCis8Tetradecenoyl CoA-SH,CE4792,3-Oxo-Cis-8-Tetradecenoyl Coenzyme A,nodb_perturbed:dehyphen+coa_style,false
+1 Palmitoylglycerophosphoethanolamine,pepalm_hs,1-Palmitoylglycerophosphoethanolamine,nodb_perturbed:dehyphen,false
+S-Adenosylhomocysteine,ahcys,S-Adenosyl-L-homocysteine,kegg_real_diff,true
+3-Aminopropanoate,ala_B,Beta-Alanine,kegg_real_diff,true
+Pyridoxamine phosphate,pyam5p,Pyridoxamine 5'-phosphate,kegg_real_diff,true
+cerivastatin m24,crvsm24,Cerivastatin-M24,nodb_perturbed:case+dehyphen,false
+"3Alpha,7Alpha,12Alpha,24Tetrahydroxy5BetaCholestan26Al",M00746,"3Alpha,7Alpha,12Alpha,24-Tetrahydroxy-5Beta-Cholestan-26-Al",nodb_perturbed:dehyphen,false
+Prolyl Arginyl Cysteinne,proargcys,Prolyl-Arginyl-Cysteine,nodb_perturbed:dehyphen+typo,false
+Prostaglandin B1,HC02204,Prostaglandin-b1,kegg_real_diff,true
+PAPS,paps,3'-Phosphoadenylyl sulfate,kegg_real_diff,true
+Phenylacetyl coenzyme A,phaccoa,Phenylacetyl-CoA,kegg_real_diff,true
+L-Kynurenine,Lkynr,L Kynurenine C10H12N2O3,kegg_real_diff,true
+TryptophanylGlycylspartic acid,trpglyasp,Tryptophanyl-Glycyl-Aspartate,nodb_perturbed:dehyphen+ate_to_acid+typo,false
+Mevalonate Lactone,mvlac,Mevalonate-Lactone,nodb_perturbed:dehyphen,false
+3-Methylbutanoyl-CoA,ivcoa,Isovaleryl-CoA,kegg_real_diff,true
+Dihydrothioctamide,dhlam,Dihydrolipoamide C8H17NOS2,kegg_real_diff,true
+"(2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA",3hmbcoa,(S)-3-Hydroxy-2-methylbutyryl-CoA,kegg_real_diff,true
+Carbamide,urea,Urea CH4N2O,kegg_real_diff,true
+Deoxythymidine,thymd,Thymidine C10H14N2O5,kegg_real_diff,true
+ATORVASTATIN ACYL GLUCURONIDE / G2,atvacylgluc,Atorvastatin-acyl-glucuronide / G2,nodb_perturbed:dehyphen+case,false
+D-Glucosaccharic acid,glcr,D-Glucarate,kegg_real_diff,true
+"1Docosapentenoylglycerophosphocholine (Δ 4, 7, 10, 13, 16), Sn1Lpc (22:5)W6",pcholn2254_hs,"1-Docosapentenoylglycerophosphocholine (Delta 4, 7, 10, 13, 16), Sn1-Lpc (22:5)-W6",nodb_perturbed:dehyphen+greek,false
+Methionyl Phenylalanyl Arginne,metphearg,Methionyl-Phenylalanyl-Arginine,nodb_perturbed:dehyphen+typo,false
+2-Hydroxyestrone,C05298,2-Hydroxyestrone,kegg_real_same,true
+Carboxylate,Rtotal2,R total 2 position,kegg_real_diff,true
+nefabloodpoolout,M02561,Nefa-Blood-Pool-Out,nodb_perturbed:case+dehyphen,false
+10ZHeptadecenoyl coenzymeA,M00004,10Z-Heptadecenoyl Coenzyme A,nodb_perturbed:coa_style+dehyphen,false
+Simvastatin-lactone form,smv,Simvastatin lactone form,nodb_perturbed:hyphenate,false
+Acetylcysteine,CE1310,N-acetyl-L-cysteine,kegg_real_diff,true
+dopamine 4-o-sulphic acid,dopa4sf,Dopamine 4-O-Sulphate,nodb_perturbed:ate_to_acid+case,false
+6' exomethylene lovastatin lactone form,6melvst,6'-exomethylene-lovastatin lactone form,nodb_perturbed:dehyphen,false
+Cerivastatin M23 glucuronide,cvm23gluc,Cerivastatin-M23-glucuronide,nodb_perturbed:dehyphen,false
+(S)-3-Sulfolactate,sl__L,Sl  L c,kegg_real_diff,true
+alpha-Keto-delta-aminopentanoate,5a2opntn,5-Amino-2-oxopentanoate,kegg_real_diff,true
+"2,4,7Decatrienoyl Cenzyme A",dectricoa,"2,4,7-Decatrienoyl Coenzyme A",nodb_perturbed:typo+dehyphen,false
+Acetaminophenmercapturateconjugate/Nacetylcysteineacetaminophen,meracmp,Acetaminophen-mercapturate-conjugate/N-acetyl-cysteine-acetaminophen,nodb_perturbed:dehyphen,false
+1-Pyrroline,CE1944,1-pyrrolinium,kegg_real_diff,true
+Deamido-NAD+,dnad,Deamino-NAD+,kegg_real_diff,true
+Ethanal,acald,Acetaldehyde,kegg_real_diff,true
+5-Hydroxyindoleacetaldehyde,5hoxindact,5-Hydroxyindoleacetaldehyde,kegg_real_same,true
+3 hydroxy s ibuprofen,3hibup__S,3-hydroxy S-ibuprofen,nodb_perturbed:case+dehyphen,false
+Tryptophan,trp__L,L-Tryptophan,kegg_real_diff,true
+PHYTOSPHINGOSINE,phsphings,Phytosphingosine,nodb_perturbed:case,false
+"Cis,Cis,Cis2,13,16,19Docosatetraenoyl Coenzyme A",M03006,"Trans,Cis,Cis,Cis-2,13,16,19-Docosatetraenoyl Coenzyme A",nodb_perturbed:dehyphen+drop_stereo,false
+Hydrochloric acid,cl,Chloride,kegg_real_diff,true
+13ZEicosenoate,M00017,13Z-Eicosenoic Acid,nodb_perturbed:dehyphen+acid_to_ate,false
+3-beta-D-Galactosyl-sn-glycerol,HC01444,Galactosylglycerol,kegg_real_diff,true
+PGG2,HC02217,Prostaglandin-g2,kegg_real_diff,true
+PhenylalanylAspartic acid,pheasp,Phenylalanyl-Aspartate,nodb_perturbed:dehyphen+ate_to_acid,false
+(E)-3-Methylglutaconyl-1-CoA,3mgcoa,3-Methylglutaconyl-CoA,kegg_real_diff,true
+Glucuronic acid,glcur,D-Glucuronate,kegg_real_diff,true
+Nitrogen monoxide,no,Nitric oxide,kegg_real_diff,true
+simvastatin-dihydroxy acid form,smvacid,Simvastatin dihydroxy acid form,nodb_perturbed:case+hyphenate,false
+IsoleucylAsparaginylHistidine,ileasnhis,Isoleucyl-Asparaginyl-Histidine,nodb_perturbed:dehyphen,false
+3-(2-Aminoethyl)indole,trypta,Tryptamine cytosol,kegg_real_diff,true
+2-Aminobenzoate,anth,Anthranilate,kegg_real_diff,true
+(S)-Lactate,lac__L,L-Lactate,kegg_real_diff,true
+Fatty Acid VLDL Pool,M01820,Fatty-Acid-VLDL-Pool,nodb_perturbed:dehyphen,false
+Geranyl diphosphate,grdp,Geranyl diphosphate,kegg_real_same,true
+Paclitaxel,taxol,Paclitaxel,kegg_real_same,true
+"HYOCHOLIC ACID 6GLUCURONIDE, HCA 6G",hca6g,"Hyocholic acid-6glucuronide, HCA-6G",nodb_perturbed:dehyphen+case,false
+Inosine 5'-triphosphate,itp,ITP C10H11N4O14P3,kegg_real_diff,true
+2-Methoxyestrone,C05299,2-Methoxyestrone,kegg_real_same,true
+gamma-Tocopherol,gtocophe,Gamma-Tocopherol,kegg_real_same,true
+Urocanic acid,urcan,Urocanate C6H5N2O2,kegg_real_diff,true
+pe nme ld pool,M02686,Pe-Nme-Ld-Pool,nodb_perturbed:case+dehyphen,false
+ursodeoxycholyl coenzyme-a,urscholcoa,Ursodeoxycholyl Coenzyme A,nodb_perturbed:coa_style+case,false
+6-β-OH-GLICLAZIDE,6bhglz,6-beta-OH-gliclazide,nodb_perturbed:case+greek,false
+2'-Deoxycytidine 5'-diphosphate,dcdp,DCDP C9H12N3O10P2,kegg_real_diff,true
+PhenylalanylGlutaminylPhenylalanine,pheglnphe,Phenylalanyl-Glutaminyl-Phenylalanine,nodb_perturbed:dehyphen,false
+(+)-Limonene,limnen,Limnen c,kegg_real_diff,true
+TTP,dttp,DTTP C10H13N2O14P3,kegg_real_diff,true
+Uric acid,urate,Urate C5H4N4O3,kegg_real_diff,true
+"1 Eicosatetraenoylglycerophosphocholine (Δ 8, 11, 14, 17), Sn1 Lpc (20:4)",pcholn204_hs,"1-Eicosatetraenoylglycerophosphocholine (Delta 8, 11, 14, 17), Sn1-Lpc (20:4)",nodb_perturbed:dehyphen+greek,false
+3Hydroxy3MethylGlutaric acid,3h3mglt,3-Hydroxy-3-Methyl-Glutarate,nodb_perturbed:ate_to_acid+dehyphen,false
+Isolecyl Seryl Arginine,ileserarg,Isolecyl-Seryl-Arginine,nodb_perturbed:dehyphen,false
+(S) 3 Hydroxy 7 Hexadecenoyl coenzyme-A,M00172,(S)-3-Hydroxy-7-Hexadecenoyl Coenzyme A,nodb_perturbed:dehyphen+coa_style,false
+Histidyl Lysyl Lysine,hisglylys,Histidyl-Lysyl-Lysine,nodb_perturbed:dehyphen,false
+D-Xylulose 5-phosphate,xu5p__D,D-Xylulose 5-phosphate,kegg_real_same,true
+2-Acetamido-2-deoxy-D-galactose,acgal,N-Acetyl-D-galactosamine,kegg_real_diff,true
+Succinic acid,succ,Succinate,kegg_real_diff,true
+N-Acetylmannosamine 6-phosphate,acmanap,N-Acetyl-D-mannosamine 6-phosphate,kegg_real_diff,true
+1Oleoylglycerol,magole_hs,1-Oleoylglycerol,nodb_perturbed:dehyphen,false
+Tyrosyl Threonine,tyrthr,Tyrosyl-Threonine,nodb_perturbed:dehyphen,false
+Dodeanoylcarnitine,M01729,Dodecanoylcarnitine,nodb_perturbed:typo,false
+PGB2,HC02205,Prostaglandin-b2,kegg_real_diff,true
+Diacylglycerol,dag_hs,Diacylglycerol (homo sapiens),kegg_real_diff,true
+Tetrahydrofolate,thf,"5,6,7,8-Tetrahydrofolate",kegg_real_diff,true
+Carubinose,man,D-Mannose,kegg_real_diff,true
+Tryptophanyl Arginyl Alanine,trpargala,Tryptophanyl-Arginyl-Alanine,nodb_perturbed:dehyphen,false
+L-Aspartic acid,asp__L,L-Aspartate,kegg_real_diff,true
+arginyl phenylalanine arginine,argphearg,Arginyl-Phenylalanine-Arginine,nodb_perturbed:dehyphen+case,false
+L-Gulitol,sbt__D,D-Sorbitol,kegg_real_diff,true
+1D-myo-Inositol 1-monophosphate,mi1p__D,1D-myo-Inositol 1-phosphate,kegg_real_diff,true
+"5,10-Methylene-THF",mlthf,"5,10-Methylenetetrahydrofolate",kegg_real_diff,true
+4Alpha Methylzymosterol,HC02110,4Alpha-Methylzymosterol,nodb_perturbed:dehyphen,false
+6-(N-Acetyl-alpha-D-glucosaminyl)-1-phosphatidyl-1D-myo-inositol,acgpail_hs,N-Acetyl-D-glucosaminylphosphatidylinositol,kegg_real_diff,true
+ProlylHistidine,prohis,Prolyl-Histidine,nodb_perturbed:dehyphen,false
+"4,4-Dimethyl-5alpha-cholesta-8-en-3beta-ol",CE2314,"4,4-dimethylcholesta-8(9)-en-3beta-ol",kegg_real_diff,true

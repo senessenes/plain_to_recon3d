@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Model weights (3+ GB; GitHub rejects files over 100 MB). Share them via Git LFS or a model hub.
+# The calibrator is a small JSON and is needed by reconcile.py, so it stays tracked.
+models/*
+!models/calibrator_ce_listwise_v2.json
+
+# Local backups
+backups/

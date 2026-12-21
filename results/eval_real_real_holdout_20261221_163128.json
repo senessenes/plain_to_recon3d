@@ -1,0 +1,249 @@
+{
+  "created": "2026-12-21 16:17:37",
+  "calibrator": "/home/suleyman/Documents/Projects/plain_to_recon/models/calibrator_ce_listwise_v2.json",
+  "real_csv": "data/real_holdout.csv",
+  "query_rules": true,
+  "regimes": {
+    "chebi_on": {
+      "regime": "chebi_on",
+      "n_in_recon": 1164,
+      "stage1_recall@20": 0.8823024054982818,
+      "top1_acc": 0.6726804123711341,
+      "top1_acc_ci95": [
+        0.6451938607971158,
+        0.6990309039312516
+      ],
+      "top1_acc_weighted_by_n_studies": 0.7044623262618873,
+      "tau": 0.25,
+      "greedy_precision": 0.9092920353982301,
+      "greedy_recall": 0.35309278350515466,
+      "greedy_recall_ci95": [
+        0.32616048065690356,
+        0.38099158517120185
+      ],
+      "top1_ece": 0.32469834098803113,
+      "mean_top1_prob": 0.35237021405546154,
+      "dictionary_exact_hit_rate": 0.2542955326460481,
+      "by_category": {
+        "multi_candidate": {
+          "n": 730,
+          "top1_acc": 0.552054794520548,
+          "greedy_precision": 0.7966101694915254,
+          "greedy_recall": 0.06438356164383562
+        },
+        "other": {
+          "n": 333,
+          "top1_acc": 0.8828828828828829,
+          "greedy_precision": 0.930921052631579,
+          "greedy_recall": 0.8498498498498499
+        },
+        "stereo_or_ion": {
+          "n": 49,
+          "top1_acc": 0.9591836734693877,
+          "greedy_precision": 0.9565217391304348,
+          "greedy_recall": 0.8979591836734694
+        },
+        "lipid_other": {
+          "n": 32,
+          "top1_acc": 0.9375,
+          "greedy_precision": 0.9375,
+          "greedy_recall": 0.9375
+        },
+        "abbreviation": {
+          "n": 17,
+          "top1_acc": 0.4117647058823529,
+          "greedy_precision": 0.6363636363636364,
+          "greedy_recall": 0.4117647058823529
+        },
+        "lipid_shorthand": {
+          "n": 1,
+          "top1_acc": 0.0,
+          "greedy_precision": 0.0,
+          "greedy_recall": 0.0
+        },
+        "isotope_label": {
+          "n": 2,
+          "top1_acc": 1.0,
+          "greedy_precision": 0.0,
+          "greedy_recall": 0.0
+        }
+      },
+      "single_name": {
+        "n": 434,
+        "top1_acc": 0.8755760368663594,
+        "top1_acc_ci95": [
+          0.8411886931504959,
+          0.903372810370412
+        ],
+        "greedy_precision": 0.926208651399491,
+        "greedy_recall": 0.8387096774193549
+      },
+      "id_not_in_recon": {
+        "n": 1000,
+        "matched_at_tau": 127
+      },
+      "errors_file": "data/real/errors_real_holdout_chebi_on.csv"
+    },
+    "chebi_holdout": {
+      "regime": "chebi_holdout",
+      "n_in_recon": 1164,
+      "stage1_recall@20": 0.8788659793814433,
+      "top1_acc": 0.647766323024055,
+      "top1_acc_ci95": [
+        0.6198798371676613,
+        0.6746806580227824
+      ],
+      "top1_acc_weighted_by_n_studies": 0.6715435259692758,
+      "tau": 0.25,
+      "greedy_precision": 0.8819444444444444,
+      "greedy_recall": 0.327319587628866,
+      "greedy_recall_ci95": [
+        0.30096909606874844,
+        0.3548061392028842
+      ],
+      "top1_ece": 0.3359068779793918,
+      "mean_top1_prob": 0.319067007901697,
+      "dictionary_exact_hit_rate": 0.16580756013745704,
+      "by_category": {
+        "multi_candidate": {
+          "n": 730,
+          "top1_acc": 0.5493150684931507,
+          "greedy_precision": 0.8,
+          "greedy_recall": 0.06575342465753424
+        },
+        "other": {
+          "n": 333,
+          "top1_acc": 0.8318318318318318,
+          "greedy_precision": 0.9037800687285223,
+          "greedy_recall": 0.7897897897897898
+        },
+        "stereo_or_ion": {
+          "n": 49,
+          "top1_acc": 0.8979591836734694,
+          "greedy_precision": 0.9111111111111111,
+          "greedy_recall": 0.8367346938775511
+        },
+        "lipid_other": {
+          "n": 32,
+          "top1_acc": 0.84375,
+          "greedy_precision": 0.8709677419354839,
+          "greedy_recall": 0.84375
+        },
+        "abbreviation": {
+          "n": 17,
+          "top1_acc": 0.17647058823529413,
+          "greedy_precision": 0.4,
+          "greedy_recall": 0.11764705882352941
+        },
+        "lipid_shorthand": {
+          "n": 1,
+          "top1_acc": 0.0,
+          "greedy_precision": 0.0,
+          "greedy_recall": 0.0
+        },
+        "isotope_label": {
+          "n": 2,
+          "top1_acc": 1.0,
+          "greedy_precision": 0.0,
+          "greedy_recall": 0.0
+        }
+      },
+      "single_name": {
+        "n": 434,
+        "top1_acc": 0.8133640552995391,
+        "top1_acc_ci95": [
+          0.7740158311819709,
+          0.8472133987495842
+        ],
+        "greedy_precision": 0.8951612903225806,
+        "greedy_recall": 0.7672811059907834
+      },
+      "id_not_in_recon": {
+        "n": 1000,
+        "matched_at_tau": 125
+      },
+      "errors_file": "data/real/errors_real_holdout_chebi_holdout.csv",
+      "chebi_synonyms_removed": 290
+    },
+    "chebi_off": {
+      "regime": "chebi_off",
+      "n_in_recon": 1164,
+      "stage1_recall@20": 0.8410652920962199,
+      "top1_acc": 0.5756013745704467,
+      "top1_acc_ci95": [
+        0.5470042746237789,
+        0.6037010950085411
+      ],
+      "top1_acc_weighted_by_n_studies": 0.5940014630577908,
+      "tau": 0.25,
+      "greedy_precision": 0.8486486486486486,
+      "greedy_recall": 0.2697594501718213,
+      "greedy_recall_ci95": [
+        0.24504983781407222,
+        0.2959838092147713
+      ],
+      "top1_ece": 0.32178735332744207,
+      "mean_top1_prob": 0.2655151283191846,
+      "dictionary_exact_hit_rate": 0.12027491408934708,
+      "by_category": {
+        "multi_candidate": {
+          "n": 730,
+          "top1_acc": 0.4986301369863014,
+          "greedy_precision": 0.8235294117647058,
+          "greedy_recall": 0.057534246575342465
+        },
+        "other": {
+          "n": 333,
+          "top1_acc": 0.6996996996996997,
+          "greedy_precision": 0.8387096774193549,
+          "greedy_recall": 0.6246246246246246
+        },
+        "stereo_or_ion": {
+          "n": 49,
+          "top1_acc": 0.8367346938775511,
+          "greedy_precision": 0.925,
+          "greedy_recall": 0.7551020408163265
+        },
+        "lipid_other": {
+          "n": 32,
+          "top1_acc": 0.8125,
+          "greedy_precision": 0.9259259259259259,
+          "greedy_recall": 0.78125
+        },
+        "abbreviation": {
+          "n": 17,
+          "top1_acc": 0.23529411764705882,
+          "greedy_precision": 0.5,
+          "greedy_recall": 0.11764705882352941
+        },
+        "lipid_shorthand": {
+          "n": 1,
+          "top1_acc": 0.0,
+          "greedy_precision": 0.0,
+          "greedy_recall": 0.0
+        },
+        "isotope_label": {
+          "n": 2,
+          "top1_acc": 1.0,
+          "greedy_precision": 0.0,
+          "greedy_recall": 0.0
+        }
+      },
+      "single_name": {
+        "n": 434,
+        "top1_acc": 0.7050691244239631,
+        "top1_acc_ci95": [
+          0.6605176565119731,
+          0.746022060134412
+        ],
+        "greedy_precision": 0.8526645768025078,
+        "greedy_recall": 0.6267281105990783
+      },
+      "id_not_in_recon": {
+        "n": 1000,
+        "matched_at_tau": 106
+      },
+      "errors_file": "data/real/errors_real_holdout_chebi_off.csv"
+    }
+  }
+}

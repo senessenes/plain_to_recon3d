@@ -1,0 +1,247 @@
+query,category,kind,true_in_top20,accepted,accepted_names,predicted,predicted_name,p,p_none,alternatives,n_studies
+CREATININE,other,wrong_top1,True,creat,Creatine cytosol,crtn,Creatinine,0.9997,0.0003,creat:0.00; pcreat:0.00; arg__L:0.00,22
+HIPPURATE,other,wrong_top1,False,bgly,N-Benzoylglycine,CE2934,O-methylhippurate,0.1817,0.7989,urate:0.01; C11821:0.00; ddca:0.00,12
+cholesterol,lipid_other,wrong_top1,False,chsterol,Chsterol c,xolest_hs,Cholesterol ester,0.3844,0.1366,HC02023:0.16; xolest2_hs:0.14; M01509:0.09,11
+Hippuric acid,other,wrong_top1,False,bgly,N-Benzoylglycine,CE2934,O-methylhippurate,0.2414,0.7363,C11821:0.01; urate:0.00; M03134:0.00,9
+Glycerophosphocholine,lipid_other,wrong_top1,True,g3pc,Sn-Glycero-3-phosphocholine,pchol2linl_hs,2-Linoleoylglycerophosphocholine,0.5397,0.0171,pchol2ole_hs:0.34; pcholole_hs:0.05; pcholeic_hs:0.01,8
+Pyroglutamic acid,other,wrong_top1,True,5oxpro,5-Oxoproline,glu__L,L-Glutamate,0.053,0.8723,gluglu:0.04; glnproglu:0.02; hisglu:0.01,8
+cysteinylglycine,other,wrong_top1,True,cgly,Cys Gly C5H10N2O3S,tyrcysgly,Tyrosyl-Cysteinyl-Glycine,0.2873,0.518,cys__L:0.06; cyscys:0.02; cysam:0.02,8
+3-ureidopropionate,other,wrong_top1,True,cala,N-Carbamoyl-beta-alanine,3uib,3-Ureidoisobutyrate,0.1344,0.827,3hpppn:0.02; 3mtp:0.01; ppa:0.00,7
+Glucose 6-phosphate,other,wrong_top1,True,g6p,D-Glucose 6-phosphate,M01389,Beta-D-Glucose-6-Phosphate,0.6881,0.0008,g6p:0.31; gam6p:0.00; g1p:0.00,7
+Histamine,other,wrong_top1,True,hista,Histamine extracellular,his__L,L-Histidine,0.3134,0.2324,hista:0.28; mhista:0.15; tym:0.01,7
+3-hydroxybutyric acid,other,wrong_top1,True,bhb,(R)-3-Hydroxybutanoate,3hbcoa__R,(R)-3-Hydroxybutyryl-CoA,0.6098,0.0807,2hb:0.17; bhb:0.09; but:0.01,6
+DEOXYCARNITINE,lipid_other,wrong_top1,False,4tmeabutn,4-Trimethylammoniobutanoate,crn,L-Carnitine,0.0639,0.74,M01727:0.04; M01724:0.04; c10crn:0.03,6
+Indoleacetic acid,other,wrong_top1,True,ind3ac,Indole 3 acetate C10H8NO2,5hoxindoa,5-Hydroxyindoleacetate,0.5883,0.176,ind3ac:0.19; 3mlda:0.01; acac:0.01,6
+Phosphocholine,other,wrong_top1,True,cholp,Choline phosphate C5H13NO4P,g3pc,Sn-Glycero-3-phosphocholine,0.414,0.3123,cholp:0.19; pcholar_hs:0.02; pcholpalm_hs:0.02,6
+glycerate,other,wrong_top1,True,glyc__R,(R)-Glycerate,glyc__S,(S)-Glycerate,0.504,0.0001,glyc__R:0.50; glyc:0.00; glyald:0.00,6
+phosphate,other,wrong_top1,True,pi,Phosphate,pa_hs,Phosphatidic acid (homo sapiens),0.1408,0.3868,cholp:0.09; cbp:0.09; pep:0.08,6
+L-pyroglutamic acid,stereo_or_ion,wrong_top1,True,5oxpro,5-Oxoproline,glu__L,L-Glutamate,0.0759,0.8511,gluglu:0.03; glnproglu:0.02; hisglu:0.01,5
+beta-hydroxyisovalerate,other,wrong_top1,True,CE2028,Beta-hydroxy-beta-methylbutyrate,3hivac,3-Hydroxyisovaleric Acid,0.5548,0.0399,2hiv:0.35; 3ivcoa:0.03; CE2028:0.02,5
+3-hydroxyisobutyrate,other,wrong_top1,True,3hmp,3-Hydroxy-2-methylpropanoate,HC01223,3-Hydroxyisobutyryl Coenzyme A,0.7525,0.0608,3hivac:0.09; 3hibutcoa:0.07; CE2028:0.01,4
+3-hydroxyisovaleric acid,other,wrong_top1,False,CE2028,Beta-hydroxy-beta-methylbutyrate,3hivac,3-Hydroxyisovaleric Acid,0.9985,0.0004,3ivcoa:0.00; 2hiv:0.00; M03134:0.00,4
+3-methoxytyrosine,other,wrong_top1,True,CE2176,3-O-methyldopa,3moxtyr,3-Methoxytyramine,0.8614,0.1289,tyr__L:0.00; tyrtyr:0.00; 3mox4hoxm:0.00,4
+"9,10-DiHOME",other,wrong_top1,True,CE2047,"9,10-hydroxyoctadec-12(Z)-enoate",C14825,9(10)-EpOME,0.0716,0.9012,dlnlcg:0.02; diholineth:0.00; HC01361:0.00,4
+9-HODE,abbreviation,wrong_top1,False,amet,S-Adenosyl-L-methionine,M00127,9E-Octadecenoic Acid,0.0114,0.976,CE2047:0.00; CE2049:0.00; M01235:0.00,4
+Cys-Gly,other,wrong_top1,True,cgly,Cys Gly C5H10N2O3S,tyrcysgly,Tyrosyl-Cysteinyl-Glycine,0.2873,0.518,cys__L:0.06; cyscys:0.02; cysam:0.02,4
+Glyceric acid,other,wrong_top1,True,glyc__R,(R)-Glycerate,glyc__S,(S)-Glycerate,0.5113,0.0009,glyc__R:0.49; glyald:0.00; glyclt:0.00,4
+N-acetylglucosamine/N-acetylgalactosamine,other,wrong_top1,True,acgal,N-Acetyl-D-galactosamine,acgam,N-Acetyl-D-glucosamine,0.1521,0.5654,acgal:0.13; m2mn:0.04; mn:0.03,4
+Phosphoric acid,other,wrong_top1,True,pi,Phosphate,pep,Phosphoenolpyruvate,0.2965,0.4054,pa_hs:0.15; pcreat:0.06; 3pg:0.05,4
+Pyroglutamate,other,wrong_top1,True,5oxpro,5-Oxoproline,glu__L,L-Glutamate,0.0524,0.8489,HC00591:0.04; gluglu:0.03; glutar:0.00,4
+cysteine s-sulfate,other,correct_but_below_tau,True,slfcys,S-Sulfo-L-cysteine,slfcys,S-Sulfo-L-cysteine,0.2407,0.6738,cys__L:0.04; so4:0.01; cyscys:0.01,4
+gamma-Aminobutyric acid,other,correct_but_below_tau,True,4abut,4-Aminobutanoate,4abut,4-Aminobutanoate,0.247,0.6123,C02356:0.05; 4abutn:0.02; 3uib:0.01,4
+glycolithocholate sulfate,other,wrong_top1,True,HC02197,Sulfoglycolithocholate(2-),HC02193,Glycolithocholate,0.2441,0.6127,HC02197:0.10; lca3s:0.01; HC02191:0.01,4
+mannitol/sorbitol,other,correct_but_below_tau,True,sbt__D,D-Sorbitol,sbt__D,D-Sorbitol,0.1348,0.8554,man:0.00; abt__D:0.00; rbt:0.00,4
+2-Aminobenzoic acid,other,wrong_top1,True,anth,Anthranilate,bz,Benzoate,0.0932,0.765,2amac:0.03; C02356:0.03; amuco:0.02,3
+3-hydroxybutyrate,other,wrong_top1,True,bhb,(R)-3-Hydroxybutanoate,3hbcoa__R,(R)-3-Hydroxybutyryl-CoA,0.4124,0.1151,2hb:0.26; bhb:0.15; but:0.02,3
+Acetyl-L-carnitine,lipid_other,wrong_top1,True,acrn,O Acetylcarnitine C9H17NO4,crn,L-Carnitine,0.1813,0.3744,acrn:0.09; adrncrn:0.06; c101crn:0.04,3
+Arabitol,other,wrong_top1,True,abt,L Arabinitol C5H12O5,abt__D,D-Arabitol,0.9998,0.0002,abt:0.00; arab__L:0.00; sbt__D:0.00,3
+D-Glucose 6-phosphate,stereo_or_ion,wrong_top1,True,g6p,D-Glucose 6-phosphate,M01389,Beta-D-Glucose-6-Phosphate,0.7269,0.0005,g6p:0.27; gam6p:0.00; g1p:0.00,3
+Erucic acid,other,wrong_top1,False,doco13ac,13Z)-13-docosenoic acid,caproic,Caproic Acid,0.0308,0.909,M03051:0.02; ocdcea:0.01; M00127:0.00,3
+Flavin Adenine Dinucleotide,other,wrong_top1,True,fad,Flavin adenine dinucleotide oxidized,fadh2,Flavin adenine dinucleotide reduced,0.5056,0.0184,fad:0.47; nad:0.01; nadp:0.00,3
+Glutathione disulfide,other,wrong_top1,True,gthox,Oxidized glutathione,HC02121,S-(hydroxymethyl)glutathione(1-),0.0512,0.8143,gthrd:0.04; gthox:0.03; Sfglutth:0.02,3
+Glycerone phosphate,lipid_other,wrong_top1,True,dhap,Dihydroxyacetone phosphate,glyc2p,Glycerol 2-phosphate,0.2462,0.4301,glyc3p:0.10; dhap:0.07; g3p:0.03,3
+Glycyl-L-leucine,other,wrong_top1,True,glyleu,Glycylleucine,trpglyleu,Tryptophanyl-Glycyl-Leucine,0.113,0.5958,gluleu:0.08; leu__L:0.07; glyleu:0.07,3
+Hydroxyphenyllactic acid,other,wrong_top1,True,34hpl,3  4 Hydroxyphenyl lactate C9H9O4,2hyoxplac,2-Hydroxyphenylacetate,0.2212,0.546,34hpl:0.06; phlac:0.05; 4hphac:0.05,3
+Noradrenaline,other,wrong_top1,True,nrpphr,Norepinephrine,adrnl,Adrenaline,0.6758,0.2068,nrpphr:0.10; adrn:0.01; mepi:0.00,3
+O-Phosphocholine,other,wrong_top1,True,cholp,Choline phosphate C5H13NO4P,g3pc,Sn-Glycero-3-phosphocholine,0.2363,0.4738,cholp:0.20; phom:0.02; pcholar_hs:0.02,3
+Pregnenolone,other,wrong_top1,True,prgnlone,Prgnlone c,M00605,21-Hydroxypregnenolone,0.4036,0.0737,21hprgnlone:0.28; 17ahprgnlone:0.11; M00406:0.07,3
+Vitamin A,other,wrong_top1,True,retinol,All-trans-Retinol,ncam,Nicotinamide,0.382,0.5237,ascb__L:0.05; retinol:0.02; ribflv:0.01,3
+gentisate,other,wrong_top1,True,HC00460,"2,5-dihydroxybenzoate",HC01522,Gentisate aldehyde,0.4976,0.1613,hgentis:0.34; HC00460:0.00; cynt:0.00,3
+"(2R)-2,3-Dihydroxypropanoic acid",other,wrong_top1,True,glu__L|glyc__R,L-Glutamate | (R)-Glycerate,3hpp,3-Hydroxypropanoate,0.2795,0.6852,bhb:0.01; 3hmp:0.01; hpyr:0.01,2
+(R)-3-Hydroxybutyric acid,stereo_or_ion,wrong_top1,True,bhb,(R)-3-Hydroxybutanoate,3hbcoa__R,(R)-3-Hydroxybutyryl-CoA,0.5061,0.014,bhb:0.45; 2hb:0.03; 4ohbut:0.00,2
+(S)-3-Hydroxyisobutyrate,stereo_or_ion,wrong_top1,True,3hmp,3-Hydroxy-2-methylpropanoate,3hibutcoa,(S)-3-Hydroxyisobutyryl-CoA,0.9054,0.0341,HC01223:0.05; 3hivac:0.00; 2hb:0.00,2
+"2,6-Dihydroxypurine",other,wrong_top1,True,xan,Xanthine,oxyp,Oxypurinol,0.075,0.8919,allop:0.01; oxy7rb:0.01; oxy1rb:0.01,2
+3-hydroxypalmitoylcarnitine,lipid_other,wrong_top1,True,3hexdcrn,3-hydroxyhexadecanoylcarnitine,pmtcrn,L-Palmitoylcarnitine,0.1552,0.5422,3hexdcrn:0.06; 3deccrn:0.05; 3hdececrn:0.05,2
+4-coumarate,other,wrong_top1,True,T4hcinnm,Trans 4 Hydroxycinnamate C9H7O3,coumarin,Coumarin; 2H-1-Benzopyran-2-one,0.0402,0.9273,fum:0.01; hcoumarin:0.01; glcr:0.00,2
+5-Aminolevulinate,other,wrong_top1,True,5aop,5-Amino-4-oxopentanoate,5a2opntn,5-Amino-2-oxopentanoate,0.0375,0.9348,5aop:0.02; 4abut:0.00; 6a2ohxnt:0.00,2
+5-Aminolevulinic acid,other,wrong_top1,True,5aop,5-Amino-4-oxopentanoate,5a2opntn,5-Amino-2-oxopentanoate,0.0267,0.9443,5aop:0.02; quln:0.00; M01111:0.00,2
+5-Guanidino-2-oxopentanoate,other,wrong_top1,True,5g2oxpt,2-Oxoarginine,5a2opntn,5-Amino-2-oxopentanoate,0.7603,0.2095,gudac:0.01; M02035:0.01; 5aop:0.01,2
+Adenylosuccinic acid,other,wrong_top1,False,dcamp,"N6-(1,2-Dicarboxyethyl)-AMP",argsuc,N(omega)-(L-Arginino)succinate,0.0602,0.8376,amp:0.05; succ:0.03; adn:0.01,2
+Carnitine C5:0,lipid_other,wrong_top1,False,ivcrn,Isovaleryl carnitine,crn,L-Carnitine,0.1879,0.6551,c4crn:0.02; ttdcrn:0.02; eicostetcrn:0.02,2
+Choline Glycerophosphate,lipid_other,wrong_top1,True,g3pc,Sn-Glycero-3-phosphocholine,cholp,Choline phosphate C5H13NO4P,0.289,0.5747,pgp_hs:0.04; g3pc:0.01; glyc3p:0.01,2
+Citicoline,other,wrong_top1,True,cdpchol,CDPcholine C14H25N4O11P2,chol,Choline C5H14NO,0.0034,0.9832,cdpchol:0.00; citr__L:0.00; pro__L:0.00,2
+Cytidine 5'-diphosphocholine,other,wrong_top1,True,cdpchol,CDPcholine C14H25N4O11P2,cdp,CDP C9H12N3O11P2,0.195,0.726,cytd:0.05; pcholhep_hs:0.00; pcholdoc_hs:0.00,2
+D-Ala-D-Ala,stereo_or_ion,wrong_top1,True,alaala,D-Alanyl-D-alanine,ala__D,D-Alanine,0.8531,0.0252,alaala:0.11; ala_B:0.01; ala__L:0.00,2
+Dehydroisoandrosterone sulfate,other,wrong_top1,True,dheas,Dehydroepiandrosterone sulfate,CE6031,Androsterone Sulfate,0.6543,0.1751,dheas:0.12; 5adtststerones:0.05; CE1352:0.00,2
+Dihydrobiopterin,other,wrong_top1,True,CE2705,"7,8-Dihydrobiopterin",dhbpt,"6,7-Dihydrobiopterin",0.5549,0.0091,CE2705:0.40; thbpt:0.04; HC01361:0.00,2
+FFA(20:0),lipid_other,correct_but_below_tau,True,arach,Arachidic acid,arach,Arachidic acid,0.0176,0.9648,M03051:0.00; M00265:0.00; dca:0.00,2
+Imidazoleacetic acid,other,wrong_top1,True,im4ac,Imidazole-4-acetate,3mlda,3-Methylimidazoleacetic acid,0.7715,0.0287,im4ac:0.20; im4act:0.00; ac:0.00,2
+Indoleacetaldehyde,other,wrong_top1,True,id3acald,Indole 3 acetaldehyde C10H9NO,5hoxindact,5-Hydroxyindoleacetaldehyde,0.6635,0.006,id3acald:0.32; acald:0.01; lald__L:0.00,2
+Ketoleucine,other,wrong_top1,False,4mop,4-Methyl-2-oxopentanoate,leu__L,L-Leucine,0.1077,0.8225,ile__L:0.05; acleu__L:0.00; acile__L:0.00,2
+L-arabitol,stereo_or_ion,wrong_top1,True,abt,L Arabinitol C5H12O5,abt__D,D-Arabitol,0.597,0.0391,abt:0.36; arab__L:0.00; rbt:0.00,2
+Linoelaidic acid,other,wrong_top1,True,lnlc,Linoleic acid (all cis C18:2) n-6,lneldc,Linoelaidic acid (all trans C18:2),0.9998,0.0002,elaid:0.00; lneldccoa:0.00; lnlc:0.00,2
+Linolenic acid,other,wrong_top1,True,lnlnca,"Alpha-Linolenic acid, C18:3, n-3",lnlc,Linoleic acid (all cis C18:2) n-6,0.3601,0.0715,lnlnca:0.14; lnlncg:0.11; hexdtr:0.11,2
+Lithocholic acid glycine conjugate,other,wrong_top1,True,HC02193,Glycolithocholate,HC02191,Lithocholate,0.0957,0.8388,HC02193:0.03; lca3s:0.01; 3dhlchol:0.01,2
+"MG(0:0/20:4(5Z,8Z,11Z,14Z)/0:0)",lipid_shorthand,wrong_top1,False,C13856,2-Arachidonoylglycerol,CE2084,"5-oxo-(6E,8Z,11Z,14Z)-eicosatetraenoic acid",0.0017,0.9924,M02457:0.00; CE2056:0.00; arach:0.00,2
+"N6-(L-1,3-Dicarboxypropyl)-L-lysine",other,wrong_top1,False,saccrp__L,L Saccharopine C11H19N2O6,lys__L,L-Lysine,0.2083,0.5154,peplys:0.13; tmlys:0.05; lyslyslys:0.03,2
+Nicotinamide D-ribonucleotide,other,wrong_top1,True,nmn,NMN C11H14N2O8P,nicrnt,Nicotinate D-ribonucleotide,0.8421,0.0024,nicrns:0.15; ncam:0.00; nad:0.00,2
+Nifedipine,other,wrong_top1,True,nifedipine,Nifedipine c,nfd,Nifedipine,0.8924,0.0002,nifedipine:0.11; nfdlac:0.00; nfdoh:0.00,2
+P-Coumaric acid,other,wrong_top1,True,T4hcinnm,Trans 4 Hydroxycinnamate C9H7O3,coucoa,P coumaroyl CoA C30H38N7O18P3S1,0.5932,0.3888,M03045:0.00; coumarin:0.00; fum:0.00,2
+Pelargonic acid,other,wrong_top1,False,C01601,Nonanoate,caproic,Caproic Acid,0.0085,0.9579,ppa:0.01; elaid:0.00; M01197:0.00,2
+Phosphorylcholine,other,wrong_top1,True,cholp,Choline phosphate C5H13NO4P,spc_hs,Sphingosylphosphorylcholine (homo sapiens),0.1751,0.6262,pchol_hs:0.10; cholp:0.05; g3pc:0.02,2
+Sulfolithocholylglycine,other,correct_but_below_tau,True,HC02197,Sulfoglycolithocholate(2-),HC02197,Sulfoglycolithocholate(2-),0.1362,0.8408,lca3s:0.01; HC02193:0.00; HC02191:0.00,2
+TXB2,abbreviation,wrong_top1,True,HC02180,Thromboxane-b2,txb2,Thromboxane B2 cytosol,0.9892,0.0097,HC02180:0.00; HC02205:0.00; txa2:0.00,2
+Tetradecanoylcarnitine,lipid_other,wrong_top1,True,ttdcrn,Tetradecanoyl carnitine,M02973,Tetradecanoylcarnitine,0.9981,0.0001,ttdcrn:0.00; M02611:0.00; M02976:0.00,2
+Tretinoin,other,correct_but_below_tau,True,retn,Retinoate,retn,Retinoate,0.0662,0.8115,retinal:0.02; CE1617:0.02; 13_cis_retn:0.02,2
+Vitamin B2,other,wrong_top1,True,ribflv,Riboflavin C17H20N4O6,ncam,Nicotinamide,0.528,0.4274,HC02205:0.02; ribflv:0.01; ascb__L:0.01,2
+arachidonoyl ethanolamide,other,wrong_top1,True,C11695,Anandamide,aracheth,O-Arachidonoyl Ethanolamine,0.8473,0.0288,docteteth:0.05; oleth:0.03; lineth:0.01,2
+glycolithocholic acid-3-sulfate,other,wrong_top1,True,HC02197,Sulfoglycolithocholate(2-),lca3s,Lithocholic acid 3-sulfate,0.2629,0.2632,gca3s:0.18; ca3s:0.07; gdca3s:0.06,2
+homocarnosine,other,wrong_top1,True,HC00576,Homocarnosine,hmcarn,Homocarnosine,0.5075,0.0001,HC00576:0.49; carn:0.00; hcys__L:0.00,2
+"(+/-)9,10-dihydroxy-12Z-octadecenoic acid",other,correct_but_below_tau,True,CE2047,"9,10-hydroxyoctadec-12(Z)-enoate",CE2047,"9,10-hydroxyoctadec-12(Z)-enoate",0.0447,0.8523,M00115:0.03; M00019:0.02; ocdcea:0.02,1
+(2S)-2-hydroxy monocarboxylic acid,other,wrong_top1,False,glyclt,Glycolate C2H3O3,glx,Glyoxylate,0.0105,0.9711,adpoh:0.01; kynate:0.00; apoC_Lys:0.00,1
+"(4R,5S)-4,5,6-Trihydroxy-2,3-dioxohexanoate",other,wrong_top1,True,23doguln,"2,3-Dioxo-L-gulonate",caproic,Caproic Acid,0.0696,0.8269,23doguln:0.03; 5ohhexa:0.02; 4h2oglt:0.02,1
+"(9Z,12Z,15Z)-Octadecatrienoic acid",other,wrong_top1,True,lnlnca,"Alpha-Linolenic acid, C18:3, n-3",lnlncg,Gamma-linolenic acid,0.2885,0.2976,ocdcea:0.13; lnlnca:0.11; ocdca:0.09,1
+(E)-but-2-enedioate;hydron,multi_candidate,wrong_top1,False,fum,Fumarate,mescon,Mesaconate;(E)-2-Methyl-2-butenedioic acid,0.0071,0.9825,HC00319:0.00; dodecanac:0.00; 4ohbut:0.00,1
+(R)-3-Amino-2-methylpropanoate,stereo_or_ion,wrong_top1,True,3aib,L-3-Amino-isobutanoate,3hmp,3-Hydroxy-2-methylpropanoate,0.0927,0.8395,2mop:0.02; 3aib__D:0.01; 3aib:0.01,1
+(S)-2-Hydroxybutanoicacid,stereo_or_ion,correct_but_below_tau,True,2hb,2 Hydroxybutyrate C4H7O3,2hb,2 Hydroxybutyrate C4H7O3,0.2139,0.6016,bhb:0.13; omhdecacid:0.02; C02356:0.01,1
+"(Z)-Bis-1,2-(trimethylsilyloxy)ethylene",other,wrong_top1,False,gcald,Glycolaldehyde,C05298,2-Hydroxyestrone,0.0246,0.9491,C05301:0.01; 34dhoxpeg:0.00; CE0347:0.00,1
+"*2-Butenedioic acid, 2TMS",other,wrong_top1,False,fum,Fumarate,mescon,Mesaconate;(E)-2-Methyl-2-butenedioic acid,0.1611,0.773,2obut:0.01; HC00319:0.01; C08261:0.01,1
+"*3-Oxobutanoic acid, TMS",other,wrong_top1,True,acac,Acetoacetate,3mob,3-Methyl-2-oxobutanoate,0.6755,0.0866,2obut:0.11; 2aobut:0.07; but:0.03,1
+"*Creatinine, 3TMS",other,wrong_top1,True,creat,Creatine cytosol,crtn,Creatinine,0.9997,0.0003,creat:0.00; pcreat:0.00; arg__L:0.00,1
+1-(5'-Phosphoribosyl)-5-amino-4-(N-succinocarboxamide)-imidazole,other,wrong_top1,True,25aics,(S)-2-[5-Amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxamido]succinate,aicar,5-Amino-1-(5-Phospho-D-ribosyl)imidazole-4-carboxamide,0.273,0.3673,air:0.16; 25aics:0.08; 5aizc:0.07,1
+1-(5-Phospho-D-ribosyl)-5-amino-4-imidazolecarboxylate,other,wrong_top1,True,5aizc,5-amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxylate,aicar,5-Amino-1-(5-Phospho-D-ribosyl)imidazole-4-carboxamide,0.5351,0.0051,5aizc:0.41; air:0.03; fprica:0.01,1
+"2,4(1H,3H)-Pyrimidinedione, dihydro-1,3-bis(trimethylsilyl)-",other,wrong_top1,True,56dura,"5,6-dihydrouracil",thymd,Thymidine C10H14N2O5,0.0027,0.9893,dhor__S:0.00; 56dura:0.00; 56dthm:0.00,1
+"2-Amino-4-hydroxy-6-(D-erythro-1,2,3-trihydroxypropyl)-7,8-dihydropteridine",other,wrong_top1,True,HC01361,Dihydroneopterin,ahdt,"2-Amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl)dihydropteridine triphosphate",0.8663,0.1066,CE2705:0.01; HC01361:0.00; dhbpt:0.00,1
+"2-Butenedioic acid (E)-, bis(trimethylsilyl) ester",other,wrong_top1,False,fum,Fumarate,mescon,Mesaconate;(E)-2-Methyl-2-butenedioic acid,0.2134,0.7641,HC00319:0.01; C08261:0.01; dodecanac:0.00,1
+2-Iminopropanoate,other,wrong_top1,True,2amac,2-Aminoacrylate,4izp,4-Imidazolone-5-propanoate,0.0163,0.9366,2mop:0.01; 3hpp:0.01; 3hmp:0.01,1
+2-Methylpropanoyl-CoA,lipid_other,wrong_top1,False,ibcoa,Isobutyryl-CoA,2mp2coa,2-Methylprop-2-enoyl-CoA,0.7988,0.0616,ppcoa:0.08; 2mbcoa:0.02; 2mb2coa:0.01,1
+2-amino-3-(4-hydroxy-3-methoxyphenyl)propanoic acid,other,wrong_top1,True,CE2176,3-O-methyldopa,3m4hpga,3-Methoxy-4-hydroxyphenylglycolaldehyde,0.0478,0.8517,3mox4hoxm:0.04; 3mox4hpac:0.02; 3meacmp:0.01,1
+2-ketoisocaproic acid,other,wrong_top1,True,4mop,4-Methyl-2-oxopentanoate,caproic,Caproic Acid,0.1642,0.7814,2obut:0.01; hxa:0.01; 2kmb:0.01,1
+2-ketoisovaleric acid,other,wrong_top1,True,3mob,3-Methyl-2-oxobutanoate,2hiv,2-Hydroxy-Isovalerate,0.2215,0.6014,M03134:0.08; 3hivac:0.04; 2m3ovac:0.02,1
+2-oxo-propanoic acid,other,wrong_top1,True,pyr,Pyruvate,2obut,2-Oxobutanoate,0.3196,0.4501,caproic:0.08; 2oxoadp:0.03; akg:0.03,1
+2-oxoisocaproic acid (Ketoleucine),other,wrong_top1,True,4mop,4-Methyl-2-oxopentanoate,caproic,Caproic Acid,0.1321,0.7578,2obut:0.02; hxa:0.01; HC00591:0.01,1
+3'-Phosphoadenosine 5'-phosphosulfate (PAPS),other,wrong_top1,True,paps,3'-Phosphoadenylyl sulfate,aps,Adenosine 5'-phosphosulfate,0.5018,0.1839,paps:0.30; amp:0.01; damp:0.00,1
+"3,7-Dioxa-2,8-disilanonan-5-one, 2,2,8,8-tetramethyl-",other,wrong_top1,False,dha,Dihydroxyacetone,bvite,Beta-Tocopherol,0.0018,0.9842,CE5022:0.00; gtocophe:0.00; CE5986:0.00,1
+"3-(4-oxo-4,5-dihydro-1H-imidazol-5-yl)propanoic acid",other,correct_but_below_tau,True,4izp,4-Imidazolone-5-propanoate,4izp,4-Imidazolone-5-propanoate,0.2497,0.6888,oretn:0.03; 3hpp:0.01; 2mop:0.01,1
+"3-Butenoic acid, 3-(trimethylsiloxy)-, trimethylsilyl ester",other,wrong_top1,False,acac,Acetoacetate,3ohsebac,3-Hydroxy-Sebacic Acid,0.0604,0.7601,3hadpac:0.05; 3hpp:0.04; bhb:0.02,1
+3-Oxopropanoate,other,wrong_top1,False,msa,Malonate semialdehyde,2mop,2-Methyl-3-oxopropanoate,0.9752,0.0208,3hpp:0.00; 3hmp:0.00; 2obut:0.00,1
+3-Ureidopropionic acid,other,wrong_top1,True,cala,N-Carbamoyl-beta-alanine,3uib,3-Ureidoisobutyrate,0.207,0.7748,ppa:0.00; 3hpppn:0.00; h2co3:0.00,1
+3-sulfo-L-alanine,other,wrong_top1,True,Lcyst,L-Cysteate,3sala,3-Sulfino-L-alanine,0.7586,0.2214,slfcys:0.01; ala__L:0.00; 3spyr:0.00,1
+3beta-Hydroxyandrost-5-en-17-one 3-sulfate,other,wrong_top1,True,dheas,Dehydroepiandrosterone sulfate,estrones,Estrone 3-sulfate,0.1057,0.7846,CE6031:0.06; dheas:0.02; ahandrostan:0.01,1
+3beta-hydroxy-5alpha-pregnan-20-one,other,wrong_top1,True,CE2211,Allopregnanolone,C03681,"5alpha-Pregnane-3,20-dione",0.1147,0.6563,CE2211:0.08; CE5072:0.04; ahandrostan:0.03,1
+4-(2-hydroxyethyl)piperazine-1-ethanesulfonic acid,other,wrong_top1,False,CE7091,15(R)-hydroperoxy-EPE,CE0347,12-hydroxyeicosatetraenoate,0.0022,0.9919,phyt:0.00; 3hpppn:0.00; 12harachd:0.00,1
+4-coumaric acid,other,wrong_top1,True,T4hcinnm,Trans 4 Hydroxycinnamate C9H7O3,coucoa,P coumaroyl CoA C30H38N7O18P3S1,0.119,0.8371,M03045:0.01; fum:0.01; coumarin:0.01,1
+4-imidazoleacrylic acid,other,wrong_top1,False,urcan,Urocanate C6H5N2O2,4izp,4-Imidazolone-5-propanoate,0.0283,0.9251,3mlda:0.02; im4ac:0.01; im4act:0.01,1
+"5,6-epoxy-8Z,11Z,14Z-eicosatrienoic acid",other,wrong_top1,True,C14768,"5,6-EET",CE2084,"5-oxo-(6E,8Z,11Z,14Z)-eicosatetraenoic acid",0.1537,0.5043,M00008:0.13; M02457:0.06; M00010:0.04,1
+5-OxoETE,other,correct_but_below_tau,True,CE2084,"5-oxo-(6E,8Z,11Z,14Z)-eicosatetraenoic acid",CE2084,"5-oxo-(6E,8Z,11Z,14Z)-eicosatetraenoic acid",0.1884,0.7653,CE7096:0.01; 5oxpro:0.01; 5aop:0.00,1
+5alpha-dihydroprogesterone (5alpha-DHP),other,wrong_top1,True,C03681,"5alpha-Pregnane-3,20-dione",5adtststerone,5alpha-Dihydrotestosterone,0.2301,0.3578,17ahprgstrn:0.21; aprgstrn:0.10; C03681:0.05,1
+5Ï«-CHOLANIC ACID-3Ï«-OL,other,wrong_top1,False,HC02191,Lithocholate,icdchol,"Isochenodeoxycholic acid; 3beta,7alpha-Dihydroxy-5beta-cholanic acid",0.0054,0.9858,isochol:0.00; cholate:0.00; cynt:0.00,1
+"7,9-dihydro-1H-purine-2,6,8(3H)-trione",other,wrong_top1,False,urate,Urate C5H4N4O3,hxan,Hypoxanthine,0.0057,0.9777,CE2705:0.00; sphgn:0.00; adn:0.00,1
+"9,10-DHOME",other,wrong_top1,True,CE2047,"9,10-hydroxyoctadec-12(Z)-enoate",C14825,9(10)-EpOME,0.0358,0.957,CE2047:0.00; CE4888:0.00; M01165:0.00,1
+"Acetic acid, [(trimethylsilyl)oxy]-, trimethylsilyl ester",other,wrong_top1,True,glyclt,Glycolate C2H3O3,2hyoxplac,2-Hydroxyphenylacetate,0.0951,0.5998,acac:0.07; 4hphac:0.05; ac:0.04,1
+Adenylyl sulfate,other,wrong_top1,True,aps,Adenosine 5'-phosphosulfate,paps,3'-Phosphoadenylyl sulfate,0.4134,0.549,so4:0.01; aps:0.01; 4nphsf:0.01,1
+Adenylylsulfate,other,wrong_top1,True,aps,Adenosine 5'-phosphosulfate,paps,3'-Phosphoadenylyl sulfate,0.1019,0.799,aps:0.09; tsul:0.01; so4:0.00,1
+Allysine,other,wrong_top1,False,L2aadp6sa,L 2 Aminoadipate 6 semialdehyde C6H11NO3,lys__L,L-Lysine,0.5412,0.4413,peplys:0.01; lyslyslys:0.00; carn:0.00,1
+Alpha-ketoisovaleric acid,other,wrong_top1,True,3mob,3-Methyl-2-oxobutanoate,2hiv,2-Hydroxy-Isovalerate,0.1419,0.678,M03134:0.08; 3hivac:0.08; 2m3ovac:0.01,1
+Beta-hydroxybutyrate,other,wrong_top1,True,bhb,(R)-3-Hydroxybutanoate,2hb,2 Hydroxybutyrate C4H7O3,0.7516,0.0123,4ohbut:0.22; CE2028:0.01; but:0.00,1
+Butanedioic acid,other,wrong_top1,False,succ,Succinate,dodecanac,Dodecanedioic Acid,0.1069,0.7179,2obut:0.05; HC00319:0.04; C08261:0.02,1
+"Butanedioic acid, methylene-, bis(trimethylsilyl) ester",other,wrong_top1,False,itacon,Itaconate C5H4O4,HC00900,Methylmalonate,0.0348,0.8778,methsucc:0.02; dodecanac:0.02; mescon:0.01,1
+"Butanedioic acid, oxo(trimethylsilyl)-, bis(trimethylsilyl) ester",other,wrong_top1,True,oaa,Oxaloacetate,2obut,2-Oxobutanoate,0.4448,0.4811,3mob:0.02; 2aobut:0.01; HC00319:0.01,1
+Butyro-betaine,other,wrong_top1,True,4tmeabutn,4-Trimethylammoniobutanoate,glyb,Glycine betaine,0.0457,0.9268,betald:0.01; CE4970:0.00; CE4969:0.00,1
+CMP-Neu5Ac,other,correct_but_below_tau,True,cmpacna,CMP-N-acetylneuraminate,cmpacna,CMP-N-acetylneuraminate,0.2053,0.7255,cmp:0.06; cytd:0.00; fucacngalacglcgalgluside_hs:0.00,1
+Caproate,other,wrong_top1,True,hxa,Hexanoate (n-C6:0),caproic,Caproic Acid,0.9379,0.0054,hxa:0.06; hdca:0.00; but:0.00,1
+Carnitine C16-OH,lipid_other,wrong_top1,False,3hexdcrn,3-hydroxyhexadecanoylcarnitine,hdcecrn,Hexadecenoyl carnitine,0.0094,0.9329,odecrn:0.01; octdececrn:0.01; c8crn:0.01,1
+Carnitine C2:0,lipid_other,wrong_top1,False,acrn,O Acetylcarnitine C9H17NO4,crn,L-Carnitine,0.3105,0.4586,odecrn:0.04; c6crn:0.03; ttdcrn:0.02,1
+Carnitine C4:0,lipid_other,correct_but_below_tau,True,c4crn,Butyryl carnitine,c4crn,Butyryl carnitine,0.233,0.4033,crn:0.16; c8crn:0.06; ttdcrn:0.03,1
+Carnitine C4:1-2OH,lipid_other,wrong_top1,False,c4dc,Succinyl carnitine,tetdece1crn,Tetradecenoyl Carnitine,0.0079,0.957,odecrn:0.00; c10crn:0.00; c8crn:0.00,1
+Cholesterol (Chol),lipid_other,wrong_top1,False,chsterol,Chsterol c,HC02023,Cholesterol-ester-ol,0.2542,0.2756,xolest_hs:0.22; xolest181_hs:0.08; xolest182_hs:0.07,1
+"Cholesterol, TMS",lipid_other,wrong_top1,False,chsterol,Chsterol c,xolest_hs,Cholesterol ester,0.3844,0.1366,HC02023:0.16; xolest2_hs:0.14; M01509:0.09,1
+Choline chloride,other,wrong_top1,True,chol,Choline C5H14NO,cl,Chloride,0.0913,0.8113,CE4881:0.08; chol:0.01; ach:0.00,1
+Citric acid+Isocitric acid,other,wrong_top1,True,cit,Citrate,icit,Isocitrate,0.5018,0.1187,cit:0.37; 2mcit:0.00; citr__L:0.00,1
+Cys,other,wrong_top1,True,cys__L,L-Cysteine,cyscys,Cystyl-Cysteine,0.393,0.1165,cys__L:0.39; cysam:0.03; Lcyst:0.02,1
+Cyt,other,wrong_top1,True,csn,Cytosine,biocyt,Biocyt c,0.2465,0.3517,cytd:0.18; dcyt:0.11; csn:0.10,1
+Cytidine 5'-diphosphocholine (CDP-choline),other,wrong_top1,True,cdpchol,CDPcholine C14H25N4O11P2,cdp,CDP C9H12N3O11P2,0.8943,0.0896,cdpchol:0.01; idp:0.00; dcdp:0.00,1
+D-Glycerate,stereo_or_ion,wrong_top1,True,glyc__R,(R)-Glycerate,glyc__S,(S)-Glycerate,0.6905,0.0016,glyc__R:0.31; 2pg:0.00; glyald:0.00,1
+D-glyceric acid,stereo_or_ion,wrong_top1,True,glyc__R,(R)-Glycerate,glyc__S,(S)-Glycerate,0.5091,0.0046,glyc__R:0.48; glyald:0.01; glcr:0.00,1
+D-saccharic acid,stereo_or_ion,correct_but_below_tau,True,glcr,D-Glucarate,glcr,D-Glucarate,0.0505,0.8756,saccrp__L:0.05; lac__D:0.01; M03134:0.00,1
+Dehydroalanine,other,wrong_top1,False,2amac,2-Aminoacrylate,ala__L,L-Alanine,0.2693,0.6693,ala_B:0.03; alaala:0.01; phe__L:0.01,1
+Deoxy-(methylthio)adenosine,other,correct_but_below_tau,True,5mta,5-Methylthioadenosine,5mta,5-Methylthioadenosine,0.172,0.6859,dad_2:0.06; adn:0.04; 5mdr1p:0.01,1
+Dihydrosphingosine,lipid_other,wrong_top1,True,sphgn,Sphinganine C18H40NO2,phsphings,Phytosphingosine,0.0931,0.786,3dsphgn:0.04; sphings:0.03; sphs1p:0.02,1
+Dimethyl(trimethylsilylmethyl)ethoxysilane,other,wrong_top1,False,etoh,Ethanol,HC00900,Methylmalonate,0.0031,0.9884,hmbil:0.00; mma:0.00; selmeth:0.00,1
+Diphospho-glycerate,other,wrong_top1,True,23dpg,2 3 Disphospho D glycerate C3H3O10P2,ppi,Diphosphate,0.1745,0.5353,3pg:0.10; glyc__S:0.07; 23dpg:0.05,1
+Etiocholanolone (Etio),other,wrong_top1,False,ahandrostan,3alpha-Hydroxy-5beta-androstan-17-one,ahandrostanglc,Etiocholan-3alpha-ol-17-one 3-glucuronide,0.0039,0.9875,HC02191:0.00; cholate:0.00; gchola:0.00,1
+FA (20:0),lipid_shorthand,correct_but_below_tau,True,arach,Arachidic acid,arach,Arachidic acid,0.0172,0.9682,arachd:0.00; M00265:0.00; dcsptn1:0.00,1
+FA (8:0) octanoic acid,lipid_shorthand,correct_but_below_tau,True,octa,Octanoate (n-C8:0),octa,Octanoate (n-C8:0),0.2249,0.6537,M02613:0.03; ocdca:0.02; lnlncg:0.02,1
+FFA(16:0),lipid_other,correct_but_below_tau,True,hdca,Hexadecanoate (n-C16:0),hdca,Hexadecanoate (n-C16:0),0.0724,0.9061,M02613:0.00; caproic:0.00; M03051:0.00,1
+FFA(18:0),lipid_other,correct_but_below_tau,True,ocdca,Octadecanoate (n-C18:0),ocdca,Octadecanoate (n-C18:0),0.0135,0.9705,M02613:0.00; octa:0.00; elaid:0.00,1
+FFA(18:1),lipid_other,correct_but_below_tau,True,ocdcea,Octadecenoate (n-C18:1),ocdcea,Octadecenoate (n-C18:1),0.0505,0.9294,M02613:0.00; M00315:0.00; elaid:0.00,1
+FFA(18:2),lipid_other,correct_but_below_tau,True,lnlc,Linoleic acid (all cis C18:2) n-6,lnlc,Linoleic acid (all cis C18:2) n-6,0.014,0.967,lneldc:0.00; M00315:0.00; elaid:0.00,1
+FFA(22:1),lipid_other,wrong_top1,False,doco13ac,13Z)-13-docosenoic acid,M03051,Tridecanoic Acid,0.0037,0.9782,elaid:0.00; ocdcea:0.00; M00315:0.00,1
+Folinic acid,other,wrong_top1,True,5fthf,5-Formyltetrahydrofolate,fol,Folate,0.9162,0.0735,quln:0.01; dhf:0.00; C10164:0.00,1
+GSH,abbreviation,correct_but_below_tau,True,gthrd,Reduced glutathione,gthrd,Reduced glutathione,0.0153,0.969,gthox:0.01; HC02201:0.00; HC02121:0.00,1
+GULONIC ACID GAMMA-LACTONE,other,correct_but_below_tau,True,gullac,"L-Gulono-1,4-lactone",gullac,"L-Gulono-1,4-lactone",0.2315,0.7338,guln__L:0.02; 3dhguln:0.01; 23doguln:0.00,1
+Gentisic acid,other,wrong_top1,True,HC00460,"2,5-dihydroxybenzoate",HC01522,Gentisate aldehyde,0.6389,0.1816,hgentis:0.18; M03045:0.00; HC00460:0.00,1
+Glu,other,wrong_top1,True,glu__L,L-Glutamate,gluglu,Glutamyl-Glutamate,0.6308,0.2037,glu__L:0.07; glc__D:0.05; gam:0.02,1
+Glutathione disulfide (GSSG),other,correct_but_below_tau,True,gthox,Oxidized glutathione,gthox,Oxidized glutathione,0.1521,0.6505,gthrd:0.07; HC02121:0.06; Sfglutth:0.02,1
+Glycerone,lipid_other,wrong_top1,True,dha,Dihydroxyacetone,glyc,Glycerol,0.4804,0.4614,glyc__S:0.02; glyc__R:0.01; glyald:0.01,1
+"Glycine, N-(2-methyl-1-oxopropyl)-, trimethylsilyl ester",other,wrong_top1,True,CE4969,Isobutyrylglycine,gly,Glycine,0.3711,0.3261,tiggly:0.06; ppiogly:0.04; glygly:0.04,1
+Glycyl-L-phenylalanine,other,wrong_top1,True,glyphe,Glycylphenylalanine,trpglyphe,Tryptophanyl-Glycyl-Phenylalanine,0.4077,0.033,glylysphe:0.27; glyphe:0.25; phe__L:0.01,1
+Guanosine 5'-diphospho-beta-L-fucose,other,wrong_top1,True,gdpfuc,GDP-L-fucose,gdp,GDP C10H12N5O11P2,0.078,0.8011,gdpfuc:0.06; dgdp:0.02; gsn:0.01,1
+Guanosine cyclic monophosphate,other,wrong_top1,True,35cgmp,"3',5'-Cyclic GMP",gmp,GMP C10H12N5O8P,0.5951,0.1954,camp:0.12; dgmp:0.04; amp:0.03,1
+H2S2O3,abbreviation,wrong_top1,True,tsul,Thiosulfate,so3,Sulfite,0.0126,0.9777,HC00250:0.00; h2o:0.00; h2o2:0.00,1
+HEPES,abbreviation,wrong_top1,False,CE7091,15(R)-hydroperoxy-EPE,CE7090,18R-HEPE,0.0048,0.9782,oh1:0.00; M02108:0.00; h:0.00,1
+HEPES [M-H]-,other,wrong_top1,False,CE7091,15(R)-hydroperoxy-EPE,oh1,Hydroxide ion HO,0.0091,0.9817,HC00250:0.00; CE7090:0.00; h:0.00,1
+Hexanoic acid,other,wrong_top1,True,hxa,Hexanoate (n-C6:0),caproic,Caproic Acid,0.9732,0.0008,hxa:0.03; 5ohhexa:0.00; hdcea:0.00,1
+Hexanoic acid (Caproic acid),other,wrong_top1,True,hxa,Hexanoate (n-C6:0),caproic,Caproic Acid,0.9812,0.0007,hxa:0.02; 5ohhexa:0.00; hdcea:0.00,1
+Hydriodic acid,other,wrong_top1,False,i,I c,iodine,Iodine c,0.0068,0.9858,h2o:0.00; oh1:0.00; h2o2:0.00,1
+Ketobutyrate,other,wrong_top1,True,2obut,2-Oxobutanoate,but,Butyrate (n-C4:0),0.3191,0.3329,2obut:0.25; 4ohbut:0.03; 2kmb:0.02,1
+L-Cysteinesulfinic acid,stereo_or_ion,wrong_top1,True,3sala,3-Sulfino-L-alanine,Lcyst,L-Cysteate,0.358,0.321,cys__L:0.27; cyscys:0.01; cysi__L:0.01,1
+L-Noradrenaline,stereo_or_ion,wrong_top1,True,nrpphr,Norepinephrine,adrnl,Adrenaline,0.4681,0.4509,nrpphr:0.07; adrn:0.00; normete__L:0.00,1
+L-cysteinylglycine zwitterion,stereo_or_ion,wrong_top1,True,cgly,Cys Gly C5H10N2O3S,cys__L,L-Cysteine,0.0114,0.9387,tyrcysgly:0.01; 5cysgly34dhphe:0.01; Lcyst:0.01,1
+LTA4,abbreviation,wrong_top1,True,leuktrA4,Leukotriene A4 cytosol,C06314,Lipoxin A4(1-),0.0576,0.8714,leuktrA4:0.04; leuktrB4:0.01; leuktrC4:0.01,1
+LTC4,abbreviation,correct_but_below_tau,True,leuktrC4,Leukotriene C4 ER,leuktrC4,Leukotriene C4 ER,0.0634,0.9042,leuktrA4:0.01; CE2445:0.00; CE5946:0.00,1
+Leucyl-leucine,other,wrong_top1,True,leuleu,Leucylleucine,leu__L,L-Leucine,0.6529,0.0476,leugly:0.18; leuleu:0.07; leuleutrp:0.01,1
+N-Acetyl-D-Glucosamine 6-Phosphate,other,wrong_top1,True,acgam1p,N-Acetyl-D-glucosamine 1-phosphate,acgam6p,N-Acetyl-D-glucosamine 6-phosphate,0.9946,0.0004,acmanap:0.00; acgam1p:0.00; gam6p:0.00,1
+N-Acetyl-glucosamine phosphate,other,wrong_top1,True,acgam6p,N-Acetyl-D-glucosamine 6-phosphate,acgam1p,N-Acetyl-D-glucosamine 1-phosphate,0.547,0.0035,acgam6p:0.44; acmanap:0.00; acgal1p:0.00,1
+N-Leucyl-leucine,other,wrong_top1,True,leuleu,Leucylleucine,leu__L,L-Leucine,0.7052,0.1558,leugly:0.06; leuleu:0.02; gluleu:0.01,1
+O-butanoyl-L-carnitine,lipid_other,correct_but_below_tau,True,c4crn,Butyryl carnitine,c4crn,Butyryl carnitine,0.1089,0.2899,crn:0.08; odecrn:0.06; c8crn:0.06,1
+Orthophosphate,other,wrong_top1,True,pi,Phosphate,ethamp,Ethanolamine phosphate C2H7NO4P,0.0276,0.86,cbp:0.02; pep:0.02; orot5p:0.02,1
+Oxaceprol,other,wrong_top1,False,4hpro_LT,Trans 4 Hydroxy L proline C5H9NO3,CE2088,N-acetyl-S-[2-carboxy-1-(1 H-imidazol-4-yl)ethyl]-L-cysteine,0.0017,0.9913,CE2089:0.00; HC01434:0.00; HC00591:0.00,1
+Pentahydroxyhexanoic acid,other,wrong_top1,False,glcn,D-Gluconate,5ohhexa,5-Hydroxyhexanoic Acid,0.816,0.1595,caproic:0.01; hxa:0.01; 7ohocata:0.00,1
+Pentitol,other,wrong_top1,True,abt__D,D-Arabitol,galt,Galactitol,0.016,0.9633,sbt__D:0.01; rbt:0.00; xylt:0.00,1
+Phosphoglyceric acid,other,wrong_top1,True,2pg,D-Glycerate 2-phosphate,3pg,3-Phospho-D-glycerate,0.4607,0.2757,2pg:0.04; pa_hs:0.04; glyc2p:0.03,1
+"Phosphoric acid, 2-[bis(trimethylsilyl)amino]ethyl bis(trimethylsilyl) ester",other,wrong_top1,True,ethamp,Ethanolamine phosphate C2H7NO4P,2amac,2-Aminoacrylate,0.014,0.9681,HC01496:0.00; L2aadp:0.00; ethamp:0.00,1
+Pidolic acid,other,wrong_top1,False,5oxpro,5-Oxoproline,M02108,Heptylic Acid,0.0174,0.9439,fol:0.01; Lpipecol:0.00; C10164:0.00,1
+Pro-Trp,other,wrong_top1,False,sphgn,Sphinganine C18H40NO2,protrpthr,Prolyl-Tryptophanyl-Threonine,0.1705,0.5414,protrplys:0.11; trpproleu:0.04; propropro:0.03,1
+Propan-2-one,other,wrong_top1,True,acetone,Acetone,12ppd__R,"(R)-Propane-1,2-diol",0.022,0.9165,12ppd__S:0.01; acetone:0.01; pacald:0.01,1
+"Propanoic acid, 2,3-bis[(trimethylsilyl)oxy]-, trimethylsilyl ester",other,wrong_top1,True,glyc__R,(R)-Glycerate,3hpp,3-Hydroxypropanoate,0.3002,0.6445,hpyr:0.02; 3hmp:0.02; 2mop:0.01,1
+Propylene glycol,other,wrong_top1,True,12ppd__R,"(R)-Propane-1,2-diol",glyc,Glycerol,0.0203,0.905,glyclt:0.02; 12ppd__R:0.01; ppiogly:0.01,1
+"Prost-13-en-1-oic acid, 9,11-epidioxy-15-hydroxy-, (9alpha,11alpha,13E,15S)-",other,wrong_top1,False,CE6234,Prostaglandin H1,CE2537,"15-hydroxy-(8Z,11Z,13E)-eicosatrienoate",0.0107,0.9264,CE2567:0.01; HC02213:0.01; HC02217:0.01,1
+"Pyridine-3,4-dicarboxylic acid",other,wrong_top1,False,quln,Quinolinate,thp2c,"2,3,4,5-Tetrahydropyridine-2-carboxylate",0.0838,0.7948,C10164:0.04; 1pyr5c:0.01; pyr:0.01,1
+Pyridinedicarboxylic acid,other,wrong_top1,False,quln,Quinolinate,thp2c,"2,3,4,5-Tetrahydropyridine-2-carboxylate",0.0741,0.7626,C10164:0.06; 1pyr5c:0.03; pydx:0.02,1
+Pyruvaldehyde,other,wrong_top1,True,mthgxl,Methylglyoxal,acald,Acetaldehyde,0.1586,0.3739,glyald:0.15; fald:0.09; pyr:0.06,1
+SPH(d18:0),lipid_other,wrong_top1,True,sphgn,Sphinganine C18H40NO2,sphmyln18118_hs,"Sm (D18:1/18:0), Sphingomyelin",0.0385,0.9542,sphings:0.00; ocdca:0.00; spc_hs:0.00,1
+Saccharic acid,other,wrong_top1,True,glcr,D-Glucarate,saccrp__L,L Saccharopine C11H19N2O6,0.1319,0.8264,glcr:0.02; M03134:0.01; ocdca:0.00,1
+Sodium Cholate Hydrate,stereo_or_ion,correct_but_below_tau,True,cholate,Cholate c,cholate,Cholate c,0.0574,0.9223,na1:0.01; dchac:0.00; gchola:0.00,1
+Trophicardyl,other,wrong_top1,False,ins,Inosine,C11695,Anandamide,0.0017,0.987,argtyrval:0.00; CE2915:0.00; CE5797:0.00,1
+Tyr,other,wrong_top1,True,tyr__L,L-Tyrosine,tyrtyr,Tyrosyl-Tyrosine,0.7553,0.0877,tyr__L:0.09; tym:0.04; tyrphetyr:0.01,1
+UDP-GlcNac,other,wrong_top1,True,uacgam,UDP-N-acetyl-D-glucosamine,udpg,UDPglucose,0.1491,0.6128,udpglcur:0.09; udp:0.09; udpacgal:0.04,1
+Urd,other,wrong_top1,True,uri,Uridine,ura,Uracil,0.028,0.9036,uri:0.02; urcan:0.02; urate:0.01,1
+Uridine 5'-diphosphogalactose,other,wrong_top1,True,udpgal,UDPgalactose,udp,UDP C9H11N2O12P2,0.4472,0.5141,uri:0.02; udpgal:0.01; gal:0.00,1
+Uridine 5'-diphosphoglucuronic acid,other,wrong_top1,True,udpglcur,UDP-D-glucuronate,udp,UDP C9H11N2O12P2,0.5247,0.4474,uri:0.02; glcur:0.00; urate:0.00,1
+Uridine 5'-m,other,wrong_top1,True,ump,UMP C9H11N2O9P,uri,Uridine,0.2994,0.2217,ump:0.22; udp:0.12; utp:0.09,1
+Uridine diphosphate glucose,other,wrong_top1,True,udpg,UDPglucose,udp,UDP C9H11N2O12P2,0.3298,0.5306,idp:0.05; udpg:0.02; ump:0.02,1
+Uridine diphosphohexose,other,wrong_top1,True,udpg,UDPglucose,udp,UDP C9H11N2O12P2,0.3677,0.5172,ump:0.05; uri:0.03; dudp:0.01,1
+Ursodiol,other,correct_but_below_tau,True,HC02194,Ursodeoxycholate,HC02194,Ursodeoxycholate,0.0541,0.927,HC02196:0.01; CE0233:0.00; HC02195:0.00,1
+Vitamin K1,other,wrong_top1,True,phllqne,Phylloquinone,ncam,Nicotinamide,0.0128,0.977,ascb__L:0.00; mqn10:0.00; mqn7:0.00,1
+Xylulose,other,wrong_top1,True,xylu__L,L-Xylulose,xylu__D,D-Xylulose,0.9996,0.0001,xu5p__D:0.00; xu1p__D:0.00; xyl__D:0.00,1
+"[FA hydroxy(20:4)] 5S-hydroxy-12-keto-6Z,8E,10E,14Z-eicosatetraenoic acid",lipid_other,wrong_top1,True,CE4990,12-oxo-leukotriene B4,12harachd,12 hydroxy arachidonic acid,0.101,0.6355,wharachd:0.10; CE7097:0.07; CE0347:0.05,1
+"[ST hydrox] 3alpha,7alpha-Dihydroxy-5beta-cholan-24-oic Acid",other,wrong_top1,False,C02528,Chenodeoxycholate,7dhcdchol,7-Dehydrochenodeoxycholic acid; 7oxo-3alpha-hydroxy-5beta-cholan-24-oic acid,0.1801,0.5638,3dhchol:0.06; uchol:0.05; dhcholestanate:0.04,1
+[ST hydrox] 3alpha-hydroxy-5alpha-androstan-17-one 3-sulfate,other,wrong_top1,True,dheas,Dehydroepiandrosterone sulfate,CE6031,Androsterone Sulfate,0.038,0.8803,ahandrostan:0.03; CE1352:0.03; 5adtststerones:0.01,1
+[ST hydrox] 3beta-hydroxypregn-5-ene-20-one,other,wrong_top1,False,prgnlone,Prgnlone c,M02760,"Pregn-5-Ene-3,20-Dione",0.0214,0.9102,CE2211:0.01; M02761:0.01; 17ahprgnlone:0.01,1
+"a-Tocopherol (vitamin E), trimethysilyl derivative",other,wrong_top1,True,avite1,Alpha-Tocopherol,CE7047,Gama-tocopheroxyl radical,0.012,0.9292,avite1:0.01; bvite:0.01; CE5022:0.01,1
+adenylosuccinate,other,wrong_top1,True,dcamp,"N6-(1,2-Dicarboxyethyl)-AMP",argsuc,N(omega)-(L-Arginino)succinate,0.081,0.8748,succ:0.03; adn:0.01; methsucc:0.00,1
+alpha-ketobutyrate,other,wrong_top1,True,2obut,2-Oxobutanoate,but,Butyrate (n-C4:0),0.1396,0.752,2obut:0.03; 4ohbut:0.02; 2kmb:0.01,1
+alpha-ketoglutaramate,other,wrong_top1,True,HC00591,2-oxoglutaramate,akg,2-Oxoglutarate,0.474,0.0564,HC00591:0.46; 4h2oglt:0.01; glutar:0.00,1
+alpha-lipoate,other,wrong_top1,True,lpam,Lipoamide C8H15NOS2,lipoate,Lipoate,0.9992,0.0008,lpam:0.00; lnlnca:0.00; dhlam:0.00,1
+beta-Nicotinamide mononucleotide,other,wrong_top1,True,nmn,NMN C11H14N2O8P,ncam,Nicotinamide,0.5783,0.0772,nad:0.28; nicrnt:0.02; nadp:0.02,1
+beta-nicotinamide D-ribonucleotide,other,wrong_top1,True,nmn,NMN C11H14N2O8P,nicrnt,Nicotinate D-ribonucleotide,0.8387,0.0115,nicrns:0.13; ncam:0.01; nad:0.01,1
+cGMP,other,wrong_top1,True,35cgmp,"3',5'-Cyclic GMP",gmp,GMP C10H12N5O8P,0.1086,0.8491,35cgmp:0.03; dgmp:0.00; gsn:0.00,1
+cis-erucic acid,other,wrong_top1,False,doco13ac,13Z)-13-docosenoic acid,eidi1114ac,"Cis,Cis-11,14-Eicosadienoic Acid",0.0214,0.9487,CE2510:0.01; hexdtr:0.00; M00127:0.00,1
+cysteine sulfinic acid,other,wrong_top1,True,3sala,3-Sulfino-L-alanine,cys__L,L-Cysteine,0.1552,0.6633,cysam:0.06; Lcyst:0.05; cyscys:0.04,1
+glycerophosphorylcholine  (GPC),lipid_other,wrong_top1,True,g3pc,Sn-Glycero-3-phosphocholine,spc_hs,Sphingosylphosphorylcholine (homo sapiens),0.1075,0.6863,pcholpalm_hs:0.05; pchol2palm_hs:0.04; pchol2ole_hs:0.02,1
+protoporphyrin IX,other,wrong_top1,True,ppp9,Protoporphyrin,pppg9,Protoporphyrinogen IX,0.9219,0.0051,ppp9:0.07; C05769:0.00; C05770:0.00,1
+ribulose/xylulose,other,wrong_top1,True,xylu__D,D-Xylulose,rbl__D,D-Ribulose,0.1519,0.7143,xylu__D:0.12; ru5p__D:0.01; xu1p__D:0.00,1
+uridine 3'-monophosphate,other,wrong_top1,True,3ump,3  UMP C9H11N2O9P,ump,UMP C9H11N2O9P,0.8157,0.0069,dump:0.14; amp:0.02; cmp:0.01,1
+Î²-Alanine,other,wrong_top1,True,ala_B,Beta-Alanine,ala__L,L-Alanine,0.1768,0.7048,ala_B:0.08; alaala:0.03; tyrala:0.00,1
+Î³-Aminobutyric Acid,other,wrong_top1,True,4abut,4-Aminobutanoate,C02356,(S)-2-Aminobutanoate,0.041,0.8714,4abut:0.03; 3aib:0.01; 3uib:0.01,1

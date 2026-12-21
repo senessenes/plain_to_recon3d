@@ -1,0 +1,152 @@
+{
+  "created": "2026-12-21 15:45:12",
+  "calibrator": "/home/suleyman/Documents/Projects/plain_to_recon/models/calibrator_ce_listwise_v2.json",
+  "query_rules": true,
+  "regimes": {
+    "chebi_on": {
+      "regime": "chebi_on",
+      "n_in_recon": 1227,
+      "stage1_recall@20": 0.9894050529747351,
+      "top1_acc": 0.9405052974735126,
+      "top1_acc_ci95": [
+        0.9258438722314187,
+        0.9524169860301154
+      ],
+      "top1_acc_weighted_by_n_studies": 0.9641390637831919,
+      "tau": 0.25,
+      "greedy_precision": 0.9653130287648054,
+      "greedy_recall": 0.9299103504482478,
+      "greedy_recall_ci95": [
+        0.9142428488111655,
+        0.9428942515273345
+      ],
+      "top1_ece": 0.023716949956425502,
+      "mean_top1_prob": 0.917861213679622,
+      "dictionary_exact_hit_rate": 0.8035859820700897,
+      "by_category": {
+        "other": {
+          "n": 952,
+          "top1_acc": 0.9401260504201681
+        },
+        "stereo_or_ion": {
+          "n": 156,
+          "top1_acc": 0.9743589743589743
+        },
+        "lipid_other": {
+          "n": 71,
+          "top1_acc": 0.8591549295774648
+        },
+        "abbreviation": {
+          "n": 45,
+          "top1_acc": 0.9777777777777777
+        },
+        "lipid_shorthand": {
+          "n": 3,
+          "top1_acc": 0.6666666666666666
+        }
+      },
+      "id_not_in_recon": {
+        "n": 1000,
+        "matched_at_tau": 178
+      },
+      "errors_file": "data/real/errors_chebi_on.csv"
+    },
+    "chebi_holdout": {
+      "regime": "chebi_holdout",
+      "n_in_recon": 1227,
+      "stage1_recall@20": 0.9796251018744906,
+      "top1_acc": 0.8834555827220864,
+      "top1_acc_ci95": [
+        0.8642924665554477,
+        0.9002250798128257
+      ],
+      "top1_acc_weighted_by_n_studies": 0.9148644949356693,
+      "tau": 0.25,
+      "greedy_precision": 0.924956369982548,
+      "greedy_recall": 0.8638956805215974,
+      "greedy_recall_ci95": [
+        0.8435695413673163,
+        0.8819502980661249
+      ],
+      "top1_ece": 0.047884750679041944,
+      "mean_top1_prob": 0.8459457455434368,
+      "dictionary_exact_hit_rate": 0.5778321108394459,
+      "by_category": {
+        "other": {
+          "n": 952,
+          "top1_acc": 0.8823529411764706
+        },
+        "stereo_or_ion": {
+          "n": 156,
+          "top1_acc": 0.9551282051282052
+        },
+        "lipid_other": {
+          "n": 71,
+          "top1_acc": 0.7323943661971831
+        },
+        "abbreviation": {
+          "n": 45,
+          "top1_acc": 0.9111111111111111
+        },
+        "lipid_shorthand": {
+          "n": 3,
+          "top1_acc": 0.6666666666666666
+        }
+      },
+      "id_not_in_recon": {
+        "n": 1000,
+        "matched_at_tau": 176
+      },
+      "errors_file": "data/real/errors_chebi_holdout.csv",
+      "chebi_synonyms_removed": 1407
+    },
+    "chebi_off": {
+      "regime": "chebi_off",
+      "n_in_recon": 1227,
+      "stage1_recall@20": 0.9559902200488998,
+      "top1_acc": 0.7921760391198044,
+      "top1_acc_ci95": [
+        0.768577765100944,
+        0.8139504822381125
+      ],
+      "top1_acc_weighted_by_n_studies": 0.8636736928551875,
+      "tau": 0.25,
+      "greedy_precision": 0.8893129770992366,
+      "greedy_recall": 0.7595762021189894,
+      "greedy_recall_ci95": [
+        0.7348780611753927,
+        0.7826540079389432
+      ],
+      "top1_ece": 0.0369458851091958,
+      "mean_top1_prob": 0.7782402228085615,
+      "dictionary_exact_hit_rate": 0.537082314588427,
+      "by_category": {
+        "other": {
+          "n": 952,
+          "top1_acc": 0.7741596638655462
+        },
+        "stereo_or_ion": {
+          "n": 156,
+          "top1_acc": 0.9230769230769231
+        },
+        "lipid_other": {
+          "n": 71,
+          "top1_acc": 0.6901408450704225
+        },
+        "abbreviation": {
+          "n": 45,
+          "top1_acc": 0.8888888888888888
+        },
+        "lipid_shorthand": {
+          "n": 3,
+          "top1_acc": 0.6666666666666666
+        }
+      },
+      "id_not_in_recon": {
+        "n": 1000,
+        "matched_at_tau": 155
+      },
+      "errors_file": "data/real/errors_chebi_off.csv"
+    }
+  }
+}

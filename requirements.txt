@@ -1,0 +1,9 @@
+# Plain-to-Recon: tested with Python 3.14 on Linux (RTX 5080, CUDA 13.2). A GPU is optional: use --device cpu.
+# Install:  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+torch==2.16.0
+transformers==5.27.1
+huggingface_hub==2.8.0
+numpy==2.5.5
+
+# Only for the historical ONNX INT8 experiment (scripts/experiments/eval_stage2_e2e.py):
+# onnxruntime==1.32.0

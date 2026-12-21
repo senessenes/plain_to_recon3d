@@ -2,6 +2,21 @@
 
 Sadece **bileşik adı** verildiğinde (moleküler formül, kütle veya dış veritabanı ID'si olmadan) ilgili bileşiğin **Recon3D** metabolik ağındaki en olası karşılığını bulan, son kullanıcı bilgisayarlarında lokal olarak çalışabilecek şekilde tasarlanmış 3 aşamalı uzlaştırma (reconciliation) prototipi ve deney raporu.
 
+## Kurulum
+
+Python 3.14 ile test edildi. GPU isteğe bağlı; GPU yoksa komutlara `--device cpu` ekleyin.
+
+```bash
+git clone https://github.com/senessenes/plain_to_recon3d.git
+cd plain_to_recon3d
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/hf auth login     # private model deposu için, bir kez
+```
+
+- Sadece CPU ile çalışacaksanız, daha küçük olan CPU sürümü torch'u önce kurabilirsiniz: `.venv/bin/pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu`.
+- Model ağırlıkları (~420 MB CE + ~420 MB SapBERT) ilk çalıştırmada indirilir.
+
 ## Hızlı Kullanım (`reconcile.py`)
 
 **Modeller:** Model ağırlıkları git deposunda değil.
@@ -483,6 +498,7 @@ Kökte yalnızca giriş noktası (`reconcile.py`) ve README bulunur. Kütüphane
 plain_to_recon/                        (proje kökü)
 ├── reconcile.py                       # Çıkarım giriş noktası (CLI + Reconciler kütüphane sınıfı)
 ├── README.md
+├── requirements.txt                 # Sabitlenmiş bağımlılıklar (torch, transformers, huggingface_hub, numpy)
 ├── plain_to_recon/                    # Kütüphane
 │   ├── paths.py                       # Proje kökü (data/, models/, results/, curation/)
 │   ├── recon_loader.py                # Recon3D yükleme, kompartman tekilleştirme, isim temizleme

@@ -15,11 +15,14 @@ from transformers import AutoModel, AutoTokenizer
 from plain_to_recon.recon_loader import ReconMetabolite
 
 _LOCAL_SAPBERT = ROOT / "models" / "sapbert"
-DEFAULT_MODEL = (
-    str(_LOCAL_SAPBERT)
-    if _LOCAL_SAPBERT.exists()
-    else "cambridgeltl/SapBERT-from-PubMedBERT-fulltext"
-)
+SAPBERT_HUB = "cambridgeltl/SapBERT-from-PubMedBERT-fulltext"
+SAPBERT_REVISION = "090663c3ae57bf35ffe4d0d468a2a88d03051a4d"  # the commit models/sapbert was downloaded from
+DEFAULT_MODEL = str(_LOCAL_SAPBERT) if _LOCAL_SAPBERT.exists() else SAPBERT_HUB
+
+
+def model_key(model_name: str) -> str:
+    """Cache-fingerprint name of a model: the local SapBERT copy and its hub commit are the same model."""
+    return "sapbert" if model_name == SAPBERT_HUB else Path(model_name).name
 
 
 @dataclass
@@ -44,15 +47,16 @@ class SapBERTRetriever:
         self.model_name = model_name
         self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
 
-        self.tokenizer = AutoTokenizer.from_pretrained(model_name)
-        self.model = AutoModel.from_pretrained(model_name).to(self.device)
+        revision = {"revision": SAPBERT_REVISION} if model_name == SAPBERT_HUB else {}
+        self.tokenizer = AutoTokenizer.from_pretrained(model_name, **revision)
+        self.model = AutoModel.from_pretrained(model_name, **revision).to(self.device)
         self.model.eval()
 
         texts = [m.clean_name or m.name for m in metabolites]
         # The cache is valid only for exactly these texts and this model: a row-count check
         # alone silently reuses stale vectors after a change in name cleaning.
         fingerprint = hashlib.sha1(
-            "\x1f".join([Path(model_name).name, *texts]).encode("utf-8")
+            "\x1f".join([model_key(model_name), *texts]).encode("utf-8")
         ).hexdigest()
 
         cache = Path(cache_path) if cache_path else None

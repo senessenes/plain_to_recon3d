@@ -1,0 +1,402 @@
+[
+ {
+  "set": "holdout",
+  "method": "Metabolitics local",
+  "n": 434,
+  "given": 295,
+  "wrong": 9,
+  "wrong_names": [
+   [
+    "(6R)-L-erythro-6,7-dihydrobiopterin",
+    "dhbpt",
+    "CE2705"
+   ],
+   [
+    "2-keto-4-methylthiobutyric acid",
+    "4mtob",
+    "2kmb"
+   ],
+   [
+    "Ala-Ala",
+    "alaala",
+    "trypta"
+   ],
+   [
+    "CA",
+    "ca2",
+    "cholate"
+   ],
+   [
+    "Chenodeoxycholoyl-CoA",
+    "dgcholcoa",
+    "dcholcoa"
+   ],
+   [
+    "DCA",
+    "dca",
+    "dchac"
+   ],
+   [
+    "Retinal",
+    "retinal_cis_13",
+    "retinal"
+   ],
+   [
+    "Tagatose",
+    "fru",
+    "tag__D"
+   ],
+   [
+    "Zymosterol intermediate 2",
+    "zym_int2",
+    "zymst"
+   ]
+  ]
+ },
+ {
+  "set": "holdout",
+  "method": "Metabolitics RefMet",
+  "n": 434,
+  "given": 74,
+  "wrong": 12,
+  "wrong_names": [
+   [
+    "(N(1) + N(8))-acetylspermidine",
+    "asn__L",
+    "n8aspmd"
+   ],
+   [
+    "3-(4-hydroxyphenyl)lactate (HPLA)",
+    "3m4hpga",
+    "34hpl"
+   ],
+   [
+    "4-Aminobutyric acid(GABA)",
+    "val__L",
+    "4abut"
+   ],
+   [
+    "4-hydroxy-proline",
+    "5a2opntn",
+    "4hpro_LT"
+   ],
+   [
+    "adenosine 3',5'-cyclic monophosphate (cAMP)",
+    "damp",
+    "camp"
+   ],
+   [
+    "Alpha-Amino isobutyric acid",
+    "C02356",
+    "3aib"
+   ],
+   [
+    "cyano-alanine",
+    "56dura",
+    "HC00955"
+   ],
+   [
+    "D-Tyrosine",
+    "3meacmp",
+    "tyr__L"
+   ],
+   [
+    "DL-Glutamine",
+    "gln__L",
+    "glu__L"
+   ],
+   [
+    "Ile-Pro",
+    "leupro",
+    "duri"
+   ],
+   [
+    "L(-)-Glutathione",
+    "gthrd",
+    "gthox"
+   ],
+   [
+    "L-Gulonic gamma-lactone",
+    "HC01440",
+    "gullac"
+   ]
+  ]
+ },
+ {
+  "set": "holdout",
+  "method": "Metabolitics all",
+  "n": 434,
+  "given": 369,
+  "wrong": 21,
+  "wrong_names": [
+   [
+    "(6R)-L-erythro-6,7-dihydrobiopterin",
+    "dhbpt",
+    "CE2705"
+   ],
+   [
+    "(N(1) + N(8))-acetylspermidine",
+    "asn__L",
+    "n8aspmd"
+   ],
+   [
+    "2-keto-4-methylthiobutyric acid",
+    "4mtob",
+    "2kmb"
+   ],
+   [
+    "3-(4-hydroxyphenyl)lactate (HPLA)",
+    "3m4hpga",
+    "34hpl"
+   ],
+   [
+    "4-Aminobutyric acid(GABA)",
+    "val__L",
+    "4abut"
+   ],
+   [
+    "4-hydroxy-proline",
+    "5a2opntn",
+    "4hpro_LT"
+   ],
+   [
+    "adenosine 3',5'-cyclic monophosphate (cAMP)",
+    "damp",
+    "camp"
+   ],
+   [
+    "Ala-Ala",
+    "alaala",
+    "trypta"
+   ],
+   [
+    "Alpha-Amino isobutyric acid",
+    "C02356",
+    "3aib"
+   ],
+   [
+    "CA",
+    "ca2",
+    "cholate"
+   ],
+   [
+    "Chenodeoxycholoyl-CoA",
+    "dgcholcoa",
+    "dcholcoa"
+   ],
+   [
+    "cyano-alanine",
+    "56dura",
+    "HC00955"
+   ],
+   [
+    "D-Tyrosine",
+    "3meacmp",
+    "tyr__L"
+   ],
+   [
+    "DCA",
+    "dca",
+    "dchac"
+   ],
+   [
+    "DL-Glutamine",
+    "gln__L",
+    "glu__L"
+   ],
+   [
+    "Ile-Pro",
+    "leupro",
+    "duri"
+   ],
+   [
+    "L(-)-Glutathione",
+    "gthrd",
+    "gthox"
+   ],
+   [
+    "L-Gulonic gamma-lactone",
+    "HC01440",
+    "gullac"
+   ],
+   [
+    "Retinal",
+    "retinal_cis_13",
+    "retinal"
+   ],
+   [
+    "Tagatose",
+    "fru",
+    "tag__D"
+   ],
+   [
+    "Zymosterol intermediate 2",
+    "zym_int2",
+    "zymst"
+   ]
+  ]
+ },
+ {
+  "set": "holdout",
+  "method": "ours AUTO",
+  "n": 434,
+  "given": 312,
+  "wrong": 3,
+  "wrong_names": [
+   [
+    "DL-Glutamine",
+    "gln__L",
+    "glu__L"
+   ],
+   [
+    "L(-)-Glutathione",
+    "gthrd",
+    "gthox"
+   ],
+   [
+    "Zymosterol intermediate 2",
+    "zym_int2",
+    "zymst"
+   ]
+  ]
+ },
+ {
+  "set": "holdout",
+  "method": "ours AUTO+REVIEW",
+  "n": 434,
+  "given": 398,
+  "wrong": 26,
+  "wrong_names": [
+   [
+    "3-Creatinine",
+    "crtn",
+    "creat"
+   ],
+   [
+    "3-Indoleacetic acid",
+    "CE1918",
+    "ind3ac"
+   ],
+   [
+    "Adenosine-3'-5'-diphosphate",
+    "adp",
+    "pap"
+   ],
+   [
+    "Ala-Ala",
+    "alaala",
+    "trypta"
+   ],
+   [
+    "CA",
+    "ca2",
+    "cholate"
+   ],
+   [
+    "Caproic acid",
+    "caproic",
+    "hxa"
+   ],
+   [
+    "DCA",
+    "dca",
+    "dchac"
+   ],
+   [
+    "DL-Glutamine",
+    "gln__L",
+    "glu__L"
+   ],
+   [
+    "Dl-Glyceric Acid",
+    "glyc__S",
+    "glyc__R"
+   ],
+   [
+    "Galactose-uridine-5'-diphosphate",
+    "udp",
+    "udpgal"
+   ],
+   [
+    "Glycerophosphate(2)",
+    "glyc2p",
+    "glyc3p"
+   ],
+   [
+    "His-Lys",
+    "hishislys",
+    "gsn"
+   ],
+   [
+    "Hydroxidodioxidosulfidosulfate",
+    "HC01501",
+    "tsul"
+   ],
+   [
+    "L(-)-Glutathione",
+    "gthrd",
+    "gthox"
+   ],
+   [
+    "Mevalonate-PP",
+    "mev__R",
+    "5dpmev"
+   ],
+   [
+    "Myo-Inositol, 1,3,4,5,6-pentakis-O-(trimethylsilyl)-, bis(trimethylsilyl) phosphate",
+    "mi4p__D",
+    "inost"
+   ],
+   [
+    "NIACIN",
+    "ncam",
+    "nac"
+   ],
+   [
+    "Nicotinamide ribotide",
+    "rnam",
+    "nmn"
+   ],
+   [
+    "Nicotinic acid adenine dinucleotide (NAAD)",
+    "nad",
+    "dnad"
+   ],
+   [
+    "Ortho-Hydroxyphenylacetic acid",
+    "4hphac",
+    "2hyoxplac"
+   ],
+   [
+    "Phosphoadenosine phosphosulfate",
+    "aps",
+    "paps"
+   ],
+   [
+    "S-methyl-5-thio-D-ribulose 1-phosphate(2-)",
+    "5mdr1p",
+    "5mdru1p"
+   ],
+   [
+    "TAURODEHYDROCHOLATE",
+    "tdechola",
+    "acnam"
+   ],
+   [
+    "TCDCA",
+    "HC02195",
+    "tdchola"
+   ],
+   [
+    "UDCA",
+    "HC02196",
+    "HC02194"
+   ],
+   [
+    "Zymosterol intermediate 2",
+    "zym_int2",
+    "zymst"
+   ]
+  ]
+ }
+]

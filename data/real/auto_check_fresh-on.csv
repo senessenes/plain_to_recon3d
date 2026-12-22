@@ -1,0 +1,221 @@
+set,regime,rule,kind,query,base_id,recon_name,probability,source,label_ids,label_names,database_identifier
+fresh,on,probability,wrong_id,L-Fucose-1P,fuc1p__L,L-Fucose 1-phosphate,0.868,model,fuc__L,L-Fucose,HMDB0062489
+fresh,on,probability,wrong_id,Malonyl-Carnitin,HC10859,Malonyl-Carnitin,0.998,model,crn,L-Carnitine,HMDB0062496
+fresh,on,probability,wrong_id,N-acetyl-seryl-aspartate,CE5868,N-acetyl-seryl-aspartate,0.995,model,asp__L,L-Aspartate,HMDB0062501
+fresh,on,probability,no_recon_id,Cysteinyl-Histidine,lyscyshis,Lysyl-Cysteinyl-Histidine,0.981,model,,,CHEBI:157807
+fresh,on,probability,no_recon_id,"D-Glucurono-6,3-lactone",glac,"D-glucurono-6,3-lactone",1.000,model,,,CHEBI:18268|HMDB0006355
+fresh,on,probability,no_recon_id,1-myristoylglycerophosphocholine,pcholmyr_hs,1-Myristoylglycerophosphocholine,0.999,model,,,CHEBI:64483
+fresh,on,probability,no_recon_id,Ppa,ppa,Propionate (n-C3:0),0.923,model,,,HMDB0012283
+fresh,on,probability,no_recon_id,N-Acetyl-5-methoxykynuramine,fna5moxam,Formyl-N-acetyl-5-methoxykynurenamine,0.966,model,,,HMDB0062497
+fresh,on,probability,no_recon_id,"Anandamide (22:6, n-3)",C11695,Anandamide,0.997,model,,,CHEBI:85252
+fresh,on,probability,no_recon_id,N-acetyl-D-glucosamine 1-phosphate (GlcNAc-1P),acgam1p,N-Acetyl-D-glucosamine 1-phosphate,0.988,model,,,CHEBI:21519
+fresh,on,probability,no_recon_id,N-Methylpyridinium,1mncam,1 Methylnicotinamide C7H9N2O,0.655,model,,,HMDB0240545
+fresh,on,probability,no_recon_id,Retinoyl b-glucuronide,retnglc,Retinoyl glucuronide,0.980,model,,,CHEBI:177249
+fresh,on,probability,no_recon_id,beta-Glucose,glc__D,D-Glucose,0.992,model,,,CHEBI:15903
+fresh,on,probability,no_recon_id,vanillactate,vanillac,Vanil-Lactate,0.880,model,,,CHEBI:88526
+fresh,on,probability,no_recon_id,"3-(3,5-Di-tert-butyl-4-hydroxyphenyl)propionic acid",3hpppn,3-(3-hydroxy-phenyl)propionate,0.805,model,,,HMDB0245577
+fresh,on,probability,no_recon_id,N-Acetyl-isoleucine,acile__L,Acetyl Isoleucine (Chemspider Id: 9964364),0.997,model,,,CHEBI:84056
+fresh,on,probability,no_recon_id,Chitobiose,HC00822,Chitobiose,1.000,model,,,HMDB0003556
+fresh,on,probability,no_recon_id,1-myristoylglycerol (14:0),pe14_hs,1-Myristoylglycerophosphoethanolamine (C14:0 Pe),0.628,model,,,CHEBI:75536
+fresh,on,probability,no_recon_id,L-Ribulose 5-phosphate,ru5p__D,D-Ribulose 5-phosphate,0.921,model,,,CHEBI:17666
+fresh,on,probability,no_recon_id,Azelaic acid,C08261,Azelaic acid; nonanedioic acid,0.964,model,,,CHEBI:48131|HMDB0000784
+fresh,on,probability,no_recon_id,cholesteryl sulfate,chsterols,Cholesterol sulfate,0.985,model,,,HMDB0000653
+fresh,on,probability,no_recon_id,tyramine sulfate,tymsf,Tyramine O-sulfate,0.995,model,,,CHEBI:133530
+fresh,on,probability,no_recon_id,3-Hydroxyisovalerylcarnitine,3ivcrn,3-Hydroxy-Isovaleryl Carnitine,0.850,model,,,HMDB0061189
+fresh,on,probability,no_recon_id,"Glucose-1,6-bisphosphate",M01966,"D-Glucose 1,6-Bisphosphate",0.999,model,,,CHEBI:18148
+fresh,on,probability,no_recon_id,2-Keto-3-deoxy-D-glycero-D-galacto-nononate 9-phosphate,kdnp,2-keto-3-deoxy-D-glycero-D-galactononic acid 9-phosphate,0.923,model,,,CHEBI:131589
+fresh,on,probability,no_recon_id,Cysteinyldopa,CE1261,5-S-Cysteinyldopa,0.698,model,,,CHEBI:81392
+fresh,on,probability,no_recon_id,PE-NMe(O-16:0/O-16:0),M02686,Pe-Nme-Ld-Pool,0.759,model,,,CHEBI:188339
+fresh,on,probability,no_recon_id,linolenate (18:3n3 or 3n6),lnlnca,"Alpha-Linolenic acid, C18:3, n-3",0.967,model,,,CHEBI:28661
+fresh,on,probability,no_recon_id,Tridecanoic acid (FFA(13:0)),M03051,Tridecanoic Acid,0.979,model,,,CHEBI:5738
+fresh,on,probability,no_recon_id,nonadecanoate (19:0),M02613,Nonadecanoic Acid,0.983,model,,,CHEBI:39246
+fresh,on,probability,no_recon_id,Allantoate,alltn,Allantoin,0.857,model,,,CHEBI:30837
+fresh,on,probability,no_recon_id,GPCho(18:3/18:3),g3pc,Sn-Glycero-3-phosphocholine,0.660,model,,,HMDB0008172
+fresh,on,probability,no_recon_id,Tyrosyl-Asparagine,cystyrasn,Cystyl-Tyrosyl-Asparagine,0.972,model,,,HMDB0029100
+fresh,on,probability,no_recon_id,Ursolic acid,HC02194,Ursodeoxycholate,0.933,model,,,HMDB0002395
+fresh,on,probability,no_recon_id,phenyllactate (PLA),phlac,Phenyllactate,0.990,model,,,CHEBI:25998
+fresh,on,probability,no_recon_id,docosahexaenoylcholine,pcholdoc_hs,1-Docosahexaenoylglycerophosphocholine,0.884,model,,,CHEBI:232915
+fresh,on,probability,no_recon_id,dihomo-linoleate (20:2n6),dlnlcg,Dihomo-gamma-linolenic acid (n-6),0.778,model,,,CHEBI:88670
+fresh,on,probability,no_recon_id,N-Acetyl-D-glucosamine 1-phosphate,acgam1p,N-Acetyl-D-glucosamine 1-phosphate,0.994,model,,,CHEBI:21519
+fresh,on,probability,no_recon_id,Alpha-linolenyl carnitine,lnlncacrn,Alpha-linolenyl carnitine,1.000,model,,,HMDB0006319
+fresh,on,probability,no_recon_id,11(E)-Eicosenoic Acid,CE2510,11-cis-eicosenoate,0.992,model,,,CHEBI:187039
+fresh,on,probability,no_recon_id,Nonadecanoic aci,M02613,Nonadecanoic Acid,0.712,model,,,CHEBI:39246
+fresh,on,probability,no_recon_id,PHENYLACETYL-GLUTAMINE,pheacgln,Alpha-N-Phenylacetyl-L-glutamine,0.986,model,,,CHEBI:17884
+fresh,on,probability,no_recon_id,Histidinyl-Tryptophan,histrphis,Histidyl-Tryptophanyl-Histidine,0.907,model,,,HMDB0304782
+fresh,on,probability,no_recon_id,glycodeoxycholate,M01989,Glycodeoxycholic Acid,0.998,model,,,CHEBI:27471|CHEBI:5465
+fresh,on,probability,no_recon_id,5-HYDROXY-L-TRYPTOPHAN,5htrp,5-Hydroxy-L-tryptophan,0.999,model,,,CHEBI:17780
+fresh,on,probability,no_recon_id,ethylmalonate,ethmalac,Ethylmalonic Acid,0.999,model,,,CHEBI:741548
+fresh,on,probability,no_recon_id,Histidylaspartic acid,hisasp,Histidyl-Aspartate,0.944,model,,,HMDB0028881
+fresh,on,probability,no_recon_id,Tetracosahexaenic acid,tethex3,"Tetracosahexaenoic acid, n-3",0.793,model,,,HMDB0258879
+fresh,on,probability,no_recon_id,"1-(1-Naphthylmethyl)-1,2,3,4-tetrahydroisoquinoline-6,7-diol",CE2172,"6,7-dihydroxy-1,2,3,4-tetrahydroisoquinoline",0.721,model,,,HMDB0244547
+fresh,on,probability,no_recon_id,3-(4-Fluorobenzoyl)propionic acid,3hpppn,3-(3-hydroxy-phenyl)propionate,0.616,model,,,HMDB0245781
+fresh,on,probability,no_recon_id,Testosterone,tststerone,Tststerone c,0.967,model,,,CHEBI:17347|HMDB0000234|HMDB0242698
+fresh,on,probability,no_recon_id,SM(d18:0/24:1(15Z)(OH)),sphmyln180241_hs,"Sm (D18:0/24:1), Sphingomyelin",0.842,model,,,HMDB0013469
+fresh,on,probability,no_recon_id,beta-Hydroxy butyric acid,4ohbut,4-Hydroxy-Butyrate,0.603,model,,,CHEBI:20067
+fresh,on,probability,no_recon_id,heme O,pheme,Protoheme C34H30FeN4O4,0.622,model,,,HMDB0001162
+fresh,on,probability,no_recon_id,gamma-glutamylmethionine,glumet,Glutamyl-Methionine,0.969,model,,,CHEBI:82965|HMDB0034367
+fresh,on,probability,no_recon_id,alpha-glutamylglutamate,gluglu,Glutamyl-Glutamate,0.933,model,,,HMDB0028818
+fresh,on,probability,no_recon_id,isobutyrylcarnitine,c4crn,Butyryl carnitine,0.679,model,,,CHEBI:73017|HMDB0000736
+fresh,on,probability,no_recon_id,Threonylarginine,thrthrarg,Threonyl-Threonyl-Arginine,0.948,model,,,HMDB0029055
+fresh,on,probability,no_recon_id,L-Fructose,fru,D-Fructose,0.867,model,,,HMDB0000660
+fresh,on,probability,no_recon_id,Histidylglutamic acid,hisglu,Histidyl-Glutamate,0.898,model,,,HMDB0028884
+fresh,on,probability,no_recon_id,5-methoxytryptamine,CE6205,5-methoxytryptophol,0.854,model,,,CHEBI:2089|HMDB0004095
+fresh,on,probability,no_recon_id,Sebacate,sebacid,Sebacicacid,0.607,model,,,CHEBI:41865
+fresh,on,probability,no_recon_id,Quinoline-4-carboxylic acid,quln,Quinolinate,0.719,model,,,HMDB0257047
+fresh,on,probability,no_recon_id,Aspartyl-Valine,aspvalasn,Aspartyl-Valyl-Asparagine,0.709,model,,,HMDB0028766
+fresh,on,probability,no_recon_id,Nonadecenoic acid (FFA(19:1)),M02613,Nonadecanoic Acid,0.902,model,,,CHEBI:5738
+fresh,on,probability,no_recon_id,L-beta-aspartyl-L-phenylalanine,cysaspphe,Cystyl-Aspartyl-Phenylalanine,0.895,model,,,HMDB0011167
+fresh,on,probability,no_recon_id,"5beta-Androstane-3,17-dione",andrstandn,"5alpha-androstane-3,17-dione",0.910,model,,,HMDB0003769
+fresh,on,probability,no_recon_id,glutarylcarnitine (C5),c5dc,Glutaryl Carnitine,0.986,model,,,CHEBI:73040
+fresh,on,probability,no_recon_id,5-hydroxyhexanoate,5ohhexa,5-Hydroxyhexanoic Acid,1.000,model,,,CHEBI:131434
+fresh,on,probability,no_recon_id,linoleate (18:2n6),lnlc,Linoleic acid (all cis C18:2) n-6,0.981,model,,,CHEBI:75108
+fresh,on,probability,no_recon_id,"S-(1,2-Dichlorovinyl)glutathione",HC02121,S-(hydroxymethyl)glutathione(1-),0.734,model,,,CHEBI:34957
+fresh,on,probability,no_recon_id,D-Ornithine hydrochloride,orn__D,D-Ornithine,0.971,model,,,CHEBI:4221
+fresh,on,probability,no_recon_id,Capric acid (FFA(10:0)),dca,Decanoate (n-C10:0),0.930,model,,,CHEBI:5738
+fresh,on,probability,no_recon_id,pregnenolone sulfate,prgnlones,Pregnenolone sulfate,0.994,model,,,CHEBI:133000|CHEBI:35420|HMDB0000774
+fresh,on,probability,no_recon_id,"(2R,3R)-2-Aminooctadecane-1,3-diol",sphgn,Sphinganine C18H40NO2,0.682,model,,,HMDB0242634
+fresh,on,probability,no_recon_id,N-Acetylaspartylglutamate (NAAG),acglu,N-Acetyl-L-glutamate,0.664,model,,,HMDB0001067
+fresh,on,probability,no_recon_id,Lysophosphatidylcholine(22:5),lpchol_hs,Lysophosphatidylcholine (homo sapiens),0.994,model,,,CHEBI:74349
+fresh,on,probability,no_recon_id,3-phenylpropionate (hydrocinnamate),3hpppn,3-(3-hydroxy-phenyl)propionate,0.755,model,,,CHEBI:28631
+fresh,on,probability,no_recon_id,Guanidoacetic acid,gudac,Guanidinoacetate,0.734,model,,,HMDB0000128
+fresh,on,probability,no_recon_id,1-palmitoylglycerol (16:0),magpalm_hs,1-Palmitoylglycerol,0.933,model,,,CHEBI:75542
+fresh,on,probability,no_recon_id,alpha-D-GalpNAc-(1->3)-beta-D-Galp-(1->4)-beta-D-Glcp,acngalacglcgalgluside_hs,(Gal)3 (Glc)1 (GlcNAc)1 (Cer)1,0.672,model,,,CHEBI:62336
+fresh,on,probability,no_recon_id,Palmitic acid (FFA(16:0)),hdca,Hexadecanoate (n-C16:0),0.916,model,,,CHEBI:5738
+fresh,on,probability,no_recon_id,N-hydroxy-L-tryptophan,5htrp,5-Hydroxy-L-tryptophan,0.983,model,,,CHEBI:47992|HMDB0255152
+fresh,on,probability,no_recon_id,Myristate,ttdca,Tetradecanoate (n-C14:0),0.987,model,,,CHEBI:28875
+fresh,on,probability,no_recon_id,alpha-Carboxyethyl hydroxychroman,CE1926,Gama-carboxyethyl-hydroxychroman,0.982,model,,,HMDB0257876
+fresh,on,probability,no_recon_id,Dihydrotestosterone,5adtststerone,5alpha-Dihydrotestosterone,0.741,model,,,CHEBI:85278
+fresh,on,probability,no_recon_id,Asn-Pro,asnmetpro,Asparaginyl-Methionyl-Proline,0.907,model,,,HMDB0028739
+fresh,on,probability,no_recon_id,3-HYDROXYKYNURENINE,hLkynr,3 Hydroxy L kynurenine C10H12N2O4,0.995,model,,,CHEBI:1547
+fresh,on,probability,no_recon_id,Phosphophosphinate,pa_hs,Phosphatidic acid (homo sapiens),0.608,model,,,CHEBI:29664
+fresh,on,probability,no_recon_id,Phenyllactic acid,phlac,Phenyllactate,0.999,model,,,HMDB0000563/HMDB0000748|HMDB0000779
+fresh,on,probability,no_recon_id,3-(Methylthio)propionic acid,3mtp,3 Methylthiopropionate C4H7O2S,0.997,model,,,HMDB0304155
+fresh,on,probability,no_recon_id,"19-Hydroxyandrost-4-ene-3,17-dione",and19one,"19-Hydroxyandrost-4-Ene-3,17-Dione",0.999,model,,,HMDB0003955
+fresh,on,probability,no_recon_id,Prolinamide,pro__L,L-Proline,0.649,model,,,CHEBI:21374
+fresh,on,probability,no_recon_id,"sphingomyelin (d17:2/16:0, d18:2/15:0)*",sphmyln_hs,Sphingomyelin (homo sapiens),0.617,model,,,CHEBI:85814
+fresh,on,probability,no_recon_id,1-O-(cis-9-Octadecenyl)-2-O-acetyl-sn-glycero-3-phosphocholine,paf_hs,1-alkyl 2-acteylglycerol 3-phosphocholine (homo sapiens),0.698,model,,,CHEBI:176503
+fresh,on,probability,no_recon_id,Biotinyl-5'-AMP,btamp,Biotinyl 5  AMP C20H27N7O9PS,1.000,model,,,CHEBI:3110
+fresh,on,probability,no_recon_id,N-Acetylaspartylglutamate,acglu,N-Acetyl-L-glutamate,0.795,model,,,CHEBI:191259
+fresh,on,probability,no_recon_id,"*Heptanoic acid, TMS",M02108,Heptylic Acid,0.850,model,,,CHEBI:45571
+fresh,on,probability,no_recon_id,(S)-beta-Tyrosine,tyr__L,L-Tyrosine,0.974,model,,,CHEBI:181384
+fresh,on,probability,no_recon_id,1-OLEOYL-RAC-GLYCEROL,magole_hs,1-Oleoylglycerol,0.953,model,,,CHEBI:75342
+fresh,on,probability,no_recon_id,Tyr-Glu,tyrglu,Tyrosyl-Glutamate,0.990,model,,,HMDB0029104
+fresh,on,probability,no_recon_id,Antipyrine,antipyrene,Antipyrene c,0.648,model,,,HMDB0015503
+fresh,on,probability,no_recon_id,3-hydroxytridecanoyl carnitine,3tdcrn,3-hydroxy-tetradecanoyl carnitine,0.736,model,,,HMDB0061639
+fresh,on,probability,no_recon_id,Udp-n-acetyl-d-galactosamine,udpacgal,UDP-N-acetyl-D-galactosamine,1.000,model,,,HMDB0006591
+fresh,on,probability,no_recon_id,Propionyl-L-carnitine,pcrn,Propionyl-carnitine,1.000,model,,,HMDB0000824
+fresh,on,probability,no_recon_id,triacylglycerol,tag_hs,Triacylglycerol (homo sapiens),1.000,model,,,CHEBI:17855
+fresh,on,probability,no_recon_id,xylose,xyl__D,D-Xylose,1.000,model,,,CHEBI:18222
+fresh,on,probability,no_recon_id,7alpha-hydroxycholest-4-en-3-one,xol7aone,7alpha-Hydroxycholest-4-en-3-one,0.992,model,,,CHEBI:17899
+fresh,on,probability,no_recon_id,D-GLUCONO-1.5-LACTONE,6pgl,"6-phospho-D-glucono-1,5-lactone",0.884,model,,,CHEBI:16217
+fresh,on,probability,no_recon_id,HDCA,hdca,Hexadecanoate (n-C16:0),0.943,model,,,HMDB0000733
+fresh,on,probability,no_recon_id,"ceramide (d18:1/20:0, d16:1/22:0, d20:1/18:0)*",crm_hs,Ceramide (homo sapiens),0.879,model,,,"HMDB0240684,HMDB0240682,HMDB0004951"
+fresh,on,probability,no_recon_id,Linoleic acid (FFA(18:2n6)),lnlc,Linoleic acid (all cis C18:2) n-6,0.990,model,,,CHEBI:5738
+fresh,on,probability,no_recon_id,O-octanoyl-R-carnitine,c8crn,Octanoyl carnitine,0.816,model,,,CHEBI:18102
+fresh,on,probability,no_recon_id,L-Histidyl-L-tyrosine,prohistyr,Prolyl-Histidyl-Tyrosine,0.888,model,,,HMDB0028897
+fresh,on,probability,no_recon_id,Uridine-diphosphate-n-acetylgalactosamine,udpacgal,UDP-N-acetyl-D-galactosamine,0.999,model,,,HMDB0000304|HMDB0060522
+fresh,on,probability,no_recon_id,cis-Vaccenic acid,vacc,Vaccenic acid,0.999,model,,,HMDB0240219
+fresh,on,probability,no_recon_id,Thr-Glu,thrglnglu,Threonyl-Glutaminyl-Glutamate,0.980,model,,,HMDB0029060
+fresh,on,probability,no_recon_id,N2-Succinyl-L-arginine,argsuc,N(omega)-(L-Arginino)succinate,0.663,model,,,CHEBI:17705
+fresh,on,probability,no_recon_id,lacto-N-fucopentaose III,fucgal14acglcgalgluside_hs,Lacto-N-fucopentaosyl III ceramide,0.849,model,,,CHEBI:61352
+fresh,on,probability,no_recon_id,Prolyl-Arginine,proproarg,Prolyl-Prolyl-Arginine,0.921,model,,,HMDB0029011
+fresh,on,probability,no_recon_id,Acetamide,ac,Acetate,0.777,model,,,CHEBI:27856
+fresh,on,probability,no_recon_id,13-cis-Retinoic acid,13_cis_retn,13-cis-retinoate,0.952,model,,,CHEBI:6067
+fresh,on,probability,no_recon_id,2-QUINOLINECARBOXYLIC ACID,kynate,4-Hydroxy-2-quinolinecarboxylic acid,0.978,model,,,CHEBI:1276|CHEBI:18386
+fresh,on,probability,no_recon_id,Ecgonine methyl ester,egme,Ecgonine methyl ester,1.000,model,,,CHEBI:31529
+fresh,on,probability,no_recon_id,Biliverdin IX,biliverd,Biliverdin cytosol,0.742,model,,,CHEBI:188102
+fresh,on,probability,no_recon_id,Dehydrodolichol diphosphate,dedoldp__L,"Dehydrodolichol diphosphate, human liver homolog",0.915,model,,,HMDB0060469
+fresh,on,probability,no_recon_id,1H-Indole-3-carboxaldehyde,id3acald,Indole 3 acetaldehyde C10H9NO,0.861,model,,,CHEBI:28238|HMDB0029737
+fresh,on,probability,no_recon_id,Bilirubin glucuronide,bilglcur,Bilirubin monoglucuronide,0.835,model,,,HMDB0010332
+fresh,on,probability,no_recon_id,"3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestanoate",thcholstoic,"3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestanoate",0.978,model,,,CHEBI:1698
+fresh,on,probability,no_recon_id,"19-Oxoandrost-4-ene-3,17-dione",and19one,"19-Hydroxyandrost-4-Ene-3,17-Dione",0.827,model,,,CHEBI:799
+fresh,on,probability,no_recon_id,Phosphatidylcholine(20:5/15:0),pchol_hs,Phosphatidylcholine (homo sapiens),0.848,model,,,HMDB0008494
+fresh,on,probability,no_recon_id,3-Hydroxyphenylpyruvic acid,34hpp,3-(4-Hydroxyphenyl)pyruvate,0.807,model,,,HMDB0011663
+fresh,on,probability,no_recon_id,Beta-Alanyl-L-histidine,alahisala,Alanyl-Histidyl-Alanine,0.685,model,,,HMDB0256117
+fresh,on,probability,no_recon_id,Arg-Gly,argglygly,Arginyl-Glycyl-Glycine,0.979,model,,,CHEBI:157792
+fresh,on,probability,no_recon_id,r-limonene,limnen,Limnen c,0.993,model,,,HMDB0257077
+fresh,on,probability,no_recon_id,Cervonyl carnitine,c226crn,Cervonyl carnitine,1.000,model,,,CHEBI:171116|HMDB0006510
+fresh,on,probability,no_recon_id,Val-Val-Val,valval,Valyl-Valine,0.813,model,,,CHEBI:125471
+fresh,on,probability,no_recon_id,Sedoheptulose 1-phosphate,s7p,Sedoheptulose 7-phosphate,0.964,model,,,HMDB0060509
+fresh,on,probability,no_recon_id,Hyocholic acid,hyochol,Hyocholic acid; gamma-Muricholate,0.886,model,,,CHEBI:81244|HMDB0000760|HMDB00760
+fresh,on,probability,no_recon_id,Androsterone (An),andrstrn,Andrstrn c,0.918,model,,,CHEBI:16032
+fresh,on,probability,no_recon_id,Glycochenodeoxycholic acid _mz414.29947@RT4.286min,gcdca3s,Glycochenodeoxycholic acid 3-sulfate,0.923,model,,,CHEBI:36274
+fresh,on,probability,no_recon_id,3-Hydroxy-L-phenylalanine,34dhphe,"3,4-Dihydroxy-L-phenylalanine",0.735,model,,,CHEBI:44303
+fresh,on,probability,no_recon_id,Ile-trp,trpiletrp,Tryptophanyl-Isoleucyl-Tryptophan,0.739,model,,,HMDB0028918
+fresh,on,probability,no_recon_id,1-Arachidonoyl-sn-glycero-3-phosphocholine,pcholar_hs,1-Arachidonoyl-Glycero-3-Phosphocholine,0.989,model,,,HMDB0010395
+fresh,on,probability,no_recon_id,GLYCOCHOLATE,gchola,Glycocholate,1.000,model,,,CHEBI:17687|CHEBI:29746|CHEBI:36252|CHEBI:5464|CHEBI:70856
+fresh,on,probability,no_recon_id,Midazolam,mdz,Midazolam,1.000,model,,,CHEBI:6931
+fresh,on,probability,no_recon_id,2S-hydroxyadipic acid,adpoh,2-Hydroxyadipic Acid,0.974,model,,,CHEBI:178680
+fresh,on,probability,no_recon_id,2-Deoxy-D-glucopyranose 6-phosphate,acgam6p,N-Acetyl-D-glucosamine 6-phosphate,0.704,model,,,HMDB0245098
+fresh,on,probability,no_recon_id,D-Ribo-phytosphingosine,phsphings,Phytosphingosine,0.645,model,,,HMDB0004610
+fresh,on,probability,no_recon_id,"*Lauric acid, TMS",ddca,Dodecanoate (n-C12:0),0.999,model,,,CHEBI:30805
+fresh,on,probability,no_recon_id,5-aminonicotinic acid,ncam,Nicotinamide,0.631,model,,,CHEBI:68578
+fresh,on,probability,no_recon_id,Asn-Phe,asntyrphe,Asparaginyl-Tyrosyl-Phenylalanine,0.850,model,,,HMDB0028738
+fresh,on,probability,no_recon_id,Methyl hippurate,CE2934,O-methylhippurate,0.981,model,,,HMDB0000859
+fresh,on,probability,no_recon_id,O-decanoyl-L-carnitine,c10crn,Decanoyl Carnitine,0.909,model,,,CHEBI:28717|HMDB0000651
+fresh,on,probability,no_recon_id,17a-Hydroxypregnenolone,17ahprgnlone,17alpha-Hydroxypregnenolone,0.877,model,,,CHEBI:28750
+fresh,on,probability,no_recon_id,methyl histidine,3mhis,3-Methylhistidine,0.665,model,,,CHEBI:137682|CHEBI:50601
+fresh,on,name check,wrong_id,Malonyl-Carnitin,HC10859,Malonyl-Carnitin,0.998,model,crn,L-Carnitine,HMDB0062496
+fresh,on,name check,wrong_id,N-acetyl-seryl-aspartate,CE5868,N-acetyl-seryl-aspartate,0.995,model,asp__L,L-Aspartate,HMDB0062501
+fresh,on,name check,no_recon_id,"D-Glucurono-6,3-lactone",glac,"D-glucurono-6,3-lactone",1.000,model,,,CHEBI:18268|HMDB0006355
+fresh,on,name check,no_recon_id,1-myristoylglycerophosphocholine,pcholmyr_hs,1-Myristoylglycerophosphocholine,0.999,model,,,CHEBI:64483
+fresh,on,name check,no_recon_id,vanillactate,vanillac,Vanil-Lactate,0.880,model,,,CHEBI:88526
+fresh,on,name check,no_recon_id,Chitobiose,HC00822,Chitobiose,1.000,model,,,HMDB0003556
+fresh,on,name check,no_recon_id,cholesteryl sulfate,chsterols,Cholesterol sulfate,0.985,model,,,HMDB0000653
+fresh,on,name check,no_recon_id,tyramine sulfate,tymsf,Tyramine O-sulfate,0.995,model,,,CHEBI:133530
+fresh,on,name check,no_recon_id,3-Hydroxyisovalerylcarnitine,3ivcrn,3-Hydroxy-Isovaleryl Carnitine,0.850,model,,,HMDB0061189
+fresh,on,name check,no_recon_id,"Glucose-1,6-bisphosphate",M01966,"D-Glucose 1,6-Bisphosphate",0.999,model,,,CHEBI:18148
+fresh,on,name check,no_recon_id,nonadecanoate (19:0),M02613,Nonadecanoic Acid,0.983,model,,,CHEBI:39246
+fresh,on,name check,no_recon_id,phenyllactate (PLA),phlac,Phenyllactate,0.990,model,,,CHEBI:25998
+fresh,on,name check,no_recon_id,22R-hydroxycholesterol,M00606,"Cholest-5-En-3Beta,22R-Diol",0.000,dictionary,,,CHEBI:67237
+fresh,on,name check,no_recon_id,N-Acetyl-D-glucosamine 1-phosphate,acgam1p,N-Acetyl-D-glucosamine 1-phosphate,0.994,model,,,CHEBI:21519
+fresh,on,name check,no_recon_id,Alpha-linolenyl carnitine,lnlncacrn,Alpha-linolenyl carnitine,1.000,model,,,HMDB0006319
+fresh,on,name check,no_recon_id,PHENYLACETYL-GLUTAMINE,pheacgln,Alpha-N-Phenylacetyl-L-glutamine,0.986,model,,,CHEBI:17884
+fresh,on,name check,no_recon_id,glycodeoxycholate,M01989,Glycodeoxycholic Acid,0.998,model,,,CHEBI:27471|CHEBI:5465
+fresh,on,name check,no_recon_id,5-HYDROXY-L-TRYPTOPHAN,5htrp,5-Hydroxy-L-tryptophan,0.999,model,,,CHEBI:17780
+fresh,on,name check,no_recon_id,ethylmalonate,ethmalac,Ethylmalonic Acid,0.999,model,,,CHEBI:741548
+fresh,on,name check,no_recon_id,Histidylaspartic acid,hisasp,Histidyl-Aspartate,0.944,model,,,HMDB0028881
+fresh,on,name check,no_recon_id,"PI(20:4(5Z,8Z,11Z,14Z)/0:0)",pailar_hs,1-Arachidonoylglycerophosphoinositol,0.000,dictionary,,,CHEBI:83053|HMDB0256523
+fresh,on,name check,no_recon_id,Testosterone,tststerone,Tststerone c,0.967,model,,,CHEBI:17347|HMDB0000234|HMDB0242698
+fresh,on,name check,no_recon_id,"LysoPC(20:4(5Z,8Z,11Z,14Z)/0:0)",pcholar_hs,1-Arachidonoyl-Glycero-3-Phosphocholine,0.000,dictionary,,,HMDB0010395
+fresh,on,name check,no_recon_id,"5,10 Methenyl tetrahydrofolate",methf,"5,10-Methenyltetrahydrofolate",0.734,model,,,CHEBI:12071
+fresh,on,name check,no_recon_id,Desoxycortone,11docrtstrn,11-Deoxycorticosterone,0.012,dictionary,,,CHEBI:16973|HMDB0000016
+fresh,on,name check,no_recon_id,Prostaglandin F2a,prostgf2,Prostaglandin F2alpha,0.233,dictionary,,,CHEBI:15553
+fresh,on,name check,no_recon_id,Histidylglutamic acid,hisglu,Histidyl-Glutamate,0.898,model,,,HMDB0028884
+fresh,on,name check,no_recon_id,glutarylcarnitine (C5),c5dc,Glutaryl Carnitine,0.986,model,,,CHEBI:73040
+fresh,on,name check,no_recon_id,5-hydroxyhexanoate,5ohhexa,5-Hydroxyhexanoic Acid,1.000,model,,,CHEBI:131434
+fresh,on,name check,no_recon_id,linoleate (18:2n6),lnlc,Linoleic acid (all cis C18:2) n-6,0.981,model,,,CHEBI:75108
+fresh,on,name check,no_recon_id,D-Ornithine hydrochloride,orn__D,D-Ornithine,0.971,model,,,CHEBI:4221
+fresh,on,name check,no_recon_id,pregnenolone sulfate,prgnlones,Pregnenolone sulfate,0.994,model,,,CHEBI:133000|CHEBI:35420|HMDB0000774
+fresh,on,name check,no_recon_id,4-hydroxybutyric acid (GHB),4ohbut,4-Hydroxy-Butyrate,0.883,model,,,CHEBI:30830
+fresh,on,name check,no_recon_id,Guanidoacetic acid,gudac,Guanidinoacetate,0.734,model,,,HMDB0000128
+fresh,on,name check,no_recon_id,1-palmitoylglycerol (16:0),magpalm_hs,1-Palmitoylglycerol,0.933,model,,,CHEBI:75542
+fresh,on,name check,no_recon_id,Myristate,ttdca,Tetradecanoate (n-C14:0),0.987,model,,,CHEBI:28875
+fresh,on,name check,no_recon_id,Dihydrotestosterone,5adtststerone,5alpha-Dihydrotestosterone,0.741,model,,,CHEBI:85278
+fresh,on,name check,no_recon_id,3-HYDROXYKYNURENINE,hLkynr,3 Hydroxy L kynurenine C10H12N2O4,0.995,model,,,CHEBI:1547
+fresh,on,name check,no_recon_id,Phenyllactic acid,phlac,Phenyllactate,0.999,model,,,HMDB0000563/HMDB0000748|HMDB0000779
+fresh,on,name check,no_recon_id,3-(Methylthio)propionic acid,3mtp,3 Methylthiopropionate C4H7O2S,0.997,model,,,HMDB0304155
+fresh,on,name check,no_recon_id,"19-Hydroxyandrost-4-ene-3,17-dione",and19one,"19-Hydroxyandrost-4-Ene-3,17-Dione",0.999,model,,,HMDB0003955
+fresh,on,name check,no_recon_id,Biotinyl-5'-AMP,btamp,Biotinyl 5  AMP C20H27N7O9PS,1.000,model,,,CHEBI:3110
+fresh,on,name check,no_recon_id,"*Heptanoic acid, TMS",M02108,Heptylic Acid,0.850,model,,,CHEBI:45571
+fresh,on,name check,no_recon_id,1-OLEOYL-RAC-GLYCEROL,magole_hs,1-Oleoylglycerol,0.953,model,,,CHEBI:75342
+fresh,on,name check,no_recon_id,Tyr-Glu,tyrglu,Tyrosyl-Glutamate,0.990,model,,,HMDB0029104
+fresh,on,name check,no_recon_id,Udp-n-acetyl-d-galactosamine,udpacgal,UDP-N-acetyl-D-galactosamine,1.000,model,,,HMDB0006591
+fresh,on,name check,no_recon_id,Propionyl-L-carnitine,pcrn,Propionyl-carnitine,1.000,model,,,HMDB0000824
+fresh,on,name check,no_recon_id,triacylglycerol,tag_hs,Triacylglycerol (homo sapiens),1.000,model,,,CHEBI:17855
+fresh,on,name check,no_recon_id,xylose,xyl__D,D-Xylose,1.000,model,,,CHEBI:18222
+fresh,on,name check,no_recon_id,7alpha-hydroxycholest-4-en-3-one,xol7aone,7alpha-Hydroxycholest-4-en-3-one,0.992,model,,,CHEBI:17899
+fresh,on,name check,no_recon_id,O-octanoyl-R-carnitine,c8crn,Octanoyl carnitine,0.816,model,,,CHEBI:18102
+fresh,on,name check,no_recon_id,Uridine-diphosphate-n-acetylgalactosamine,udpacgal,UDP-N-acetyl-D-galactosamine,0.999,model,,,HMDB0000304|HMDB0060522
+fresh,on,name check,no_recon_id,13-cis-Retinoic acid,13_cis_retn,13-cis-retinoate,0.952,model,,,CHEBI:6067
+fresh,on,name check,no_recon_id,Ecgonine methyl ester,egme,Ecgonine methyl ester,1.000,model,,,CHEBI:31529
+fresh,on,name check,no_recon_id,Bilirubin glucuronide,bilglcur,Bilirubin monoglucuronide,0.835,model,,,HMDB0010332
+fresh,on,name check,no_recon_id,"3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestanoate",thcholstoic,"3alpha,7alpha,12alpha-Trihydroxy-5beta-cholestanoate",0.978,model,,,CHEBI:1698
+fresh,on,name check,no_recon_id,Beta-Alanyl-L-histidine,carn,L-Carnosine,0.000,dictionary,,,HMDB0256117
+fresh,on,name check,no_recon_id,r-limonene,limnen,Limnen c,0.993,model,,,HMDB0257077
+fresh,on,name check,no_recon_id,Cervonyl carnitine,c226crn,Cervonyl carnitine,1.000,model,,,CHEBI:171116|HMDB0006510
+fresh,on,name check,no_recon_id,Androsterone (An),andrstrn,Andrstrn c,0.918,model,,,CHEBI:16032
+fresh,on,name check,no_recon_id,GLYCOCHOLATE,gchola,Glycocholate,1.000,model,,,CHEBI:17687|CHEBI:29746|CHEBI:36252|CHEBI:5464|CHEBI:70856
+fresh,on,name check,no_recon_id,Midazolam,mdz,Midazolam,1.000,model,,,CHEBI:6931
+fresh,on,name check,no_recon_id,"*Lauric acid, TMS",ddca,Dodecanoate (n-C12:0),0.999,model,,,CHEBI:30805
+fresh,on,name check,no_recon_id,17a-Hydroxypregnenolone,17ahprgnlone,17alpha-Hydroxypregnenolone,0.877,model,,,CHEBI:28750

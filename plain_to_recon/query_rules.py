@@ -1,6 +1,7 @@
 """Rule-based query preprocessing for real-world metabolite names (applied in reconcile.Reconciler).
 
 1. clean_query: removes annotation noise that real metabolomics tables add to names
+   - damaged characters:         "2_3-..." -> "2,3-...", "2^-..." -> "2'-..." (input_filter.py)
    - instrument annotations:     "L-Glutamine _mz147.07608@RT1.688min" -> "L-Glutamine"
    - GC-MS derivatization:       "Glycine, 3TMS" -> "Glycine",
                                  "Butanoic acid, 4-[bis(trimethylsilyl)amino]-, trimethylsilyl ester"
@@ -18,6 +19,8 @@ measured on that set are optimistic.
 from __future__ import annotations
 
 import re
+
+from plain_to_recon.input_filter import repair_symbols
 
 # ---------------------------------------------------------------- instrument annotations
 _MZ_RT_RE = re.compile(
@@ -84,7 +87,7 @@ def _strip_derivatization(s: str) -> str:
 def clean_query(name: str) -> str:
     """Normalized-for-matching form of a raw metabolite name (falls back to the input)."""
     raw = (name or "").strip()
-    s = re.sub(r"^[*#]+\s*", "", raw)
+    s = repair_symbols(re.sub(r"^[*#]+\s*", "", raw))
     s = _MZ_RT_RE.sub("", s).strip(" _")
     if _DERIV_DETECT_RE.search(s):
         s = _strip_derivatization(s)

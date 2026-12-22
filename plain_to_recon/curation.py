@@ -1,7 +1,8 @@
 """Curator decisions: once a name has been decided, reconcile.py reuses the decision.
 
 Store: a TSV (default curation/decisions.tsv), one decision per line, later lines win:
-  name_key    normalized name (chem_normalizer.normalize_text of the name exactly as given)
+  name_key    the name with case and spacing unified; (+)/(-), primes and brackets are kept,
+              so a decision never spreads to a different compound with a similar name
   query       the name as it was written
   decision    a Recon3D base id, or NONE (the compound is not in Recon3D)
   note        free text (optional)
@@ -20,10 +21,10 @@ from __future__ import annotations
 from plain_to_recon.paths import ROOT
 
 import csv
+import re
 import time
+import unicodedata
 from pathlib import Path
-
-from plain_to_recon.chem_normalizer import normalize_text
 
 DEFAULT_STORE = ROOT / "curation" / "decisions.tsv"
 NONE = "NONE"
@@ -31,7 +32,7 @@ FIELDS = ["name_key", "query", "decision", "note", "decided_at"]
 
 
 def name_key(name: str) -> str:
-    return normalize_text(name or "")
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", name or "")).strip().casefold()
 
 
 class CurationStore:
@@ -41,8 +42,9 @@ class CurationStore:
         if self.path.exists():
             with self.path.open("r", encoding="utf-8", newline="") as f:
                 for row in csv.DictReader(f, delimiter="\t"):
-                    if row.get("name_key") and row.get("decision"):
-                        self.decisions[row["name_key"]] = row["decision"].strip()
+                    key = name_key(row.get("query") or row.get("name_key") or "")
+                    if key and row.get("decision"):
+                        self.decisions[key] = row["decision"].strip()
 
     def get(self, name: str) -> str | None:
         return self.decisions.get(name_key(name))

@@ -1,0 +1,32 @@
+{
+  "in_recon": {
+    "n": 732,
+    "before_proposal_rate": 0.08333333333333333,
+    "before_proposal_consistent": 0.819672131147541,
+    "before_any_label_in_top1": 0.5560109289617486,
+    "after_proposal_rate": 1.0,
+    "after_proposal_consistent": 0.8565573770491803,
+    "after_label_among_hits": 0.9740437158469946,
+    "after_mean_hits": 3.01775956284153,
+    "after_status": {
+      "AUTO": 0.0,
+      "REVIEW": 1.0,
+      "UNMATCHED": 0.0
+    }
+  },
+  "id_not_in_recon": {
+    "n": 300,
+    "before_proposal_rate": 0.016666666666666666,
+    "before_proposal_consistent": 0.0,
+    "before_any_label_in_top1": 0.0,
+    "after_proposal_rate": 0.31666666666666665,
+    "after_proposal_consistent": 0.0,
+    "after_label_among_hits": 0.0,
+    "after_mean_hits": 0.51,
+    "after_status": {
+      "AUTO": 0.0,
+      "REVIEW": 0.31666666666666665,
+      "UNMATCHED": 0.6833333333333333
+    }
+  }
+}

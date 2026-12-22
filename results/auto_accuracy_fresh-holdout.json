@@ -1,0 +1,28 @@
+[
+  {
+    "set": "fresh",
+    "regime": "holdout",
+    "rule": "probability",
+    "n": 188,
+    "auto": 143,
+    "auto_wrong": 7,
+    "auto_precision": 0.951048951048951,
+    "review": 24,
+    "unmatched": 21,
+    "out_n": 2000,
+    "out_auto": 151
+  },
+  {
+    "set": "fresh",
+    "regime": "holdout",
+    "rule": "name check",
+    "n": 188,
+    "auto": 87,
+    "auto_wrong": 2,
+    "auto_precision": 0.9770114942528736,
+    "review": 82,
+    "unmatched": 19,
+    "out_n": 2000,
+    "out_auto": 46
+  }
+]

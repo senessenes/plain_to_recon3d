@@ -72,6 +72,23 @@ def nucleotide_names(abbrev: str) -> list[str]:
     return out
 
 
+# Recon3D names that are only a vowel-less abbreviation, with no ChEBI link to any other name.
+# Each was read from the id and checked against the Recon3D formula.
+_ABBREVIATED = {
+    "crtsl": ["cortisol"],  # C21H30O5
+    "11docrtsl": ["11-deoxycortisol"],  # C21H30O4
+    "aldstrn": ["aldosterone"],  # C21H28O5
+    "prgstrn": ["progesterone"],  # C21H30O2
+    "tststerone": ["testosterone"],  # C19H28O2
+    "tststerones": ["testosterone sulfate"],  # C19H27O5S
+    "andrstrn": ["androsterone"],  # C19H30O2
+    "melatn": ["melatonin"],  # C13H16N2O2
+    "6hoxmelatn": ["6-hydroxymelatonin"],  # C13H16N2O3
+    "biocyt": ["biocytin"],  # C16H28N4O4S
+}
+
+
 def builtin_synonyms(clean_name: str) -> list[str]:
-    """Rule-generated synonyms for a Recon3D clean name (currently nucleotide abbreviations)."""
-    return nucleotide_names(clean_name)
+    """Rule-generated synonyms for a Recon3D clean name (nucleotides and abbreviated names)."""
+    key = re.sub(r"\s+c$", "", clean_name.strip()).lower()
+    return nucleotide_names(clean_name) + _ABBREVIATED.get(key, [])

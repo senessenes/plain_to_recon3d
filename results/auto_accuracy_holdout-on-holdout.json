@@ -1,0 +1,54 @@
+[
+  {
+    "set": "holdout",
+    "regime": "on",
+    "rule": "probability",
+    "n": 434,
+    "auto": 345,
+    "auto_wrong": 13,
+    "auto_precision": 0.9623188405797102,
+    "review": 48,
+    "unmatched": 41,
+    "out_n": 1000,
+    "out_auto": 71
+  },
+  {
+    "set": "holdout",
+    "regime": "on",
+    "rule": "name check",
+    "n": 434,
+    "auto": 312,
+    "auto_wrong": 3,
+    "auto_precision": 0.9903846153846154,
+    "review": 86,
+    "unmatched": 36,
+    "out_n": 1000,
+    "out_auto": 21
+  },
+  {
+    "set": "holdout",
+    "regime": "holdout",
+    "rule": "probability",
+    "n": 434,
+    "auto": 298,
+    "auto_wrong": 17,
+    "auto_precision": 0.9429530201342282,
+    "review": 75,
+    "unmatched": 61,
+    "out_n": 1000,
+    "out_auto": 69
+  },
+  {
+    "set": "holdout",
+    "regime": "holdout",
+    "rule": "name check",
+    "n": 434,
+    "auto": 183,
+    "auto_wrong": 5,
+    "auto_precision": 0.9726775956284153,
+    "review": 199,
+    "unmatched": 52,
+    "out_n": 1000,
+    "out_auto": 13
+  }
+]

@@ -17,3 +17,6 @@ data/kegg_compounds.tsv
 data/ce_train*.jsonl
 data/ce_val*.jsonl
 data/ce_listwise_*.jsonl
+
+# LibreOffice lock files
+.~lock.*#

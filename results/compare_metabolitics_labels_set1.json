@@ -1,0 +1,852 @@
+[
+ {
+  "set": "set1",
+  "method": "Metabolitics local",
+  "n": 1225,
+  "given": 941,
+  "wrong": 35,
+  "wrong_names": [
+   [
+    "3-(4-Hydroxyphenyl)pyruvate",
+    "phpyr",
+    "34hpp"
+   ],
+   [
+    "3-Hydroxy-L-kynurenine",
+    "Lkynr",
+    "hLkynr"
+   ],
+   [
+    "4-Methylthio-2-oxobutanoic acid",
+    "4mtob",
+    "2kmb"
+   ],
+   [
+    "Acetate",
+    "acgly",
+    "ac"
+   ],
+   [
+    "Acetic acid",
+    "acgly",
+    "ac"
+   ],
+   [
+    "Ala",
+    "lnlnca",
+    "ala__L"
+   ],
+   [
+    "alpha-lipoate",
+    "lipoate",
+    "lpam"
+   ],
+   [
+    "Aspartic acid",
+    "asp__D",
+    "asp__L"
+   ],
+   [
+    "CREATININE",
+    "crtn",
+    "creat"
+   ],
+   [
+    "DL-Alanine",
+    "ala__D",
+    "ala__L"
+   ],
+   [
+    "DL-Serine",
+    "ser__D",
+    "ser__L"
+   ],
+   [
+    "glycerol",
+    "glyc__S",
+    "glyc"
+   ],
+   [
+    "hexadecanoic acid",
+    "HC02020",
+    "hdca"
+   ],
+   [
+    "Hexanoic acid",
+    "c6crn",
+    "hxa"
+   ],
+   [
+    "homocarnosine",
+    "hmcarn",
+    "HC00576"
+   ],
+   [
+    "Homogentisic acid",
+    "34dhpha",
+    "hgentis"
+   ],
+   [
+    "L-CYSTINE",
+    "trdox",
+    "cysi__L"
+   ],
+   [
+    "L-ORNITHINE",
+    "orn__D",
+    "orn"
+   ],
+   [
+    "lactate",
+    "lac__D",
+    "lac__L"
+   ],
+   [
+    "Lactic acid",
+    "lac__D",
+    "lac__L"
+   ],
+   [
+    "Linoelaidic acid",
+    "lneldc",
+    "lnlc"
+   ],
+   [
+    "LINOLEATE",
+    "lneldc",
+    "lnlc"
+   ],
+   [
+    "Linoleic acid",
+    "lneldc",
+    "lnlc"
+   ],
+   [
+    "N-Acetyl-D-Glucosamine 6-Phosphate",
+    "acgam6p",
+    "acgam1p"
+   ],
+   [
+    "ornithine",
+    "orn__D",
+    "orn"
+   ],
+   [
+    "Pentitol",
+    "rbt",
+    "abt__D"
+   ],
+   [
+    "Propylene glycol",
+    "12ppd__S",
+    "12ppd__R"
+   ],
+   [
+    "Retinoate",
+    "CE1617",
+    "retn"
+   ],
+   [
+    "Retinol",
+    "retinol_cis_13",
+    "retinol"
+   ],
+   [
+    "RIBOFLAVIN",
+    "fmn",
+    "ribflv"
+   ],
+   [
+    "Thromboxane b2",
+    "txb2",
+    "HC02180"
+   ],
+   [
+    "Tretinoin",
+    "CE1617",
+    "retn"
+   ],
+   [
+    "TXB2",
+    "txb2",
+    "HC02180"
+   ],
+   [
+    "Vitamin A",
+    "retinol_cis_13",
+    "retinol"
+   ],
+   [
+    "Xylulose",
+    "xylu__D",
+    "xylu__L"
+   ]
+  ]
+ },
+ {
+  "set": "set1",
+  "method": "Metabolitics RefMet",
+  "n": 1225,
+  "given": 155,
+  "wrong": 28,
+  "wrong_names": [
+   [
+    "*Creatinine, 3TMS",
+    "crtn",
+    "creat"
+   ],
+   [
+    "*Hexadecanoic acid, TMS",
+    "hhxdcal",
+    "hdca"
+   ],
+   [
+    "2,4(1H,3H)-Pyrimidinedione, dihydro-1,3-bis(trimethylsilyl)-",
+    "ura",
+    "56dura"
+   ],
+   [
+    "[ST hydrox] 3alpha-hydroxy-5alpha-androstan-17-one 3-sulfate",
+    "CE6031",
+    "dheas"
+   ],
+   [
+    "[ST hydrox] 3beta-hydroxypregn-5-ene-20-one",
+    "C03681",
+    "prgnlone"
+   ],
+   [
+    "Acetic acid, [(trimethylsilyl)oxy]-, trimethylsilyl ester",
+    "ac",
+    "glyclt"
+   ],
+   [
+    "Aminobutyric acid",
+    "C02356",
+    "4abut"
+   ],
+   [
+    "Arabitol",
+    "abt__D",
+    "abt"
+   ],
+   [
+    "argininate",
+    "citr__L",
+    "arg__L"
+   ],
+   [
+    "Butanedioic acid, methylene-, bis(trimethylsilyl) ester",
+    "succ",
+    "itacon"
+   ],
+   [
+    "Butanedioic acid, oxo(trimethylsilyl)-, bis(trimethylsilyl) ester",
+    "succ",
+    "oaa"
+   ],
+   [
+    "Carnitine C14:0",
+    "M02973",
+    "ttdcrn"
+   ],
+   [
+    "Cholesterol, TMS",
+    "lthstrl",
+    "chsterol"
+   ],
+   [
+    "DL-4-hydroxyphenyllactic acid",
+    "3m4hpga",
+    "34hpl"
+   ],
+   [
+    "FFA(16:0)",
+    "hhxdcal",
+    "hdca"
+   ],
+   [
+    "Glycine, N-(2-methyl-1-oxopropyl)-, trimethylsilyl ester",
+    "gly",
+    "CE4969"
+   ],
+   [
+    "GULONIC ACID GAMMA-LACTONE",
+    "HC01440",
+    "gullac"
+   ],
+   [
+    "Hexanoic acid (Caproic acid)",
+    "caproic",
+    "hxa"
+   ],
+   [
+    "L-Arabinitol",
+    "abt__D",
+    "abt"
+   ],
+   [
+    "L-arabitol",
+    "abt__D",
+    "abt"
+   ],
+   [
+    "L-Proline, 1-(trimethylsilyl)-4-[(trimethylsilyl)oxy]-, trimethylsilyl ester, trans-",
+    "pro__L",
+    "4hpro_LT"
+   ],
+   [
+    "L-Proline, 5-oxo-1-(trimethylsilyl)-, trimethylsilyl ester",
+    "pro__L",
+    "5oxpro"
+   ],
+   [
+    "Myristoyl-carnitine",
+    "M02973",
+    "ttdcrn"
+   ],
+   [
+    "palmitate (16:0)",
+    "hhxdcal",
+    "hdca"
+   ],
+   [
+    "Palmitic acid, TMS",
+    "hhxdcal",
+    "hdca"
+   ],
+   [
+    "Phosphoric acid, 2-[bis(trimethylsilyl)amino]ethyl bis(trimethylsilyl) ester",
+    "pi",
+    "ethamp"
+   ],
+   [
+    "Propanoic acid, 2,3-bis[(trimethylsilyl)oxy]-, trimethylsilyl ester",
+    "lald__L",
+    "glyc__R"
+   ],
+   [
+    "Xylitol, 1,2,3,4,5-pentakis-O-(trimethylsilyl)-",
+    "abt__D",
+    "xylt"
+   ]
+  ]
+ },
+ {
+  "set": "set1",
+  "method": "Metabolitics all",
+  "n": 1225,
+  "given": 1096,
+  "wrong": 63,
+  "wrong_names": [
+   [
+    "*Creatinine, 3TMS",
+    "crtn",
+    "creat"
+   ],
+   [
+    "*Hexadecanoic acid, TMS",
+    "hhxdcal",
+    "hdca"
+   ],
+   [
+    "2,4(1H,3H)-Pyrimidinedione, dihydro-1,3-bis(trimethylsilyl)-",
+    "ura",
+    "56dura"
+   ],
+   [
+    "3-(4-Hydroxyphenyl)pyruvate",
+    "phpyr",
+    "34hpp"
+   ],
+   [
+    "3-Hydroxy-L-kynurenine",
+    "Lkynr",
+    "hLkynr"
+   ],
+   [
+    "4-Methylthio-2-oxobutanoic acid",
+    "4mtob",
+    "2kmb"
+   ],
+   [
+    "[ST hydrox] 3alpha-hydroxy-5alpha-androstan-17-one 3-sulfate",
+    "CE6031",
+    "dheas"
+   ],
+   [
+    "[ST hydrox] 3beta-hydroxypregn-5-ene-20-one",
+    "C03681",
+    "prgnlone"
+   ],
+   [
+    "Acetate",
+    "acgly",
+    "ac"
+   ],
+   [
+    "Acetic acid",
+    "acgly",
+    "ac"
+   ],
+   [
+    "Acetic acid, [(trimethylsilyl)oxy]-, trimethylsilyl ester",
+    "ac",
+    "glyclt"
+   ],
+   [
+    "Ala",
+    "lnlnca",
+    "ala__L"
+   ],
+   [
+    "alpha-lipoate",
+    "lipoate",
+    "lpam"
+   ],
+   [
+    "Aminobutyric acid",
+    "C02356",
+    "4abut"
+   ],
+   [
+    "Arabitol",
+    "abt__D",
+    "abt"
+   ],
+   [
+    "argininate",
+    "citr__L",
+    "arg__L"
+   ],
+   [
+    "Aspartic acid",
+    "asp__D",
+    "asp__L"
+   ],
+   [
+    "Butanedioic acid, methylene-, bis(trimethylsilyl) ester",
+    "succ",
+    "itacon"
+   ],
+   [
+    "Butanedioic acid, oxo(trimethylsilyl)-, bis(trimethylsilyl) ester",
+    "succ",
+    "oaa"
+   ],
+   [
+    "Carnitine C14:0",
+    "M02973",
+    "ttdcrn"
+   ],
+   [
+    "Cholesterol, TMS",
+    "lthstrl",
+    "chsterol"
+   ],
+   [
+    "CREATININE",
+    "crtn",
+    "creat"
+   ],
+   [
+    "DL-4-hydroxyphenyllactic acid",
+    "3m4hpga",
+    "34hpl"
+   ],
+   [
+    "DL-Alanine",
+    "ala__D",
+    "ala__L"
+   ],
+   [
+    "DL-Serine",
+    "ser__D",
+    "ser__L"
+   ],
+   [
+    "FFA(16:0)",
+    "hhxdcal",
+    "hdca"
+   ],
+   [
+    "glycerol",
+    "glyc__S",
+    "glyc"
+   ],
+   [
+    "Glycine, N-(2-methyl-1-oxopropyl)-, trimethylsilyl ester",
+    "gly",
+    "CE4969"
+   ],
+   [
+    "GULONIC ACID GAMMA-LACTONE",
+    "HC01440",
+    "gullac"
+   ],
+   [
+    "hexadecanoic acid",
+    "HC02020",
+    "hdca"
+   ],
+   [
+    "Hexanoic acid",
+    "c6crn",
+    "hxa"
+   ],
+   [
+    "Hexanoic acid (Caproic acid)",
+    "caproic",
+    "hxa"
+   ],
+   [
+    "homocarnosine",
+    "hmcarn",
+    "HC00576"
+   ],
+   [
+    "Homogentisic acid",
+    "34dhpha",
+    "hgentis"
+   ],
+   [
+    "L-Arabinitol",
+    "abt__D",
+    "abt"
+   ],
+   [
+    "L-arabitol",
+    "abt__D",
+    "abt"
+   ],
+   [
+    "L-CYSTINE",
+    "trdox",
+    "cysi__L"
+   ],
+   [
+    "L-ORNITHINE",
+    "orn__D",
+    "orn"
+   ],
+   [
+    "L-Proline, 1-(trimethylsilyl)-4-[(trimethylsilyl)oxy]-, trimethylsilyl ester, trans-",
+    "pro__L",
+    "4hpro_LT"
+   ],
+   [
+    "L-Proline, 5-oxo-1-(trimethylsilyl)-, trimethylsilyl ester",
+    "pro__L",
+    "5oxpro"
+   ],
+   [
+    "lactate",
+    "lac__D",
+    "lac__L"
+   ],
+   [
+    "Lactic acid",
+    "lac__D",
+    "lac__L"
+   ],
+   [
+    "Linoelaidic acid",
+    "lneldc",
+    "lnlc"
+   ],
+   [
+    "LINOLEATE",
+    "lneldc",
+    "lnlc"
+   ],
+   [
+    "Linoleic acid",
+    "lneldc",
+    "lnlc"
+   ],
+   [
+    "Myristoyl-carnitine",
+    "M02973",
+    "ttdcrn"
+   ],
+   [
+    "N-Acetyl-D-Glucosamine 6-Phosphate",
+    "acgam6p",
+    "acgam1p"
+   ],
+   [
+    "ornithine",
+    "orn__D",
+    "orn"
+   ],
+   [
+    "palmitate (16:0)",
+    "hhxdcal",
+    "hdca"
+   ],
+   [
+    "Palmitic acid, TMS",
+    "hhxdcal",
+    "hdca"
+   ],
+   [
+    "Pentitol",
+    "rbt",
+    "abt__D"
+   ],
+   [
+    "Phosphoric acid, 2-[bis(trimethylsilyl)amino]ethyl bis(trimethylsilyl) ester",
+    "pi",
+    "ethamp"
+   ],
+   [
+    "Propanoic acid, 2,3-bis[(trimethylsilyl)oxy]-, trimethylsilyl ester",
+    "lald__L",
+    "glyc__R"
+   ],
+   [
+    "Propylene glycol",
+    "12ppd__S",
+    "12ppd__R"
+   ],
+   [
+    "Retinoate",
+    "CE1617",
+    "retn"
+   ],
+   [
+    "Retinol",
+    "retinol_cis_13",
+    "retinol"
+   ],
+   [
+    "RIBOFLAVIN",
+    "fmn",
+    "ribflv"
+   ],
+   [
+    "Thromboxane b2",
+    "txb2",
+    "HC02180"
+   ],
+   [
+    "Tretinoin",
+    "CE1617",
+    "retn"
+   ],
+   [
+    "TXB2",
+    "txb2",
+    "HC02180"
+   ],
+   [
+    "Vitamin A",
+    "retinol_cis_13",
+    "retinol"
+   ],
+   [
+    "Xylitol, 1,2,3,4,5-pentakis-O-(trimethylsilyl)-",
+    "abt__D",
+    "xylt"
+   ],
+   [
+    "Xylulose",
+    "xylu__D",
+    "xylu__L"
+   ]
+  ]
+ },
+ {
+  "set": "set1",
+  "method": "ours AUTO",
+  "n": 1225,
+  "given": 1085,
+  "wrong": 5,
+  "wrong_names": [
+   [
+    "*Creatinine, 3TMS",
+    "crtn",
+    "creat"
+   ],
+   [
+    "alpha-lipoate",
+    "lipoate",
+    "lpam"
+   ],
+   [
+    "CREATININE",
+    "crtn",
+    "creat"
+   ],
+   [
+    "Linoelaidic acid",
+    "lneldc",
+    "lnlc"
+   ],
+   [
+    "N-Acetyl-D-Glucosamine 6-Phosphate",
+    "acgam6p",
+    "acgam1p"
+   ]
+  ]
+ },
+ {
+  "set": "set1",
+  "method": "ours AUTO+REVIEW",
+  "n": 1225,
+  "given": 1192,
+  "wrong": 30,
+  "wrong_names": [
+   [
+    "*Creatinine, 3TMS",
+    "crtn",
+    "creat"
+   ],
+   [
+    "2-amino-3-(4-hydroxy-3-methoxyphenyl)propanoic acid",
+    "tyr__L",
+    "CE2176"
+   ],
+   [
+    "3-hydroxyisovaleric acid",
+    "3hivac",
+    "CE2028"
+   ],
+   [
+    "4-imidazoleacrylic acid",
+    "im4ac",
+    "urcan"
+   ],
+   [
+    "alpha-lipoate",
+    "lipoate",
+    "lpam"
+   ],
+   [
+    "Arabitol",
+    "abt__D",
+    "abt"
+   ],
+   [
+    "Caproate",
+    "caproic",
+    "hxa"
+   ],
+   [
+    "caproate (6:0)",
+    "caproic",
+    "hxa"
+   ],
+   [
+    "Carnitine C2:0",
+    "crn",
+    "acrn"
+   ],
+   [
+    "Citric acid+Isocitric acid",
+    "icit",
+    "cit"
+   ],
+   [
+    "CREATININE",
+    "crtn",
+    "creat"
+   ],
+   [
+    "Glycine, N-(2-methyl-1-oxopropyl)-, trimethylsilyl ester",
+    "glygly",
+    "CE4969"
+   ],
+   [
+    "Hexanoic acid (Caproic acid)",
+    "caproic",
+    "hxa"
+   ],
+   [
+    "homocarnosine",
+    "hmcarn",
+    "HC00576"
+   ],
+   [
+    "Linoelaidic acid",
+    "lneldc",
+    "lnlc"
+   ],
+   [
+    "N-Acetyl-D-Glucosamine 6-Phosphate",
+    "acgam6p",
+    "acgam1p"
+   ],
+   [
+    "N-Acetyl-glucosamine phosphate",
+    "acgam1p",
+    "acgam6p"
+   ],
+   [
+    "Nicotinic acid mononucleotide",
+    "nmn",
+    "nicrnt"
+   ],
+   [
+    "Nifedipine",
+    "nfd",
+    "nifedipine"
+   ],
+   [
+    "Pentahydroxyhexanoic acid",
+    "5ohhexa",
+    "glcn"
+   ],
+   [
+    "Pentitol",
+    "rbt",
+    "abt__D"
+   ],
+   [
+    "Phosphoglyceric acid",
+    "3pg",
+    "2pg"
+   ],
+   [
+    "Propylene glycol",
+    "12ppd__S",
+    "12ppd__R"
+   ],
+   [
+    "Pyridine-3,4-dicarboxylic acid",
+    "nac",
+    "quln"
+   ],
+   [
+    "Pyridinedicarboxylic acid",
+    "ncam",
+    "quln"
+   ],
+   [
+    "S-Methyl-5-thio-D-ribulose 1-phosphate",
+    "5mdr1p",
+    "5mdru1p"
+   ],
+   [
+    "Tetradecanoylcarnitine",
+    "M02973",
+    "ttdcrn"
+   ],
+   [
+    "Uridine 5'-m",
+    "uri",
+    "ump"
+   ],
+   [
+    "Uridine diphosphohexose",
+    "udp",
+    "udpg"
+   ],
+   [
+    "Xylulose",
+    "xylu__D",
+    "xylu__L"
+   ]
+  ]
+ }
+]

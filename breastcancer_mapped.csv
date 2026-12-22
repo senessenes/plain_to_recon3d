@@ -1,0 +1,228 @@
+input,output
+1_2-dimethylpropanol,UNMATCHED
+1H-Indole-3-acetic acid,ind3ac
+1-hydroxy-1-cyclohexen,REVIEW: perillyl
+2_2^-Bipyridine,UNMATCHED
+2_3-Dihydroxybutanoic acid,REVIEW: glyc__R
+2_3^-Dipyridyl,UNMATCHED
+2_4-bishydroxybutanoic acid,UNMATCHED
+2-amino-6-methylaminohexanoic acid,UNMATCHED
+2-aminobutyric acid,C02356
+2-Butenedioic acid,fum
+2-hydroxypyridine,UNMATCHED
+2-methyl-butyric acid,REVIEW: 2m3hbu
+2-oxo-3-methyl-pentanoic acid,3mop
+2-oxo-4-methylvaleric acid,REVIEW: 4mop
+2-Piperidinecarboxylic acid,Lpipecol
+3_4-bishydroxybutanoic acid,UNMATCHED
+3_ 4 dehydroproline,UNMATCHED
+3_6-Dioxa-2_7-disilaoctane_ 2_2_4_7_7-pentamethyl-,UNMATCHED
+3-amino-2-Piperidone,UNMATCHED
+3-Aminosalicylic acid_ TMS,UNMATCHED
+3-Hydroxybutyric acid,bhb
+3-hydroxyoxyisovaleric acid,REVIEW: 3hivac
+3-hydroxypyridine,UNMATCHED
+3-methyl-2-oxo-butanoic acid,3mob
+3-Phosphoglyceric acid_ TMS,3pg
+4-Deoxypyridoxine,UNMATCHED
+5-Hydroxy-tryptophan,5htrp
+5-Oxoproline,5oxpro
+6-deoxy-mannose,UNMATCHED
+9_12-Octadecadienoic acid (Z_Z)-,lnlc
+à-Aminoadipic acid,REVIEW: L2aadp
+á-Amino isobutyric acid,UNMATCHED
+à-Hydroxyisobutyric acid,REVIEW: 3hmp
+a-ketoglutarate,REVIEW: akg
+Alanine,ala__L
+Alloisoleucine,REVIEW: ile__L
+Aminomalonic acid,UNMATCHED
+Anthranilic acid,anth
+Arabinofuranose,REVIEW: arab__L
+Arachidonic acid,arachd
+Asparagine,asn__L
+Aspartate,asp__L
+Benzoic acid,bz
+Beta-alanine,ala_B
+Cadaverine,UNMATCHED
+Caproic acid,REVIEW: caproic
+Cholesterol,chsterol
+cis-3-Hexenyllactate,UNMATCHED
+Citric acid,cit
+Creatine,creat
+Cyclohexanone,UNMATCHED
+Cyclohexyloxy,UNMATCHED
+Cysteine,cys__L
+Cystine,cysi__L
+Decanoic acid,dca
+D-Fructose,fru
+d-Galactose,gal
+D-Glucuronic acid,glcur
+Dodecanoic acid,ddca
+D-Ribofuranose,rib__D
+d-Xylose,xyl__D
+Elaidic acid,elaid
+Erythrose,REVIEW: e4p
+Galactonic acid,UNMATCHED
+Glucopyranose,glc__D
+Glutamate,glu__L
+Gluticol,UNMATCHED
+Glyceraldehyde,glyald
+Glyceric acid_ TMS,glyc__R
+Glycerol,glyc
+Glycerolphosphate,REVIEW: glyc3p
+Glycine,gly
+glycol,REVIEW: glyclt
+Glyoxylic acid,glx
+Heneicosanoic acid,M02053
+Hexadecanoic acid,hdca
+Hydroxycarbamic acid,UNMATCHED
+Hypotaurine,REVIEW: hyptaur
+Inositol,inost
+Isoleucine,ile__L
+Lactate,lac__L
+L-Homoserine,hom__L
+L-Leucine,leu__L
+L-Lysine,lys__L
+L-methionine,met__L
+L-Ornithine,orn
+L-Threonic acid,thrnt
+L-Tryptophan,trp__L
+L-Tyrosine,tyr__L
+Malate,mal__L
+Maleimide,UNMATCHED
+Mannitol,REVIEW: man
+Methylcysteine,UNMATCHED
+Myo-Inositol,inost
+Myristic acid,ttdca
+Myristoleic acid,ttdcea
+N-Acetyl glucosamine,acgam
+N-acetyl-glycine,acgly
+N-Acetylneuraminic acid,acnam
+N-formyl-glycine,UNMATCHED
+Nicotine,REVIEW: nac
+Nicotinic acid,nac
+N_N-Dimethyl-2-isopropoxyethylamine,UNMATCHED
+Nonanoic acid,C01601
+Octadecanoic acid,ocdca
+Octanoic acid,octa
+Olic acid,REVIEW: ocdcea
+Ornithine,orn
+Oxalic acid,oxa
+Oxanilic acid,UNMATCHED
+Palmitoleic acid,hdcea
+Parabanic acid,UNMATCHED
+Phenylalanine,phe__L
+Picolinic acid,REVIEW: C10164
+Proline,pro__L
+Pseudo uridine,UNMATCHED
+Pyrrole-2-carboxylic acid,REVIEW: pro__L
+Pyruvate,pyr
+Ribitol,rbt
+sarcosine,sarcs
+Serine,ser__L
+Sorbose,UNMATCHED
+Succinate,succ
+Threitol,UNMATCHED
+Threonine,thr__L
+Urea,urea
+Uric acid,urate
+Xylitol,xylt
+18-Hydroxycorticosterone,M00429
+1-Pyrroline-2-carboxylic acid,REVIEW: pro__L
+2_3-Diaminopropionic acid,UNMATCHED
+2-Hydroxycinnamic acid,REVIEW: T4hcinnm
+3-Hydroxydodecanedioic acid,UNMATCHED
+3-Indolepropionic acid,REVIEW: trp__L
+3-Pyridylacetic acid,REVIEW: nac
+3-Succinoylpyridine,UNMATCHED
+4_8 dimethylnonanoyl carnitine,dmnoncrn
+4-Aminohippuric acid,UNMATCHED
+4-Hydroxy-2-oxoglutaric acid,4h2oglt
+4-hydroxy-proline,4hpro_LT
+5-Acetylamino-6-formylamino-3-methyluracil,UNMATCHED
+5-Hydroxyindoleacetic acid,5hoxindoa
+5-Hydroxylysine,UNMATCHED
+5-Methoxytryptophol,CE6205
+5-Phosphoribosylamine,pram
+6-Dehydrotestosterone glucuronide,REVIEW: 5adtststeroneglc
+6-Phosphogluconic acid,6pgc
+Acetylcarnitine,acrn
+Aminoacetone,aact
+Androstenedione,andrstndn
+Arginine,arg__L
+Benzaldehyde,REVIEW: pacald
+Benzocaine,UNMATCHED
+beta-D-Glucopyranuronic acid,REVIEW: glcur
+Bilirubin,bilirub
+Bisnorcholic acid,UNMATCHED
+Butyrylcarnitine,c4crn
+Calcidiol,25hvitd3
+Carnitine,crn
+Carnosine,carn
+Choline,chol
+cis-2-Methylaconitate,UNMATCHED
+Citrulline,citr__L
+Cystathionine,cyst__L
+Decanoylcarnitine,c10crn
+Dehydroascorbic acid,dhdascb
+Delta-hydroxylysine,UNMATCHED
+Deoxycholic acid,dchac
+Dihydroxyacetone phosphate,dhap
+Dodecanoylcarnitine,M01729
+Epinephrine,adrnl
+Epinephrine glucuronide,UNMATCHED
+Glucose 6-phosphate,REVIEW: g6p
+Glutamine,gln__L
+Glyceraldehyde 3-phosphate,g3p
+Glycerophosphocholine,g3pc
+Glycerylphosphorylethanolamine,UNMATCHED
+Glycolaldehyde,gcald
+Glycylprolylhydroxyproline,REVIEW: glypro
+Guanidineacetic acid,REVIEW: gudac
+Guanine,gua
+Hexanoylcarnitine,c6crn
+Hexanoylglycine,hexgly
+Homoanserine,UNMATCHED
+Homocysteic acid,REVIEW: hcys__L
+Hordenine,UNMATCHED
+Hydroxyacetic acid,glyclt
+Hypoxanthine,hxan
+Indoleacrylic acid,UNMATCHED
+Isopentenyl pyrophosphate,ipdp
+Isovalerylcarnitine,ivcrn
+Linoelaidic acid,lneldc
+Linoleyl carnitine,lnlccrn
+L-phenylalanyl-L-proline,REVIEW: phelyspro
+Lysine,lys__L
+Methionine,met__L
+Methylguanidine,UNMATCHED
+N6-Acetyl-L-lysine,REVIEW: aclys
+N-acetyl-glutamine,REVIEW: acgam
+Nicotinuric acid,REVIEW: nac
+Norleucine,REVIEW: leu__L
+Octanoylcarnitine,c8crn
+oleoylcarnitine,REVIEW: odecrn
+o-Tyrosine,REVIEW: tyr__L
+Oxaloacetate,oaa
+Palmitoylcarnitine,pmtcrn
+Pentosidine,UNMATCHED
+Phenylglyoxylic acid,REVIEW: glx
+Phenyllactic acid,phlac
+Phosphoserine,pser__L
+Progesterone,prgstrn
+Proline betaine,UNMATCHED
+Propionylcarnitine,pcrn
+Quinic acid,REVIEW: quln
+Sphingosine,sphings
+Sphingosine 1-phosphate,sphs1p
+Stearoylcarnitine,stcrn
+Succinyladenosine,UNMATCHED
+Tetracosahexaenoic acid,REVIEW: tethex3
+Tetradecanoylcarnitine,REVIEW: M02973
+Thiamine,thm
+Tiglylglycine,tiggly
+trans-Hexadec-2-enoyl carnitine,hdd2crn
+Trimethylamine N-oxide,UNMATCHED
+Undecanoic acid,M03117
+Uracil,ura
+Valine,val__L

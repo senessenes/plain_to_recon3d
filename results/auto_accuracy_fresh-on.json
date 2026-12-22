@@ -1,0 +1,28 @@
+[
+  {
+    "set": "fresh",
+    "regime": "on",
+    "rule": "probability",
+    "n": 188,
+    "auto": 153,
+    "auto_wrong": 3,
+    "auto_precision": 0.9803921568627451,
+    "review": 18,
+    "unmatched": 17,
+    "out_n": 2000,
+    "out_auto": 153
+  },
+  {
+    "set": "fresh",
+    "regime": "on",
+    "rule": "name check",
+    "n": 188,
+    "auto": 141,
+    "auto_wrong": 2,
+    "auto_precision": 0.9858156028368794,
+    "review": 31,
+    "unmatched": 16,
+    "out_n": 2000,
+    "out_auto": 62
+  }
+]

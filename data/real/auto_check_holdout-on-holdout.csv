@@ -1,0 +1,213 @@
+set,regime,rule,kind,query,base_id,recon_name,probability,source,label_ids,label_names,database_identifier
+holdout,on,probability,wrong_id,3-Creatinine,crtn,Creatinine,0.888,model,creat,Creatine cytosol,CHEBI:16737
+holdout,on,probability,wrong_id,Alpha-Aminobutyric Acid,4abut,4-Aminobutanoate,0.971,model,C02356,(S)-2-Aminobutanoate,CHEBI:35621|CHEBI:5738|HMDB0000452
+holdout,on,probability,wrong_id,Caproic acid,caproic,Caproic Acid,0.997,model,hxa,Hexanoate (n-C6:0),CHEBI:30776|HMDB0000535
+holdout,on,probability,wrong_id,DCA,dca,Decanoate (n-C10:0),0.966,model,dchac,Deoxycholate,HMDB0000626
+holdout,on,probability,wrong_id,DL-Glutamine,gln__L,L-Glutamine,0.995,model,glu__L,L-Glutamate,CHEBI:18237
+holdout,on,probability,wrong_id,Hydroxidodioxidosulfidosulfate,HC01501,Hydroxidodioxidosulfidosulfate(1-),0.997,model,tsul,Thiosulfate,HMDB0060293
+holdout,on,probability,wrong_id,L(-)-Glutathione,gthrd,Reduced glutathione,0.984,model,gthox,Oxidized glutathione,HMDB0003337
+holdout,on,probability,wrong_id,Mevalonate-PP,mev__R, R  Mevalonate C6H11O4,0.739,model,5dpmev, R  5 Diphosphomevalonate C6H10O10P2,CHEBI:15899
+holdout,on,probability,wrong_id,NIACIN,ncam,Nicotinamide,0.831,model,nac,Nicotinate,CHEBI:15940
+holdout,on,probability,wrong_id,Nicotinic acid adenine dinucleotide (NAAD),nad,Nicotinamide adenine dinucleotide,0.633,model,dnad,Deamino-NAD+,HMDB0001179
+holdout,on,probability,wrong_id,Phosphoadenosine phosphosulfate,aps,Adenosine 5'-phosphosulfate,0.807,model,paps,3'-Phosphoadenylyl sulfate,HMDB0001134
+holdout,on,probability,wrong_id,TAURODEHYDROCHOLATE,tdechola,Taurodeoxycholate,0.636,model,acnam,N-Acetylneuraminate,HMDB0000230
+holdout,on,probability,wrong_id,Zymosterol intermediate 2,zym_int2,Zymosterol intermediate 2 C27H42O,1.000,model,zymst,Zymosterol C27H44O,HMDB0006271
+holdout,on,probability,no_recon_id,Lys-Glu,lysgluglu,Lysyl-Glutamyl-Glutamate,0.993,model,,,HMDB0028950
+holdout,on,probability,no_recon_id,"1-(5-Hydroxy-2-oxo-2,3-dihydroimidazol-4-yl)urea",alltn,Allantoin,0.983,model,,,HMDB0248150
+holdout,on,probability,no_recon_id,2-Mercaptoethanol,cysam,Cysteamine C2H8NS,0.880,model,,,CHEBI:41218
+holdout,on,probability,no_recon_id,3-Aminopropionaldehyde,bamppald,Beta-Aminopropion aldehyde,0.977,model,,,HMDB0001106
+holdout,on,probability,no_recon_id,neuraminic acid,acnam,N-Acetylneuraminate,0.704,model,,,CHEBI:62084|HMDB0000830
+holdout,on,probability,no_recon_id,"cis-4,7,10,13,16-Docosapentaenoic acid",dcsptn1,"Docosa-4,7,10,13,16-pentaenoic acid (n-6)",0.716,model,,,HMDB0001976
+holdout,on,probability,no_recon_id,Tyrosyl-Phenylalanine,tyralaphe,Tyrosyl-Alaninyl-Phenylalanine,0.779,model,,,HMDB0029112
+holdout,on,probability,no_recon_id,Eicosatetraenoic acid,arachd,Arachidonic acid,0.983,model,,,HMDB0251721
+holdout,on,probability,no_recon_id,"3-(3,4-Dihydroxyphenyl)lactic acid",34hpl,3  4 Hydroxyphenyl lactate C9H9O4,0.783,model,,,CHEBI:17807
+holdout,on,probability,no_recon_id,Dodecanoic acid (FFA(12:0)),ddca,Dodecanoate (n-C12:0),0.887,model,,,CHEBI:5738
+holdout,on,probability,no_recon_id,3-Mercaptolactate-cysteine disulfide,mercplaccys,3-mercaptolactate-cysteine disulfide,1.000,model,,,HMDB0006512
+holdout,on,probability,no_recon_id,Phenylalanylthreonine,phephethr,Phenylalanyl-Phenylalaninyl-Threonine,0.801,model,,,CHEBI:73636
+holdout,on,probability,no_recon_id,Arginylalanine,argalaphe,Arginyl-Alanine-Phenylalanine,0.612,model,,,HMDB0028702
+holdout,on,probability,no_recon_id,taurochenodeoxycholic acid 3-sulfate,tcdca3s,Taurochenodeoxycholic acid 3-sulfate,0.998,model,,,CHEBI:166737
+holdout,on,probability,no_recon_id,Lysyl-Lysine,lyslyslys,Lysyl-Lysyl-Lysine,0.928,model,,,HMDB0028956|HMDB0304785
+holdout,on,probability,no_recon_id,"Sucrose 1',4'-(4,4'-dihydroxy-3,3'-dimethoxy-b-truxinate)",sucr,Sucrose C12H22O11,0.789,model,,,HMDB0036978
+holdout,on,probability,no_recon_id,S-(2-Hydroxy-3-buten-1-yl)glutathione,HC02121,S-(hydroxymethyl)glutathione(1-),0.972,model,,,HMDB0244552
+holdout,on,probability,no_recon_id,Asparaginyl-Gamma-glutamate,aspasnglu,Aspartyl-Asparaginyl-Glutamate,0.727,model,,,HMDB0028745
+holdout,on,probability,no_recon_id,Acetylleucine,acleu__L,N-Acetylleucine,0.986,model,,,HMDB0011756
+holdout,on,probability,no_recon_id,Tricosanoic acid (FFA(23:0)),M03045,Tricosanoic Acid,0.964,model,,,CHEBI:5738
+holdout,on,probability,no_recon_id,"Methanol, (methyl-ONN-azoxy)-",meoh,Methanol,0.960,model,,,HMDB0254623
+holdout,on,probability,no_recon_id,Disialosyl galactosyl globoside,acnacngalgbside_hs,Disialyl galactosylgloboside (homo sapiens),0.756,model,,,HMDB0006588
+holdout,on,probability,no_recon_id,25-Hydroxyvitamin D2,25hvitd2,25-Hydroxyvitamin D2,0.998,model,,,HMDB0001438
+holdout,on,probability,no_recon_id,Simvastatin acid,6hsmvacid,6'-beta-hydroxy simvastatin acid,0.710,model,,,HMDB0061047
+holdout,on,probability,no_recon_id,Beta-Mercaptoethanol,cysam,Cysteamine C2H8NS,0.822,model,,,HMDB0245190
+holdout,on,probability,no_recon_id,TetraHCA,M02977,TetraHCA,1.000,model,,,HMDB0062534
+holdout,on,probability,no_recon_id,"(2E,4Z)-2-Amino-2,4-hexadienedioic acid",amuco,2-Aminomuconate,0.982,model,,,CHEBI:189698
+holdout,on,probability,no_recon_id,Decanoyl-L-carnitine,c10crn,Decanoyl Carnitine,0.999,model,,,CHEBI:28717|HMDB0000651|HMDB0062631
+holdout,on,probability,no_recon_id,"15-Deoxy-delta12,14 -Prostaglandin J2",CE4877,15-deoxy-prostaglandin J2,0.681,model,,,HMDB0005079
+holdout,on,probability,no_recon_id,Trp-Ile,trpthrile,Tryptophanyl-Threonyl-Isoleucine,0.688,model,,,HMDB0029086
+holdout,on,probability,no_recon_id,Trp-Tyr,trptyrtyr,Tryptophanyl-Tyrosyl-Tyrosine,0.874,model,,,HMDB0029095
+holdout,on,probability,no_recon_id,beta-Alanyl-L-lysine,alaglylys,Alanyl-Glycyl-Lysine,0.756,model,,,CHEBI:27749
+holdout,on,probability,no_recon_id,sphingomyelin (d18:2/23:1)*,sphmyln_hs,Sphingomyelin (homo sapiens),0.628,model,,,CHEBI:137914
+holdout,on,probability,no_recon_id,Lysyl-Gamma-glutamate,lysgluglu,Lysyl-Glutamyl-Glutamate,0.954,model,,,HMDB0028965
+holdout,on,probability,no_recon_id,Leu-Leu-Leu,leuleu,Leucylleucine,0.991,model,,,CHEBI:74541
+holdout,on,probability,no_recon_id,Gln-Phe,pheglnphe,Phenylalanyl-Glutaminyl-Phenylalanine,0.979,model,,,HMDB0028804
+holdout,on,probability,no_recon_id,Leucyl-Aspartate,leuasnasp,Leucyl-Asparaginyl-Aspartate,0.637,model,,,HMDB0028925
+holdout,on,probability,no_recon_id,4-Hydroxydodecanoylcarnitine,3ddcrn,3-hydroxydodecanoylcarnitine,0.825,model,,,HMDB0241305
+holdout,on,probability,no_recon_id,Ethacrynic acid,HC02201,S-glutathionyl-ethacrynic-acid,0.628,model,,,CHEBI:4876|HMDB0015039
+holdout,on,probability,no_recon_id,L-Aspartyl-L-phenylalanine,cysaspphe,Cystyl-Aspartyl-Phenylalanine,0.939,model,,,CHEBI:73830|HMDB0000706
+holdout,on,probability,no_recon_id,GPCho(20:3/20:3),g3pc,Sn-Glycero-3-phosphocholine,0.627,model,,,HMDB0008376
+holdout,on,probability,no_recon_id,N-Acetylaspartylglutamic acid (NAAG),acglu,N-Acetyl-L-glutamate,0.668,model,,,CHEBI:191259|HMDB0001067
+holdout,on,probability,no_recon_id,Glutaminylphenylalanine,pheglnphe,Phenylalanyl-Glutaminyl-Phenylalanine,0.979,model,,,CHEBI:179578|HMDB0028804
+holdout,on,probability,no_recon_id,"1,4-D-Gulonolactone",gullac,"L-Gulono-1,4-lactone",0.654,model,,,CHEBI:177057
+holdout,on,probability,no_recon_id,3-Hydroxyphenyllactate,34hpl,3  4 Hydroxyphenyl lactate C9H9O4,0.788,model,,,HMDB0029232
+holdout,on,probability,no_recon_id,"5,6-Dihydro-5-fluorouracil",56dura,"5,6-dihydrouracil",0.794,model,,,CHEBI:80624
+holdout,on,probability,no_recon_id,myristoylcarnitine (C14),ttdcrn,Tetradecanoyl carnitine,0.905,model,,,CHEBI:73061
+holdout,on,probability,no_recon_id,D-Erythrose,e4p,D-Erythrose 4-phosphate,0.795,model,,,HMDB0002649;HMDB0250746
+holdout,on,probability,no_recon_id,Erucic acid (FFA(22:1n9)),doco13ac,13Z)-13-docosenoic acid,0.920,model,,,CHEBI:5738
+holdout,on,probability,no_recon_id,Monoglyceride citrate,cit,Citrate,0.986,model,,,HMDB0032437
+holdout,on,probability,no_recon_id,Dihydroceramide,dhcrm_hs,Dihydroceramide (homo sapiens),1.000,model,,,HMDB0006752
+holdout,on,probability,no_recon_id,Cystathione,cyst__L,L-Cystathionine,0.750,model,,,HMDB0303077
+holdout,on,probability,no_recon_id,N1-Acetylspermine,N1aspmd,N1-Acetylspermidine,0.985,model,,,CHEBI:17312|HMDB0001186
+holdout,on,probability,no_recon_id,Histidine glutamate,hisglu,Histidyl-Glutamate,0.973,model,,,HMDB0253183
+holdout,on,probability,no_recon_id,Glutaminyllysine,glnlyslys,Glutaminyl-Lysyl-Lysine,0.909,model,,,HMDB0028802
+holdout,on,probability,no_recon_id,Arachidyl carnitine,arachcrn,Arachidyl carnitine,1.000,model,,,CHEBI:73100|HMDB0006460
+holdout,on,probability,no_recon_id,Ganglioside GM1 (d18:0/14:0),gm1_hs,Ganglioside GM1 (homo sapiens),0.885,model,,,HMDB0011876
+holdout,on,probability,no_recon_id,Androsterone sulfate isomer 1,CE6031,Androsterone Sulfate,0.839,model,,,CHEBI:5738
+holdout,on,probability,no_recon_id,7beta-Hydroxycholesterol,xol7a,7 alpha-Hydroxycholesterol,0.848,model,,,HMDB0006119
+holdout,on,probability,no_recon_id,Adenosine-2'-monophosphate,amp,AMP C10H12N5O7P,0.822,model,,,HMDB0011617
+holdout,on,probability,no_recon_id,Leu-Val,leuval,Leucyl-Valine,0.962,model,,,HMDB0028942
+holdout,on,probability,no_recon_id,4-Quinolinecarboxylic acid,kynate,4-Hydroxy-2-quinolinecarboxylic acid,0.941,model,,,CHEBI:18311
+holdout,on,probability,no_recon_id,17alpha-Hydroxypregnenolone,17ahprgnlone,17alpha-Hydroxypregnenolone,0.989,model,,,HMDB0000363
+holdout,on,probability,no_recon_id,"(5,7)-Decadienoylcarnitine",decdicrn,Decadienoyl Carnitine,0.866,model,,,HMDB0241105
+holdout,on,probability,no_recon_id,His-Trp,histrphis,Histidyl-Tryptophanyl-Histidine,0.772,model,,,CHEBI:152557|HMDB0028896|HMDB0304782
+holdout,on,probability,no_recon_id,Tyrosyl-Alanine,tyrala,Tyrosyl-Alanine,0.999,model,,,HMDB0029098
+holdout,on,probability,no_recon_id,Alpha-Linolenic acid (FFA(18:3n3)),lnlnca,"Alpha-Linolenic acid, C18:3, n-3",0.989,model,,,CHEBI:5738
+holdout,on,probability,no_recon_id,N-Desmethylrosuvastatin,ndersv,N-desmethyl-rosuvastatin,0.991,model,,,HMDB0060942
+holdout,on,probability,no_recon_id,Phe-Ser,phephe,Phenylalanyl-Phenylalanine,0.658,model,,,HMDB0029004
+holdout,on,probability,no_recon_id,oxalosuccinate,HC01434,Oxalatosuccinate(3-),0.992,model,,,HMDB0304444
+holdout,on,probability,no_recon_id,Glutamylthreonine,gluthr,Glutamyl-Threonine,0.903,model,,,HMDB0028829
+holdout,on,name check,wrong_id,DL-Glutamine,gln__L,L-Glutamine,0.995,model,glu__L,L-Glutamate,CHEBI:18237
+holdout,on,name check,wrong_id,L(-)-Glutathione,gthrd,Reduced glutathione,0.984,model,gthox,Oxidized glutathione,HMDB0003337
+holdout,on,name check,wrong_id,Zymosterol intermediate 2,zym_int2,Zymosterol intermediate 2 C27H42O,1.000,model,zymst,Zymosterol C27H44O,HMDB0006271
+holdout,on,name check,no_recon_id,"1-(5-Hydroxy-2-oxo-2,3-dihydroimidazol-4-yl)urea",alltn,Allantoin,0.983,model,,,HMDB0248150
+holdout,on,name check,no_recon_id,3-Aminopropionaldehyde,bamppald,Beta-Aminopropion aldehyde,0.977,model,,,HMDB0001106
+holdout,on,name check,no_recon_id,3-Mercaptolactate-cysteine disulfide,mercplaccys,3-mercaptolactate-cysteine disulfide,1.000,model,,,HMDB0006512
+holdout,on,name check,no_recon_id,Glyceryl palmitate,magpalm_hs,1-Palmitoylglycerol,0.012,dictionary,,,HMDB0011564
+holdout,on,name check,no_recon_id,taurochenodeoxycholic acid 3-sulfate,tcdca3s,Taurochenodeoxycholic acid 3-sulfate,0.998,model,,,CHEBI:166737
+holdout,on,name check,no_recon_id,Acetylleucine,acleu__L,N-Acetylleucine,0.986,model,,,HMDB0011756
+holdout,on,name check,no_recon_id,25-Hydroxyvitamin D2,25hvitd2,25-Hydroxyvitamin D2,0.998,model,,,HMDB0001438
+holdout,on,name check,no_recon_id,TetraHCA,M02977,TetraHCA,1.000,model,,,HMDB0062534
+holdout,on,name check,no_recon_id,Decanoyl-L-carnitine,c10crn,Decanoyl Carnitine,0.999,model,,,CHEBI:28717|HMDB0000651|HMDB0062631
+holdout,on,name check,no_recon_id,myristoylcarnitine (C14),ttdcrn,Tetradecanoyl carnitine,0.905,model,,,CHEBI:73061
+holdout,on,name check,no_recon_id,Dihydroceramide,dhcrm_hs,Dihydroceramide (homo sapiens),1.000,model,,,HMDB0006752
+holdout,on,name check,no_recon_id,Cystathione,cyst__L,L-Cystathionine,0.750,model,,,HMDB0303077
+holdout,on,name check,no_recon_id,Arachidyl carnitine,arachcrn,Arachidyl carnitine,1.000,model,,,CHEBI:73100|HMDB0006460
+holdout,on,name check,no_recon_id,Pgf2alpha,prostgf2,Prostaglandin F2alpha,0.145,dictionary,,,CHEBI:15553
+holdout,on,name check,no_recon_id,Leu-Val,leuval,Leucyl-Valine,0.962,model,,,HMDB0028942
+holdout,on,name check,no_recon_id,"CE(22:6(4Z,7Z,10Z,13Z,16Z,19Z))",M01466,"Cholest-5-En-3Beta-Yl (4Z,7Z,10Z,13Z,16Z,19Z-Docosahexaenoate)",0.027,dictionary,,,HMDB0006733
+holdout,on,name check,no_recon_id,17alpha-Hydroxypregnenolone,17ahprgnlone,17alpha-Hydroxypregnenolone,0.989,model,,,HMDB0000363
+holdout,on,name check,no_recon_id,Tyrosyl-Alanine,tyrala,Tyrosyl-Alanine,0.999,model,,,HMDB0029098
+holdout,on,name check,no_recon_id,N-Desmethylrosuvastatin,ndersv,N-desmethyl-rosuvastatin,0.991,model,,,HMDB0060942
+holdout,on,name check,no_recon_id,oxalosuccinate,HC01434,Oxalatosuccinate(3-),0.992,model,,,HMDB0304444
+holdout,on,name check,no_recon_id,Glutamylthreonine,gluthr,Glutamyl-Threonine,0.903,model,,,HMDB0028829
+holdout,holdout,probability,wrong_id,3-Creatinine,crtn,Creatinine,0.888,model,creat,Creatine cytosol,CHEBI:16737
+holdout,holdout,probability,wrong_id,Alpha-Aminobutyric Acid,4abut,4-Aminobutanoate,0.974,model,C02356,(S)-2-Aminobutanoate,CHEBI:35621|CHEBI:5738|HMDB0000452
+holdout,holdout,probability,wrong_id,Beta-Glycerophosphoric Acid,glyc3p,Glycerol 3-phosphate,0.761,model,glyc2p,Glycerol 2-phosphate,CHEBI:17270|HMDB0002520
+holdout,holdout,probability,wrong_id,Caproic acid,caproic,Caproic Acid,0.997,model,hxa,Hexanoate (n-C6:0),CHEBI:30776|HMDB0000535
+holdout,holdout,probability,wrong_id,DCA,dca,Decanoate (n-C10:0),0.967,model,dchac,Deoxycholate,HMDB0000626
+holdout,holdout,probability,wrong_id,DL-Glutamine,gln__L,L-Glutamine,0.995,model,glu__L,L-Glutamate,CHEBI:18237
+holdout,holdout,probability,wrong_id,Hydroxidodioxidosulfidosulfate,HC01501,Hydroxidodioxidosulfidosulfate(1-),0.997,model,tsul,Thiosulfate,HMDB0060293
+holdout,holdout,probability,wrong_id,Hydroxyacetone,dha,Dihydroxyacetone,0.880,model,acetol,Acetol cytosol,HMDB0006961
+holdout,holdout,probability,wrong_id,L(-)-Glutathione,gthrd,Reduced glutathione,0.984,model,gthox,Oxidized glutathione,HMDB0003337
+holdout,holdout,probability,wrong_id,L-alpha-Aminobutyric acid,4abut,4-Aminobutanoate,0.946,model,C02356,(S)-2-Aminobutanoate,CHEBI:35619|HMDB0000452
+holdout,holdout,probability,wrong_id,Mevalonate-PP,mev__R, R  Mevalonate C6H11O4,0.740,model,5dpmev, R  5 Diphosphomevalonate C6H10O10P2,CHEBI:15899
+holdout,holdout,probability,wrong_id,Nicotinic acid adenine dinucleotide,nad,Nicotinamide adenine dinucleotide,0.888,model,dnad,Deamino-NAD+,HMDB0001179
+holdout,holdout,probability,wrong_id,Nicotinic acid adenine dinucleotide (NAAD),nad,Nicotinamide adenine dinucleotide,0.878,model,dnad,Deamino-NAD+,HMDB0001179
+holdout,holdout,probability,wrong_id,Nicotinic acid riboside,nicrnt,Nicotinate D-ribonucleotide,0.648,model,nicrns,Nicotinate D-ribonucleoside,HMDB0006809
+holdout,holdout,probability,wrong_id,Sulfuric acid,so3,Sulfite,0.664,model,so4,Sulfate,CHEBI:26836
+holdout,holdout,probability,wrong_id,TAURODEHYDROCHOLATE,tdechola,Taurodeoxycholate,0.637,model,acnam,N-Acetylneuraminate,HMDB0000230
+holdout,holdout,probability,wrong_id,Zymosterol intermediate 2,zym_int2,Zymosterol intermediate 2 C27H42O,1.000,model,zymst,Zymosterol C27H44O,HMDB0006271
+holdout,holdout,probability,no_recon_id,Lys-Glu,lysgluglu,Lysyl-Glutamyl-Glutamate,0.993,model,,,HMDB0028950
+holdout,holdout,probability,no_recon_id,"1-(5-Hydroxy-2-oxo-2,3-dihydroimidazol-4-yl)urea",alltn,Allantoin,0.983,model,,,HMDB0248150
+holdout,holdout,probability,no_recon_id,2-Mercaptoethanol,cysam,Cysteamine C2H8NS,0.880,model,,,CHEBI:41218
+holdout,holdout,probability,no_recon_id,3-Aminopropionaldehyde,bamppald,Beta-Aminopropion aldehyde,0.977,model,,,HMDB0001106
+holdout,holdout,probability,no_recon_id,neuraminic acid,acnam,N-Acetylneuraminate,0.704,model,,,CHEBI:62084|HMDB0000830
+holdout,holdout,probability,no_recon_id,"cis-4,7,10,13,16-Docosapentaenoic acid",dcsptn1,"Docosa-4,7,10,13,16-pentaenoic acid (n-6)",0.716,model,,,HMDB0001976
+holdout,holdout,probability,no_recon_id,Tyrosyl-Phenylalanine,tyralaphe,Tyrosyl-Alaninyl-Phenylalanine,0.734,model,,,HMDB0029112
+holdout,holdout,probability,no_recon_id,Eicosatetraenoic acid,arachd,Arachidonic acid,0.991,model,,,HMDB0251721
+holdout,holdout,probability,no_recon_id,"3-(3,4-Dihydroxyphenyl)lactic acid",34hpl,3  4 Hydroxyphenyl lactate C9H9O4,0.785,model,,,CHEBI:17807
+holdout,holdout,probability,no_recon_id,Dodecanoic acid (FFA(12:0)),ddca,Dodecanoate (n-C12:0),0.858,model,,,CHEBI:5738
+holdout,holdout,probability,no_recon_id,3-Mercaptolactate-cysteine disulfide,mercplaccys,3-mercaptolactate-cysteine disulfide,1.000,model,,,HMDB0006512
+holdout,holdout,probability,no_recon_id,Phenylalanylthreonine,phephethr,Phenylalanyl-Phenylalaninyl-Threonine,0.801,model,,,CHEBI:73636
+holdout,holdout,probability,no_recon_id,Arginylalanine,argalaphe,Arginyl-Alanine-Phenylalanine,0.612,model,,,HMDB0028702
+holdout,holdout,probability,no_recon_id,taurochenodeoxycholic acid 3-sulfate,tcdca3s,Taurochenodeoxycholic acid 3-sulfate,0.998,model,,,CHEBI:166737
+holdout,holdout,probability,no_recon_id,Lysyl-Lysine,lyslyslys,Lysyl-Lysyl-Lysine,0.928,model,,,HMDB0028956|HMDB0304785
+holdout,holdout,probability,no_recon_id,"Sucrose 1',4'-(4,4'-dihydroxy-3,3'-dimethoxy-b-truxinate)",sucr,Sucrose C12H22O11,0.789,model,,,HMDB0036978
+holdout,holdout,probability,no_recon_id,S-(2-Hydroxy-3-buten-1-yl)glutathione,HC02121,S-(hydroxymethyl)glutathione(1-),0.972,model,,,HMDB0244552
+holdout,holdout,probability,no_recon_id,Asparaginyl-Gamma-glutamate,aspasnglu,Aspartyl-Asparaginyl-Glutamate,0.726,model,,,HMDB0028745
+holdout,holdout,probability,no_recon_id,Acetylleucine,acleu__L,N-Acetylleucine,0.986,model,,,HMDB0011756
+holdout,holdout,probability,no_recon_id,Tricosanoic acid (FFA(23:0)),M03045,Tricosanoic Acid,0.964,model,,,CHEBI:5738
+holdout,holdout,probability,no_recon_id,"Methanol, (methyl-ONN-azoxy)-",meoh,Methanol,0.960,model,,,HMDB0254623
+holdout,holdout,probability,no_recon_id,Disialosyl galactosyl globoside,acnacngalgbside_hs,Disialyl galactosylgloboside (homo sapiens),0.756,model,,,HMDB0006588
+holdout,holdout,probability,no_recon_id,25-Hydroxyvitamin D2,25hvitd2,25-Hydroxyvitamin D2,0.998,model,,,HMDB0001438
+holdout,holdout,probability,no_recon_id,Simvastatin acid,6hsmvacid,6'-beta-hydroxy simvastatin acid,0.710,model,,,HMDB0061047
+holdout,holdout,probability,no_recon_id,Beta-Mercaptoethanol,cysam,Cysteamine C2H8NS,0.822,model,,,HMDB0245190
+holdout,holdout,probability,no_recon_id,TetraHCA,M02977,TetraHCA,1.000,model,,,HMDB0062534
+holdout,holdout,probability,no_recon_id,"(2E,4Z)-2-Amino-2,4-hexadienedioic acid",amuco,2-Aminomuconate,0.982,model,,,CHEBI:189698
+holdout,holdout,probability,no_recon_id,Decanoyl-L-carnitine,c10crn,Decanoyl Carnitine,0.999,model,,,CHEBI:28717|HMDB0000651|HMDB0062631
+holdout,holdout,probability,no_recon_id,"15-Deoxy-delta12,14 -Prostaglandin J2",CE4877,15-deoxy-prostaglandin J2,0.681,model,,,HMDB0005079
+holdout,holdout,probability,no_recon_id,Trp-Ile,trpthrile,Tryptophanyl-Threonyl-Isoleucine,0.688,model,,,HMDB0029086
+holdout,holdout,probability,no_recon_id,Trp-Tyr,trptyrtyr,Tryptophanyl-Tyrosyl-Tyrosine,0.874,model,,,HMDB0029095
+holdout,holdout,probability,no_recon_id,beta-Alanyl-L-lysine,alaglylys,Alanyl-Glycyl-Lysine,0.756,model,,,CHEBI:27749
+holdout,holdout,probability,no_recon_id,sphingomyelin (d18:2/23:1)*,sphmyln_hs,Sphingomyelin (homo sapiens),0.628,model,,,CHEBI:137914
+holdout,holdout,probability,no_recon_id,Lysyl-Gamma-glutamate,lysgluglu,Lysyl-Glutamyl-Glutamate,0.954,model,,,HMDB0028965
+holdout,holdout,probability,no_recon_id,Leu-Leu-Leu,leuleu,Leucylleucine,0.991,model,,,CHEBI:74541
+holdout,holdout,probability,no_recon_id,Gln-Phe,pheglnphe,Phenylalanyl-Glutaminyl-Phenylalanine,0.979,model,,,HMDB0028804
+holdout,holdout,probability,no_recon_id,Leucyl-Aspartate,leuasnasp,Leucyl-Asparaginyl-Aspartate,0.638,model,,,HMDB0028925
+holdout,holdout,probability,no_recon_id,4-Hydroxydodecanoylcarnitine,3ddcrn,3-hydroxydodecanoylcarnitine,0.825,model,,,HMDB0241305
+holdout,holdout,probability,no_recon_id,Ethacrynic acid,HC02201,S-glutathionyl-ethacrynic-acid,0.627,model,,,CHEBI:4876|HMDB0015039
+holdout,holdout,probability,no_recon_id,L-Aspartyl-L-phenylalanine,cysaspphe,Cystyl-Aspartyl-Phenylalanine,0.939,model,,,CHEBI:73830|HMDB0000706
+holdout,holdout,probability,no_recon_id,GPCho(20:3/20:3),g3pc,Sn-Glycero-3-phosphocholine,0.627,model,,,HMDB0008376
+holdout,holdout,probability,no_recon_id,N-Acetylaspartylglutamic acid (NAAG),acglu,N-Acetyl-L-glutamate,0.669,model,,,CHEBI:191259|HMDB0001067
+holdout,holdout,probability,no_recon_id,Glutaminylphenylalanine,pheglnphe,Phenylalanyl-Glutaminyl-Phenylalanine,0.979,model,,,CHEBI:179578|HMDB0028804
+holdout,holdout,probability,no_recon_id,3-Hydroxyphenyllactate,34hpl,3  4 Hydroxyphenyl lactate C9H9O4,0.789,model,,,HMDB0029232
+holdout,holdout,probability,no_recon_id,"5,6-Dihydro-5-fluorouracil",56dura,"5,6-dihydrouracil",0.794,model,,,CHEBI:80624
+holdout,holdout,probability,no_recon_id,myristoylcarnitine (C14),ttdcrn,Tetradecanoyl carnitine,0.905,model,,,CHEBI:73061
+holdout,holdout,probability,no_recon_id,D-Erythrose,e4p,D-Erythrose 4-phosphate,0.795,model,,,HMDB0002649;HMDB0250746
+holdout,holdout,probability,no_recon_id,Erucic acid (FFA(22:1n9)),doco13ac,13Z)-13-docosenoic acid,0.920,model,,,CHEBI:5738
+holdout,holdout,probability,no_recon_id,Monoglyceride citrate,cit,Citrate,0.986,model,,,HMDB0032437
+holdout,holdout,probability,no_recon_id,Dihydroceramide,dhcrm_hs,Dihydroceramide (homo sapiens),1.000,model,,,HMDB0006752
+holdout,holdout,probability,no_recon_id,Cystathione,cyst__L,L-Cystathionine,0.749,model,,,HMDB0303077
+holdout,holdout,probability,no_recon_id,N1-Acetylspermine,N1aspmd,N1-Acetylspermidine,0.985,model,,,CHEBI:17312|HMDB0001186
+holdout,holdout,probability,no_recon_id,Histidine glutamate,hisglu,Histidyl-Glutamate,0.973,model,,,HMDB0253183
+holdout,holdout,probability,no_recon_id,Glutaminyllysine,glnlyslys,Glutaminyl-Lysyl-Lysine,0.908,model,,,HMDB0028802
+holdout,holdout,probability,no_recon_id,Arachidyl carnitine,arachcrn,Arachidyl carnitine,1.000,model,,,CHEBI:73100|HMDB0006460
+holdout,holdout,probability,no_recon_id,Ganglioside GM1 (d18:0/14:0),gm1_hs,Ganglioside GM1 (homo sapiens),0.885,model,,,HMDB0011876
+holdout,holdout,probability,no_recon_id,Androsterone sulfate isomer 1,CE6031,Androsterone Sulfate,0.840,model,,,CHEBI:5738
+holdout,holdout,probability,no_recon_id,7beta-Hydroxycholesterol,xol7a,7 alpha-Hydroxycholesterol,0.848,model,,,HMDB0006119
+holdout,holdout,probability,no_recon_id,Adenosine-2'-monophosphate,amp,AMP C10H12N5O7P,0.822,model,,,HMDB0011617
+holdout,holdout,probability,no_recon_id,Leu-Val,leuval,Leucyl-Valine,0.962,model,,,HMDB0028942
+holdout,holdout,probability,no_recon_id,4-Quinolinecarboxylic acid,kynate,4-Hydroxy-2-quinolinecarboxylic acid,0.942,model,,,CHEBI:18311
+holdout,holdout,probability,no_recon_id,17alpha-Hydroxypregnenolone,17ahprgnlone,17alpha-Hydroxypregnenolone,0.989,model,,,HMDB0000363
+holdout,holdout,probability,no_recon_id,"(5,7)-Decadienoylcarnitine",decdicrn,Decadienoyl Carnitine,0.865,model,,,HMDB0241105
+holdout,holdout,probability,no_recon_id,His-Trp,histrphis,Histidyl-Tryptophanyl-Histidine,0.772,model,,,CHEBI:152557|HMDB0028896|HMDB0304782
+holdout,holdout,probability,no_recon_id,Tyrosyl-Alanine,tyrala,Tyrosyl-Alanine,0.999,model,,,HMDB0029098
+holdout,holdout,probability,no_recon_id,Alpha-Linolenic acid (FFA(18:3n3)),lnlnca,"Alpha-Linolenic acid, C18:3, n-3",0.989,model,,,CHEBI:5738
+holdout,holdout,probability,no_recon_id,N-Desmethylrosuvastatin,ndersv,N-desmethyl-rosuvastatin,0.991,model,,,HMDB0060942
+holdout,holdout,probability,no_recon_id,Phe-Ser,phephe,Phenylalanyl-Phenylalanine,0.657,model,,,HMDB0029004
+holdout,holdout,probability,no_recon_id,Glutamylthreonine,gluthr,Glutamyl-Threonine,0.903,model,,,HMDB0028829
+holdout,holdout,name check,wrong_id,Caproic acid,caproic,Caproic Acid,0.997,model,hxa,Hexanoate (n-C6:0),CHEBI:30776|HMDB0000535
+holdout,holdout,name check,wrong_id,DL-Glutamine,gln__L,L-Glutamine,0.995,model,glu__L,L-Glutamate,CHEBI:18237
+holdout,holdout,name check,wrong_id,Hydroxidodioxidosulfidosulfate,HC01501,Hydroxidodioxidosulfidosulfate(1-),0.997,model,tsul,Thiosulfate,HMDB0060293
+holdout,holdout,name check,wrong_id,L(-)-Glutathione,gthrd,Reduced glutathione,0.984,model,gthox,Oxidized glutathione,HMDB0003337
+holdout,holdout,name check,wrong_id,Zymosterol intermediate 2,zym_int2,Zymosterol intermediate 2 C27H42O,1.000,model,zymst,Zymosterol C27H44O,HMDB0006271
+holdout,holdout,name check,no_recon_id,3-Mercaptolactate-cysteine disulfide,mercplaccys,3-mercaptolactate-cysteine disulfide,1.000,model,,,HMDB0006512
+holdout,holdout,name check,no_recon_id,taurochenodeoxycholic acid 3-sulfate,tcdca3s,Taurochenodeoxycholic acid 3-sulfate,0.998,model,,,CHEBI:166737
+holdout,holdout,name check,no_recon_id,25-Hydroxyvitamin D2,25hvitd2,25-Hydroxyvitamin D2,0.998,model,,,HMDB0001438
+holdout,holdout,name check,no_recon_id,TetraHCA,M02977,TetraHCA,1.000,model,,,HMDB0062534
+holdout,holdout,name check,no_recon_id,Decanoyl-L-carnitine,c10crn,Decanoyl Carnitine,0.999,model,,,CHEBI:28717|HMDB0000651|HMDB0062631
+holdout,holdout,name check,no_recon_id,myristoylcarnitine (C14),ttdcrn,Tetradecanoyl carnitine,0.905,model,,,CHEBI:73061
+holdout,holdout,name check,no_recon_id,Dihydroceramide,dhcrm_hs,Dihydroceramide (homo sapiens),1.000,model,,,HMDB0006752
+holdout,holdout,name check,no_recon_id,Arachidyl carnitine,arachcrn,Arachidyl carnitine,1.000,model,,,CHEBI:73100|HMDB0006460
+holdout,holdout,name check,no_recon_id,Leu-Val,leuval,Leucyl-Valine,0.962,model,,,HMDB0028942
+holdout,holdout,name check,no_recon_id,17alpha-Hydroxypregnenolone,17ahprgnlone,17alpha-Hydroxypregnenolone,0.989,model,,,HMDB0000363
+holdout,holdout,name check,no_recon_id,Tyrosyl-Alanine,tyrala,Tyrosyl-Alanine,0.999,model,,,HMDB0029098
+holdout,holdout,name check,no_recon_id,N-Desmethylrosuvastatin,ndersv,N-desmethyl-rosuvastatin,0.991,model,,,HMDB0060942
+holdout,holdout,name check,no_recon_id,Glutamylthreonine,gluthr,Glutamyl-Threonine,0.903,model,,,HMDB0028829

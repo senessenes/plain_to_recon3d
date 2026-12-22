@@ -6,6 +6,8 @@ import math
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 
+import numpy as np
+
 from plain_to_recon.chem_markers import MarkerScore, extract_markers, score_marker_compatibility
 from plain_to_recon.chem_normalizer import expand_variants, normalize_text
 from plain_to_recon.nomenclature import builtin_synonyms
@@ -104,12 +106,17 @@ class ReconPrefilter:
             for gram, freq in df.items()
         }
 
-        self._postings: dict[tuple[int, str], list[tuple[int, float]]] = defaultdict(list)
+        postings: dict[tuple[int, str], list[tuple[int, float]]] = defaultdict(list)
         for v_idx, vec in enumerate(raw_vecs):
             weighted = {g: val * self._idf[g] for g, val in vec.items()}
             norm = math.sqrt(sum(val * val for val in weighted.values())) or 1.0
             for g, val in weighted.items():
-                self._postings[g].append((v_idx, val / norm))
+                postings[g].append((v_idx, val / norm))
+        self._postings: dict[tuple[int, str], tuple[np.ndarray, np.ndarray]] = {
+            g: (np.array([i for i, _ in ps], dtype=np.int64), np.array([w for _, w in ps], dtype=np.float64))
+            for g, ps in postings.items()
+        }
+        self._variant_met = np.array([met_idx for met_idx, _ in self._variants], dtype=np.int64)
 
     @property
     def num_variants(self) -> int:
@@ -152,21 +159,28 @@ class ReconPrefilter:
                     best_per_met[met_idx] = (1.0, qv, qv)
 
         # 2. Inverted-index multi-kmer cosine similarity
+        n_docs = len(self._variants)
         for qv in q_variants:
-            q_vec = self._query_vector(qv)
-            scores: dict[int, float] = defaultdict(float)
-            for gram, q_w in q_vec.items():
-                postings = self._postings.get(gram)
-                if postings:
-                    for v_idx, d_w in postings:
-                        scores[v_idx] += q_w * d_w
+            hits = [(q_w, self._postings[g]) for g, q_w in self._query_vector(qv).items() if g in self._postings]
+            if not hits:
+                continue
+            v_all = np.concatenate([idx for _, (idx, _) in hits])
+            sims = np.bincount(v_all, weights=np.concatenate([q_w * w for q_w, (_, w) in hits]), minlength=n_docs)
 
-            # Keep top variants for this query variant
-            for v_idx, sim in scores.items():
-                met_idx, v_text = self._variants[v_idx]
+            # Best variant per metabolite; ties go to the variant reached first (gram order)
+            touched, first = np.unique(v_all, return_index=True)
+            touched = touched[np.argsort(first)]
+            mets, sim_t = self._variant_met[touched], sims[touched]
+            by_sim = np.argsort(-sim_t, kind="stable")
+            best_mets, pos = np.unique(mets[by_sim], return_index=True)
+            best = by_sim[pos]
+            order = np.argsort(np.unique(mets, return_index=True)[1])
+            for met_idx, v_idx, sim in zip(
+                best_mets[order].tolist(), touched[best][order].tolist(), sim_t[best][order].tolist()
+            ):
                 prev = best_per_met.get(met_idx)
                 if prev is None or sim > prev[0]:
-                    best_per_met[met_idx] = (sim, v_text, qv)
+                    best_per_met[met_idx] = (sim, self._variants[v_idx][1], qv)
 
         # 3. Take top shortlist by raw k-mer score, then apply chemical marker reward/penalty
         shortlist = sorted(

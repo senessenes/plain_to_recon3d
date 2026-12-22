@@ -1,0 +1,167 @@
+[
+ {
+  "set": "fresh",
+  "method": "Metabolitics local",
+  "n": 188,
+  "given": 162,
+  "wrong": 6,
+  "wrong_names": [
+   [
+    "11-cis-Retinaldehyde",
+    "retinal_cis_13",
+    "retinal_11_cis"
+   ],
+   [
+    "2-Oxo-4-methylthiobutanoic acid",
+    "4mtob",
+    "2kmb"
+   ],
+   [
+    "4a-Carbinolamine tetrahydrobiopterin",
+    "dhbpt",
+    "CE2705"
+   ],
+   [
+    "9,13-cis-Retinoate",
+    "retn",
+    "CE1617"
+   ],
+   [
+    "D-Arginine",
+    "arg__L",
+    "arg__D"
+   ],
+   [
+    "N-acetyl-seryl-aspartate",
+    "CE5868",
+    "asp__L"
+   ]
+  ]
+ },
+ {
+  "set": "fresh",
+  "method": "Metabolitics RefMet",
+  "n": 188,
+  "given": 8,
+  "wrong": 1,
+  "wrong_names": [
+   [
+    "9Z,12Z-octadecadienoyl-CoA",
+    "stcoa",
+    "lnlccoa"
+   ]
+  ]
+ },
+ {
+  "set": "fresh",
+  "method": "Metabolitics all",
+  "n": 188,
+  "given": 170,
+  "wrong": 7,
+  "wrong_names": [
+   [
+    "11-cis-Retinaldehyde",
+    "retinal_cis_13",
+    "retinal_11_cis"
+   ],
+   [
+    "2-Oxo-4-methylthiobutanoic acid",
+    "4mtob",
+    "2kmb"
+   ],
+   [
+    "4a-Carbinolamine tetrahydrobiopterin",
+    "dhbpt",
+    "CE2705"
+   ],
+   [
+    "9,13-cis-Retinoate",
+    "retn",
+    "CE1617"
+   ],
+   [
+    "9Z,12Z-octadecadienoyl-CoA",
+    "stcoa",
+    "lnlccoa"
+   ],
+   [
+    "D-Arginine",
+    "arg__L",
+    "arg__D"
+   ],
+   [
+    "N-acetyl-seryl-aspartate",
+    "CE5868",
+    "asp__L"
+   ]
+  ]
+ },
+ {
+  "set": "fresh",
+  "method": "ours AUTO",
+  "n": 188,
+  "given": 141,
+  "wrong": 2,
+  "wrong_names": [
+   [
+    "Malonyl-Carnitin",
+    "HC10859",
+    "crn"
+   ],
+   [
+    "N-acetyl-seryl-aspartate",
+    "CE5868",
+    "asp__L"
+   ]
+  ]
+ },
+ {
+  "set": "fresh",
+  "method": "ours AUTO+REVIEW",
+  "n": 188,
+  "given": 172,
+  "wrong": 8,
+  "wrong_names": [
+   [
+    "(alpha-D-mannosyl)7-beta-D-mannosyl-diacetylchitobiosyl-L-asparagine, isoform A (protein)",
+    "n5m2masn",
+    "ala__L"
+   ],
+   [
+    "9,13-cis-Retinoate",
+    "retn",
+    "CE1617"
+   ],
+   [
+    "Aldehydo-N-acetyl-D-glucosamine",
+    "acmana",
+    "acgam"
+   ],
+   [
+    "Dihydroandrosterone",
+    "ahandrostan",
+    "CE2209"
+   ],
+   [
+    "Diphosphoinositol tetrakisphosphate",
+    "ppmi12346p",
+    "minohp"
+   ],
+   [
+    "L-Fucose-1P",
+    "fuc1p__L",
+    "fuc__L"
+   ],
+   [
+    "Malonyl-Carnitin",
+    "HC10859",
+    "crn"
+   ],
+   [
+    "N-acetyl-seryl-aspartate",
+    "CE5868",
+    "asp__L"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,228 @@
+input,metabolitics,metabolitics_name,metabolitics_step,ours,ours_name,ours_status
+1_2-dimethylpropanol,,,,,,UNMATCHED
+1H-Indole-3-acetic acid,ind3ac,Indole 3 acetate C10H8NO2,local,ind3ac,Indole 3 acetate C10H8NO2,AUTO
+1-hydroxy-1-cyclohexen,,,,perillyl,Perillyl alcohol,REVIEW
+2_2^-Bipyridine,,,,,,UNMATCHED
+2_3-Dihydroxybutanoic acid,,,,glyc__R,(R)-Glycerate,REVIEW
+2_3^-Dipyridyl,,,,,,UNMATCHED
+2_4-bishydroxybutanoic acid,,,,,,UNMATCHED
+2-amino-6-methylaminohexanoic acid,,,,,,UNMATCHED
+2-aminobutyric acid,C02356,(S)-2-Aminobutanoate,local,C02356,(S)-2-Aminobutanoate,AUTO
+2-Butenedioic acid,fum,Fumarate,local,fum,Fumarate,AUTO
+2-hydroxypyridine,,,,,,UNMATCHED
+2-methyl-butyric acid,,,,2m3hbu,2-Methyl-3-Hydroxy-Butyrate,REVIEW
+2-oxo-3-methyl-pentanoic acid,,,,3mop,(S)-3-Methyl-2-oxopentanoate,AUTO
+2-oxo-4-methylvaleric acid,4mop,4-Methyl-2-oxopentanoate,local,4mop,4-Methyl-2-oxopentanoate,REVIEW
+2-Piperidinecarboxylic acid,Lpipecol,L-pipecolic acid; piperidine-2-carboxylic acid,local,Lpipecol,L-pipecolic acid; piperidine-2-carboxylic acid,AUTO
+3_4-bishydroxybutanoic acid,,,,,,UNMATCHED
+3_ 4 dehydroproline,,,,,,UNMATCHED
+3_6-Dioxa-2_7-disilaoctane_ 2_2_4_7_7-pentamethyl-,,,,,,UNMATCHED
+3-amino-2-Piperidone,,,,,,UNMATCHED
+3-Aminosalicylic acid_ TMS,,,,,,UNMATCHED
+3-Hydroxybutyric acid,,,,bhb,(R)-3-Hydroxybutanoate,AUTO
+3-hydroxyoxyisovaleric acid,,,,3hivac,3-Hydroxyisovaleric Acid,REVIEW
+3-hydroxypyridine,,,,,,UNMATCHED
+3-methyl-2-oxo-butanoic acid,3mob,3-Methyl-2-oxobutanoate,local,3mob,3-Methyl-2-oxobutanoate,AUTO
+3-Phosphoglyceric acid_ TMS,,,,3pg,3-Phospho-D-glycerate,AUTO
+4-Deoxypyridoxine,,,,,,UNMATCHED
+5-Hydroxy-tryptophan,5htrp,5-Hydroxy-L-tryptophan,refmet,5htrp,5-Hydroxy-L-tryptophan,AUTO
+5-Oxoproline,5oxpro,5-Oxoproline,local,5oxpro,5-Oxoproline,AUTO
+6-deoxy-mannose,,,,,,UNMATCHED
+9_12-Octadecadienoic acid (Z_Z)-,,,,lnlc,Linoleic acid (all cis C18:2) n-6,AUTO
+à-Aminoadipic acid,,,,L2aadp,L 2 Aminoadipate C6H10NO4,REVIEW
+á-Amino isobutyric acid,,,,,,UNMATCHED
+à-Hydroxyisobutyric acid,,,,3hmp,3-Hydroxy-2-methylpropanoate,REVIEW
+a-ketoglutarate,akg,2-Oxoglutarate,local,akg,2-Oxoglutarate,REVIEW
+Alanine,ala__L,L-Alanine,local,ala__L,L-Alanine,AUTO
+Alloisoleucine,ile__L,L-Isoleucine,local,ile__L,L-Isoleucine,REVIEW
+Aminomalonic acid,,,,,,UNMATCHED
+Anthranilic acid,anth,Anthranilate,local,anth,Anthranilate,AUTO
+Arabinofuranose,xylu__D,D-Xylulose,refmet,arab__L,L-Arabinose,REVIEW
+Arachidonic acid,arachd,Arachidonic acid,local,arachd,Arachidonic acid,AUTO
+Asparagine,asn__L,L-Asparagine,local,asn__L,L-Asparagine,AUTO
+Aspartate,asp__L,L-Aspartate,local,asp__L,L-Aspartate,AUTO
+Benzoic acid,bz,Benzoate,local,bz,Benzoate,AUTO
+Beta-alanine,ala_B,Beta-Alanine,local,ala_B,Beta-Alanine,AUTO
+Cadaverine,,,,,,UNMATCHED
+Caproic acid,hxa,Hexanoate (n-C6:0),local,caproic,Caproic Acid,REVIEW
+Cholesterol,chsterol,Chsterol c,local,chsterol,Chsterol c,AUTO
+cis-3-Hexenyllactate,,,,,,UNMATCHED
+Citric acid,cit,Citrate,local,cit,Citrate,AUTO
+Creatine,creat,Creatine cytosol,local,creat,Creatine cytosol,AUTO
+Cyclohexanone,,,,,,UNMATCHED
+Cyclohexyloxy,,,,,,UNMATCHED
+Cysteine,cys__L,L-Cysteine,local,cys__L,L-Cysteine,AUTO
+Cystine,cysi__L,L Cystine C6H12N2O4S2,refmet,cysi__L,L Cystine C6H12N2O4S2,AUTO
+Decanoic acid,dca,Decanoate (n-C10:0),local,dca,Decanoate (n-C10:0),AUTO
+D-Fructose,fru,D-Fructose,local,fru,D-Fructose,AUTO
+d-Galactose,gal,D-Galactose,local,gal,D-Galactose,AUTO
+D-Glucuronic acid,glcur,D-Glucuronate,local,glcur,D-Glucuronate,AUTO
+Dodecanoic acid,ddca,Dodecanoate (n-C12:0),local,ddca,Dodecanoate (n-C12:0),AUTO
+D-Ribofuranose,rib__D,D-Ribose,local,rib__D,D-Ribose,AUTO
+d-Xylose,xyl__D,D-Xylose,local,xyl__D,D-Xylose,AUTO
+Elaidic acid,elaid,Elaidic acid,local,elaid,Elaidic acid,AUTO
+Erythrose,,,,e4p,D-Erythrose 4-phosphate,REVIEW
+Galactonic acid,,,,,,UNMATCHED
+Glucopyranose,glc__D,D-Glucose,local,glc__D,D-Glucose,AUTO
+Glutamate,glu__L,L-Glutamate,local,glu__L,L-Glutamate,AUTO
+Gluticol,sbt__D,D-Sorbitol,refmet,,,UNMATCHED
+Glyceraldehyde,glyald,D-Glyceraldehyde,local,glyald,D-Glyceraldehyde,AUTO
+Glyceric acid_ TMS,,,,glyc__R,(R)-Glycerate,AUTO
+Glycerol,glyc__S,(S)-Glycerate,local,glyc,Glycerol,AUTO
+Glycerolphosphate,glyc3p,Glycerol 3-phosphate,refmet,glyc3p,Glycerol 3-phosphate,REVIEW
+Glycine,gly,Glycine,local,gly,Glycine,AUTO
+glycol,,,,glyclt,Glycolate C2H3O3,REVIEW
+Glyoxylic acid,glx,Glyoxylate,local,glx,Glyoxylate,AUTO
+Heneicosanoic acid,M02053,Heneicosanoic Acid,refmet,M02053,Heneicosanoic Acid,AUTO
+Hexadecanoic acid,HC02020,Cholesterol-ester-palm,local,hdca,Hexadecanoate (n-C16:0),AUTO
+Hydroxycarbamic acid,,,,,,UNMATCHED
+Hypotaurine,hyptaur,Hypotaurine; 2-Aminoethanesulfinic acid,local,hyptaur,Hypotaurine; 2-Aminoethanesulfinic acid,REVIEW
+Inositol,inost,Myo-Inositol,local,inost,Myo-Inositol,AUTO
+Isoleucine,ile__L,L-Isoleucine,local,ile__L,L-Isoleucine,AUTO
+Lactate,lac__D,D-Lactate,local,lac__L,L-Lactate,AUTO
+L-Homoserine,hom__L,L-Homoserine,local,hom__L,L-Homoserine,AUTO
+L-Leucine,leu__L,L-Leucine,local,leu__L,L-Leucine,AUTO
+L-Lysine,lys__L,L-Lysine,local,lys__L,L-Lysine,AUTO
+L-methionine,met__L,L-Methionine,local,met__L,L-Methionine,AUTO
+L-Ornithine,orn__D,D-Ornithine,local,orn,Ornithine,AUTO
+L-Threonic acid,thrnt,L-Threonate,local,thrnt,L-Threonate,AUTO
+L-Tryptophan,trp__L,L-Tryptophan,local,trp__L,L-Tryptophan,AUTO
+L-Tyrosine,tyr__L,L-Tyrosine,local,tyr__L,L-Tyrosine,AUTO
+Malate,mal__L,L-Malate,local,mal__L,L-Malate,AUTO
+Maleimide,,,,,,UNMATCHED
+Mannitol,galt,Galactitol,refmet,man,D-Mannose,REVIEW
+Methylcysteine,hcys__L,L-Homocysteine,refmet,,,UNMATCHED
+Myo-Inositol,inost,Myo-Inositol,local,inost,Myo-Inositol,AUTO
+Myristic acid,ttdca,Tetradecanoate (n-C14:0),local,ttdca,Tetradecanoate (n-C14:0),AUTO
+Myristoleic acid,ttdcea,Tetradecenoate (n-C14:1),local,ttdcea,Tetradecenoate (n-C14:1),AUTO
+N-Acetyl glucosamine,acgam,N-Acetyl-D-glucosamine,local,acgam,N-Acetyl-D-glucosamine,AUTO
+N-acetyl-glycine,acgly,Acetyl-Glycine,local,acgly,Acetyl-Glycine,AUTO
+N-Acetylneuraminic acid,acnam,N-Acetylneuraminate,local,acnam,N-Acetylneuraminate,AUTO
+N-formyl-glycine,,,,,,UNMATCHED
+Nicotine,,,,nac,Nicotinate,REVIEW
+Nicotinic acid,nac,Nicotinate,local,nac,Nicotinate,AUTO
+N_N-Dimethyl-2-isopropoxyethylamine,,,,,,UNMATCHED
+Nonanoic acid,C01601,Nonanoate,refmet,C01601,Nonanoate,AUTO
+Octadecanoic acid,ocdca,Octadecanoate (n-C18:0),local,ocdca,Octadecanoate (n-C18:0),AUTO
+Octanoic acid,octa,Octanoate (n-C8:0),local,octa,Octanoate (n-C8:0),AUTO
+Olic acid,,,,ocdcea,Octadecenoate (n-C18:1),REVIEW
+Ornithine,orn__D,D-Ornithine,local,orn,Ornithine,AUTO
+Oxalic acid,oxa,Oxalate,local,oxa,Oxalate,AUTO
+Oxanilic acid,,,,,,UNMATCHED
+Palmitoleic acid,hdcea,Hexadecenoate (n-C16:1),local,hdcea,Hexadecenoate (n-C16:1),AUTO
+Parabanic acid,,,,,,UNMATCHED
+Phenylalanine,phe__L,L-Phenylalanine,refmet,phe__L,L-Phenylalanine,AUTO
+Picolinic acid,C10164,Picolinic acid; pyridine-2-carboxylic acid,local,C10164,Picolinic acid; pyridine-2-carboxylic acid,REVIEW
+Proline,pro__L,L-Proline,local,pro__L,L-Proline,AUTO
+Pseudo uridine,uri,Uridine,refmet,,,UNMATCHED
+Pyrrole-2-carboxylic acid,,,,pro__L,L-Proline,REVIEW
+Pyruvate,pyr,Pyruvate,local,pyr,Pyruvate,AUTO
+Ribitol,rbt,Ribitol,local,rbt,Ribitol,AUTO
+sarcosine,sarcs,Sarcosine C3H7NO2,local,sarcs,Sarcosine C3H7NO2,AUTO
+Serine,ser__L,L-Serine,local,ser__L,L-Serine,AUTO
+Sorbose,inost,Myo-Inositol,refmet,,,UNMATCHED
+Succinate,succ,Succinate,local,succ,Succinate,AUTO
+Threitol,,,,,,UNMATCHED
+Threonine,thr__L,L-Threonine,local,thr__L,L-Threonine,AUTO
+Urea,urea,Urea CH4N2O,local,urea,Urea CH4N2O,AUTO
+Uric acid,urate,Urate C5H4N4O3,local,urate,Urate C5H4N4O3,AUTO
+Xylitol,xylt,Xylitol C5H12O5,local,xylt,Xylitol C5H12O5,AUTO
+18-Hydroxycorticosterone,M00429,18-Hydroxycorticosterone,refmet,M00429,18-Hydroxycorticosterone,AUTO
+1-Pyrroline-2-carboxylic acid,,,,pro__L,L-Proline,REVIEW
+2_3-Diaminopropionic acid,,,,,,UNMATCHED
+2-Hydroxycinnamic acid,,,,T4hcinnm,Trans 4 Hydroxycinnamate C9H7O3,REVIEW
+3-Hydroxydodecanedioic acid,,,,,,UNMATCHED
+3-Indolepropionic acid,,,,trp__L,L-Tryptophan,REVIEW
+3-Pyridylacetic acid,,,,nac,Nicotinate,REVIEW
+3-Succinoylpyridine,,,,,,UNMATCHED
+4_8 dimethylnonanoyl carnitine,,,,dmnoncrn,"4,8 dimethylnonanoyl carnitine",AUTO
+4-Aminohippuric acid,,,,,,UNMATCHED
+4-Hydroxy-2-oxoglutaric acid,4h2oglt,4 Hydroxy 2 oxoglutarate C5H4O6,local,4h2oglt,4 Hydroxy 2 oxoglutarate C5H4O6,AUTO
+4-hydroxy-proline,5a2opntn,5-Amino-2-oxopentanoate,refmet,4hpro_LT,Trans 4 Hydroxy L proline C5H9NO3,AUTO
+5-Acetylamino-6-formylamino-3-methyluracil,,,,,,UNMATCHED
+5-Hydroxyindoleacetic acid,5hoxindoa,5-Hydroxyindoleacetate,local,5hoxindoa,5-Hydroxyindoleacetate,AUTO
+5-Hydroxylysine,pcollg5hlys,Procollagen 5-hydroxy-L-lysine,local,,,UNMATCHED
+5-Methoxytryptophol,CE6205,5-methoxytryptophol,local,CE6205,5-methoxytryptophol,AUTO
+5-Phosphoribosylamine,pram,5-Phospho-beta-D-ribosylamine,local,pram,5-Phospho-beta-D-ribosylamine,AUTO
+6-Dehydrotestosterone glucuronide,,,,5adtststeroneglc,5alpha-Dihydrotestosterone glucuronide,REVIEW
+6-Phosphogluconic acid,6pgc,6-Phospho-D-gluconate,local,6pgc,6-Phospho-D-gluconate,AUTO
+Acetylcarnitine,acrn,O Acetylcarnitine C9H17NO4,local,acrn,O Acetylcarnitine C9H17NO4,AUTO
+Aminoacetone,aact,Aminoacetone,local,aact,Aminoacetone,AUTO
+Androstenedione,andrstndn,"Androst-4-ene-3,17-dione",local,andrstndn,"Androst-4-ene-3,17-dione",AUTO
+Arginine,arg__L,L-Arginine,local,arg__L,L-Arginine,AUTO
+Benzaldehyde,,,,pacald,Phenylacetaldehyde,REVIEW
+Benzocaine,phe__L,L-Phenylalanine,refmet,,,UNMATCHED
+beta-D-Glucopyranuronic acid,glcur,D-Glucuronate,local,glcur,D-Glucuronate,REVIEW
+Bilirubin,bilirub,Bilirubin cytosol,local,bilirub,Bilirubin cytosol,AUTO
+Bisnorcholic acid,,,,,,UNMATCHED
+Butyrylcarnitine,c4crn,Butyryl carnitine,local,c4crn,Butyryl carnitine,AUTO
+Calcidiol,25hvitd3,25-Hydroxyvitamin D3,local,25hvitd3,25-Hydroxyvitamin D3,AUTO
+Carnitine,crn,L-Carnitine,local,crn,L-Carnitine,AUTO
+Carnosine,carn,L-Carnosine,local,carn,L-Carnosine,AUTO
+Choline,chol,Choline C5H14NO,local,chol,Choline C5H14NO,AUTO
+cis-2-Methylaconitate,,,,,,UNMATCHED
+Citrulline,citr__L,L-Citrulline,local,citr__L,L-Citrulline,AUTO
+Cystathionine,cyst__L,L-Cystathionine,local,cyst__L,L-Cystathionine,AUTO
+Decanoylcarnitine,c10crn,Decanoyl Carnitine,local,c10crn,Decanoyl Carnitine,AUTO
+Dehydroascorbic acid,dhdascb,Dehydroascorbate,local,dhdascb,Dehydroascorbate,AUTO
+Delta-hydroxylysine,pcollg5hlys,Procollagen 5-hydroxy-L-lysine,local,,,UNMATCHED
+Deoxycholic acid,dchac,Deoxycholate,local,dchac,Deoxycholate,AUTO
+Dihydroxyacetone phosphate,dhap,Dihydroxyacetone phosphate,local,dhap,Dihydroxyacetone phosphate,AUTO
+Dodecanoylcarnitine,ddeccrn,Lauroyl Carnitine,local,M01729,Dodecanoylcarnitine,AUTO
+Epinephrine,adrnl,Adrenaline,local,adrnl,Adrenaline,AUTO
+Epinephrine glucuronide,,,,,,UNMATCHED
+Glucose 6-phosphate,g6p,D-Glucose 6-phosphate,local,g6p,D-Glucose 6-phosphate,REVIEW
+Glutamine,gln__L,L-Glutamine,local,gln__L,L-Glutamine,AUTO
+Glyceraldehyde 3-phosphate,g3p,Glyceraldehyde 3-phosphate,local,g3p,Glyceraldehyde 3-phosphate,AUTO
+Glycerophosphocholine,g3pc,Sn-Glycero-3-phosphocholine,local,g3pc,Sn-Glycero-3-phosphocholine,AUTO
+Glycerylphosphorylethanolamine,,,,,,UNMATCHED
+Glycolaldehyde,gcald,Glycolaldehyde,local,gcald,Glycolaldehyde,AUTO
+Glycylprolylhydroxyproline,,,,glypro,Glycylproline,REVIEW
+Guanidineacetic acid,gudac,Guanidinoacetate,local,gudac,Guanidinoacetate,REVIEW
+Guanine,gua,Guanine,local,gua,Guanine,AUTO
+Hexanoylcarnitine,c6crn,Hexanoyl Carnitine,local,c6crn,Hexanoyl Carnitine,AUTO
+Hexanoylglycine,hexgly,Hexanoyl-Glycine,local,hexgly,Hexanoyl-Glycine,AUTO
+Homoanserine,,,,,,UNMATCHED
+Homocysteic acid,,,,hcys__L,L-Homocysteine,REVIEW
+Hordenine,,,,,,UNMATCHED
+Hydroxyacetic acid,glyclt,Glycolate C2H3O3,local,glyclt,Glycolate C2H3O3,AUTO
+Hypoxanthine,hxan,Hypoxanthine,local,hxan,Hypoxanthine,AUTO
+Indoleacrylic acid,,,,,,UNMATCHED
+Isopentenyl pyrophosphate,ipdp,Isopentenyl diphosphate,local,ipdp,Isopentenyl diphosphate,AUTO
+Isovalerylcarnitine,ivcrn,Isovaleryl carnitine,local,ivcrn,Isovaleryl carnitine,AUTO
+Linoelaidic acid,lneldc,Linoelaidic acid (all trans C18:2),local,lneldc,Linoelaidic acid (all trans C18:2),AUTO
+Linoleyl carnitine,lnlccrn,Linoleyl carnitine,local,lnlccrn,Linoleyl carnitine,AUTO
+L-phenylalanyl-L-proline,prophe,Prolyl-Phenylalanine,refmet,phelyspro,Phenylalanyl-Lysyl-Proline,REVIEW
+Lysine,lys__L,L-Lysine,local,lys__L,L-Lysine,AUTO
+Methionine,met__L,L-Methionine,local,met__L,L-Methionine,AUTO
+Methylguanidine,,,,,,UNMATCHED
+N6-Acetyl-L-lysine,glyleu,Glycylleucine,refmet,aclys,Acetyl-L-Lysine,REVIEW
+N-acetyl-glutamine,,,,acgam,N-Acetyl-D-glucosamine,REVIEW
+Nicotinuric acid,,,,nac,Nicotinate,REVIEW
+Norleucine,leu__L,L-Leucine,refmet,leu__L,L-Leucine,REVIEW
+Octanoylcarnitine,c8crn,Octanoyl carnitine,local,c8crn,Octanoyl carnitine,AUTO
+oleoylcarnitine,octdececrn,"Octadecenoyl Carnitine (Hypothetical, Position Of Double Bond Unknown)",local,odecrn,Octadecenoyl carnitine,REVIEW
+o-Tyrosine,3meacmp,3-methoxy-acetaminophen,refmet,tyr__L,L-Tyrosine,REVIEW
+Oxaloacetate,oaa,Oxaloacetate,local,oaa,Oxaloacetate,AUTO
+Palmitoylcarnitine,pmtcrn,L-Palmitoylcarnitine,local,pmtcrn,L-Palmitoylcarnitine,AUTO
+Pentosidine,,,,,,UNMATCHED
+Phenylglyoxylic acid,,,,glx,Glyoxylate,REVIEW
+Phenyllactic acid,phlac,Phenyllactate,local,phlac,Phenyllactate,AUTO
+Phosphoserine,pser__L,O-Phospho-L-serine,local,pser__L,O-Phospho-L-serine,AUTO
+Progesterone,prgstrn,Prgstrn c,local,prgstrn,Prgstrn c,AUTO
+Proline betaine,,,,,,UNMATCHED
+Propionylcarnitine,pcrn,Propionyl-carnitine,local,pcrn,Propionyl-carnitine,AUTO
+Quinic acid,,,,quln,Quinolinate,REVIEW
+Sphingosine,sphings,Sphingosine cytosol,local,sphings,Sphingosine cytosol,AUTO
+Sphingosine 1-phosphate,sphs1p,Sphingosine 1-phosphate,local,sphs1p,Sphingosine 1-phosphate,AUTO
+Stearoylcarnitine,stcrn,Stearoylcarnitine,local,stcrn,Stearoylcarnitine,AUTO
+Succinyladenosine,,,,,,UNMATCHED
+Tetracosahexaenoic acid,,,,tethex3,"Tetracosahexaenoic acid, n-3",REVIEW
+Tetradecanoylcarnitine,ttdcrn,Tetradecanoyl carnitine,local,M02973,Tetradecanoylcarnitine,REVIEW
+Thiamine,thm,Thiamin,local,thm,Thiamin,AUTO
+Tiglylglycine,tiggly,Tiglyl Glycine,local,tiggly,Tiglyl Glycine,AUTO
+trans-Hexadec-2-enoyl carnitine,hdd2crn,Trans-Hexadec-2-enoyl carnitine,local,hdd2crn,Trans-Hexadec-2-enoyl carnitine,AUTO
+Trimethylamine N-oxide,,,,,,UNMATCHED
+Undecanoic acid,M03117,Undecylic Acid,refmet,M03117,Undecylic Acid,AUTO
+Uracil,ura,Uracil,local,ura,Uracil,AUTO
+Valine,val__L,L-Valine,local,val__L,L-Valine,AUTO

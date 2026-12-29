@@ -9,8 +9,9 @@ Store: a TSV (default curation/decisions.tsv), one decision per line, later line
   decided_at  date
 
 Workflow:
-  1. .venv/bin/python reconcile.py list.csv -o matches.csv
-  2. a curator fills the `decision` column of the REVIEW rows (base id, or NONE); for AUTO rows
+  1. .venv/bin/python reconcile.py list.csv --review -o matches.csv
+  2. a curator fills the `decision` column of the REVIEW rows (base id, or NONE; without --review:
+     the rows with review_reasons); for AUTO rows
      a filled decision overrides the model too
   3. .venv/bin/python reconcile.py --import-decisions matches.csv
   4. the next run reports these names with status from the decision and source=curated

@@ -1,6 +1,6 @@
 """Plain-to-Recon inference: map compound names to Recon3D metabolites.
 
-Pipeline: Stage 1 (k-mer + ChEBI synonyms + SapBERT, top-20) -> Stage 2 (Cross-Encoder
+Pipeline: Stage 1 (k-mer + synonym dictionary + SapBERT, top-20) -> Stage 2 (Cross-Encoder
 features) -> saved ListwiseNullCalibrator (P(candidate), P(none)) -> assignment
 (greedy + threshold by default; Hungarian 1-to-1 optionally).
 
@@ -8,6 +8,7 @@ Command line:
   .venv/bin/python reconcile.py --names "Palmitoyl-CoA" "Grape sugar" "Caffeine"
   .venv/bin/python reconcile.py metabolites.csv --column name -o matches.csv
   .venv/bin/python reconcile.py names.txt -o matches.tsv          # one name per line
+  .venv/bin/python reconcile.py metabolites.csv --review -o matches.csv   # mark uncertain matches REVIEW
 
   .venv/bin/python reconcile.py --import-decisions matches.csv  # store curator decisions
 
@@ -17,7 +18,10 @@ Library:
   for r in rec.match(["NADH", "2,5-Diaminovaleric acid"]):
       print(r.query, r.status, r.base_id, r.probability, r.review_reasons)
 
-Status (review_policy.py + name_evidence.py, README 5g and 5i):
+Status, by default: every name is MATCHED or UNMATCHED. review_reasons is still filled, so MATCHED rows
+without a reason are the confirmed ones (AUTO below) and the others are the model's best guess.
+
+Status with --review / match(..., review=True) (review_policy.py + name_evidence.py, README 5g and 5i):
   AUTO       the written name is a known name of the proposed metabolite, and either no other
              metabolite has it or P >= 0.60 with no reason for review: accept
   REVIEW     a proposed match a curator should check; review_reasons says why
@@ -25,6 +29,7 @@ Status (review_policy.py + name_evidence.py, README 5g and 5i):
              name_shared_with:<ids>, isomer_not_stated_in_recon, same_formula_alternative:<ids>, several_names_in_query,
              related_dictionary_name, possible_typo:<ids>)
   UNMATCHED  no candidate reaches tau (0.25): most likely not in Recon3D
+The default mode makes AUTO a MATCHED and settles a REVIEW by its reason (review_policy.accept_without_review).
 source: model, dictionary (an exact name decided against or without the model) or curated.
 Curator decisions (curation.py, curation/decisions.tsv) override the model; source=curated.
 
@@ -55,13 +60,17 @@ from plain_to_recon.hub import ensure_ce_model
 from plain_to_recon.name_evidence import CHEBI_NAMES, CONFLICT, NO_EVIDENCE, NameEvidence, load_synonyms
 from plain_to_recon.query_rules import apply_stereo_default, clean_query, split_candidate_list
 from plain_to_recon.review_policy import (
-    REASON_CANDIDATE_LIST, REASON_LIST_HITS, REASON_RELATED, REASON_TYPO, T_AUTO, heavy_formula, review_reasons,
+    REASON_CANDIDATE_LIST, REASON_LIST_HITS, REASON_RELATED, REASON_TYPO, T_AUTO, T_MODEL, accept_without_review,
+    heavy_formula, review_reasons,
 )
 from plain_to_recon.stage2 import FEATURE_NAMES, FEATURE_VERSION, CEScorer, query_slices, run_pipeline
 from plain_to_recon.stage3_assigner import ListwiseNullCalibrator, assign_hungarian_with_unmatched
 
 ROOT = Path(__file__).parent
 DEFAULT_CALIBRATOR = ROOT / "models" / "calibrator_ce_listwise_v2.json"
+SYNONYMS_V2 = ROOT / "data" / "recon3d_synonyms_v2.json"  # ChEBI + VMH, HMDB, LIPID MAPS, SwissLipids, RefMet
+SYNONYMS_V3 = ROOT / "data" / "recon3d_synonyms_v3.json"  # v2 + rule-made and VMH-linked names for metabolites v2 lacks
+CLAUDE_NAMES = ROOT / "data" / "recon3d_names_claude.json"  # written by Claude, not checked by an expert; off by default
 
 
 @dataclass
@@ -82,13 +91,13 @@ class PartMatch:
 @dataclass
 class MatchResult:
     query: str
-    status: str  # "AUTO", "REVIEW" or "UNMATCHED"
+    status: str  # "MATCHED" or "UNMATCHED"; with review=True "AUTO", "REVIEW" or "UNMATCHED"
     base_id: str | None
     recon_name: str | None
     probability: float  # calibrated P(assigned candidate is correct); 0 when UNMATCHED
     p_none: float  # calibrated P(no candidate is correct)
     alternatives: list[Alternative] = field(default_factory=list)  # top candidates, best first
-    review_reasons: list[str] = field(default_factory=list)  # empty unless status is REVIEW
+    review_reasons: list[str] = field(default_factory=list)  # empty if the name itself confirms the match
     source: str = "model"  # "model", "dictionary" (exact name overruled the model) or "curated"
     parts: list[PartMatch] = field(default_factory=list)  # only for "A;B;C" candidate-list cells
 
@@ -103,9 +112,12 @@ class Reconciler:
         query_rules: bool = True,
         curation: str | Path | None | bool = True,
         name_check: bool = True,
+        synonyms_path: str | Path = SYNONYMS_V3,
+        claude_names: bool = False,
     ) -> None:
         """curation: True = default store (curation/decisions.tsv), a path, or False/None = ignore decisions.
-        name_check: require the name itself to confirm a match before AUTO (name_evidence.py)."""
+        name_check: require the name itself to confirm a match before AUTO (name_evidence.py).
+        claude_names: add the names that Claude wrote by hand (recon3d_names_claude.json) to the dictionary."""
         self.query_rules = query_rules
         if curation is True:
             self.curation: CurationStore | None = CurationStore()
@@ -130,16 +142,18 @@ class Reconciler:
         self.met_by_id = {m.base_id: m for m in self.metabolites}
         self._names = {m.base_id: m.name for m in self.metabolites}
         self._heavy = {m.base_id: heavy_formula(m.formula) for m in self.metabolites}
+        synonyms = load_synonyms(synonyms_path, CLAUDE_NAMES if claude_names else None) if use_chebi else None
         self.evidence: NameEvidence | None = None
         if name_check:
             self.evidence = NameEvidence(
                 self.metabolites,
-                load_synonyms(DEFAULT_SYNONYMS) if use_chebi else None,
+                synonyms,
                 CHEBI_NAMES if use_chebi else None,
             )
         self.retriever = HybridStage1Retriever(
             metabolites=self.metabolites,
-            synonyms_path=DEFAULT_SYNONYMS if use_chebi else None,
+            synonyms_path=None,
+            synonyms=synonyms,
             device=device,
         )
         self.scorer = CEScorer(ensure_ce_model(model_dir), device=device)
@@ -177,9 +191,15 @@ class Reconciler:
         tau: float | None = None,
         top_n: int = 3,
         t_auto: float = T_AUTO,
+        review: bool = False,
+        t_model: float = T_MODEL,
     ) -> list[MatchResult]:
+        """review=False (default): every name is MATCHED or UNMATCHED (review_policy.accept_without_review).
+        review=True: AUTO, REVIEW or UNMATCHED."""
         if method not in ("greedy", "hungarian"):
             raise ValueError("method must be 'greedy' or 'hungarian'")
+        if not review:
+            return self._match_without_review(names, method, tau, top_n, t_auto, t_model)
         tau = float(self.tau[method] if tau is None else tau)
 
         # Candidate-list cells ("A;B;C") are scored part by part; everything else as one name.
@@ -257,6 +277,43 @@ class Reconciler:
                 )
             )
         return out
+
+    def _match_without_review(self, names, method, tau, top_n, t_auto, t_model) -> list[MatchResult]:
+        """The same decisions as match(), with each REVIEW settled as MATCHED or UNMATCHED. An "A;B;C" cell
+        gets the best match among its parts (a confirmed name before a model guess)."""
+        tau = float(self.tau[method] if tau is None else tau)
+        lists = {i: parts for i, n in enumerate(names) if (parts := split_candidate_list(n))}
+        # Parts are matched as names of their own; a decision stored for the whole cell still counts
+        whole = {i: self.curation.get(names[i]) if self.curation else None for i in lists}
+        flat = [n for i, n in enumerate(names) if i not in lists] + [p for i, ps in lists.items() for p in ps]
+        results = iter(self.match(flat, method, tau, top_n, t_auto, review=True))
+
+        def settle(r: MatchResult) -> MatchResult:
+            confirmed = r.status == "AUTO"
+            if confirmed or (r.base_id and accept_without_review(r.review_reasons, r.probability, t_model, tau)):
+                r.status = "MATCHED"
+            else:
+                r.status, r.base_id, r.recon_name, r.probability = "UNMATCHED", None, None, 0.0
+            return r
+
+        singles = [settle(next(results)) for i in range(len(names)) if i not in lists]
+        out_lists = {}
+        for i, parts in lists.items():
+            found = [settle(next(results)) for _ in parts]
+            hits = sorted((r for r in found if r.base_id), key=lambda r: (bool(r.review_reasons), -r.probability))
+            best = hits[0] if hits else found[0]
+            bid = {None: best.base_id, NONE: None}.get(whole[i], whole[i])
+            out_lists[i] = MatchResult(
+                query=names[i], status="MATCHED" if bid else "UNMATCHED", base_id=bid,
+                recon_name=self.met_by_id[bid].name if bid else None, probability=best.probability if bid else 0.0,
+                p_none=min(r.p_none for r in found),
+                alternatives=[Alternative(r.base_id, r.recon_name, r.probability) for r in hits][:top_n],
+                review_reasons=[REASON_CANDIDATE_LIST, *best.review_reasons] if bid else [],
+                source="curated" if whole[i] is not None else best.source,
+                parts=[PartMatch(r.query, r.base_id, r.probability) for r in found],
+            )
+        rest = iter(singles)
+        return [out_lists[i] if i in lists else next(rest) for i in range(len(names))]
 
     def _suggest(self, name: str, bridged: tuple[str, str] | None, cl: list[tuple[str, float]]) -> tuple[str, str] | None:
         """(base id, review reason) for a related dictionary name or a one-letter typo."""
@@ -374,7 +431,19 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--no-chebi", action="store_true", help="Disable the offline ChEBI synonym layer")
     ap.add_argument("--no-query-rules", action="store_true", help="Disable name cleaning (GC-MS derivatives, m/z-RT tags, peptides) and the stereo default")
     ap.add_argument("--device", choices=["cpu", "cuda"], help="Default: cuda if available")
-    ap.add_argument("--t-auto", type=float, default=T_AUTO, help=f"AUTO threshold (default {T_AUTO}); below it a match goes to REVIEW")
+    ap.add_argument("--t-auto", type=float, default=T_AUTO, help=f"AUTO threshold (default {T_AUTO}); below it a match goes to REVIEW (with --review)")
+    ap.add_argument("--dictionary", choices=["v1", "v2", "v3"], default="v3",
+                    help="Synonym dictionary: v1 = ChEBI only; v2 = v1 + VMH, HMDB, LIPID MAPS, SwissLipids, RefMet; "
+                         "v3 (default) = v2 + names for metabolites that v2 has no other name for")
+    ap.add_argument("--claude-names", action="store_true",
+                    help="Also use the names that Claude wrote by hand (data/recon3d_names_claude.json; not checked by an expert)")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--review", action="store_true",
+                      help="Label names AUTO, REVIEW or UNMATCHED: fewer accepted matches, fewer wrong ones")
+    mode.add_argument("--no-review", action="store_true",
+                      help="Decide every name: MATCHED or UNMATCHED (this is the default)")
+    ap.add_argument("--t-model", type=float, default=T_MODEL,
+                    help=f"Without --review: least probability for a name no dictionary knows (default {T_MODEL})")
     ap.add_argument("--no-name-check", action="store_true",
                     help="Accept on model probability alone (more AUTO matches, more wrong ones)")
     ap.add_argument("--curation", default=None, help="Curator decision store (default curation/decisions.tsv)")
@@ -404,11 +473,14 @@ def main(argv: list[str] | None = None) -> None:
 
     t0 = time.perf_counter()
     rec = Reconciler(args.calibrator, model_dir=args.model_dir, use_chebi=not args.no_chebi, device=args.device,
+                     synonyms_path={"v1": DEFAULT_SYNONYMS, "v2": SYNONYMS_V2, "v3": SYNONYMS_V3}[args.dictionary],
+                     claude_names=args.claude_names,
                      query_rules=not args.no_query_rules,
                      name_check=not args.no_name_check,
                      curation=False if args.no_curation else (args.curation or True))
     t1 = time.perf_counter()
-    results = rec.match(names, method=args.method, tau=args.tau, top_n=args.top_n, t_auto=args.t_auto)
+    results = rec.match(names, method=args.method, tau=args.tau, top_n=args.top_n, t_auto=args.t_auto,
+                        review=args.review, t_model=args.t_model)
     t2 = time.perf_counter()
 
     header, rows = _rows(results, args.top_n)
@@ -429,11 +501,12 @@ def main(argv: list[str] | None = None) -> None:
             for pm in r.parts:
                 print(f"            part {pm.part!r} -> {pm.base_id or '-'}" + (f" ({pm.probability:.2f})" if pm.base_id else ""))
 
-    n = {s: sum(r.status == s for r in results) for s in ("AUTO", "REVIEW", "UNMATCHED")}
+    shown = ("AUTO", "REVIEW", "UNMATCHED") if args.review else ("MATCHED", "UNMATCHED")
+    count_by_status = ", ".join(f"{sum(r.status == s for r in results)} {s}" for s in shown)
     n_cur = sum(r.source == "curated" for r in results)
     tau_used = args.tau if args.tau is not None else rec.tau[args.method]
     print(
-        f"[reconcile] {len(results)} names: {n['AUTO']} AUTO, {n['REVIEW']} REVIEW, {n['UNMATCHED']} UNMATCHED"
+        f"[reconcile] {len(results)} names: {count_by_status}"
         f"{f' ({n_cur} from curator decisions)' if n_cur else ''} "
         f"(method={args.method}, tau={tau_used:.2f}, t_auto={args.t_auto:.2f}); load {t1 - t0:.1f}s, match {t2 - t1:.1f}s"
         + (f" -> {args.output}" if args.output else ""),

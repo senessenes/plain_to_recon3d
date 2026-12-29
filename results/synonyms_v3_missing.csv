@@ -1,0 +1,635 @@
+bigg_id,recon3d_name,formula,why_no_other_name
+10fthf5glu,10-formyltetrahydrofolate-[Glu](5),C40H45N11O19,names by Claude only (--claude-names)
+10fthf6glu,10-formyltetrahydrofolate-[Glu](6),C45H51N12O22,names by Claude only (--claude-names)
+10fthf7glu,10-formyltetrahydrofolate-[Glu](7),C50H57N13O25,names by Claude only (--claude-names)
+5thf,Pentaglutamyl folate (THF),C39H45N11O18,names by Claude only (--claude-names)
+6thf,Hexaglutamyl folate (THF),C44H51N12O21,names by Claude only (--claude-names)
+7thf,Heptaglutamyl folate (THF),C49H57N13O24,names by Claude only (--claude-names)
+gncore1,"GlcNAc-alpha-1,4-Core 1",C22H37N2O15X,protein-bound or undefined structure
+gncore2,"GlcNAc-alpha-1,4-Core 2",C30H50N3O20X,protein-bound or undefined structure
+fuc12gal14acglcgalgluside_hs,Type IIH glycolipid,C50H89N2O26RCO,"glycolipid or lipid class, no other name found"
+galfuc12gal14acglcgalgluside_hs,(Gal)3 (Glc)1 (GlcNAc)1 (LFuc)1 (Cer)1,C56H99N2O31RCO,"glycolipid or lipid class, no other name found"
+acgalfuc12gal14acglcgalgluside_hs,(Gal)2 (GalNAc)1 (Glc)1 (GlcNAc)1 (LFuc)1 (Cer)1,C58H102N3O31RCO,"glycolipid or lipid class, no other name found"
+fucgalacgalfucgalacglcgal14acglcgalgluside_hs,(Gal)4 (GalNAc)1 (Glc)1 (GlcNAc)2 (LFuc)2 (Cer)1,X,protein-bound or undefined structure
+galfucgalacglcgal14acglcgalgluside_hs,(Gal)4 (Glc)1 (GlcNAc)2 (LFuc)1 (Cer)1,C70H122N3O41RCO,"glycolipid or lipid class, no other name found"
+fucfucgalacglcgalacglcgal14acglcgalgluside_hs,(Gal)4 (Glc)1 (GlcNAc)3 (LFuc)2 (Cer)1,C84H145N4O50RCO,"glycolipid or lipid class, no other name found"
+galgalfucfucgalacglcgalacglcgal14acglcgalgluside_hs,(Gal)6 (Glc)1 (GlcNAc)3 (LFuc)2 (Cer)1,C96H165N4O60RCO,"glycolipid or lipid class, no other name found"
+acgagbside_hs,Alpha GalNAc globoside (homo sapiens),C52H92N3O27RCO,"glycolipid or lipid class, no other name found"
+acgbgbside_hs,Beta GalNAc globoside (homo sapiens),C52H92N3O27RCO,"glycolipid or lipid class, no other name found"
+acn13acngalgbside_hs,"Sialyl (1,3) sialyl (2,6) galactosylgloboside (homo sapiens)",C72H121N4O43RCO,"glycolipid or lipid class, no other name found"
+4mptnl,4-Methylpentanal,C6H12O,names by Claude only (--claude-names)
+acnacngal14acglcgalgluside_hs,"3',8'-LD1",C66H111N4O38RCO,"glycolipid or lipid class, no other name found"
+acnacngalgbside_hs,Disialyl galactosylgloboside (homo sapiens),C72H121N4O43RCO,"glycolipid or lipid class, no other name found"
+kdnp,2-keto-3-deoxy-D-glycero-D-galactononic acid 9-phosphate,C9H14O12P,names by Claude only (--claude-names)
+5dhf,Pentaglutamyl folate (DHF),C39H43N11O18,names by Claude only (--claude-names)
+acngalacglcgal14acglcgalgluside_hs,VI3NeuAc-nLc6Cer,C69H118N4O40RCO,"glycolipid or lipid class, no other name found"
+n2m2nmn,Reducing GlcNAc removed form of n2m2nmasn (w/o peptide),C50H84N4O36,protein-bound or undefined structure
+n2m2mn,"De-Fuc, reducing GlcNAc removed, de-Sia, de-Gal form of PA6 (w/o peptide linkage)",C42H71N3O31,protein-bound or undefined structure
+apoC_Lys_btn,Holocarboxylase (biotin covalent bound to Lys residue of apoC),C16H27N4O3SX,protein-bound or undefined structure
+sgalside_hs,Sulfatide galactocerebroside (homo sapiens),C24H45NO10SRCO,names by Claude only (--claude-names)
+R2coa_hs,R group 2 Coenzyme A homo sapiens,XCO2C21H31N7O15P3S,"glycolipid or lipid class, no other name found"
+ksii_core4_pre2,"Keratan sulfate II boisynthesis, precursor 2",C47H76N4O33X,polysaccharide fragment
+ksii_core4_pre3,"Keratan sulfate II biosynthesis, precursor 3",C55H89N5O38X,polysaccharide fragment
+ksii_core4_pre4,"Keratan sulfate II biosynthesis, precursor 4",C61H99N5O43X,polysaccharide fragment
+ksii_core4_pre5,"Keratan sulfate II biosynthesis, precursor 5",C69H112N6O48X,polysaccharide fragment
+ksii_core4_pre7,"Keratan sulfate II biosynthesis, precursor 7",C75H121N6O56SX,polysaccharide fragment
+ksii_core4_pre8,"Keratan sulfate II biosynthesis, precursor 8",C83H134N7O61SX,polysaccharide fragment
+ksii_core2_pre2,"Keratan sulfate II biosynthesis, precursor 2",C39H63N3O28X,polysaccharide fragment
+ksii_core2_pre3,"Keratan sulfate II biosynthesis, precursor 3",C47H76N4O33X,polysaccharide fragment
+ksii_core2_pre4,"Keratan sulfate II biosynthesis, precursor 4",C53H86N4O38X,polysaccharide fragment
+ksii_core2_pre5,"Keratan sulfate II biosynthesis, precursor 5",C61H99N5O43X,polysaccharide fragment
+ksii_core2_pre7,"Keratan sulfate II biosynthesis, precursor 7",C67H108N5O51SX,polysaccharide fragment
+ksii_core2_pre8,"Keratan sulfate II biosynthesis, precursor 8",C75H121N6O56SX,polysaccharide fragment
+strch1,"Starch, structure 1 (1,6-{7[1,4-Glc], 4[1,4-Glc]})",C66H112O56,polysaccharide fragment
+glygn2,"Glycogen, structure 2 (glycogenin-1,6-{7[1,4-Glc], 4[1,4-Glc]})",C66H111O56X,polysaccharide fragment
+glygn4,"Glycogen, structure 4 (glycogenin-1,6-{2[1,4-Glc], [1,4-Glc]})",C18H31O16X,polysaccharide fragment
+apoC,Apocarboxlase (no lys residue),XH,protein-bound or undefined structure
+gt2_hs,GT2 (homo sapiens),C71H117N5O41RCO,names by Claude only (--claude-names)
+gt1c_hs,GT1c (homo sapiens),C77H127N5O46RCO,names by Claude only (--claude-names)
+gal14acglcgalgluside_hs,Lactoneotetraosylceramide,C44H79N2O22RCO,"glycolipid or lipid class, no other name found"
+acglc13galacglcgal14acglcgalgluside_hs,NLc7Cer,C66H115N4O37RCO,"glycolipid or lipid class, no other name found"
+galacgalfucgalacglcgal14acglcgalgluside_hs,(Gal)4 (GalNAc)1 (Glc)1 (GlcNAc)2 (LFuc)1 (Cer)1,X,protein-bound or undefined structure
+acglcgalacglcgal14acglcgalgluside_hs,(Gal)3 (Glc)1 (GlcNAc)3 (Cer)1,C66H115N4O37RCO,"glycolipid or lipid class, no other name found"
+galacglc13galacglcgal14acglcgalgluside_hs,NLc8Cer,C72H125N4O42RCO,"glycolipid or lipid class, no other name found"
+galthcrm_hs,Gal-Gal-Gal-Glc-Cer (homo sapiens),C42H76NO22RCO,"glycolipid or lipid class, no other name found"
+galgalthcrm_hs,Gal-Gal-Gal-Gal-Glc-Cer (homo sapiens),C48H86NO27RCO,"glycolipid or lipid class, no other name found"
+galgalgalthcrm_hs,Gal-Gal-Gal-Gal-Gal-Glc-Cer (homo sapiens),C54H96NO32RCO,"glycolipid or lipid class, no other name found"
+acglcgalgbside_hs,GlcNAc-Gal globoside (homo sapiens),C58H102N3O32RCO,"glycolipid or lipid class, no other name found"
+galacglcgalgbside_hs,Gal-GlcNAc-Gal globoside (homo sapiens),C64H112N3O37RCO,"glycolipid or lipid class, no other name found"
+gm2a_hs,GM2alpha (homo sapiens),C49H85N3O25RCO,names by Claude only (--claude-names)
+gm1a_hs,GM1alpha (homo sapiens),C55H95N3O30RCO,names by Claude only (--claude-names)
+clpn_hs,Cardiolipin (homo sapiens),C9H16O9P2RCO2R2CO2RCO2R2CO2,names by Claude only (--claude-names)
+memgacpail_hs,"(mannosyl),(phosphoethanolaminyl)-mannosyl-glucosylaminyl-acylphosphatidylinositol (B)",C45H84N2O27P2RCO2R2CO2,"glycolipid or lipid class, no other name found"
+m2emgacpail_hs,"(dimannosyl),(phosphoethanolaminyl)-mannosyl-glucosylaminyl-acylphosphatidylinositol (H6)",C51H94N2O32P2RCO2R2CO2,"glycolipid or lipid class, no other name found"
+cspg_c,Chondroitin sulfate C (GalNAc6S-GlcA) proteoglycan,C45H66N2O45S3X,polysaccharide fragment
+cspg_d,Chondroitin sulfate D (GlcNAc6S-GlcA2S) proteoglycan,C45H64N2O51S5X,polysaccharide fragment
+cspg_e,"Chondroitin sulfate E (GalNAc4,6diS-GlcA) proteoglycan",C45H63N2O54S6X,polysaccharide fragment
+dolichol_U,"Dolichol, human uterine homolog",C1025H1680O10,"single compound; only other spellings of its own name, or no reliable name"
+cspg_a,Chondroitin sulfate A (GalNAc4S-GlcA) proteoglycan,C45H66N2O45S3X,polysaccharide fragment
+cs_a,"Chondroitin sulfate A (GalNAc4S-GlcA), free chain",C45H67N2O46S3,names by Claude only (--claude-names)
+cspg_b,Chondroitin sulfate B / dermatan sulfate (IdoA2S-GalNAc4S) proteoglycan,C45H65N2O48S4X,names by Claude only (--claude-names)
+cs_b,"Chondroitin sulfate B / dermatan sulfate (IdoA2S-GalNAc4S), free chain",C45H66N2O49S4,names by Claude only (--claude-names)
+cs_c,"Chondroitin sulfate C (GalNAc6S-GlcA), free chain",C45H67N2O46S3,names by Claude only (--claude-names)
+cs_d,"Chondroitin sulfate D (GlcNAc6S-GlcA2S), free chain",C45H65N2O52S5,names by Claude only (--claude-names)
+cs_e,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), free chain",C45H64N2O55S6,names by Claude only (--claude-names)
+digalsgalside_hs,Digalactosylceramidesulfate,C30H55NO15SRCO,"glycolipid or lipid class, no other name found"
+dem2emgacpail_prot_hs,"Deacylated-(phosphoethanolaminyl-dimannosyl),(phosphoethanolaminyl)-mannosyl-glucosaminyl-acylphosphatidylinositol",C37H70N3O34P3RCO2R2CO2X,"glycolipid or lipid class, no other name found"
+dgpi_prot_hs,Deacylated-glycophosphatidylinositol (GPI)-anchored protein,C39H76N4O37P4RCO2R2CO2X,protein-bound or undefined structure
+gpi_sig,Glycophosphatidylinositol (GPI) signal sequence (C-terminal peptide),Y,protein-bound or undefined structure
+dedoldp__L,"Dehydrodolichol diphosphate, human liver homolog",C1080H1738O70P20,"single compound; only other spellings of its own name, or no reliable name"
+dedolp__L,"Dehydrodolichol phosphate, human liver homolog",C1080H1738O40P10,"single compound; only other spellings of its own name, or no reliable name"
+dedol__L,"Dehydrodolichol, human liver homolog",C1080H1748O10,"single compound; only other spellings of its own name, or no reliable name"
+m3gacpail_prot_hs,M3Gacpail Prot Heparan Sulfate,X,polysaccharide fragment
+mem2emgacpail_prot_hs,"({[(mannosyl),(phosphoethanolaminyl)]-dimannosyl},{phosphoethanolaminyl})-mannosyl-glucosaminyl-acylphosphatidylinositol-Protein (M4B)",C59H110N3O40P3RCO2R2CO2X,protein-bound or undefined structure
+n5m2masn,((N-acetyl-D-glucosaminyl)5-(alpha-D-mannosyl)2-beta-D-mannosyl-diacetylchitobiosyl)-L-asparagine (protein),C74H122N7O50X,protein-bound or undefined structure
+etfox,Electron transfer flavoprotein oxidized,R,names by Claude only (--claude-names)
+etfrd,Electron transfer flavoprotein reduced,RH2,names by Claude only (--claude-names)
+ksii_core2,Keratan sulfate II (core 2-linked),C81H129N6O67S3X,polysaccharide fragment
+ksii_core4,Keratan sulfate II (core 4-linked),C89H142N7O72S3X,polysaccharide fragment
+11_cis_retfa,Fatty acid 11-cis-retinol,C20H29OR2CO,names by Claude only (--claude-names)
+1glyc_hs,1 acyl phosphoglycerol,C6H13O7PRCO2,"glycolipid or lipid class, no other name found"
+9_cis_retfa,Fatty acid 9-cis-retinol,C20H29OR2CO,names by Claude only (--claude-names)
+mag_hs,Monoacylglycerol 2 (homo sapiens),C3H7O2R2CO2,"glycolipid or lipid class, no other name found"
+n2m2nmasn,"N-Acetyl-beta-D-glucosaminyl-1,2-alpha-D-mannosyl-1,3-(N-acetyl-beta-D-glucosaminyl-1,2-alpha-D-mannosyl-1,6)-(N-acetyl-beta-D-glucosaminyl-1,4)-beta-D-mannosyl-1,4-N-acetyl-beta-D-glucosaminyl-R",C58H96N5O40X,"glycolipid or lipid class, no other name found"
+fuc13galacglcgal14acglcgalgluside_hs,III3Fuc-nLc6Cer,C64H112N3O36RCO,"glycolipid or lipid class, no other name found"
+fuc14galacglcgalgluside_hs,Lea glycolipid,C50H89N2O26RCO,names by Claude only (--claude-names)
+fucacngalacglcgalgluside_hs,"IV3-a-Neu5Ac,III4-a-Fuc-Lc4Cer",C61H105N3O34RCO,"glycolipid or lipid class, no other name found"
+fucfuc132galacglcgal14acglcgalgluside_hs,"V3Fuc,III3Fuc-nLc6Cer",C70H122N3O40RCO,"glycolipid or lipid class, no other name found"
+fucfucfucgalacglc13galacglcgal14acglcgalgluside_hs,(Gal)4 (Glc)1 (GlcNAc)3 (LFuc)3 (Cer)1,C90H155N4O54RCO,"glycolipid or lipid class, no other name found"
+fucfucfucgalacglcgal14acglcgalgluside_hs,(Gal)3 (Glc)1 (GlcNAc)2 (LFuc)3 (Cer)1,C76H132N3O44RCO,"glycolipid or lipid class, no other name found"
+fucfucgalacglcgalgluside_hs,Leb glycolipid,C56H99N2O30RCO,names by Claude only (--claude-names)
+oagd3_hs,9-O-Acetylated GD3 (homo sapiens),C54H90N3O29RCO,"glycolipid or lipid class, no other name found"
+oagt3_hs,9-O-Acetylated GT3 (homo sapiens),C65H106N4O37RCO,"glycolipid or lipid class, no other name found"
+fucgal14acglcgalgluside_hs,Lacto-N-fucopentaosyl III ceramide,C50H89N2O26RCO,names by Claude only (--claude-names)
+fucgalfucgalacglcgalgluside_hs,(Gal)3 (Glc)1 (GlcNAc)1 (LFuc)2 (Cer)1,C62H109N2O35RCO,"glycolipid or lipid class, no other name found"
+fucgalgbside_hs,Fucosyl galactosylgloboside (homo sapiens),C56H99N2O31RCO,"glycolipid or lipid class, no other name found"
+peplys,Peptidyl-L-lysine,XH,protein-bound or undefined structure
+gd1b2_hs,GD1beta (homo sapiens),C66H111N4O38RCO,names by Claude only (--claude-names)
+gd1c_hs,GD1c (homo sapiens),C66H111N4O38RCO,names by Claude only (--claude-names)
+s2l2n2m2m,De-Fuc form of PA6 (w/o peptide linkage),C84H136N6O62,protein-bound or undefined structure
+glygn5,"Glycogen, structure 5 (glycogenin-2[1,4-Glc])",C12H21O11X,polysaccharide fragment
+n2m2nm,N2m2nmasn (w/o peptide linkage),C58H97N5O41,protein-bound or undefined structure
+ksi_deg2,"Keratan sulfate I, degradation product 2",C241H384N17O210S12,polysaccharide fragment
+gp1c_hs,GP1c (homo sapiens),C99H159N7O62RCO,names by Claude only (--claude-names)
+gp1calpha_hs,GP1c alpha (homo sapiens),C99H159N7O62RCO,names by Claude only (--claude-names)
+ksi_deg3,"Keratan sulfate I, degradation product 3",C233H371N16O205S12,polysaccharide fragment
+gq1balpha_hs,GQ1balpha (homo sapiens),C88H143N6O54RCO,names by Claude only (--claude-names)
+s2l2n2m2mn,"De-Fuc, reducing GlcNAc removed form of PA6 (w/o peptide linkage)",C76H123N5O57,protein-bound or undefined structure
+retfa,Fatty acid retinol,C20H29OR2CO,names by Claude only (--claude-names)
+s2l2fn2m2masn,PA6,C90H145N6O65X,protein-bound or undefined structure
+s2l2n2m2masn,De-Fuc form of PA6,C84H135N6O61X,protein-bound or undefined structure
+hspg,Heparan sulfate proteoglycan,C79H113N5O101S12X,polysaccharide fragment
+ksi_deg1,"Keratan sulfate I, degradation product 1",C241H383N17O209S12X,polysaccharide fragment
+xu1p__D,D-Xylulose 1-phosphate,C5H9O8P,"single compound; only other spellings of its own name, or no reliable name"
+Tyr_ggn,Tyr-194 of apo-glycogenin protein (primer for glycogen synthesis),XOH,polysaccharide fragment
+ksi_deg26,"Keratan sulfate I, degradation product 26",C110H179N7O93S4,polysaccharide fragment
+xolest_hs,Cholesterol ester,C27H45XCO2,"glycolipid or lipid class, no other name found"
+ksi_deg27,"Keratan sulfate I, degradation product 27",C104H169N7O88S4,polysaccharide fragment
+xolest2_hs,Cholesterol ester (from FULLR2),C27H45R2CO2,"glycolipid or lipid class, no other name found"
+ksi_deg29,"Keratan sulfate I, degradation product 29",C96H157N6O80S3,polysaccharide fragment
+ksi_deg30,"Keratan sulfate I, degradation product 30",C90H147N6O75S3,polysaccharide fragment
+ksi_deg32,"Keratan sulfate I, degradation product 32",C82H135N5O67S2,polysaccharide fragment
+ksi_deg33,"Keratan sulfate I, degradation product 33",C76H125N5O62S2,polysaccharide fragment
+ksi_deg35,"Keratan sulfate I, degradation product 35",C68H113N4O54S1,polysaccharide fragment
+ksi_deg36,"Keratan sulfate I, degradation product 36",C62H103N4O49S1,polysaccharide fragment
+ksi_deg38,"Keratan sulfate I, degradation product 38",C54H91N3O41,polysaccharide fragment
+ksi_deg39,"Keratan sulfate I, degradation product 39",C48H81N3O36,polysaccharide fragment
+f1a,F1alpha,C22H37N2O15X,"glycolipid or lipid class, no other name found"
+ksi_deg40,"Keratan sulfate I, degradation product 40",C40H68N2O31,polysaccharide fragment
+ksi_deg41,"Keratan sulfate I, degradation product 41",C34H58N2O26,polysaccharide fragment
+ksii_core2_deg2,"Keratan sulfate II (core 2-linked), degradation product 2",C70H114N5O56S2X,polysaccharide fragment
+ksii_core2_deg3,"Keratan sulfate II (core 2-linked), degradation product 3",C58H94N5O46S2X,polysaccharide fragment
+ksii_core2_deg5,"Keratan sulfate II (core 2-linked), degradation product 5",C50H82N4O38SX,polysaccharide fragment
+ksii_core2_deg6,"Keratan sulfate II (core 2-linked), degradation product 6",C44H72N4O33SX,polysaccharide fragment
+ksii_core2_deg8,"Keratan sulfate II (core 2-linked), degradation product 8",C36H60N3O25X,polysaccharide fragment
+ksii_core2_deg9,"Keratan sulfate II (core 2-linked), degradation product 9",C30H50N3O20X,polysaccharide fragment
+l2n2m2mn,"De-Fuc, reducing GlcNAc removed, de-Sia form of PA6 (w/o peptide linkage)",C54H91N3O41,protein-bound or undefined structure
+ksii_core4_deg2,"Keratan sulfate II (core 4-linked), degradation product 2",C78H127N6O61S2X,polysaccharide fragment
+ksii_core4_deg3,"Keratan sulfate II (core 4-linked), degradation product 3",C66H107N6O51S2X,polysaccharide fragment
+ksi_deg5,"Keratan sulfate I, degradation product 5",C222H356N15O194S11,polysaccharide fragment
+ksi_deg6,"Keratan sulfate I, degradation product 6",C210H336N15O184S11,polysaccharide fragment
+ksi_deg8,"Keratan sulfate I, degradation product 8",C194H311N13O171S10,polysaccharide fragment
+ksi_deg9,"Keratan sulfate I, degradation product 9",C188H301N13O166S10,polysaccharide fragment
+ksi_deg11,"Keratan sulfate I, degradation product 11",C180H289N12O158S9,polysaccharide fragment
+ksi_deg12,"Keratan sulfate I, degradation product 12",C174H279N12O153S9,polysaccharide fragment
+ksi_deg14,"Keratan sulfate I, degradation product 14",C166H267N11O145S8,polysaccharide fragment
+ksi_deg15,"Keratan sulfate I, degradation product 15",C160H257N11O140S8,polysaccharide fragment
+ksi_deg17,"Keratan sulfate I, degradation product 17",C152H245N10O132S7,polysaccharide fragment
+ksi_deg18,"Keratan sulfate I, degradation product 18",C146H235N10O127S7,polysaccharide fragment
+ksi_deg20,"Keratan sulfate I, degradation product 20",C138H223N9O119S6,polysaccharide fragment
+ksi_deg21,"Keratan sulfate I, degradation product 21",C132H213N9O114S6,polysaccharide fragment
+ksi_deg23,"Keratan sulfate I, degradation product 23",C124H201N8O106S5,polysaccharide fragment
+ksi_deg24,"Keratan sulfate I, degradation product 24",C118H191N8O101S5,polysaccharide fragment
+cs_hs_linkage,Chondroitin sulfate/heparan sulfate linkage region (GlcA-(Gal)2-Xyl-L-Ser (protein)),C23H36O20X,polysaccharide fragment
+cs_pre,Chondroitin sulfate precursor (GalNAc-GlcA-(Gal)2-Xyl-L-Ser (protein)),C31H49NO25X,polysaccharide fragment
+cs_a_b_pre2,"Chondroitin sulfate A (GalNAc4S-GlcA) and B (IdoA2S-GalNAc4S), precursor 2",C37H54NO37S2X,polysaccharide fragment
+cs_a_b_pre3,"Chondroitin sulfate A (GalNAc4S-GlcA) and B (IdoA2S-GalNAc4S), precursor 3",C45H67N2O42S2X,polysaccharide fragment
+cs_c_pre2,"Chondroitin sulfate C (GalNAc6S-GlcA), precursor 2",C37H54NO37S2X,polysaccharide fragment
+cs_c_pre3,"Chondroitin sulfate C (GalNAc6S-GlcA), precursor 3",C45H67N2O42S2X,polysaccharide fragment
+cs_d_pre3,"Chondroitin sulfate D (GlcNAc6S-GlcA2S), precursor 3",C37H53NO40S3X,polysaccharide fragment
+cs_d_pre4,"Chondroitin sulfate D (GlcNAc6S-GlcA2S), precursor 4",C45H66N2O45S3X,polysaccharide fragment
+cs_e_pre3,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 3",C37H52NO43S4X,polysaccharide fragment
+fucfucgalacglc13galacglcgal14acglcgalgluside_hs,(Gal)4 (Glc)1 (GlcNAc)3 (LFuc)2 (Cer)1,C84H145N4O50RCO,"glycolipid or lipid class, no other name found"
+cs_e_pre4,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 4",C45H65N2O48S4X,polysaccharide fragment
+fucfucgalacglcgal14acglcgalgluside_hs,(Gal)3 (Glc)1 (GlcNAc)2 (LFuc)2 (Cer)1,X,protein-bound or undefined structure
+fuc132galacglcgal14acglcgalgluside_hs,V3Fuc-nLc6Cer,C64H112N3O36RCO,"glycolipid or lipid class, no other name found"
+ksii_core4_pre1,"Keratan sulfate II biosynthesis, precursor 1",C36H60N3O25X,polysaccharide fragment
+ksii_core4_pre6,"Keratan sulfate II biosynthesis, precursor 6",C69H111N6O51SX,polysaccharide fragment
+ksii_core4_pre9,"Keratan sulfate II biosynthesis, precursor 9",C83H133N7O64S2X,polysaccharide fragment
+lxser,Gal-Xyl-L-Ser (protein),C11H19O9X,protein-bound or undefined structure
+ksii_core4_pre10,"Keratan sulfate II biosynthesis, precursor 10",C89H143N7O69S2X,polysaccharide fragment
+ksii_core2_pre1,"Keratan sulfate II biosynthesis, precursor 1",C33H53N3O23X,polysaccharide fragment
+ksii_core2_pre6,"Keratan sulfate II biosynthesis, precursor 6",C61H98N5O46SX,polysaccharide fragment
+l2xser,(Gal)2-Xyl-L-Ser (protein),C17H29O14X,protein-bound or undefined structure
+xser,Xyl-L-Ser (protein),C5H9O4X,protein-bound or undefined structure
+ksii_core2_pre9,"Keratan sulfate II biosynthesis, precursor 9",C75H120N6O59S2X,polysaccharide fragment
+ksii_core2_pre10,"Keratan sulfate II biosynthesis, precursor 10",C81H130N6O64S2X,polysaccharide fragment
+gacpail_hs,Glucosaminyl-acylphosphatidylinositol,C31H58NO14PRCO2R2CO2,"glycolipid or lipid class, no other name found"
+ggn,"Primed glycogenin (glycogenin-8[1,4-Glc])",C48H81O41X,polysaccharide fragment
+em2emgacpail_prot_hs,"(phosphoethanolaminyl-dimannosyl),(phosphoethanolaminyl)-mannosyl-glucosaminyl-acylphosphatidylinositol",C53H100N3O35P3RCO2R2CO2X,"glycolipid or lipid class, no other name found"
+gpi_prot_hs,Glycophosphatidylinositol (GPI)-anchored protein,C55H106N4O38P4RCO2R2CO2X,protein-bound or undefined structure
+glygn1,"Glycogen, structure 1 (glycogenin-11[1,4-Glc])",C66H111O56X,polysaccharide fragment
+hs_deg9,"Heparan sulfate, degradation product 9",C61H87N3O76S8,polysaccharide fragment
+mgacpail_hs,Mannosyl-glucosaminyl-acylphosphatidylinositiol (H2),C37H68NO19PRCO2R2CO2,"glycolipid or lipid class, no other name found"
+hs_deg10,"Heparan sulfate, degradation product 10",C55H80N3O70S8,polysaccharide fragment
+cs_a_deg2,"Chondroitin sulfate A (GalNAc4S-GlcA), degradation product 2",C37H55NO38S2,polysaccharide fragment
+cs_a_deg3,"Chondroitin sulfate A (GalNAc4S-GlcA), degradation product 3",C31H48NO32S2,polysaccharide fragment
+cs_c_deg2,"Chondroitin sulfate C (GalNAc6S-GlcA), degradation product 2",C37H55NO38S2,polysaccharide fragment
+cs_c_deg3,"Chondroitin sulfate C (GalNAc6S-GlcA), degradation product 3",C31H48NO32S2,polysaccharide fragment
+cs_d_deg3,"Chondroitin sulfate D (GlcNAc6S-GlcA2S), degradation product 3",C37H54NO41S3,polysaccharide fragment
+cs_d_deg4,"Chondroitin sulfate D (GlcNAc6S-GlcA2S), degradation product 4",C31H47NO35S3,polysaccharide fragment
+cs_e_deg3,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), degradation product 3",C37H53NO44S4,polysaccharide fragment
+cs_e_deg4,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), degradation product 4",C31H46NO38S4,polysaccharide fragment
+ha_deg1,Hyaluronan degradation product 1,C22H33N2O16,polysaccharide fragment
+cs_b_pre4,"Chondroitin sulfate B (IdoA2S-GalNAc4S), precursor 4",C45H67N2O42S2X,polysaccharide fragment
+emgacpail_hs,Phosphoethanolaminyl-mannosyl-glucosylaminyl-acylphosphatidylinositol (H5),C39H74N2O22P2RCO2R2CO2,"glycolipid or lipid class, no other name found"
+cs_a_b_e_pre1,"Chondroitin sulfate A (GalNAc4S-GlcA), B (IdoA2S-GalNAc4S), and E (GalNAc4,6diS-GlcA), precursor 1",C31H47NO31S2X,polysaccharide fragment
+m2gacpail_hs,Dimannosyl-glucosaminyl-acylphosphatidylinositol (H3),C43H78NO24PRCO2R2CO2,"glycolipid or lipid class, no other name found"
+cs_c_d_e_pre1,"Chondroitin sulfate C (GalNAc6S-GlcA) and D (GlcNAc6S-GlcA2S), precursor 1",C31H47NO31S2X,polysaccharide fragment
+hs_deg5,"Heparan sulfate, degradation product 5",C67H97N4O86S10,polysaccharide fragment
+cs_d_pre2,Chondroitin sulfate D (GlcNAc6S-GlcA2S) precursor 2,C31H46NO34S3X,polysaccharide fragment
+m3gacpail_hs,Trimannosyl-glucosaminyl-acylphosphatidylinositol (H4),C49H88NO29PRCO2R2CO2,"glycolipid or lipid class, no other name found"
+em3gacpail_hs,Phosphoethanolaminyl-trimannosyl-glucosaminyl-acylphosphatidylinositol (H6'),C51H94N2O32P2RCO2R2CO2,"glycolipid or lipid class, no other name found"
+emem2gacpail_hs,"(phosphoethanolaminyl-mannosyl),(phosphoethanolaminyl)-dimannosyl-glucosaminyl-acylphosphatidylinositol (H7')",C53H100N3O35P3RCO2R2CO2,"glycolipid or lipid class, no other name found"
+cs_e_pre2,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 2",C31H45NO37S4X,polysaccharide fragment
+hs_pre1,"Heparan sulfate, precursor 1",C31H49NO25X,polysaccharide fragment
+hs_deg16,"Heparan sulfate, degradation product 16",C49H72N2O54S4,polysaccharide fragment
+hs_pre2,"Heparan sulfate, precursor 2",C37H56NO31X,polysaccharide fragment
+em2emgacpail_hs,"(phosphoethanolaminyl-dimannosyl),(phosphoethanolaminyl)-mannosyl-glucosaminyl-acylphosphatidylinositol (H7)",C53H100N3O35P3RCO2R2CO2,"glycolipid or lipid class, no other name found"
+m3emgacpail_hs,"(trimannosyl),(phosphoethanolaminyl)-mannosyl-glucosaminyl-acylphosphatidylinositol (M4C)",C57H104N2O37P2RCO2R2CO2,"glycolipid or lipid class, no other name found"
+hs_deg17,"Heparan sulfate, degradation product 17",C43H65N2O48S4,polysaccharide fragment
+mem2emgacpail_hs,"({[(mannosyl),(phosphoethanolaminyl)]-dimannosyl},{phosphoethanolaminyl})-mannosyl-glucosaminyl-acylphosphatidylinositol (M4B)",C59H110N3O40P3RCO2R2CO2,"glycolipid or lipid class, no other name found"
+pre_prot,Glycophosphatidylinositol (GPI)-anchored protein precursor,XY,protein-bound or undefined structure
+cs_b_deg3,"Chondroitin sulfate B / dermatan sulfate (IdoA2S-GalNAc4S), degradation product 3",C37H55NO38S2,polysaccharide fragment
+hs_deg3,"Heparan sulfate, degradation product 3",C81H117N5O97S10,polysaccharide fragment
+hs_deg4,"Heparan sulfate, degradation product 4",C73H104N4O92S10,polysaccharide fragment
+hs_deg8,"Heparan sulfate, degradation product 8",C69H100N4O81S8,polysaccharide fragment
+hs_deg14,"Heparan sulfate, degradation product 14",C57H84N3O62S5,polysaccharide fragment
+hs_deg15,"Heparan sulfate, degradation product 15",C49H71N2O57S5,polysaccharide fragment
+hs_deg20,"Heparan sulfate, degradation product 20",C45H68N2O43S2,polysaccharide fragment
+dxtrn,"Phosphorylase-limit dextrin (glycogenin-1,6{4[1,4-Glc], 4[1,4-Glc]})",C48H81O41X,polysaccharide fragment
+glygn3,"Glycogen, structure 3 (glycogenin-7[1,4-Glc])",C42H71O36X,polysaccharide fragment
+hs_deg1,"Heparan sulfate, degradation product 1",C79H115N5O99S11,polysaccharide fragment
+hs_deg2,"Heparan sulfate, degradation product 2",C79H116N5O96S10,polysaccharide fragment
+hs_deg6,"Heparan sulfate, degradation product 6",C67H98N4O83S9,polysaccharide fragment
+hs_deg7,"Heparan sulfate, degradation product 7",C67H99N4O80S8,polysaccharide fragment
+hs_deg12,"Heparan sulfate, degradation product 12",C55H82N3O64S6,polysaccharide fragment
+hs_deg13,"Heparan sulfate, degradation product 13",C55H83N3O61S5,polysaccharide fragment
+hs_deg18,"Heparan sulfate, degradation product 18",C43H66N2O45S3,polysaccharide fragment
+hs_deg19,"Heparan sulfate, degradation product 19",C43H67N2O42S2,polysaccharide fragment
+6hoxmelatn,6hoxmelatn c,C13H16N2O3,names by Claude only (--claude-names)
+cs_a_deg5,"Chondroitin sulfate A (GalNAc4S-GlcA), degradation product 5",C23H36O24S,polysaccharide fragment
+cs_c_deg5,"Chondroitin sulfate C (GalNAc6S-GlcA), degradation product 5",C23H36O24S,polysaccharide fragment
+cs_e_deg7,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), degradation product 7",C23H35O27S2,polysaccharide fragment
+ksi_deg7,"Keratan sulfate I, degradation product 7",C210H337N15O181S10,polysaccharide fragment
+ksi_deg10,"Keratan sulfate I, degradation product 10",C188H302N13O163S9,polysaccharide fragment
+ksi_deg13,"Keratan sulfate I, degradation product 13",C174H280N12O150S8,polysaccharide fragment
+ksi_deg16,"Keratan sulfate I, degradation product 16",C160H258N11O137S7,polysaccharide fragment
+ksi_deg19,"Keratan sulfate I, degradation product 19",C146H236N10O124S6,polysaccharide fragment
+ksi_deg22,"Keratan sulfate I, degradation product 22",C132H214N9O111S5,polysaccharide fragment
+ksi_deg25,"Keratan sulfate I, degradation product 25",C118H192N8O98S4,polysaccharide fragment
+ksi_deg28,"Keratan sulfate I, degradation product 28",C104H170N7O85S3,polysaccharide fragment
+ksi_deg31,"Keratan sulfate I, degradation product 31",C90H148N6O72S2,polysaccharide fragment
+ksi_deg34,"Keratan sulfate I, degradation product 34",C76H126N5O59S1,polysaccharide fragment
+cs_a_deg1,"Chondroitin sulfate A (GalNAc4S-GlcA), degradation product 1",C45H68N2O43S2,polysaccharide fragment
+ksi_deg37,"Keratan sulfate I, degradation product 37",C62H104N4O46,polysaccharide fragment
+ksii_core2_deg4,"Keratan sulfate II (core 2-linked), degradation product 4",C58H95N5O43SX,polysaccharide fragment
+ksii_core2_deg7,"Keratan sulfate II (core 2-linked), degradation product 7",C44H73N4O30X,polysaccharide fragment
+ksii_core4_deg4,"Keratan sulfate II (core 4-linked), degradation product 4",C66H108N6O48SX,polysaccharide fragment
+cs_a_deg4,"Chondroitin sulfate A (GalNAc4S-GlcA), degradation product 4",C31H49NO29S,polysaccharide fragment
+cs_b_deg1,"Chondroitin sulfate B / dermatan sulfate (IdoA2S-GalNAc4S), degradation product 1",C45H67N2O46S3,polysaccharide fragment
+cs_b_deg2,"Chondroitin sulfate B / dermatan sulfate (IdoA2S-GalNAc4S), degradation product 2",C37H54NO41S3,polysaccharide fragment
+cs_c_deg1,"Chondroitin sulfate C (GalNAc6S-GlcA), degradation product 1",C45H68N2O43S2,polysaccharide fragment
+cs_c_deg4,"Chondroitin sulfate C (GalNAc6S-GlcA), degradation product 4",C31H49NO29S,polysaccharide fragment
+cs_d_deg1,"Chondroitin sulfate D (GlcNAc6S-GlcA2S), degradation product 1",C45H66N2O49S4,polysaccharide fragment
+cs_d_deg2,"Chondroitin sulfate D (GlcNAc6S-GlcA2S), degradation product 2",C37H53NO44S4,polysaccharide fragment
+cs_d_deg5,"Chondroitin sulfate D (GlcNAc6S-GlcA2S), degradation product 5",C31H48NO32S2,polysaccharide fragment
+cs_d_deg6,"Chondroitin sulfate D (GlcNAc6S-GlcA2S), degradation product 6",C23H35O27S2,polysaccharide fragment
+cs_e_deg2,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), degradation product 2",C45H66N2O49S4,polysaccharide fragment
+cs_e_deg6,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), degradation product 6",C31H48NO32S2,polysaccharide fragment
+pail45p_hs,"Phosphatidylinositol 4,5-bisphosphate (Homo sapiens)",C9H14O15P3RCO2R2CO2,"glycolipid or lipid class, no other name found"
+pail5p_hs,1-Phosphatidyl-1D-myo-inositol 5-phosphate (Homo sapiens),C9H15O12P2RCO2R2CO2,"glycolipid or lipid class, no other name found"
+acngalgbside_hs,Sialyl galactosylgloboside (homo sapiens),C61H105N3O35RCO,"glycolipid or lipid class, no other name found"
+sphmyln_hs,Sphingomyelin (homo sapiens),C23H48N2O5PRCO,"glycolipid or lipid class, no other name found"
+pgp_hs,Phosphatidyl glycerol phosphate (homo sapiens),C6H11O9P2RCO2R2CO2,"glycolipid or lipid class, no other name found"
+gt1alpha_hs,GT1aalpha (homo sapiens),C77H127N5O46RCO,names by Claude only (--claude-names)
+gq1c_hs,GQ1c (homo sapiens),C88H143N6O54RCO,names by Claude only (--claude-names)
+cs_d_pre5,"Chondroitin sulfate D (GlcNAc6S-GlcA2S), precursor 5",C45H65N2O48S4X,polysaccharide fragment
+cs_b_pre5,"Chondroitin sulfate B (IdoA2S-GalNAc4s), precursor 5",C45H66N2O45S3X,polysaccharide fragment
+hs_pre14,"Heparan sulfate, precursor 14",C79H115N5O95S10X,polysaccharide fragment
+hs_pre15,"Heparan sulfate, precursor 15",C79H114N5O98S11X,polysaccharide fragment
+hs_deg11,"Heparan sulfate, degradation product 11",C55H81N3O67S7,polysaccharide fragment
+cs_e_pre5a,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 5a",C45H64N2O51S5X,polysaccharide fragment
+cs_e_pre5b,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), precursor 5b",C45H64N2O51S5X,polysaccharide fragment
+HC02161,GM1-pool,X,pool of many compounds
+cs_e_deg1,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), degradation product 1",C45H65N2O52S5,polysaccharide fragment
+cs_e_deg5,"Chondroitin sulfate E (GalNAc4,6diS-GlcA), degradation product 5",C31H47NO35S3,polysaccharide fragment
+ksi_deg4,"Keratan sulfate I, degradation product 4",C222H355N15O197S12,polysaccharide fragment
+ksii_core2_deg1,"Keratan sulfate II (core 2-linked), degradation product 1",C70H113N5O59S3X,polysaccharide fragment
+ksii_core4_deg1,"Keratan sulfate II (core 4-linked), degradation product 1",C78H126N6O64S3X,polysaccharide fragment
+HC00617,Ferricytochrome B5,X,names by Claude only (--claude-names)
+HC00619,Ferrocytochrome B5,X,names by Claude only (--claude-names)
+HC00004,ApoA1,X,names by Claude only (--claude-names)
+HC02136,Glycogenin-G7G1,C48H81O41X,polysaccharide fragment
+HC02220,Sulfochenodeoxycholate,C24H38O7S,names by Claude only (--claude-names)
+HC02199,Glutathionyl-leuc4,X,protein-bound or undefined structure
+HC01223,3-Hydroxyisobutyryl Coenzyme A,C25H38N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+HC02201,S-glutathionyl-ethacrynic-acid,C23H25Cl2N3O9S,names by Claude only (--claude-names)
+CE1943,Spermidine dialdehyde,C7H14NO2,"single compound; only other spellings of its own name, or no reliable name"
+CE5101,1-Phosphatidyl-1D-Myo-Inositol 5-Phosphate,C11H15O16P2R2,"glycolipid or lipid class, no other name found"
+CE2872,"3',5'-diiodo-L-thyronine",C15H13I2NO4,names by Claude only (--claude-names)
+CE2433,"Trans,Cis,Cis-2,7,10-Hexadecatrienoyl Coenzyme A",C37H56N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE2916,Neocasomorphin,C35H51N6O10,"single compound; only other spellings of its own name, or no reliable name"
+CE4723,Neocasomorphin (1-5),C29H40N5O9,"single compound; only other spellings of its own name, or no reliable name"
+CE4724,Apelin (1-12),C60H105N22O15S,"single compound; only other spellings of its own name, or no reliable name"
+CE5116,"Trans-3-Cis-8,11,14-Eicosatetraenoyl Coenzyme A",C41H62N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE5797,Neuromedin N,C32H51N5O7,"single compound; only other spellings of its own name, or no reliable name"
+CE5253,"17beta-estradiol-3,4-semiquinone",C18H22O3,"single compound; only other spellings of its own name, or no reliable name"
+CE5025,5-S-glutathionyl-dopamine,C18H26N4O8S,"single compound; only other spellings of its own name, or no reliable name"
+CE0233,"5beta-cholestane-3alpha,7alpha,27-triol",C27H48O3,"single compound; only other spellings of its own name, or no reliable name"
+CE5021,Alpha-tocopheryl hydroquinone,C29H52O3,names by Claude only (--claude-names)
+CE5853,Alpha-CEHC-glucuronide,C22H29O10,names by Claude only (--claude-names)
+CE5854,Gama-CEHC-glucuronide,C21H27O10,names by Claude only (--claude-names)
+CE5934,3(R)-Hydroxy-Pristanoyl Coenzyme A,C40H68N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE1261,5-S-Cysteinyldopa,C12H16N2O6S,names by Claude only (--claude-names)
+CE5867,N-acetyl-seryl-aspartyl-lysyl-proline,C20H32N5O9,names by Claude only (--claude-names)
+CE5026,5-S-glutathionyl-L-DOPA,C19H25N4O10S,"single compound; only other spellings of its own name, or no reliable name"
+CE5868,N-acetyl-seryl-aspartate,C9H12N2O7,names by Claude only (--claude-names)
+CE4881,Nitryl chloride,ClNO2,"single compound; only other spellings of its own name, or no reliable name"
+CE4806,"4(R),8-Dimethyl-Trans-2-Nonenoyl Coenzyme A",C32H50N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE4799,"2,6-Dimethyl-Trans-2-Heptenoyl Coenzyme A",C30H46N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE4808,4-Methyl-Pentanoyl Coenzyme A,C27H42N7O17P3S,names by Claude only (--claude-names)
+CE4807,4-Methyl-Trans-2-Pentenoyl Coenzyme A,C27H40N7O17P3S,names by Claude only (--claude-names)
+CE4801,"3(S)-Hydroxy-4(R),8-Dimethyl-Nonanoyl Coenzyme A",C32H52N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE4803,"3-Oxo-4(R),8-Dimethyl-Nonanoyl Coenzyme A",C32H50N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE4800,"3(S)-Hydroxy-2(S),6-Dimethyl-Heptanoyl Coenzyme A",C30H48N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE4796,3-Oxo-(2S)-Methylisocapryloyl Coenzyme A,C30H46N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE4802,3(S)-Hydroxy-4-Methyl-Pentanoyl Coenzyme A,C27H42N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE7047,Gama-tocopheroxyl radical,C28H47O2,names by Claude only (--claude-names)
+CE4874,"5beta-cholestane-3alpha,7alpha,12alpha,27,27-pentaol",C27H48O5,"single compound; only other spellings of its own name, or no reliable name"
+CE6230,"15-hydroperoxyeicosa-8Z,11Z,13E-trienoate",C20H33O4,names by Claude only (--claude-names)
+CE5986,5-nitro-gama-tocopherol,C28H47NO4,names by Claude only (--claude-names)
+CE5125,(2S)-Pristanoyl Coenzyme A,C40H68N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+12dgr120,"1,2-Diacyl-sn-glycerol (didodecanoyl, n-C12:0)",C27H52O5,"single compound; only other spellings of its own name, or no reliable name"
+CE2089,S-[2-carboxy-1-(1 H-imidazol-4-yl)ethyl]-L-cysteine,C9H12N3O4S,"single compound; only other spellings of its own name, or no reliable name"
+CE2088,N-acetyl-S-[2-carboxy-1-(1 H-imidazol-4-yl)ethyl]-L-cysteine,C11H13N3O5S,"single compound; only other spellings of its own name, or no reliable name"
+CE6504,"1-hydroperoxy-8-carboxyoctyl 3,4-epoxynon-(2E)-enyl ether",C18H31O6,"single compound; only other spellings of its own name, or no reliable name"
+c101coa,Decenoyl Coenzyme A,C31H48N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+CE4989,"20-OH-10,11-dihydro-leukotriene B4",C20H33O5,names by Claude only (--claude-names)
+CE7097,"5-oxo-12(S)-hydroxy-eicosa-6E,8Z,10E,14Z-tetraenoate",C20H29O4,names by Claude only (--claude-names)
+CE6508,5-hydroperoxy-EPA,C20H29O4,names by Claude only (--claude-names)
+CE7079,Leukotriene A5,C20H27O3,names by Claude only (--claude-names)
+CE7091,15(R)-hydroperoxy-EPE,C20H29O4,"single compound; only other spellings of its own name, or no reliable name"
+3ttetddcoa,"3-Hydroxy Trans5,8Tetradecadienoyl Coenzyme A",C35H54N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+tetdec2coa,Tetradecadienoyl Coenzyme A,C35H54N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+3ttetddcoacrn,"3-Hydroxy Trans5,8Tetradecadienoyl Carnitine",C21H37NO5,"single compound; only other spellings of its own name, or no reliable name"
+3hdeccoa,3-Hydroxyhexadecenoyl Coenzyme A,C37H60N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+3thexddcoa,"3-Hydroxy Trans7,10-Hexadecadienoyl Coenzyme A",C37H58N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+3thexddcoacrn,"3-Hydroxy Trans7,10-Hexadecadienoyl Carnitine",C23H41NO5,"single compound; only other spellings of its own name, or no reliable name"
+3ocddcoa,3-Hydroxyoctadecadienoyl Coenzyme A,C39H62N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+3decdicoa,"3,7-Decadienoyl Coenzyme A",C31H46N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+tmuncoa,"2,6,10-Trimethyl Undecanoyl Coenzyme A",C35H58N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+dd5ecoa,5-Dodecenoyl Coenzyme A,C33H52N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+psyl,Psyllium,C9642006H15428700O8667414,"single compound; only other spellings of its own name, or no reliable name"
+psylchol,Psillium-glycocholic acid complex,C9642032H15428743NO8667420,protein-bound or undefined structure
+psyltchol,Psyllium-taurocholic acid complex,C9642032H15428745NO8667421S,protein-bound or undefined structure
+psyltdechol,Psyllium-taurodeoxycholic acid complex,C9642032H15428744NO8667420S,protein-bound or undefined structure
+tetde5coa,5-Tetradecenoyl Coenzyme A,C35H56N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+ttetddcoa,"Trans5,8Tetradecadienoyl Coenzyme A",C35H54N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+tddedi2coa,"Trans2,6Dodecadienoyl Coenzyme A",C33H50N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+5tedtricoa,"5,8,11-Tetradecatrienoyl Coenzyme A",C35H52N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+tddedicoa,"Trans3,6Dodecadienoyl Coenzyme A",C33H50N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+hexddcoa,"7,10-Hexadecadienoyl Coenzyme A",C37H58N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+4hexdtricoa,"4,7,10-Hexadecatrienoyl Coenzyme A",C37H56N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+bglc,Beta-glucans,C1200000H2200000O1100000,names by Claude only (--claude-names)
+glgchlo,Beta glucan-glycocholate complex,C1200026H2200043NO1100006,protein-bound or undefined structure
+gltcho,Beta glucan-taurocholic acid complex,C1200026H2200045NO1100007S,protein-bound or undefined structure
+gltdechol,Beta glucan-taurodeoxycholic acid complex,C1200026H2200044NO1100006S,protein-bound or undefined structure
+3hexdtricoa,"3,7,10-Hexadecatrienoyl Coenzyme A",C37H56N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+3hexdtetcoa,"3,7,10,13-Hexadecatetraenoyl Coenzyme A",C37H54N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+gum,Gums,C2760000H5060000O2530000,names by Claude only (--claude-names)
+gumdchac,Guar gum-deoxyxholic acid complex,C2760024H5060039O2530004,protein-bound or undefined structure
+gumgchol,Guar gum-glycocholate complex,C2760026H5060043NO2530006,protein-bound or undefined structure
+gumtchol,Guar gum-taurocholic acid complex,C2760026H5060045NO2530007S,protein-bound or undefined structure
+peole_hs,1-Oleoylglycerophosphoethanolamine (Delta 9),C23H46NO7P,names by Claude only (--claude-names)
+pectindchac,Pectin-deoxycholic acid complex,C2559H3549O2539,protein-bound or undefined structure
+pectingchol,Pectin-glycocholate complex,C2561H3553NO2541,protein-bound or undefined structure
+pectintchol,Pectin-taurocholic acid complex,C2561H3555NO2542S,protein-bound or undefined structure
+pchol2linl_hs,2-Linoleoylglycerophosphocholine,C26H51NO7P,names by Claude only (--claude-names)
+pchol2ste_hs,2-Stearoylglycerophosphocholine,C26H55NO7P,names by Claude only (--claude-names)
+xolest226_hs,"Cholesteryl Docosahexanoate, Cholesterol-Ester (22:6, Delta 4,7,10,13,16,19)",C49H76O2,"single compound; only other spellings of its own name, or no reliable name"
+ttdceacoa,Tetradecenoyl Coenzyme A (N-C14:1),C35H56N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+pe13_hs,1-Tridecanoylglycerophosphoethanolamine (C13:0 Pe),C18H38NO7P,names by Claude only (--claude-names)
+pe17_hs,1-Heptadecanoylglycerophosphoethanolamine (C17:0 Pe),C22H46NO7P,names by Claude only (--claude-names)
+pcholdoc_hs,1-Docosahexaenoylglycerophosphocholine,C34H59NO7P,names by Claude only (--claude-names)
+pcholeic_hs,"1-Eicosadienoylglycerophosphocholine (Delta 11,14)",C28H55NO7P,names by Claude only (--claude-names)
+pelinl_hs,"1-Linoleoylglycerophosphoethanolamine (Delta 9,12)",C23H44NO7P,names by Claude only (--claude-names)
+3hpppnohgluc,3-(3-Hydroxy-Phenyl)Propionate Hydroxy Derivative Glucuronide,C15H16O9,"single compound; only other spellings of its own name, or no reliable name"
+3hpppnoh,3-(3-Hydroxy-Phenyl)Propionate Hydroxy Derivative,C9H9O4,"single compound; only other spellings of its own name, or no reliable name"
+diholineth,Dihomo-Gamma-Linolenoyl Ethanolamide,C22H39NO2,names by Claude only (--claude-names)
+docteteth,"Docosatetraenoyl Ethanolamide (22:4, Delta 7, 10, 13, 16)",C24H41NO2,names by Claude only (--claude-names)
+xolest182_hs,"1-Linoleoyl-Cholesterol, Cholesterol-Ester (18:2, Delta 9, 12)",C45H76O2,names by Claude only (--claude-names)
+acthr__L,Acetyl-Threonine,C6H10NO4,names by Claude only (--claude-names)
+acleu__L,N-Acetylleucine,C8H14NO3,names by Claude only (--claude-names)
+achom__L,Acetylhomoserine,C6H10NO4,names by Claude only (--claude-names)
+7klitchol,7-Ketolithocholate,C24H37O4,names by Claude only (--claude-names)
+gluargleu,Glutaminyl-Arginyl-Leucine,C17H32N6O6,"single compound; only other spellings of its own name, or no reliable name"
+gluasnleu,Glutaminyl-Asparaginyl-Leucine,C15H25N4O7,"single compound; only other spellings of its own name, or no reliable name"
+aspalaarg,Asparaginyl-Alanyl-Arginine,C13H24N6O6,"single compound; only other spellings of its own name, or no reliable name"
+mqn10,Menaquinone-10,C61H88O2,names by Claude only (--claude-names)
+3ohsebac,3-Hydroxy-Sebacic Acid,C10H16O5,names by Claude only (--claude-names)
+band,"Band membrane protein (universal, erythrocyte -> 2.1,3,4.1)",BaH,protein-bound or undefined structure
+bandmt,"Band membrane protein (methylated, universal, erythrocyte -> 2.1,3,4.1)",BaCH3,protein-bound or undefined structure
+7ohocata,7-Hydroxy-Octanoate,C8H15O3,names by Claude only (--claude-names)
+2m3ovcoa,2-Methyl-3-Oxo-Valeryl Coenzyme A,C27H40N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+hexdtr,"(Z,Z,Z)-7,10,13-Hexadecatrienoic Acid",C16H25O2,names by Claude only (--claude-names)
+eic21114tr,"Trans,Cis,Cis-2,11,14-Eicosatrienoic Acid",C20H33O2,names by Claude only (--claude-names)
+5eipenc,"5,8,11,14,17-Eicosapentenoic Acid",C20H29O2,"single compound; only other spellings of its own name, or no reliable name"
+dopa3glcur,Dopamine-3-O-Glucuronide,C14H19NO8,names by Claude only (--claude-names)
+5cysgly34dhphe,5-S-Cysteinylglycine Dopa,C14H19N3O7S,names by Claude only (--claude-names)
+6hddopaqn,6-Hydroxydopamine-Quinone,C8H10NO3,names by Claude only (--claude-names)
+M02956,Tags-Chylomicron-Pool,C6H5O6R3,pool of many compounds
+M00234,"1,2-Diacylglycerol-Chylomicron-Pool",C5H6O5R2,pool of many compounds
+M01807,Fatty-Acid-Chylomicron-Pool,CHO2R,pool of many compounds
+4glu56dihdind,"4-S-Glutathionyl-5,6-Dihydroxyindoline",C18H23N4O8S,"single compound; only other spellings of its own name, or no reliable name"
+M00503,Monoacylglycerol-Chylomicron-Pool,C4H7O4R,pool of many compounds
+M00241,"1,2-Diacylglycerol-VLDL-Pool",C5H6O5R2,pool of many compounds
+M01820,Fatty-Acid-VLDL-Pool,CHO2R,pool of many compounds
+M00510,1-Acylglycerol-VLDL-Pool,C4H7O4R,pool of many compounds
+phcrm_hs,Phytoceramide,C18H38NO3RCO,names by Claude only (--claude-names)
+M02560,Nefa-Blood-Pool-In,CHO2R,pool of many compounds
+M02561,Nefa-Blood-Pool-Out,CHO2R,pool of many compounds
+M02909,Smcfa-Blood-Pool,CHO2R,pool of many compounds
+HC00005,ApoB100,X,names by Claude only (--claude-names)
+HC00006,ApoC1,X,names by Claude only (--claude-names)
+HC00007,ApoC2,X,names by Claude only (--claude-names)
+HC00008,ApoC3,X,names by Claude only (--claude-names)
+HC00009,ApoE,X,names by Claude only (--claude-names)
+idl_hs,Intermediate Density Lipoprotein,X,names by Claude only (--claude-names)
+ldl_hs,Low Density Lipoprotein,X,names by Claude only (--claude-names)
+hdl_hs,High Density Lipoprotein,X,names by Claude only (--claude-names)
+myelin_hs,Myelin Sheath,X,protein-bound or undefined structure
+gda1_hs,Gda1 Hs,X,protein-bound or undefined structure
+M01077,"5Beta-Cholestan-3Alpha,7Alpha,12Alpha,24(S)-Tetrol",C27H48O4,names by Claude only (--claude-names)
+M01080,"5Beta-Cholestane-3Alpha,7Alpha,24-Triol",C27H48O3,"single compound; only other spellings of its own name, or no reliable name"
+M01076,"5Beta-Cholestan-3Alpha,7Alpha,12Alpha,24(S),27-Pentol",C27H48O5,names by Claude only (--claude-names)
+HC02048,Acyl Coenzyme A-Ld-Sm-Pool,C22H31N7O17P3SR,pool of many compounds
+M01079,"5Beta-Cholestane-3Alpha,7Alpha,24,26-Tetrol",C27H48O4,"single compound; only other spellings of its own name, or no reliable name"
+M00746,"3Alpha,7Alpha,12Alpha,24-Tetrahydroxy-5Beta-Cholestan-26-Al",C27H46O5,"single compound; only other spellings of its own name, or no reliable name"
+M00753,"3Alpha,7Alpha,24-Trihydroxy-5Beta-Cholestan-26-Al",C27H46O4,"single compound; only other spellings of its own name, or no reliable name"
+HC02050,Phosphatidate-Ld-Pc-Pool,C5H5O8PR2,pool of many compounds
+HC02051,Phosphatidate-Ld-Pe-Pool,C5H5O8PR2,pool of many compounds
+HC02054,Phosphatidate-Ld-Sm-Pool,C5H5O8PR2,pool of many compounds
+HC02056,"1,2-Diacylglycerol-Ld-Pc-Pool",C5H6O5R2,pool of many compounds
+HC02057,"1,2-Diacylglycerol-Ld-Pe-Pool",C5H6O5R2,pool of many compounds
+HC02060,"1,2-Diacylglycerol-Ld-Sm-Pool",C5H6O5R2,pool of many compounds
+M02686,Pe-Nme-Ld-Pool,C8H13NO8PR2,pool of many compounds
+M00615,25(R)Tetrahca Coenzyme A,C48H76N7O21P3S,"single compound; only other spellings of its own name, or no reliable name"
+M02758,Phosphatidyl-N-Dimethylethanolamine,C9H15NO8PR2,"glycolipid or lipid class, no other name found"
+HC02076,1-Acylglycerol-Ld-Sm-Pool,C4H7O4R,pool of many compounds
+M00743,"3,7,24Thca Coenzyme A",C48H76N7O20P3S,"single compound; only other spellings of its own name, or no reliable name"
+HC02070,Fatty-Acid-Ld-Sm-Pool,CHO2R,pool of many compounds
+M02197,"N-Acetyl-D-galactosaminyl-N-Acetyl-D-galactosaminyl-1,3-D-galactosyl-1,4-D-galactosyl-1,4-D-glucosylceramide",C53H92N3O28R,"glycolipid or lipid class, no other name found"
+M02491,Monosialylgalactosylgloboside,X,protein-bound or undefined structure
+M03131,V3(Neuac)2-Gb5Cer ((Gal)3 (GalNAc)1 (Glc)1 (Neu5Ac)2 (Cer)1),X,protein-bound or undefined structure
+M00977,"7Alpha,12Alpha,26-Trihydroxycholest-4-En-3-One",C27H44O4,"single compound; only other spellings of its own name, or no reliable name"
+M02012,Gm2A,X,protein-bound or undefined structure
+M02013,Gm2A:Gm2-Ganglioside,C50H86N3O26R,"glycolipid or lipid class, no other name found"
+M01084,"7Alpha,26-Dihydroxy-5Beta-Cholestan-3-One",C27H46O3,"single compound; only other spellings of its own name, or no reliable name"
+M02186,Lactoisooctaosylceramide ((Gal)4 (Glc)1 (GlcNAc)3 (Cer)1),X,protein-bound or undefined structure
+M02490,Monofucosyllactoisooctaosylceramide,X,protein-bound or undefined structure
+M01881,(Gal)4 (Glc)1 (GlcNAc)3 (LFuc)2 (Cer)1,X,protein-bound or undefined structure
+M00285,11Beta-Hydroxyprogesterone,C21H30O3,names by Claude only (--claude-names)
+M01111,5-L-Gamma-Glutamyl Amino Acid,C5H7NO3,"single compound; only other spellings of its own name, or no reliable name"
+M00961,"4'-Hydroxymethyl-4'-Methyl-5'-Cholesta-8,24-Dien-3'-Ol",C29H48O2,names by Claude only (--claude-names)
+M00957,"4'-Formyl-4'-Methyl-5'-Cholesta-8,24-Dien-3'-Ol",C29H46O2,names by Claude only (--claude-names)
+M00963,"4'-Hydroxymethyl-5'-Cholesta-8,24-Dien-3'-Ol",C28H46O2,names by Claude only (--claude-names)
+M00959,"4'-Formyl-5'-Cholesta-8,24-Dien-3'-Ol",C28H44O2,names by Claude only (--claude-names)
+M00955,"4'-Carboxy-5'-Cholesta-8,24-Dien-3'-Ol",C28H44O3,names by Claude only (--claude-names)
+M00715,3(S)-Hydroxy-Hexacosenoyl Coenzyme A,C47H80N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+M00962,4'-Hydroxymethyl-4'-Methyl-5'-Cholesta-8-En-3'-Ol,C29H50O2,names by Claude only (--claude-names)
+M00958,4'-Formyl-4'-Methyl-5'-Cholesta-8-En-3'-Ol,C29H48O2,names by Claude only (--claude-names)
+M00954,4'-Carboxy-4'-Methyl-5'-Cholesta-8-En-3'-Ol,C29H48O3,names by Claude only (--claude-names)
+M00966,4'-Methyl-5'-Cholesta-8-En-3-One,C28H46O,names by Claude only (--claude-names)
+M00967,4'-Methyl-Cholesta-8-Enol,C28H48O,names by Claude only (--claude-names)
+M00956,4'-Carboxy-5'-Cholesta-8-En-3'-Ol,C28H46O3,names by Claude only (--claude-names)
+M00871,3-Oxo-Eicosadienoyl Coenzyme A,C41H64N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+M00704,3(S)-Hydroxy-3-Oxo-Eicosadienoyl Coenzyme A,C41H66N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+M03017,"Trans,Cis-2,8,11-Eicosatrienoyl Coenzyme A",C41H64N7O17P3S,"single compound; only other spellings of its own name, or no reliable name"
+M01081,"7Alpha,24-Dihydroxy-5Beta-Cholestan-3-One",C27H46O4,"single compound; only other spellings of its own name, or no reliable name"
+M01083,"7Alpha,24Alpha-Dihydroxy-5Beta-Cholestan-3-One",C27H46O3,"single compound; only other spellings of its own name, or no reliable name"
+M01489,Cholesterol-Ester-Cis-Vac,C45H78O2,names by Claude only (--claude-names)
+M00172,(S)-3-Hydroxy-7-Hexadecenoyl Coenzyme A,C37H60N7O18P3S,"single compound; only other spellings of its own name, or no reliable name"
+M00213,Protein N6-Methyl-L-Lysine,C8H15N3O2R2,protein-bound or undefined structure
+Ndmelys,"Protein N6,N6-dimethyl-L-lysine",C2H7X,protein-bound or undefined structure
+Ntmelys,"Protein N6,N6,N6-trimethyl-L-lysine",C3H10X,protein-bound or undefined structure
+M01871,(GalNAc)1 (GlcNAc)1 (Ser/Thr)1,X,protein-bound or undefined structure
+M01872,(Gal)1 (GalNAc)1 (GlcNAc)1 (Ser/Thr)1,X,protein-bound or undefined structure
+M01869,(GlcNAc)6 (Man)3 (Asn)1,C82H135N8O55,protein-bound or undefined structure
+M01870,(GlcNAc)7 (Man)3 (Asn)1,C90H148N9O60,protein-bound or undefined structure
+3dhcdchol,3-Dehydrochenodeoxychollyc acid; 7oxo-3alpha-hydroxy-5beta-cholan-24-oic acid,C24H37O4,names by Claude only (--claude-names)
+3dhchol,"3-Dehydrocholic acid; 3oxo-7alpha,12alpha-Dihydroxy-5beta-cholan-24-oic acid",C24H37O5,names by Claude only (--claude-names)
+3dhdchol,3-dehydro-Deoxycholate,C24H37O4,names by Claude only (--claude-names)
+3dhlchol,3-dehydro-Lithocholate,C24H37O3,names by Claude only (--claude-names)
+7dhcdchol,7-Dehydrochenodeoxycholic acid; 7oxo-3alpha-hydroxy-5beta-cholan-24-oic acid,C24H37O4,names by Claude only (--claude-names)
+7dhchol,"7-Dehydrocholic acid; 7-Oxodeoxycholic acid; 7oxo-3alpha,12alpha-Dihydroxy-5beta-cholan-24-oic acid",C24H37O5,names by Claude only (--claude-names)
+ca24g,"Cholic acid-24glucuronide, CA-24G",C30H47O11,names by Claude only (--claude-names)
+ca3s,Cholic acid 3-sulfate,C24H38O8S,names by Claude only (--claude-names)
+dca24g,"Deoxycholic acid-24glucuronide, CDA-24G",C30H47O10,names by Claude only (--claude-names)
+dca3s,Deoxycholic acid 3-sulfate,C24H38O7S,names by Claude only (--claude-names)
+gca3s,Glycocholic acid 3-sulfate,C26H42NO9S,names by Claude only (--claude-names)
+gcdca3s,Glycochenodeoxycholic acid 3-sulfate,C26H42NO8S,names by Claude only (--claude-names)
+gdca3s,Glycodeoxycholic acid 3-sulfate,C26H42NO8S,names by Claude only (--claude-names)
+gudca3s,Glycoursodeoxycholic acid 3-sulfate,C26H42NO8S,names by Claude only (--claude-names)
+hca24g,"Hyocholic acid-24glucuronide, HCA-24G",C30H47O11,names by Claude only (--claude-names)
+15dmt,"15-DMT or M-III, 15-O-desmethyl tacrolimus",C43H67NO12,names by Claude only (--claude-names)
+hca6g,"Hyocholic acid-6glucuronide, HCA-6G",C30H47O11,names by Claude only (--claude-names)
+hdca24g,"Hyodeoxycholic acid-24glucuronide, HDCA-24G",C30H47O10,names by Claude only (--claude-names)
+1513tacr,"13,15-O-didesmethyl tacrolimus",C42H65NO12,names by Claude only (--claude-names)
+hdca6g,"Hyodeoxycholic acid-6glucuronide, HDCA-6G",C30H47O10,names by Claude only (--claude-names)
+12dhchol,"12-Dehydrocholic acid; 12-Oxodeoxycholic acid; 12oxo-3alpha,7alpha-Dihydroxy-5beta-cholan-24-oic acid",C24H37O5,names by Claude only (--claude-names)
+icdchol,"Isochenodeoxycholic acid; 3beta,7alpha-Dihydroxy-5beta-cholanic acid",C24H39O4,names by Claude only (--claude-names)
+1531tacr,"15, 31-O-Didesmethyl-tacrolimus",C42H65NO12,names by Claude only (--claude-names)
+isochol,"Isochenodeoxycholic acid; 3beta,7alpha,12alpha-Trihydroxy-5beta-cholanic acid",C24H39O5,names by Claude only (--claude-names)
+lca24g,"Lithocholic acid-24glucuronide, CDCA-24G",C30H47O9,names by Claude only (--claude-names)
+lca3g,"Lithocholic acid-3glucuronide, CDCA-3G",C30H47O9,names by Claude only (--claude-names)
+4bhglz,4-beta-OH-gliclazide,C15H20N3O4S,names by Claude only (--claude-names)
+1hibupglu__S,1-hydroxy S-ibuprofen-glucuronide,C19H25O9,names by Claude only (--claude-names)
+1hibup__S,1-hydroxy S-ibuprofen,C13H17O3,names by Claude only (--claude-names)
+tcdca3s,Taurochenodeoxycholic acid 3-sulfate,C26H44NO9S2,names by Claude only (--claude-names)
+tdca3s,Taurodeoxycholic acid 3-sulfate,C26H43NO9S2,names by Claude only (--claude-names)
+tudca3s,Tauroursodeoxycholic acid 3-sulfate,C26H44NO9S2,names by Claude only (--claude-names)
+4hatvlac,4-hydroxy-atorvastatin-lactone / para-hydroxy-atorvastatin lactone,C33H33FN2O5,names by Claude only (--claude-names)
+4hmdgluc,4-OH-midazolam-glucuronide,C24H20ClFN3O7,names by Claude only (--claude-names)
+2hatvlac,2-hydroxy-atorvastatin-lactone / ortho-hydroxy-atorvastatin lactone,C33H33FN2O5,names by Claude only (--claude-names)
+2hatvacidgluc,2-hydroxy-atorvastatin-acyl-glucuronide,C39H42FN2O12,names by Claude only (--claude-names)
+tripvs,Triol metabolite of pravastatin,C23H37NaO9,names by Claude only (--claude-names)
+56dhpvs,"3-keto-5,6,-dihydroxy-pravastatin",C23H35NaO9,"single compound; only other spellings of its own name, or no reliable name"
+2hatvlacgluc,2-hydroxy-atorvastatin-lactone-glucuronide,C39H40FN2O11,"single compound; only other spellings of its own name, or no reliable name"
+3ispvs,3-alpha-iso-pravastatin,C23H35NaO7,"single compound; only other spellings of its own name, or no reliable name"
+56eppvs,"5,6-epoxy-3-alpha-iso-pravastatin",C23H35NaO8,"single compound; only other spellings of its own name, or no reliable name"
+2hibupglu__S,2-hydroxy S-ibuprofen-glucuronide,C19H25O9,names by Claude only (--claude-names)
+5ohfvs,5-hydroxy-fluvastatin,C24H25FNNaO5,"single compound; only other spellings of its own name, or no reliable name"
+5ohfvsglu,5-hydroxy-fluvastatin-glucuronide,C30H32FNNaO11,"single compound; only other spellings of its own name, or no reliable name"
+12htacr,"12-HT or M-VI, 12-hydroxy tacrolimus",C44H69NO13,names by Claude only (--claude-names)
+6ahglz,6-alpha-OH-gliclazide,C15H20N3O4S,names by Claude only (--claude-names)
+13dmt,"13-O-desmethyl tacrolimus, 13-DMT or M-I",C43H67NO12,names by Claude only (--claude-names)
+1331tacr,"13,31-O-Didesmethyl-tacrolimus",C42H65NO12,names by Claude only (--claude-names)
+31dmt,"31-DMT or M-II, 31-O-desmethyl tacrolimus",C43H67NO12,names by Claude only (--claude-names)
+6bhglzglc,6-beta-OH-gliclazide-glucuronide,C21H27N3O10S,names by Claude only (--claude-names)
+35dhpvs,"3'-alpha,5'beta-dihydroxy-pravastatin / 3'-alpha5'beta6'beta-trihydroxy pravastatin",C23H34NaO9,"single compound; only other spellings of its own name, or no reliable name"
+6csmv,6'-beta-carboxy-simvastatin-lactone form,C25H35O7,names by Claude only (--claude-names)
+6csmvacid,6'-beta-carboxy-simvastatin-acid form,C25H36O8,names by Claude only (--claude-names)
+35dsmv,"3',5'-dihydrodiol-simvastatin-lactone form",C25H40O7,names by Claude only (--claude-names)
+6msmv,6'-exomethylene-simvastatin-lactone form,C25H36O5,names by Claude only (--claude-names)
+am1a4ncs,AM1A4N (cyclosporine),C61H106N11O14,names by Claude only (--claude-names)
+6epvs,6-epipravastatin,C23H35NaO7,"single compound; only other spellings of its own name, or no reliable name"
+am1accs,AM1Ac (cyclosporine),C62H108N11O14,names by Claude only (--claude-names)
+3hibupglu__S,3-hydroxy S-ibuprofen-glucuronide,C19H25O9,names by Claude only (--claude-names)
+3hibup__R,3-hydroxy R-ibuprofen,C13H17O3,names by Claude only (--claude-names)
+6hlvst,6'-beta-hydroxy-lovastatin lactone form,C24H36O6,names by Claude only (--claude-names)
+6hlvstacid,6'-beta-hydroxy-lovastatin-acid form,C24H37O7,names by Claude only (--claude-names)
+3hibup__S,3-hydroxy S-ibuprofen,C13H17O3,names by Claude only (--claude-names)
+am1alcs,AM1AL (cyclosporine),C62H109N11O13,names by Claude only (--claude-names)
+6hmsmv,6'-beta-hydroxy-methyl-simvastatin-lactone form,C25H38O6,names by Claude only (--claude-names)
+6hmsmvacid,6'-beta-hydroxy-methyl-simvastatin-acid form,C25H39O7,names by Claude only (--claude-names)
+3hlvst,3''-hydroxy-lovastatin lactone form,C24H36O6,names by Claude only (--claude-names)
+3hlvstacid,3''-hydroxy-lovastatin acid form,C24H37O7,names by Claude only (--claude-names)
+am1c9cs,AM1c9 (cyclosporine),C62H111N11O14,names by Claude only (--claude-names)
+am1c4n9cs,AM1c4N9 (cyclosporine),C61H109N11O14,names by Claude only (--claude-names)
+3hpvscoa,3'-S-hydroxy-pravastatin-CoA,C44H67N7NaO24P3S,"single compound; only other spellings of its own name, or no reliable name"
+3hpvstetcoa,3'-S-hydroxy-pravastatin-tetranor-CoA,C40H58N7NaO21P3S,"single compound; only other spellings of its own name, or no reliable name"
+3hpvstet,3'-S-hydroxy-pravastatin-tetranor,C19H27NaO6,"single compound; only other spellings of its own name, or no reliable name"
+6melvst,6'-exomethylene-lovastatin lactone form,C24H34O5,names by Claude only (--claude-names)
+6melvacid,6'-exomethylene-lovastatin-acid form,C24H35O6,names by Claude only (--claude-names)
+3hpvs,3'-S-hydroxy-pravastatin,C23H35NaO8,names by Claude only (--claude-names)
+am1cglc,AM1c-glucuronide (cyclosporine),C68H118N11O19,names by Claude only (--claude-names)
+3hsmv,3'-hydroxy-simvastatin-lactone form,C25H38O6,names by Claude only (--claude-names)
+6ohfvsglu,6-hydroxy-fluvastatin-glucuronide,C30H32FNNaO11,"single compound; only other spellings of its own name, or no reliable name"
+3hsmvacid,3'-hydroxy-simvastatin-acid form,C25H39O7,names by Claude only (--claude-names)
+am4n9cs,AM4N9 (cyclosporine),C61H109N11O13,names by Claude only (--claude-names)
+6ohfvs,6-hydroxy-fluvastatin,C24H25FNNaO5,"single compound; only other spellings of its own name, or no reliable name"
+7ahglz,7-alpha-OH-gliclazide,C15H20N3O4S,names by Claude only (--claude-names)
+3ohacmp,3-hydroxy-acetaminophen,C8H9NO3,names by Claude only (--claude-names)
+3meacmp,3-methoxy-acetaminophen,C9H11NO3,names by Claude only (--claude-names)
+atvethgluc,Atorvastatin-ether-glucuronide -G1,C45H48FN2O17,names by Claude only (--claude-names)
+atvacylgluc,Atorvastatin-acyl-glucuronide / G2,C39H42FN2O11,names by Claude only (--claude-names)
+7bhglzglc,7-beta-OH-gliclazide-glucuronide,C21H27N3O10S,names by Claude only (--claude-names)
+atvlacgluc,Atorvastatin-lactone-ether-glucuronide / G3,C39H40FN2O10,names by Claude only (--claude-names)
+caribupglu__S,S-carboxy ibuprofen glucuronide,C19H22O10,names by Claude only (--claude-names)
+epoxtac,"31-O-Desmethyl,19-Hydroxy,37, 39-Epoxy-tacrolimus",C41H63NO14,"single compound; only other spellings of its own name, or no reliable name"
+7hpvs,7-hydroxy-3-alpha-iso-pravastatin,C23H35NaO8,"single compound; only other spellings of its own name, or no reliable name"
+caribup__R,R-carboxy ibuprofen,C13H14O4,"single compound; only other spellings of its own name, or no reliable name"
+fvstet,Des-isopropyl-dihydro-fluvastatin-tetranor,C17H13FNNaO2,"single compound; only other spellings of its own name, or no reliable name"
+glc3meacp,Glucuronide-conjugate of 3-methoxy-acetaminophen,C14H16NO9,names by Claude only (--claude-names)
+gtacmp,Glucuronide-thiomethyl-acetaminophen conjugate,C15H18NO8S,names by Claude only (--claude-names)
+crglz,Carboxy-gliclazide,C15H17N3O5S,"single compound; only other spellings of its own name, or no reliable name"
+crvsm1,Cerivastatin-M1,C24H29FNNaO5,names by Claude only (--claude-names)
+crvsm24,Cerivastatin-M24,C24H29FNNaO6,names by Claude only (--claude-names)
+lstn1gluc,Losartan-N1-glucuronide,C28H30ClN6O7,"single compound; only other spellings of its own name, or no reliable name"
+lstnm1,Losartan-M1,C22H22ClN6O2,names by Claude only (--claude-names)
+crvsm23,Cerivastatin-M23,C25H31FNNaO6,names by Claude only (--claude-names)
+lstnm2,Losartan-M2,C22H22ClN6O2,names by Claude only (--claude-names)
+lstnm4,Losartan-M4 (glucuronide derivative),C28H27ClN6O8,names by Claude only (--claude-names)
+lstnm5,Losartan-M5,C22H22ClN6O2,names by Claude only (--claude-names)
+crvsm22,Cerivastatin-M22,C25H29FNNaO4,names by Claude only (--claude-names)
+lstnm7,Losartan-N2-glucuronide / Losartan-M7,C28H30ClN6O7,names by Claude only (--claude-names)
+cvm1gluc,Cerivastatin-M1-glucuronide,C30H36FNNaO11,names by Claude only (--claude-names)
+am19cs,AM19 (cyclosporine),C62H111N11O14,names by Claude only (--claude-names)
+mdzglc,Midazolam-glucuronide,C24H21ClFN3O6,"single compound; only other spellings of its own name, or no reliable name"
+cvm23gluc,Cerivastatin-M23-glucuronide,C31H38FNNaO12,names by Claude only (--claude-names)
+meracmp,Acetaminophen-mercapturate-conjugate/N-acetyl-cysteine-acetaminophen,C13H15N2O5S,names by Claude only (--claude-names)
+ndersv,N-desmethyl-rosuvastatin,C42H48CaF2N6O12S2,"single compound; only other spellings of its own name, or no reliable name"
+crvsm31,Cerivastatin-M31,C26H31FNNaO5,names by Claude only (--claude-names)
+nfdlac,Lactone form of nifedipine,C16H12N2O6,names by Claude only (--claude-names)
+nfdnpy,Nitropyridine metabolite of nifedipine,C17H16N2O6,names by Claude only (--claude-names)
+nfdoh,Hydroxy metabolite of nifedipine,C16H13N2O7,names by Claude only (--claude-names)
+oxy1rb,Oxypurinol-1-riboside,C10H12N4O7,names by Claude only (--claude-names)
+oxy7rb,Oxypurinol-7-riboside,C10H12N4O7,names by Claude only (--claude-names)
+deoxfvs,Deoxy-fluvastatin-dinor,C22H21FNNaO2,"single compound; only other spellings of its own name, or no reliable name"
+ptvstlac,Pitavastatin-lactone,C50H44CaF2N2O6,"single compound; only other spellings of its own name, or no reliable name"
+ptvstm3,Pitavastatin-M3,C50H42CaF2N2O8,names by Claude only (--claude-names)
+desfvs,N-desisopropyl-fluvastatin,C21H19FNNaO4,names by Claude only (--claude-names)
+pvsgluc,Pravastatin glucuronide,C29H42NaO13,"single compound; only other spellings of its own name, or no reliable name"
+rsvlac,Rosuvastatin-5S-lactone,C44H52CaF2N6O10S2,names by Claude only (--claude-names)
+s3meacmp,Sulphate-conjugate-3-methoxy-acetaminophen,C8H8NO6S,names by Claude only (--claude-names)
+dhglz,Dehydro-gliclazide,C15H18N3O3S,"single compound; only other spellings of its own name, or no reliable name"
+stacmp,Sulphate-conjugate of thiomethyl-acetaminophen,C9H10NO5S2,names by Claude only (--claude-names)
+dspvs,Desacyl dehydro-pravastatin,C18H23NaO5,"single compound; only other spellings of its own name, or no reliable name"
+tauribup__S,Taurine conjugate of S-ibuprofen,C15H22NO4S,names by Claude only (--claude-names)
+thrfvs,Threo-isomer of fluvastain,C24H25FNNaO4,names by Claude only (--claude-names)
+tlacfvs,Trans-lactone-fluvastatin,C24H23FNNaO3,names by Claude only (--claude-names)
+tsacmgluc,Thiomethyl-sulphoxide-acetaminophen-glucuronide,C15H18NO9S,names by Claude only (--claude-names)
+tsacmsul,Thiomethyl-sulphoxide-acetaminophen-sulphate,C9H10NO6S2,names by Claude only (--claude-names)
+fvsgluc,Fluvstatin-glucuronide,C30H32FNNaO10,names by Claude only (--claude-names)
+udprib,Udp-ribose,C14H20N2O17P2,names by Claude only (--claude-names)
+fvscoa,Fluvastatin-CoA form,C45H56FN8NaO19P3S,names by Claude only (--claude-names)
+tmacmp,Thiomethyl-conjugate-acetaminophen,C9H11NO2S,names by Claude only (--claude-names)
+profvscoa,Des-isoproylpropionic-acid-fluvastatin-CoA,C37H42FN8NaO17P3S,"single compound; only other spellings of its own name, or no reliable name"
+ptvstgluc,Pitavastatin-glucuronide,C62H62CaF2N2O20,"single compound; only other spellings of its own name, or no reliable name"
+ibupcoa__R,Ibuprofen-CoA-R form,C34H48N7O17P3S,names by Claude only (--claude-names)
+ptvstm13,Pitavastatin-M13,C50H46CaF2N2O10,names by Claude only (--claude-names)
+ibupcoa__S,Ibuprofen-CoA-S form,C34H48N7O17P3S,names by Claude only (--claude-names)
+rsvgluc,Rosuvastatin-glucuronide,C56H70CaF2N6O24S2,"single compound; only other spellings of its own name, or no reliable name"
+simvgluc,Simvastatin-acyl-glucuronide,C31H47O12,"single compound; only other spellings of its own name, or no reliable name"
+thsacmp,Thiomethyl-sulphoxide-conjugate-acetaminophen,C9H11NO3S,names by Claude only (--claude-names)

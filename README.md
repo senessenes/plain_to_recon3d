@@ -32,9 +32,19 @@ python3 -m venv .venv
 # CSV/TSV (başlıklı; --column ile sütun seç, varsayılan ilk sütun) veya .txt (satır başına bir ad)
 .venv/bin/python reconcile.py metabolitler.csv --column name -o eslesmeler.csv
 .venv/bin/python reconcile.py adlar.txt -o eslesmeler.tsv --device cpu
+
+# REVIEW'lu mod: emin olunmayan eşleşmeler REVIEW olarak işaretlenir (daha az eşleşme, daha az yanlış)
+.venv/bin/python reconcile.py metabolitler.csv --review -o eslesmeler.csv
+
+# Claude'un elle yazdığı adları da kullan (varsayılan: kapalı; bir uzman kontrol etmedi)
+.venv/bin/python reconcile.py metabolitler.csv --claude-names -o eslesmeler.csv
 ```
 
-**Üç durum** (`review_policy.py` + `name_evidence.py`, Bölüm 5g ve 5i):
+> **22 Aralık 2026:** Sözlük genişletildi (27 Aralık'tan beri varsayılan v3: 2.163 metabolit) ve REVIEW'suz mod eklendi. **29 Aralık'tan beri varsayılan REVIEW'suz mod**; eski davranış için `--review` yazın. Güncel sonuçlar, test setlerinin kaynakları ve sınırlar: [yenilikler.md](yenilikler.md). Aşağıdaki bölümlerdeki sayılar eski sözlükle (v1) ölçüldü; `--dictionary v1` ile yeniden üretilebilir.
+
+**Varsayılan mod (REVIEW'suz):** Her ad `MATCHED` ya da `UNMATCHED` olur. `review_reasons` boşsa eşleşme onaylıdır, doluysa modelin tahminidir. Sözlükte olmayan adlar için sınır `--t-model` (varsayılan 0.50). Etiketli 5.543 adda %92,4 eşleşti, bunların %97,9'u doğru; REVIEW'lu modda onaylı eşleşmeler %86,6 ve %99,6. Recon3D'de karşılığı olmayan adlarda bu mod daha çok yanlış eşleşme verir; yanlışın pahalı olduğu işlerde `--review` kullanın.
+
+**REVIEW'lu mod** (`--review`, Python'da `rec.match(adlar, review=True)`) **üç durum verir** (`review_policy.py` + `name_evidence.py`, Bölüm 5g ve 5i):
 
 | Durum | Anlamı | Tek adlarda beklenen pay |
 |---|---|---|
@@ -44,7 +54,7 @@ python3 -m venv .venv
 
 İnceleme nedenleri:
 - `low_confidence`: P < 0.60.
-- `name_not_in_dictionary`: Ad ne Recon3D'de ne ChEBI'de geçiyor; öneri yalnızca modelin benzerlik tahmini.
+- `name_not_in_dictionary`: Ad sözlüklerin hiçbirinde geçmiyor; öneri yalnızca modelin benzerlik tahmini.
 - `name_of_another_compound`: Ad sözlükte başka bir bileşiğe ait (`Lys-Glu` ≠ Lys-Glu-Glu, `D-Lysine` ≠ L-Lysine). Çoğu zaman doğru karar `NONE`'dır.
 - `name_shared_with:<id>`: Ad birden fazla Recon3D metabolitine uyuyor (`Caproic acid`: `caproic` / `hxa`).
 - `isomer_not_stated_in_recon`: Ad cis/trans belirtiyor, Recon3D kaydı belirtmiyor.
@@ -56,16 +66,18 @@ python3 -m venv .venv
 
 Eşik `--t-auto` ile değiştirilebilir.
 
+**Varsayılan modda** AUTO olanlar `MATCHED` olur; REVIEW olanlar nedenine göre `MATCHED` ya da `UNMATCHED` olur (`review_policy.accept_without_review`).
+
 Çıktı sütunları: `query, status, base_id, recon_name, probability, p_none, review_reasons, source, decision, note, list_parts, alt1_base_id, alt1_name, alt1_probability, …`.
 - `probability`: Kalibre edilmiş "bu eşleşme doğru" olasılığı.
 - `p_none`: "Hiçbir aday doğru değil" olasılığı.
 - `source`: Sonucun kaynağı; `model`, `dictionary` ya da `curated`. `dictionary`: ad tam olarak tek bir Recon3D metabolitinin adı olduğu için model emin olmasa da (veya başka aday önerse de) o metabolit seçildi; `probability` yine modelin kendi tahminidir ve düşük olabilir.
 - `list_parts`: Yalnızca aday listesi hücrelerinde dolu. Her parçanın eşleşmesini gösterir; örnek: `Thalidomide -> - | Thymidine -> thymd 1.00 | Telbivudine -> -`.
 
-**Aday listeleri** (`Thalidomide;Thymidine;Telbivudine`): Hücre parçalara ayrılır ve her parça ayrı eşleştirilir. Hiçbir parça Recon3D'de değilse sonuç `UNMATCHED` olur. Aksi halde en olası Recon3D eşleşmesi önerilir; parçaların bulduğu tüm Recon3D metabolitleri alternatif olarak listelenir. Bu hücreler hiçbir zaman `AUTO` olmaz, çünkü belirsizlik araştırmacının anotasyonunun kendisinde.
+**Aday listeleri** (`Thalidomide;Thymidine;Telbivudine`): Hücre parçalara ayrılır ve her parça ayrı eşleştirilir. Hiçbir parça Recon3D'de değilse sonuç `UNMATCHED` olur. Aksi halde en olası Recon3D eşleşmesi önerilir; parçaların bulduğu tüm Recon3D metabolitleri alternatif olarak listelenir. Bu hücreler REVIEW'lu modda hiçbir zaman `AUTO` olmaz, çünkü belirsizlik araştırmacının anotasyonunun kendisinde. Varsayılan modda en iyi eşleşen parça seçilir.
 
 **Küratör kararları (`curation.py`):**
-1. Çıktı dosyasında `REVIEW` satırlarının `decision` sütununu doldurun: bir Recon3D base id'si ya da Recon3D'de yoksa `NONE`. İsterseniz `note` sütununa not ekleyin. Bir `AUTO` satırına karar yazmak modeli de geçersiz kılar.
+1. `--review` ile alınan çıktı dosyasında `REVIEW` satırlarının (varsayılan modda `review_reasons` dolu olanların) `decision` sütununu doldurun: bir Recon3D base id'si ya da Recon3D'de yoksa `NONE`. İsterseniz `note` sütununa not ekleyin. Bir `AUTO` satırına karar yazmak modeli de geçersiz kılar.
 2. Kararları kaydedin:
    ```bash
    .venv/bin/python reconcile.py --import-decisions eslesmeler.csv
@@ -85,12 +97,12 @@ for r in rec.match(["NADH", "Dextrose", "Sildenafil"]):
 - **Yöntem:** Varsayılan `--method greedy` (her ad bağımsız; olasılık ≥ `tau` ise bir eşleşme önerilir, durumu yukarıdaki politika belirler). `--method hungarian` hiçbir Recon3D metabolitini iki ada vermez; yalnızca her adın farklı bir bileşik olduğu biliniyorsa kullanın — aynı bileşiğin ikinci adlarının ~%60'ını kaybeder.
 - **Ad kontrolü:** `--no-name-check` kapatır; daha çok `AUTO`, ama daha çok yanlış eşleşme (Bölüm 5i).
 - **Eşikler:** `tau = 0.25` UNMATCHED sınırıdır (dev'de seçildi, kalibratör dosyasında saklı). `--t-auto 0.60` AUTO sınırıdır (gerçek veride seçildi).
-- **Örnek çıktı:**
+- **Örnek çıktı (`--review` ile):**
   - AUTO: `Grape sugar → glc__D (0.98)`, `C16:0-CoA → pmtcoa (0.99)`.
   - REVIEW: `NIACIN → ncam <name_shared_with:nac>`, `Alpha-Aminobutyric Acid → 4abut <name_of_another_compound>`, `Glucose (or isomer) → glc__D <name_not_in_dictionary>`.
   - UNMATCHED: `Caffeine`, `Sildenafil` (Recon3D'de yok, `p_none` ≈ 1.0).
 - **Hız (ölçülen, küçük listeler):** Model yükleme ~4 s, ilk eşleştirmede ChEBI adlarını okumak ~6 s; eşleştirme GPU'da ~0.1 s/ad, CPU'da ~0.6 s/ad (CPU'da her ad için 20 cross-encoder çifti baskın; ONNX INT8 dönüşümü yol haritasında).
-- **Beklenen başarım (gerçek MetaboLights adları, Bölüm 5c–5e):** tek bileşik adlarında Top-1 %87–94, eşleştirilenlerin %93–97'si doğru (ilk set %94.2; yaygın adları içermeyen bağımsız set %87.6). Ad sözlükte yoksa Top-1 %82–89. `A;B;C` biçimindeki aday listeleri parça parça eşlenip her zaman `REVIEW`'a gönderilir (Bölüm 5h).
+- **Beklenen başarım (gerçek MetaboLights adları, Bölüm 5c–5e):** tek bileşik adlarında Top-1 %87–94, eşleştirilenlerin %93–97'si doğru (ilk set %94.2; yaygın adları içermeyen bağımsız set %87.6). Ad sözlükte yoksa Top-1 %82–89. `A;B;C` biçimindeki aday listeleri parça parça eşlenir; `--review` ile her zaman `REVIEW` olur (Bölüm 5h).
 - **Bozuk karakter filtresi (`input_filter.py`):** Dışa aktarırken `,` yerine `_`, `'` yerine `^` gelmiş adlar otomatik okunur: `2_3-Dihydroxybutanoic acid` → `2,3-…`, `2_2^-Bipyridine` → `2,2'-…`. Bu karakterlerin gerçekten kastedildiği yerlere dokunulmaz: lipit zincirleri (`TG(16:0_18:1_18:2)`), Recon3D id'leri (`glc__D`), üst simgeler (`0^{2,7}`). Çıktıda ad yazıldığı gibi kalır. Bir dosyada nelerin değişeceğini görmek için: `.venv/bin/python -m plain_to_recon.input_filter dosya.csv`.
 - **Ad temizleme:** GC-MS türev adları (`Glycine, 3TMS`), m/z–RT ekleri ve `Leu-Leu` gibi peptit kodları otomatik temizlenir; D/L belirtilmemiş adlarda biyolojik form (L-amino asit, D-şeker) seçilir. Kapatmak için `--no-query-rules`.
 
@@ -131,12 +143,12 @@ flowchart LR
     S1B --> M
     M --> S2["Stage 2: Listwise Cross-Encoder + Kalibratör (adaylar + 'hiçbiri')"]
     S2 --> S3["Stage 3: Eşik + Ad Kontrolü (Recon3D ve ChEBI adları)"]
-    S3 --> OUT["AUTO / REVIEW / UNMATCHED"]
+    S3 --> OUT["MATCHED / UNMATCHED (--review ile AUTO / REVIEW / UNMATCHED)"]
 ```
 
 - **Aşama 1 (Ön Filtre — `stage1_hybrid.py`):** Çoklu k-mer (`k = 2, 3, 4`, TF-IDF ağırlıklı ters indeks) + kimyasal varyant genişletme + 308 KB offline ChEBI sinonim katmanı + kimyasal tür ödül/cezası + `SapBERT` Bi-Encoder. İki liste **2 Dense : 1 Sparse** dönüşümlü birleşimle top-20 aday üretir.
 - **Aşama 2 (Karmaşık Puanlayıcı — `train_ce_listwise.py`, `stage3_assigner.py`):** Anlamlı BiGG ID'leri ve güçlü eşleşen sinonimleri görerek puanlama yapan **Listwise Cross-Encoder**, çıktıları `ListwiseNullCalibrator` ile her ad için "hiçbiri" seçeneğini de içeren gerçek olasılıklara kalibre edilir (Bölüm 5b).
-- **Aşama 3 (Karar — `review_policy.py`, `name_evidence.py`):** En olası aday eşik ve ad kontrolünden geçerse `AUTO`, geçmezse `REVIEW`, eşik altındaysa `UNMATCHED` olur. Küratör kararları hepsinin önündedir. `--method hungarian` ile adlar 1'e-1 atanabilir (`stage3_assigner.py`).
+- **Aşama 3 (Karar — `review_policy.py`, `name_evidence.py`):** En olası aday eşik ve ad kontrolünden geçerse `AUTO`, geçmezse `REVIEW`, eşik altındaysa `UNMATCHED` olur. Varsayılan mod REVIEW'ları nedenine göre `MATCHED` ya da `UNMATCHED` yapar. Küratör kararları hepsinin önündedir. `--method hungarian` ile adlar 1'e-1 atanabilir (`stage3_assigner.py`).
 
 ---
 
@@ -447,7 +459,7 @@ Aday listeleri (N=730, ChEBI açık): Top-1 %55.2, ama sistem çoğunu doğru ş
 
 Amaç: yanlış atama yerine emin olunmayan adları küratör incelemesine (`REVIEW`) göndermek. `score_real.py` iki gerçek setin her tek adını bir kez puanlayıp `data/real/scored_*.csv`'ye yazar; `threshold_curve.py` eşiği **set 1'de seçer, bağımsız sette doğrular**. `UNMATCHED` eşiği mevcut τ = 0.25.
 
-> Bu bölüm ad kontrolünden (5i) önceki kuralı ölçer (`--no-name-check`). `reconcile.py` artık varsayılan olarak 5i'deki kuralı kullanır.
+> Bu bölüm ad kontrolünden (5i) önceki kuralı ölçer (`--no-name-check`). `reconcile.py` artık 5i'deki kuralı kullanır. 5g–5k bölümlerindeki `AUTO` / `REVIEW` sayıları `--review` moduna aittir.
 
 **Eşik kuralı (`review_policy.py`):** `AUTO` = top-1 P ≥ 0.60 ve ilk 3'te aynı ağır-atom formüllü (H hariç: kopyalar, D/L çiftleri, konum izomerleri) başka aday P ≥ 0.03 değil.
 
@@ -543,7 +555,7 @@ Bu düzeltmeler üç sette Recon3D ID'si olmayan adlardan gelen `AUTO`'yu 115'te
 
 ### 5j. Hazır eşleme dosyalarıyla karşılaştırma (`compare_mappings.py`)
 
-`test_compare/` içindeki üç dosya ad → Recon3D sözlüğü. (`hmdb`, `kegg`, `cheBl` ve `pubChem` dosyaları ID eşliyor; ad sorulamadığı için karşılaştırmaya girmiyor.) Ölçüm: göndericinin verdiği ID'nin Recon3D'ye çıktığı 1.847 gerçek ad (set 1 + bağımsız + yeni).
+(`test_compare/`, `test_sets/` ve `breastcancer_test.csv` Metabolitics deposundan alındı ve git'te yok.) `test_compare/` içindeki üç dosya ad → Recon3D sözlüğü. (`hmdb`, `kegg`, `cheBl` ve `pubChem` dosyaları ID eşliyor; ad sorulamadığı için karşılaştırmaya girmiyor.) Ölçüm: göndericinin verdiği ID'nin Recon3D'ye çıktığı 1.847 gerçek ad (set 1 + bağımsız + yeni).
 
 | Yöntem | Cevap verdiği ad | Etiketle uyum | Uyuşmayan |
 |---|---|---|---|
@@ -583,6 +595,7 @@ Kökte yalnızca giriş noktası (`reconcile.py`) ve README bulunur. Kütüphane
 plain_to_recon/                        (proje kökü)
 ├── reconcile.py                       # Çıkarım giriş noktası (CLI + Reconciler kütüphane sınıfı)
 ├── README.md
+├── yenilikler.md                      # Son değişiklikler ve güncel sonuçlar
 ├── requirements.txt                 # Sabitlenmiş bağımlılıklar (torch, transformers, huggingface_hub, numpy)
 ├── plain_to_recon/                    # Kütüphane
 │   ├── paths.py                       # Proje kökü (data/, models/, results/, curation/)
@@ -599,12 +612,18 @@ plain_to_recon/                        (proje kökü)
 │   ├── query_rules.py                 # Ad temizleme (GC-MS, m/z–RT, peptit), stereo varsayılanı, aday listesi ayırma
 │   ├── review_policy.py               # AUTO / REVIEW / UNMATCHED kararı ve inceleme nedenleri
 │   ├── name_evidence.py               # Ad kontrolü: yazılan ad gerçekten önerilen metabolitin adı mı
+│   ├── wrong_links.py                 # Recon3D'nin başka bileşiğe giden ChEBI numaraları ve adları (sözlük ve ad kontrolü kullanır)
 │   ├── curation.py                    # Küratör kararları deposu ve içe aktarma
 │   └── hub.py                         # Eksik CE ağırlıklarını Hugging Face'ten indirir (sabit commit)
 ├── scripts/
 │   ├── data/
 │   │   ├── fetch_kegg_compounds.py    # KEGG bileşik adları -> data/kegg_compounds.tsv (git'te yok)
-│   │   ├── build_chebi_synonyms.py    # ChEBI names.tsv.gz -> offline Recon3D sinonim tablosu
+│   │   ├── build_chebi_synonyms.py    # ChEBI names.tsv.gz -> offline Recon3D sinonim tablosu (v1)
+│   │   ├── fetch_external.py          # Uzman test setleri ve sözlük kaynakları -> data/external/ (git'te yok)
+│   │   ├── build_synonyms_v2.py       # Genişletilmiş sözlük: ChEBI, VMH, HMDB, LIPID MAPS, SwissLipids, RefMet
+│   │   ├── build_synonyms_v3.py       # v2 + ek adı olmayan 417 metabolite kaynak/kural adları; Claude'un adları ayrı dosyaya
+│   │   ├── fix_real_labels.py         # MetaboLights etiketlerinin düzeltilmiş sürümü (gerekçeleriyle)
+│   │   ├── build_expert_testsets.py   # Uzman grupların etiketlediği dört test seti
 │   │   ├── build_test_dataset.py      # test_1000 üreticisi (tarihsel)
 │   │   ├── build_eval_splits.py       # Dev/test ayrımı, tekrar sorgular, doğrulanmış tuzaklar
 │   │   ├── build_fresh_testset.py     # Üçüncü gerçek set: hiç incelenmemiş adlar (çevrimdışı)
@@ -622,6 +641,7 @@ plain_to_recon/                        (proje kökü)
 │   │   ├── threshold_curve.py         # AUTO / REVIEW / UNMATCHED eşik eğrisi
 │   │   ├── compare_metabolitics.py    # Metabolitics ad eşlemesiyle karşılaştırma (5k)
 │   │   ├── compare_mappings.py        # Hazır eşleme dosyalarıyla karşılaştırma (5j)
+│   │   ├── eval_versions.py           # Eski/yeni sözlük ve REVIEW'lu/REVIEW'suz mod, sekiz sette
 │   │   ├── eval_auto_accuracy.py      # AUTO doğruluğu: eski kural / ad kontrolü
 │   │   ├── eval_nucleotides.py        # Nükleotid adlarına hedefli test
 │   │   ├── eval_candidate_lists.py    # "A;B;C" aday listesi hücreleri
@@ -642,9 +662,14 @@ plain_to_recon/                        (proje kökü)
 │   ├── real_test.csv                 # Gerçek dünya seti (MetaboLights, 1.227 in-Recon ad)
 │   ├── real_holdout.csv              # Bağımsız gerçek set (80 yeni çalışma, görülmemiş adlar)
 │   ├── real_fresh.csv                # Üçüncü gerçek set (188 in-Recon + 2.000 Recon3D dışı ad)
+│   ├── real_{test,holdout,fresh}_v2.csv  # Aynı üç set, 72 adın etiketi düzeltilmiş (fix_real_labels.py; eval_versions.py bunları kullanır)
 │   ├── chebi_names.tsv.gz            # Tüm ChEBI adları (ad kontrolü için; CC BY 4.0)
 │   ├── real/                         # Ham MAF satırları, puanlanmış adlar, hata dosyaları
-│   ├── recon3d_chebi_synonyms.json   # Offline ChEBI sinonim tablosu
+│   ├── recon3d_synonyms_v2.json      # Genişletilmiş sinonim sözlüğü (v2)
+│   ├── recon3d_synonyms_v3.json      # v2 + 417 metabolit daha, yanlış bileşik adları çıkarılmış (varsayılan)
+│   ├── recon3d_names_claude.json     # Claude'un elle yazdığı 460 ad, uzman kontrolünden geçmedi (yalnızca --claude-names ile)
+│   ├── recon3d_chebi_synonyms.json   # Offline ChEBI sinonim tablosu (v1)
+│   ├── external/                     # git'te yok: indirilen kaynaklar ve uzman test setleri
 │   ├── recon3d_sapbert_fp16.npz      # Önceden hesaplanmış Recon3D vektörleri
 │   ├── test_1000.csv                 # Tarihsel held-out test seti
 │   ├── kegg_compounds.tsv            # git'te yok: fetch_kegg_compounds.py ile indirilir

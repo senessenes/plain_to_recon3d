@@ -117,6 +117,7 @@ class ReconPrefilter:
             for g, ps in postings.items()
         }
         self._variant_met = np.array([met_idx for met_idx, _ in self._variants], dtype=np.int64)
+        self._met_start = np.unique(self._variant_met, return_index=True)[1]  # variants are grouped by metabolite
 
     @property
     def num_variants(self) -> int:
@@ -160,13 +161,24 @@ class ReconPrefilter:
 
         # 2. Inverted-index multi-kmer cosine similarity
         n_docs = len(self._variants)
+        scored: list[tuple[str, np.ndarray, np.ndarray]] = []
+        keep = np.zeros(len(self._met_start), dtype=bool)
         for qv in q_variants:
             hits = [(q_w, self._postings[g]) for g, q_w in self._query_vector(qv).items() if g in self._postings]
             if not hits:
                 continue
             v_all = np.concatenate([idx for _, (idx, _) in hits])
             sims = np.bincount(v_all, weights=np.concatenate([q_w * w for q_w, (_, w) in hits]), minlength=n_docs)
+            scored.append((qv, v_all, sims))
+            # Only metabolites among the best of some query variant can reach the shortlist
+            met_max = np.maximum.reduceat(sims, self._met_start)
+            if len(met_max) > shortlist_size:
+                keep |= met_max >= np.partition(met_max, -shortlist_size)[-shortlist_size]
+            else:
+                keep[:] = True
 
+        for qv, v_all, sims in scored:
+            v_all = v_all[keep[self._variant_met[v_all]]]
             # Best variant per metabolite; ties go to the variant reached first (gram order)
             touched, first = np.unique(v_all, return_index=True)
             touched = touched[np.argsort(first)]

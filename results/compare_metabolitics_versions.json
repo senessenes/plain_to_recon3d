@@ -1,0 +1,434 @@
+[
+ {
+  "set": "set1",
+  "method": "Metabolitics local",
+  "n": 1214,
+  "given": 934,
+  "right": 902,
+  "out_n": 1011,
+  "out_given": 62
+ },
+ {
+  "set": "set1",
+  "method": "Metabolitics RefMet",
+  "n": 1214,
+  "given": 155,
+  "right": 129,
+  "out_n": 1011,
+  "out_given": 68
+ },
+ {
+  "set": "set1",
+  "method": "Metabolitics all",
+  "n": 1214,
+  "given": 1089,
+  "right": 1031,
+  "out_n": 1011,
+  "out_given": 130
+ },
+ {
+  "set": "set1",
+  "method": "ours AUTO",
+  "n": 1214,
+  "given": 1112,
+  "right": 1111,
+  "out_n": 1011,
+  "out_given": 76
+ },
+ {
+  "set": "set1",
+  "method": "ours AUTO+REVIEW",
+  "n": 1214,
+  "given": 1190,
+  "right": 1168,
+  "out_n": 1011,
+  "out_given": 247
+ },
+ {
+  "set": "set1",
+  "method": "ours no-review",
+  "n": 1214,
+  "given": 1163,
+  "right": 1151,
+  "out_n": 1011,
+  "out_given": 106
+ },
+ {
+  "set": "holdout",
+  "method": "Metabolitics local",
+  "n": 409,
+  "given": 293,
+  "right": 287,
+  "out_n": 1025,
+  "out_given": 27
+ },
+ {
+  "set": "holdout",
+  "method": "Metabolitics RefMet",
+  "n": 409,
+  "given": 66,
+  "right": 58,
+  "out_n": 1025,
+  "out_given": 49
+ },
+ {
+  "set": "holdout",
+  "method": "Metabolitics all",
+  "n": 409,
+  "given": 359,
+  "right": 345,
+  "out_n": 1025,
+  "out_given": 76
+ },
+ {
+  "set": "holdout",
+  "method": "ours AUTO",
+  "n": 409,
+  "given": 350,
+  "right": 350,
+  "out_n": 1025,
+  "out_given": 36
+ },
+ {
+  "set": "holdout",
+  "method": "ours AUTO+REVIEW",
+  "n": 409,
+  "given": 397,
+  "right": 383,
+  "out_n": 1025,
+  "out_given": 210
+ },
+ {
+  "set": "holdout",
+  "method": "ours no-review",
+  "n": 409,
+  "given": 382,
+  "right": 373,
+  "out_n": 1025,
+  "out_given": 78
+ },
+ {
+  "set": "fresh",
+  "method": "Metabolitics local",
+  "n": 177,
+  "given": 158,
+  "right": 152,
+  "out_n": 2011,
+  "out_given": 92
+ },
+ {
+  "set": "fresh",
+  "method": "Metabolitics RefMet",
+  "n": 177,
+  "given": 7,
+  "right": 6,
+  "out_n": 2011,
+  "out_given": 107
+ },
+ {
+  "set": "fresh",
+  "method": "Metabolitics all",
+  "n": 177,
+  "given": 165,
+  "right": 158,
+  "out_n": 2011,
+  "out_given": 199
+ },
+ {
+  "set": "fresh",
+  "method": "ours AUTO",
+  "n": 177,
+  "given": 166,
+  "right": 166,
+  "out_n": 2011,
+  "out_given": 119
+ },
+ {
+  "set": "fresh",
+  "method": "ours AUTO+REVIEW",
+  "n": 177,
+  "given": 174,
+  "right": 172,
+  "out_n": 2011,
+  "out_given": 420
+ },
+ {
+  "set": "fresh",
+  "method": "ours no-review",
+  "n": 177,
+  "given": 172,
+  "right": 171,
+  "out_n": 2011,
+  "out_given": 187
+ },
+ {
+  "set": "metapd",
+  "method": "Metabolitics local",
+  "n": 448,
+  "given": 317,
+  "right": 299,
+  "out_n": 782,
+  "out_given": 24
+ },
+ {
+  "set": "metapd",
+  "method": "Metabolitics RefMet",
+  "n": 448,
+  "given": 58,
+  "right": 50,
+  "out_n": 782,
+  "out_given": 70
+ },
+ {
+  "set": "metapd",
+  "method": "Metabolitics all",
+  "n": 448,
+  "given": 375,
+  "right": 349,
+  "out_n": 782,
+  "out_given": 94
+ },
+ {
+  "set": "metapd",
+  "method": "ours AUTO",
+  "n": 448,
+  "given": 371,
+  "right": 368,
+  "out_n": 782,
+  "out_given": 27
+ },
+ {
+  "set": "metapd",
+  "method": "ours AUTO+REVIEW",
+  "n": 448,
+  "given": 425,
+  "right": 408,
+  "out_n": 782,
+  "out_given": 168
+ },
+ {
+  "set": "metapd",
+  "method": "ours no-review",
+  "n": 448,
+  "given": 406,
+  "right": 399,
+  "out_n": 782,
+  "out_given": 60
+ },
+ {
+  "set": "nutrition",
+  "method": "Metabolitics local",
+  "n": 218,
+  "given": 105,
+  "right": 97,
+  "out_n": 436,
+  "out_given": 13
+ },
+ {
+  "set": "nutrition",
+  "method": "Metabolitics RefMet",
+  "n": 218,
+  "given": 10,
+  "right": 8,
+  "out_n": 436,
+  "out_given": 19
+ },
+ {
+  "set": "nutrition",
+  "method": "Metabolitics all",
+  "n": 218,
+  "given": 115,
+  "right": 105,
+  "out_n": 436,
+  "out_given": 32
+ },
+ {
+  "set": "nutrition",
+  "method": "ours AUTO",
+  "n": 218,
+  "given": 122,
+  "right": 118,
+  "out_n": 436,
+  "out_given": 14
+ },
+ {
+  "set": "nutrition",
+  "method": "ours AUTO+REVIEW",
+  "n": 218,
+  "given": 156,
+  "right": 145,
+  "out_n": 436,
+  "out_given": 77
+ },
+ {
+  "set": "nutrition",
+  "method": "ours no-review",
+  "n": 218,
+  "given": 143,
+  "right": 136,
+  "out_n": 436,
+  "out_given": 33
+ },
+ {
+  "set": "humangem",
+  "method": "Metabolitics local",
+  "n": 803,
+  "given": 429,
+  "right": 403,
+  "out_n": 1245,
+  "out_given": 27
+ },
+ {
+  "set": "humangem",
+  "method": "Metabolitics RefMet",
+  "n": 803,
+  "given": 52,
+  "right": 42,
+  "out_n": 1245,
+  "out_given": 30
+ },
+ {
+  "set": "humangem",
+  "method": "Metabolitics all",
+  "n": 803,
+  "given": 481,
+  "right": 445,
+  "out_n": 1245,
+  "out_given": 57
+ },
+ {
+  "set": "humangem",
+  "method": "ours AUTO",
+  "n": 803,
+  "given": 507,
+  "right": 496,
+  "out_n": 1245,
+  "out_given": 31
+ },
+ {
+  "set": "humangem",
+  "method": "ours AUTO+REVIEW",
+  "n": 803,
+  "given": 713,
+  "right": 613,
+  "out_n": 1245,
+  "out_given": 408
+ },
+ {
+  "set": "humangem",
+  "method": "ours no-review",
+  "n": 803,
+  "given": 625,
+  "right": 575,
+  "out_n": 1245,
+  "out_given": 136
+ },
+ {
+  "set": "humangem_same",
+  "method": "Metabolitics local",
+  "n": 1920,
+  "given": 1485,
+  "right": 1449,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "set": "humangem_same",
+  "method": "Metabolitics RefMet",
+  "n": 1920,
+  "given": 66,
+  "right": 63,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "set": "humangem_same",
+  "method": "Metabolitics all",
+  "n": 1920,
+  "given": 1551,
+  "right": 1512,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "set": "humangem_same",
+  "method": "ours AUTO",
+  "n": 1920,
+  "given": 1890,
+  "right": 1890,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "set": "humangem_same",
+  "method": "ours AUTO+REVIEW",
+  "n": 1920,
+  "given": 1920,
+  "right": 1910,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "set": "humangem_same",
+  "method": "ours no-review",
+  "n": 1920,
+  "given": 1919,
+  "right": 1909,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "set": "metabolon",
+  "method": "Metabolitics local",
+  "n": 354,
+  "given": 215,
+  "right": 206,
+  "out_n": 853,
+  "out_given": 14
+ },
+ {
+  "set": "metabolon",
+  "method": "Metabolitics RefMet",
+  "n": 354,
+  "given": 71,
+  "right": 60,
+  "out_n": 853,
+  "out_given": 79
+ },
+ {
+  "set": "metabolon",
+  "method": "Metabolitics all",
+  "n": 354,
+  "given": 286,
+  "right": 266,
+  "out_n": 853,
+  "out_given": 93
+ },
+ {
+  "set": "metabolon",
+  "method": "ours AUTO",
+  "n": 354,
+  "given": 283,
+  "right": 281,
+  "out_n": 853,
+  "out_given": 26
+ },
+ {
+  "set": "metabolon",
+  "method": "ours AUTO+REVIEW",
+  "n": 354,
+  "given": 339,
+  "right": 320,
+  "out_n": 853,
+  "out_given": 225
+ },
+ {
+  "set": "metabolon",
+  "method": "ours no-review",
+  "n": 354,
+  "given": 313,
+  "right": 302,
+  "out_n": 853,
+  "out_given": 94
+ }
+]

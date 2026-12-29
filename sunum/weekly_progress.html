@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plain-to-Recon: progress this week</title>
+<style>
+:root{color-scheme:light;--ink:#1a2330;--soft:#566273;--line:#d9dee6;--blue:#1f5fbf;--tint:#eaf1fb;--grey:#b3bcc8}
+*{box-sizing:border-box;margin:0}
+body{font:1.0625rem/1.6 system-ui,"Segoe UI","Noto Sans",Arial,sans-serif;color:var(--ink);background:#fff}
+main{max-width:62rem;margin:0 auto;padding:3.5rem 1.5rem 4rem}
+h1{font-size:clamp(2rem,5vw,2.9rem);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:1.5rem;line-height:1.3;letter-spacing:-.01em;margin:3.2rem 0 1rem;text-wrap:balance}
+h3{font-size:1.1rem;margin-bottom:.3rem}
+p{max-width:44rem}
+.date{color:var(--soft);margin-bottom:.6rem}
+.lead{font-size:1.2rem;color:var(--soft);margin-top:1rem}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));gap:1.8rem 3rem}
+.work>div{border-top:3px solid var(--blue);padding-top:.8rem}
+.key{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;color:var(--soft);font-size:.95rem;margin-bottom:1.2rem}
+.key i{display:inline-block;width:.85rem;height:.85rem;border-radius:.2rem;margin-right:.45rem;vertical-align:-.08rem;background:var(--grey)}
+.key i.n,.bar i.n{background:var(--blue)}
+.group{display:grid;grid-template-columns:16rem 1fr;gap:.4rem 1.5rem;align-items:center;margin-bottom:1.4rem}
+.group small{display:block;color:var(--soft);font-size:.9rem;line-height:1.4}
+.bars{display:grid;gap:2px}
+.bar{display:grid;grid-template-columns:1fr 4.2rem;gap:.7rem;align-items:center;font-variant-numeric:tabular-nums;font-weight:650}
+.bar i{display:block;height:1.4rem;border-radius:0 4px 4px 0;background:var(--grey)}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:46rem;font-variant-numeric:tabular-nums;font-size:1rem}
+th{font-size:.9rem;color:var(--soft);font-weight:600;text-align:right;padding:.5rem .7rem;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:.6rem .7rem;border-bottom:1px solid var(--line);text-align:right;vertical-align:top;white-space:nowrap}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left;white-space:normal}
+th:first-child,td:first-child{padding-left:0}
+td small{display:block;color:var(--soft);font-size:.9rem}
+tr.sum td{background:var(--tint);font-weight:650}
+tr.sum td:first-child{padding-left:.7rem}
+.note{color:var(--soft);font-size:.95rem;margin-top:.9rem}
+ul{padding-left:1.2rem;display:grid;gap:.6rem;max-width:46rem}
+@media(max-width:40rem){.group{grid-template-columns:1fr}main{padding-top:2.2rem}}
+@media print{@page{margin:14mm}main{padding:0;max-width:none}body{font-size:10.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h2{margin-top:1.6rem;break-after:avoid}tr,.group,.work>div{break-inside:avoid}table{min-width:0;font-size:9pt}td,th{padding:.35rem .4rem}}
+.small{min-width:0;max-width:46rem}.small td,.small th{text-align:right!important;white-space:normal}.small td:first-child,.small th:first-child{text-align:left!important}
+p+.wrap{margin-top:1.1rem}
+</style>
+</head>
+<body>
+<main>
+<p class="date">Plain-to-Recon · 22–29 December 2026</p>
+<h1>This week we matched more names without losing accuracy</h1>
+<p class="lead">We enlarged the synonym dictionary, added test sets prepared by experts, built a mode that needs no human review, and checked that results are repeatable.</p>
+
+<h2>What we did</h2>
+<div class="work">
+<div><h3>A larger synonym dictionary</h3>
+<p>Metabolites with known alternative names went from 784 to 2,163, out of 2,797 in Recon3D. The names come from sources such as HMDB, ChEBI, LIPID MAPS and VMH, and some from naming rules for peptides and lipids.</p></div>
+<div><h3>Test sets prepared by experts</h3>
+<p>Parkinson’s studies, food composition tables, Human-GEM and Metabolon. The correct answers were set by metabolic modelling groups, not by us.</p></div>
+<div><h3>A mode without the “REVIEW” label</h3>
+<p>Every name is either matched or not matched, so nothing waits for a person. It matches more names, at the cost of somewhat more errors. This is now the default; the mode with REVIEW is still available as an option.</p></div>
+<div><h3>Wrong records cleaned up</h3>
+<p>Recon3D lists the ID of a different compound for some metabolites. For example, the lab buffer HEPES was matched to a fatty acid derivative. We removed 234 wrong names from the dictionary and corrected 72 wrong test answers in MetaboLights.</p></div>
+</div>
+
+<h2>The share of matched names rose in both groups</h2>
+<div class="key"><span><i></i>Old dictionary</span><span><i class="n"></i>New dictionary</span></div>
+<div class="group"><div><b>MetaboLights</b><small>1,800 names · accuracy 98.4% → 98.7%</small></div>
+<div class="bars"><div class="bar"><i style="width:93.3%"></i>93.3%</div><div class="bar"><i class="n" style="width:95.4%"></i>95.4%</div></div></div>
+<div class="group"><div><b>New expert sets</b><small>1,469 names · accuracy 92.7% → 94.5%</small></div>
+<div class="bars"><div class="bar"><i style="width:66.4%"></i>66.4%</div><div class="bar"><i class="n" style="width:79.9%"></i>79.9%</div></div></div>
+<p class="note">Default mode (without REVIEW). Both dictionaries are scored against the same corrected answers. Expert sets: Parkinson’s studies, food tables, and the Human-GEM names written differently from Recon3D.</p>
+
+<h2>Current results of the three methods</h2>
+<div class="wrap"><table>
+<thead><tr><th>Test set</th><th>Who prepared the correct answers?</th><th>Without REVIEW</th><th>With REVIEW</th><th>Metabolitics</th></tr></thead>
+<tbody>
+<tr><td>MetaboLights<small>1,800 names</small></td><td>Researchers who submitted the data<small>72 answers corrected by Claude</small></td><td>95.4% / 98.7%<small>22 wrong</small></td><td>90.4% / 99.9%<small>1 wrong</small></td><td>89.6% / 95.1%<small>79 wrong</small></td></tr>
+<tr><td>Parkinson’s studies<small>448 names</small></td><td>The group behind Recon3D<small>Thiele / Fleming</small></td><td>90.6% / 98.3%<small>7 wrong</small></td><td>82.8% / 99.2%<small>3 wrong</small></td><td>83.7% / 93.1%<small>26 wrong</small></td></tr>
+<tr><td>Food composition tables<small>218 names</small></td><td>Same group<small>Thiele / Fleming</small></td><td>65.6% / 95.1%<small>7 wrong</small></td><td>56.0% / 96.7%<small>4 wrong</small></td><td>52.8% / 91.3%<small>10 wrong</small></td></tr>
+<tr><td>Human-GEM, names written differently<small>803 names</small></td><td>Human-GEM team<small>SysBioChalmers</small></td><td>77.8% / 92.0%<small>50 wrong</small></td><td>63.1% / 97.8%<small>11 wrong</small></td><td>59.9% / 92.5%<small>36 wrong</small></td></tr>
+<tr><td>Human-GEM, names written the same<small>1,920 names</small></td><td>Human-GEM team<small>SysBioChalmers</small></td><td>99.9% / 99.5%<small>10 wrong</small></td><td>98.4% / 100%<small>0 wrong</small></td><td>80.8% / 97.5%<small>39 wrong</small></td></tr>
+<tr><td>Metabolon<small>354 names</small></td><td>The group behind Recon3D<small>Thiele</small></td><td>88.4% / 96.5%<small>11 wrong</small></td><td>79.9% / 99.3%<small>2 wrong</small></td><td>80.8% / 93.0%<small>20 wrong</small></td></tr>
+<tr class=sum><td>Total<small>5,543 names</small></td><td></td><td>92.4% / 97.9%<small>107 wrong</small></td><td>86.6% / 99.6%<small>21 wrong</small></td><td>79.8% / 95.2%<small>210 wrong</small></td></tr>
+</tbody></table></div>
+<p class="note">Each cell: share of names matched / accuracy of those matches. “With REVIEW” counts accepted matches only; another 513 names were left to a person, with a suggestion.</p>
+
+<h2>Same input, same result</h2>
+<p>The model does not generate text, so there is no random choice in its answers. It scores each candidate and then applies fixed thresholds and rules. We ran the same names under different conditions, in both modes:</p>
+<div class="wrap"><table class="small">
+<thead><tr><th>What changed?</th><th>Names</th><th>Decisions changed</th><th>Largest change in probability</th></tr></thead>
+<tbody>
+<tr><td>Nothing (program restarted)</td><td>500</td><td><b>0</b></td><td>0</td></tr>
+<tr><td>Order of the names</td><td>500</td><td><b>0</b></td><td>below 0.0001</td></tr>
+<tr><td>Names given one at a time</td><td>500</td><td><b>0</b></td><td>0.013</td></tr>
+<tr><td>CPU instead of GPU</td><td>120</td><td><b>0</b></td><td>0.006</td></tr>
+</tbody></table></div>
+<p class="note">This is not a guarantee for every name: one that sits right at a threshold could still flip. Updating the dictionary can also change a few close calls. We have not tested how much results vary if the model is trained again.</p>
+
+<h2>What is our own contribution in the model?</h2>
+<p>We started from SapBERT, a ready-made language model for medical terms from the University of Cambridge. On top of it we added:</p>
+<ul style="margin-top:.9rem">
+<li><b>Retraining on metabolite names.</b> The model reads the typed name and a candidate together, and learns to pick the right one from a list that also holds seven similar but wrong candidates, such as isomers.</li>
+<li><b>The option to say “none of these”.</b> Every name gets a probability that Recon3D has no match for it.</li>
+<li><b>A final name check.</b> If the typed name is known to belong to a different compound, the match is rejected, however sure the model is.</li>
+</ul>
+<p style="margin-top:.9rem">The 12,213 training examples are about half synonyms curated by KEGG experts and half spelling variants we generated from Recon3D names. The individual techniques are known; what is new is combining them to go from a name alone directly to Recon3D.</p>
+
+<h2>Keep in mind</h2>
+<ul>
+<li>No expert has yet checked the 72 corrected test answers or the names we removed.</li>
+<li>We developed our rules by looking at errors in every set except Metabolon. Metabolitics had no such tuning, so the real gap may be somewhat smaller.</li>
+<li>The total row is optimistic: over a third of it is names written the same as in Recon3D, and the sets share some names.</li>
+<li>All percentages are for names that do have a match in Recon3D. For names with no known match, the mode without REVIEW is riskier: in a sample of 50 extra matches it made there, about a third were wrong.</li>
+<li>On Human-GEM names written differently, the mode without REVIEW makes more errors than Metabolitics (50 against 36), but matches 144 more names.</li>
+</ul>
+</main>
+</body>
+</html>

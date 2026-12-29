@@ -20,3 +20,11 @@ data/ce_listwise_*.jsonl
 
 # LibreOffice lock files
 .~lock.*#
+
+# Files taken from the public Metabolitics repository (kept locally for the comparisons, not ours to redistribute)
+test_compare/
+test_sets/
+breastcancer_test.csv
+
+# Expert-curated outside sources, as downloaded (scripts/data/fetch_external.py recreates them)
+data/external/

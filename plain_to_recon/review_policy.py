@@ -71,3 +71,29 @@ def review_reasons(
     if _CANDIDATE_LIST_RE.search(query or ""):
         reasons.append(REASON_CANDIDATE_LIST)
     return reasons
+
+
+# ----------------------------------------------------------------------------- mode without REVIEW
+T_MODEL = 0.50  # a name no dictionary knows is accepted on the model's word from this probability on
+
+
+def accept_without_review(reasons: list[str], probability: float, t_model: float = T_MODEL, tau: float = 0.25) -> bool:
+    """MATCHED or UNMATCHED for a proposal that would otherwise go to REVIEW.
+
+    Decided by what the reasons say about the name, not by the probability alone:
+      the name belongs to another compound            -> no match, however sure the model is
+      no dictionary knows the name                    -> match if P >= t_model
+      one letter away from a dictionary name          -> the same, and only if there is one such name
+      a dictionary connects the name only loosely     -> match if P >= tau
+      everything else (the name fits this metabolite, but also another one, or the model is unsure) -> match
+    Measured per reason in scripts/eval/eval_versions.py (yenilikler.md)."""
+    kinds = {r.split(":")[0]: r for r in reasons}
+    if REASON_CONFLICT in kinds:
+        return False
+    if REASON_TYPO in kinds:
+        return "," not in kinds[REASON_TYPO] and probability >= t_model
+    if REASON_RELATED in kinds:
+        return probability >= tau
+    if REASON_NO_EVIDENCE in kinds:
+        return probability >= t_model
+    return True

@@ -48,7 +48,7 @@ from scripts.eval.eval_protocol import (
 from scripts.eval.eval_stage3_e2e import compute_ece
 from plain_to_recon.prefilter import ReconPrefilter
 from plain_to_recon.recon_loader import load_recon3d
-from plain_to_recon.stage1_hybrid import HybridStage1Retriever
+from plain_to_recon.stage1_hybrid import DEFAULT_SYNONYMS, HybridStage1Retriever
 from plain_to_recon.stage2 import FEATURE_NAMES, FEATURE_VERSION, POOL_K, TOP_K, CEScorer, query_slices, run_pipeline
 from plain_to_recon.stage3_assigner import ListwiseNullCalibrator
 
@@ -86,7 +86,8 @@ def test_check(calibrator: Path, tau: dict, test: list[dict], device: str, query
 
     print(f"\nTEST check through reconcile.Reconciler (locked split, query rules {'on' if query_rules else 'off'}):")
     for use_chebi in (True, False):
-        rec = Reconciler(calibrator, use_chebi=use_chebi, device=device, query_rules=query_rules)
+        rec = Reconciler(calibrator, use_chebi=use_chebi, device=device, query_rules=query_rules,
+                         synonyms_path=DEFAULT_SYNONYMS)  # the saved calibrator was fitted with dictionary v1
         lists, _ = rec.score([r["query"] for r in test])
         rep = top1_report(test, lists)
         for method in METHODS:

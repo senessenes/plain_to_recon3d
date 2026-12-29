@@ -1,0 +1,930 @@
+{
+ "10fthf5glu": [
+  "10-formyltetrahydrofolate pentaglutamate",
+  "10-formyl-THF pentaglutamate",
+  "10-formyl-THF-Glu5"
+ ],
+ "10fthf6glu": [
+  "10-formyltetrahydrofolate hexaglutamate",
+  "10-formyl-THF hexaglutamate",
+  "10-formyl-THF-Glu6"
+ ],
+ "10fthf7glu": [
+  "10-formyltetrahydrofolate heptaglutamate",
+  "10-formyl-THF heptaglutamate",
+  "10-formyl-THF-Glu7"
+ ],
+ "5thf": [
+  "tetrahydrofolate pentaglutamate",
+  "THF pentaglutamate",
+  "pentaglutamyl tetrahydrofolate",
+  "THF-Glu5",
+  "tetrahydrofolate-Glu5"
+ ],
+ "6thf": [
+  "tetrahydrofolate hexaglutamate",
+  "THF hexaglutamate",
+  "hexaglutamyl tetrahydrofolate",
+  "THF-Glu6",
+  "tetrahydrofolate-Glu6"
+ ],
+ "7thf": [
+  "tetrahydrofolate heptaglutamate",
+  "THF heptaglutamate",
+  "heptaglutamyl tetrahydrofolate",
+  "THF-Glu7",
+  "tetrahydrofolate-Glu7"
+ ],
+ "4mptnl": [
+  "isocaproaldehyde",
+  "4-methylvaleraldehyde"
+ ],
+ "kdnp": [
+  "KDN 9-phosphate",
+  "KDN-9-P",
+  "3-deoxy-D-glycero-D-galacto-2-nonulosonic acid 9-phosphate"
+ ],
+ "5dhf": [
+  "dihydrofolate pentaglutamate",
+  "DHF pentaglutamate",
+  "pentaglutamyl dihydrofolate",
+  "DHF-Glu5",
+  "dihydrofolate-Glu5"
+ ],
+ "sgalside_hs": [
+  "sulfatide",
+  "3-O-sulfogalactosylceramide",
+  "galactosylceramide sulfate"
+ ],
+ "gd1b_hs": [
+  "ganglioside GD1b"
+ ],
+ "gt2_hs": [
+  "ganglioside GT2"
+ ],
+ "gt1c_hs": [
+  "ganglioside GT1c"
+ ],
+ "gm2a_hs": [
+  "ganglioside GM2alpha"
+ ],
+ "gm1a_hs": [
+  "ganglioside GM1alpha"
+ ],
+ "clpn_hs": [
+  "diphosphatidylglycerol"
+ ],
+ "cs_a": [
+  "chondroitin sulfate A",
+  "chondroitin 4-sulfate"
+ ],
+ "cspg_b": [
+  "dermatan sulfate proteoglycan",
+  "chondroitin sulfate B proteoglycan"
+ ],
+ "cs_b": [
+  "dermatan sulfate",
+  "chondroitin sulfate B"
+ ],
+ "cs_c": [
+  "chondroitin sulfate C",
+  "chondroitin 6-sulfate"
+ ],
+ "cs_d": [
+  "chondroitin sulfate D"
+ ],
+ "cs_e": [
+  "chondroitin sulfate E"
+ ],
+ "etfox": [
+  "oxidized electron-transfer flavoprotein",
+  "ETF oxidized"
+ ],
+ "etfrd": [
+  "reduced electron-transfer flavoprotein",
+  "ETF reduced"
+ ],
+ "11_cis_retfa": [
+  "11-cis-retinyl ester"
+ ],
+ "9_cis_retfa": [
+  "9-cis-retinyl ester"
+ ],
+ "fuc14galacglcgalgluside_hs": [
+  "Lewis a glycolipid"
+ ],
+ "fucfuc12gal14acglcgalgluside_hs": [
+  "Lewis y glycolipid"
+ ],
+ "fucfucgalacglcgalgluside_hs": [
+  "Lewis b glycolipid"
+ ],
+ "fucgal14acglcgalgluside_hs": [
+  "Lewis x glycolipid"
+ ],
+ "gd1b2_hs": [
+  "ganglioside GD1beta"
+ ],
+ "gd1c_hs": [
+  "ganglioside GD1c"
+ ],
+ "gp1c_hs": [
+  "ganglioside GP1c"
+ ],
+ "gp1calpha_hs": [
+  "ganglioside GP1c alpha"
+ ],
+ "gq1b_hs": [
+  "ganglioside GQ1b"
+ ],
+ "gq1balpha_hs": [
+  "ganglioside GQ1balpha"
+ ],
+ "gt1a_hs": [
+  "ganglioside GT1a"
+ ],
+ "retfa": [
+  "retinyl ester",
+  "retinol fatty acid ester",
+  "fatty acyl retinol"
+ ],
+ "gt3_hs": [
+  "ganglioside GT3"
+ ],
+ "6hoxmelatn": [
+  "6-hydroxy-N-acetyl-5-methoxytryptamine"
+ ],
+ "gm1b_hs": [
+  "ganglioside GM1b"
+ ],
+ "gt1b_hs": [
+  "ganglioside GT1b"
+ ],
+ "gt1alpha_hs": [
+  "ganglioside GT1aalpha"
+ ],
+ "gq1c_hs": [
+  "ganglioside GQ1c"
+ ],
+ "HC00617": [
+  "cytochrome b5 (oxidized)",
+  "oxidized cytochrome b5"
+ ],
+ "HC00619": [
+  "cytochrome b5 (reduced)",
+  "reduced cytochrome b5"
+ ],
+ "HC00004": [
+  "apolipoprotein A1",
+  "apolipoprotein A-I",
+  "ApoA-I"
+ ],
+ "HC02220": [
+  "chenodeoxycholic acid sulfate"
+ ],
+ "HC02201": [
+  "ethacrynic acid glutathione conjugate",
+  "S-(ethacrynic acid)glutathione"
+ ],
+ "CE2872": [
+  "3',5'-diiodothyronine"
+ ],
+ "CE5021": [
+  "alpha-tocopherol hydroquinone"
+ ],
+ "CE5853": [
+  "alpha-carboxyethyl hydroxychroman glucuronide"
+ ],
+ "CE5854": [
+  "gamma-CEHC glucuronide",
+  "gamma-carboxyethyl hydroxychroman glucuronide"
+ ],
+ "CE1261": [
+  "5-S-cysteinyl-L-dopa",
+  "5-S-L-cysteinyl-L-dopa"
+ ],
+ "CE5867": [
+  "Ac-SDKP",
+  "N-acetyl-Ser-Asp-Lys-Pro",
+  "Ac-Ser-Asp-Lys-Pro",
+  "goralatide",
+  "seraspenide"
+ ],
+ "CE5868": [
+  "N-acetyl-Ser-Asp",
+  "Ac-Ser-Asp"
+ ],
+ "CE4808": [
+  "isocaproyl-CoA",
+  "4-methylvaleryl-CoA"
+ ],
+ "CE4807": [
+  "(2E)-4-methylpent-2-enoyl-CoA",
+  "(2E)-4-methylpentenoyl-CoA"
+ ],
+ "CE7047": [
+  "gamma-tocopheroxyl radical"
+ ],
+ "CE6230": [
+  "15-hydroperoxy-8Z,11Z,13E-eicosatrienoic acid",
+  "15-HpETrE"
+ ],
+ "CE5986": [
+  "5-nitro-gamma-tocopherol"
+ ],
+ "CE4989": [
+  "20-hydroxy-10,11-dihydroleukotriene B4",
+  "20-hydroxy-10,11-dihydro-LTB4"
+ ],
+ "CE7097": [
+  "5-oxo-12(S)-HETE",
+  "5-oxo-12S-hydroxy-6E,8Z,10E,14Z-eicosatetraenoic acid"
+ ],
+ "CE6508": [
+  "5-HpEPE",
+  "5-hydroperoxyeicosapentaenoic acid"
+ ],
+ "CE7079": [
+  "LTA5"
+ ],
+ "bglc": [
+  "beta-glucan"
+ ],
+ "gum": [
+  "guar gum"
+ ],
+ "peole_hs": [
+  "LPE 18:1(9Z)/0:0",
+  "LysoPE(18:1(9Z)/0:0)",
+  "1-oleoyl-sn-glycero-3-phosphoethanolamine"
+ ],
+ "pchol2linl_hs": [
+  "LPC 0:0/18:2(9Z,12Z)",
+  "LysoPC(0:0/18:2(9Z,12Z))",
+  "2-linoleoyl-sn-glycero-3-phosphocholine"
+ ],
+ "pchol2ste_hs": [
+  "LPC 0:0/18:0",
+  "LysoPC(0:0/18:0)",
+  "2-stearoyl-sn-glycero-3-phosphocholine"
+ ],
+ "pe13_hs": [
+  "LPE 13:0/0:0",
+  "LysoPE(13:0/0:0)",
+  "LPE 13:0",
+  "LysoPE 13:0",
+  "1-tridecanoyl-sn-glycero-3-phosphoethanolamine"
+ ],
+ "pe17_hs": [
+  "LPE 17:0/0:0",
+  "LysoPE(17:0/0:0)",
+  "LPE 17:0",
+  "LysoPE 17:0",
+  "1-heptadecanoyl-sn-glycero-3-phosphoethanolamine"
+ ],
+ "pcholdoc_hs": [
+  "1-docosahexaenoyl-sn-glycero-3-phosphocholine"
+ ],
+ "pcholeic_hs": [
+  "LPC 20:2(11Z,14Z)/0:0",
+  "LysoPC(20:2(11Z,14Z)/0:0)",
+  "1-(11Z,14Z-eicosadienoyl)-sn-glycero-3-phosphocholine"
+ ],
+ "pelinl_hs": [
+  "LPE 18:2(9Z,12Z)/0:0",
+  "LysoPE(18:2(9Z,12Z)/0:0)",
+  "1-linoleoyl-sn-glycero-3-phosphoethanolamine"
+ ],
+ "diholineth": [
+  "N-(8Z,11Z,14Z-eicosatrienoyl)ethanolamine",
+  "8Z,11Z,14Z-eicosatrienoyl ethanolamide",
+  "NAE 20:3(8Z,11Z,14Z)",
+  "N-dihomo-gamma-linolenoylethanolamine"
+ ],
+ "docteteth": [
+  "N-(7Z,10Z,13Z,16Z-docosatetraenoyl)ethanolamine",
+  "7Z,10Z,13Z,16Z-docosatetraenoyl ethanolamide",
+  "adrenoyl ethanolamide",
+  "NAE 22:4(7Z,10Z,13Z,16Z)",
+  "docosatetraenoyl ethanolamide"
+ ],
+ "xolest182_hs": [
+  "cholesterol linoleate"
+ ],
+ "acthr__L": [
+  "N-acetylthreonine",
+  "N-acetyl-L-threonine"
+ ],
+ "acleu__L": [
+  "N-acetyl-L-leucine"
+ ],
+ "achom__L": [
+  "N-acetylhomoserine",
+  "N-acetyl-L-homoserine"
+ ],
+ "7klitchol": [
+  "7-oxolithocholic acid",
+  "3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid",
+  "nutriacholic acid",
+  "7-dehydrochenodeoxycholic acid"
+ ],
+ "mqn10": [
+  "MK-10",
+  "vitamin K2(50)",
+  "vitamin MK-10"
+ ],
+ "3ohsebac": [
+  "3-hydroxydecanedioic acid"
+ ],
+ "7ohocata": [
+  "7-hydroxycaprylic acid"
+ ],
+ "hexdtr": [
+  "7Z,10Z,13Z-hexadecatrienoic acid",
+  "FA 16:3(7Z,10Z,13Z)",
+  "all-cis-7,10,13-hexadecatrienoic acid"
+ ],
+ "eic21114tr": [
+  "(2E,11Z,14Z)-eicosatrienoic acid",
+  "FA 20:3(2E,11Z,14Z)"
+ ],
+ "dopa3glcur": [
+  "dopamine 3-glucuronide",
+  "dopamine 3-O-beta-D-glucuronide",
+  "dopamine 3-O-beta-D-glucuronic acid"
+ ],
+ "5cysgly34dhphe": [
+  "5-S-cysteinylglycine-L-dopa",
+  "5-S-cysteinylglycinyl-dopa"
+ ],
+ "6hddopaqn": [
+  "6-hydroxydopamine p-quinone",
+  "6-OHDA quinone"
+ ],
+ "phcrm_hs": [
+  "N-acylphytosphingosine"
+ ],
+ "HC00005": [
+  "apolipoprotein B100"
+ ],
+ "HC00006": [
+  "apolipoprotein C1",
+  "apolipoprotein C-I",
+  "ApoC-I"
+ ],
+ "HC00007": [
+  "apolipoprotein C2",
+  "apolipoprotein C-II",
+  "ApoC-II"
+ ],
+ "HC00008": [
+  "apolipoprotein C3",
+  "apolipoprotein C-III",
+  "ApoC-III"
+ ],
+ "HC00009": [
+  "apolipoprotein E"
+ ],
+ "idl_hs": [
+  "IDL",
+  "IDL particle"
+ ],
+ "ldl_hs": [
+  "LDL",
+  "LDL particle"
+ ],
+ "hdl_hs": [
+  "HDL",
+  "HDL particle"
+ ],
+ "M01077": [
+  "5beta-cholestane-3alpha,7alpha,12alpha,24(S)-tetrol",
+  "(24S)-5beta-cholestane-3alpha,7alpha,12alpha,24-tetrol"
+ ],
+ "M01076": [
+  "5beta-cholestane-3alpha,7alpha,12alpha,24(S),27-pentol"
+ ],
+ "M00285": [
+  "21-deoxycorticosterone",
+  "11beta-hydroxypregn-4-ene-3,20-dione",
+  "(11beta)-11-hydroxypregn-4-ene-3,20-dione"
+ ],
+ "M00961": [
+  "4alpha-hydroxymethyl-4beta-methyl-5alpha-cholesta-8,24-dien-3beta-ol"
+ ],
+ "M00957": [
+  "4alpha-formyl-4beta-methyl-5alpha-cholesta-8,24-dien-3beta-ol"
+ ],
+ "M00963": [
+  "4alpha-hydroxymethyl-5alpha-cholesta-8,24-dien-3beta-ol"
+ ],
+ "M00959": [
+  "4alpha-formyl-5alpha-cholesta-8,24-dien-3beta-ol"
+ ],
+ "M00955": [
+  "4alpha-carboxy-5alpha-cholesta-8,24-dien-3beta-ol"
+ ],
+ "M00962": [
+  "4alpha-hydroxymethyl-4beta-methyl-5alpha-cholest-8-en-3beta-ol",
+  "4alpha-hydroxymethyl-4beta-methyl-5alpha-cholesta-8-en-3beta-ol"
+ ],
+ "M00958": [
+  "4alpha-formyl-4beta-methyl-5alpha-cholest-8-en-3beta-ol",
+  "4alpha-formyl-4beta-methyl-5alpha-cholesta-8-en-3beta-ol"
+ ],
+ "M00954": [
+  "4alpha-carboxy-4beta-methyl-5alpha-cholest-8-en-3beta-ol",
+  "4alpha-carboxy-4beta-methyl-5alpha-cholesta-8-en-3beta-ol"
+ ],
+ "M00966": [
+  "4alpha-methyl-5alpha-cholest-8-en-3-one",
+  "4alpha-methyl-5alpha-cholesta-8-en-3-one"
+ ],
+ "M00967": [
+  "4alpha-methyl-5alpha-cholest-8-en-3beta-ol",
+  "4alpha-methyl-5alpha-cholesta-8-en-3beta-ol"
+ ],
+ "M00956": [
+  "4alpha-carboxy-5alpha-cholest-8-en-3beta-ol",
+  "4alpha-carboxy-5alpha-cholesta-8-en-3beta-ol"
+ ],
+ "M01489": [
+  "cholesteryl vaccenate",
+  "cholesteryl cis-vaccenate",
+  "CE 18:1(11Z)"
+ ],
+ "3dhcdchol": [
+  "3-dehydrochenodeoxycholic acid",
+  "3-oxochenodeoxycholic acid",
+  "7alpha-hydroxy-3-oxo-5beta-cholan-24-oic acid"
+ ],
+ "3dhchol": [
+  "3-dehydrocholic acid",
+  "3-oxocholic acid",
+  "7alpha,12alpha-dihydroxy-3-oxo-5beta-cholan-24-oic acid"
+ ],
+ "3dhdchol": [
+  "3-oxodeoxycholic acid",
+  "12alpha-hydroxy-3-oxo-5beta-cholan-24-oic acid"
+ ],
+ "3dhlchol": [
+  "3-oxolithocholic acid",
+  "dehydrolithocholic acid",
+  "3-oxo-5beta-cholan-24-oic acid"
+ ],
+ "7dhcdchol": [
+  "7-dehydrochenodeoxycholic acid",
+  "7-oxolithocholic acid",
+  "3alpha-hydroxy-7-oxo-5beta-cholan-24-oic acid",
+  "nutriacholic acid"
+ ],
+ "7dhchol": [
+  "7-dehydrocholic acid",
+  "7-ketodeoxycholic acid",
+  "7-oxodeoxycholic acid",
+  "3alpha,12alpha-dihydroxy-7-oxo-5beta-cholan-24-oic acid"
+ ],
+ "ca24g": [
+  "cholic acid 24-glucuronide",
+  "cholic acid 24-O-glucuronide",
+  "CA-24G"
+ ],
+ "ca3s": [
+  "cholic acid 3-O-sulfate",
+  "CA-3S",
+  "3-sulfocholic acid"
+ ],
+ "dca24g": [
+  "deoxycholic acid 24-glucuronide",
+  "deoxycholic acid 24-O-glucuronide",
+  "DCA-24G"
+ ],
+ "dca3s": [
+  "deoxycholic acid 3-O-sulfate",
+  "DCA-3S",
+  "3-sulfodeoxycholic acid"
+ ],
+ "gca3s": [
+  "glycocholic acid 3-O-sulfate",
+  "GCA-3S"
+ ],
+ "gcdca3s": [
+  "glycochenodeoxycholic acid 3-O-sulfate",
+  "GCDCA-3S"
+ ],
+ "gdca3s": [
+  "glycodeoxycholic acid 3-O-sulfate",
+  "GDCA-3S"
+ ],
+ "gudca3s": [
+  "glycoursodeoxycholic acid 3-O-sulfate",
+  "GUDCA-3S"
+ ],
+ "hca24g": [
+  "hyocholic acid 24-glucuronide",
+  "hyocholic acid 24-O-glucuronide",
+  "HCA-24G"
+ ],
+ "15dmt": [
+  "15-O-desmethyltacrolimus",
+  "15-O-demethyltacrolimus",
+  "15-desmethyltacrolimus"
+ ],
+ "hca6g": [
+  "hyocholic acid 6-glucuronide",
+  "hyocholic acid 6-O-glucuronide",
+  "HCA-6G"
+ ],
+ "hdca24g": [
+  "hyodeoxycholic acid 24-glucuronide",
+  "hyodeoxycholic acid 24-O-glucuronide",
+  "HDCA-24G"
+ ],
+ "1513tacr": [
+  "13,15-O-didemethyltacrolimus",
+  "13,15-didesmethyltacrolimus"
+ ],
+ "hdca6g": [
+  "hyodeoxycholic acid 6-glucuronide",
+  "hyodeoxycholic acid 6-O-glucuronide",
+  "HDCA-6G"
+ ],
+ "12dhchol": [
+  "12-dehydrocholic acid",
+  "12-ketochenodeoxycholic acid",
+  "12-oxochenodeoxycholic acid",
+  "3alpha,7alpha-dihydroxy-12-oxo-5beta-cholan-24-oic acid"
+ ],
+ "icdchol": [
+  "isochenodeoxycholic acid",
+  "3beta,7alpha-dihydroxy-5beta-cholan-24-oic acid",
+  "3beta,7alpha-dihydroxy-5beta-cholanoic acid"
+ ],
+ "1531tacr": [
+  "15,31-O-didemethyltacrolimus",
+  "15,31-didesmethyltacrolimus"
+ ],
+ "isochol": [
+  "isocholic acid",
+  "3beta,7alpha,12alpha-trihydroxy-5beta-cholan-24-oic acid",
+  "3beta,7alpha,12alpha-trihydroxy-5beta-cholanoic acid"
+ ],
+ "lca24g": [
+  "lithocholic acid 24-glucuronide",
+  "lithocholic acid 24-O-glucuronide",
+  "LCA-24G"
+ ],
+ "lca3g": [
+  "lithocholic acid 3-glucuronide",
+  "lithocholic acid 3-O-glucuronide",
+  "LCA-3G"
+ ],
+ "4bhglz": [
+  "4beta-hydroxygliclazide"
+ ],
+ "1hibupglu__S": [
+  "(S)-1-hydroxyibuprofen glucuronide",
+  "1-hydroxyibuprofen glucuronide"
+ ],
+ "1hibup__S": [
+  "(S)-1-hydroxyibuprofen",
+  "1-hydroxyibuprofen"
+ ],
+ "tcdca3s": [
+  "taurochenodeoxycholic acid 3-O-sulfate",
+  "TCDCA-3S"
+ ],
+ "tdca3s": [
+  "taurodeoxycholic acid 3-O-sulfate",
+  "TDCA-3S"
+ ],
+ "tudca3s": [
+  "tauroursodeoxycholic acid 3-O-sulfate",
+  "TUDCA-3S"
+ ],
+ "4hatvlac": [
+  "4-hydroxyatorvastatin lactone",
+  "para-hydroxyatorvastatin lactone",
+  "p-hydroxyatorvastatin lactone"
+ ],
+ "4hmdgluc": [
+  "4-hydroxymidazolam glucuronide"
+ ],
+ "2hatvlac": [
+  "2-hydroxyatorvastatin lactone",
+  "ortho-hydroxyatorvastatin lactone",
+  "o-hydroxyatorvastatin lactone"
+ ],
+ "2hatvacidgluc": [
+  "ortho-hydroxyatorvastatin acyl glucuronide"
+ ],
+ "tripvs": [
+  "pravastatin triol"
+ ],
+ "2hibupglu__S": [
+  "(S)-2-hydroxyibuprofen glucuronide",
+  "2-hydroxyibuprofen glucuronide"
+ ],
+ "12htacr": [
+  "12-hydroxytacrolimus"
+ ],
+ "2hibup__R": [
+  "(R)-2-hydroxyibuprofen"
+ ],
+ "6ahglz": [
+  "6alpha-hydroxygliclazide"
+ ],
+ "13dmt": [
+  "13-O-desmethyltacrolimus",
+  "13-O-demethyltacrolimus",
+  "13-desmethyltacrolimus"
+ ],
+ "2hibup__S": [
+  "(S)-2-hydroxyibuprofen"
+ ],
+ "1331tacr": [
+  "13,31-O-didemethyltacrolimus",
+  "13,31-didesmethyltacrolimus"
+ ],
+ "31dmt": [
+  "31-O-desmethyltacrolimus",
+  "31-O-demethyltacrolimus",
+  "31-desmethyltacrolimus"
+ ],
+ "6bhglzglc": [
+  "6beta-hydroxygliclazide glucuronide"
+ ],
+ "6csmv": [
+  "6'beta-carboxysimvastatin lactone",
+  "6'beta-carboxysimvastatin"
+ ],
+ "6csmvacid": [
+  "6'beta-carboxysimvastatin acid",
+  "6'beta-carboxysimvastatin hydroxy acid"
+ ],
+ "35dsmv": [
+  "3',5'-dihydrodiol simvastatin",
+  "simvastatin 3',5'-dihydrodiol"
+ ],
+ "6msmv": [
+  "6'-exomethylenesimvastatin",
+  "6'-exomethylenesimvastatin lactone"
+ ],
+ "am1a4ncs": [
+  "cyclosporine metabolite AM1A4N",
+  "cyclosporin metabolite AM1A4N",
+  "AM1A4N"
+ ],
+ "am1accs": [
+  "cyclosporine metabolite AM1Ac",
+  "cyclosporin metabolite AM1Ac",
+  "AM1Ac"
+ ],
+ "3hibupglu__S": [
+  "(S)-3-hydroxyibuprofen glucuronide",
+  "3-hydroxyibuprofen glucuronide"
+ ],
+ "3hibup__R": [
+  "(R)-3-hydroxyibuprofen"
+ ],
+ "6hlvst": [
+  "6'beta-hydroxylovastatin",
+  "6'beta-hydroxylovastatin lactone"
+ ],
+ "6hlvstacid": [
+  "6'beta-hydroxylovastatin acid",
+  "6'beta-hydroxylovastatin hydroxy acid"
+ ],
+ "3hibup__S": [
+  "(S)-3-hydroxyibuprofen"
+ ],
+ "am1alcs": [
+  "cyclosporine metabolite AM1AL",
+  "cyclosporin metabolite AM1AL",
+  "AM1AL"
+ ],
+ "6hmsmv": [
+  "6'beta-hydroxymethylsimvastatin",
+  "6'beta-hydroxymethylsimvastatin lactone"
+ ],
+ "6hmsmvacid": [
+  "6'beta-hydroxymethylsimvastatin acid"
+ ],
+ "3hlvst": [
+  "3''-hydroxylovastatin",
+  "3''-hydroxylovastatin lactone"
+ ],
+ "3hlvstacid": [
+  "3''-hydroxylovastatin acid"
+ ],
+ "am1c9cs": [
+  "cyclosporine metabolite AM1c9",
+  "cyclosporin metabolite AM1c9",
+  "AM1c9"
+ ],
+ "am1c4n9cs": [
+  "cyclosporine metabolite AM1c4N9",
+  "cyclosporin metabolite AM1c4N9",
+  "AM1c4N9"
+ ],
+ "6melvst": [
+  "6'-exomethylenelovastatin",
+  "6'-exomethylenelovastatin lactone"
+ ],
+ "6melvacid": [
+  "6'-exomethylenelovastatin acid"
+ ],
+ "3hpvs": [
+  "3'-hydroxypravastatin"
+ ],
+ "am1cglc": [
+  "cyclosporine metabolite AM1c glucuronide",
+  "AM1c glucuronide"
+ ],
+ "3hsmv": [
+  "3'-hydroxysimvastatin",
+  "3'-hydroxysimvastatin lactone"
+ ],
+ "3hsmvacid": [
+  "3'-hydroxysimvastatin acid"
+ ],
+ "am4n9cs": [
+  "cyclosporine metabolite AM4N9",
+  "cyclosporin metabolite AM4N9",
+  "AM4N9"
+ ],
+ "7ahglz": [
+  "7alpha-hydroxygliclazide"
+ ],
+ "3ohacmp": [
+  "3-hydroxyparacetamol"
+ ],
+ "3meacmp": [
+  "3-methoxyparacetamol"
+ ],
+ "atvethgluc": [
+  "atorvastatin ether glucuronide"
+ ],
+ "atvacylgluc": [
+  "atorvastatin acyl glucuronide"
+ ],
+ "7bhglzglc": [
+  "7beta-hydroxygliclazide glucuronide"
+ ],
+ "atvlacgluc": [
+  "atorvastatin lactone ether glucuronide"
+ ],
+ "caribupglu__S": [
+  "carboxyibuprofen glucuronide"
+ ],
+ "glc3meacp": [
+  "3-methoxyacetaminophen glucuronide",
+  "3-methoxyparacetamol glucuronide"
+ ],
+ "gtacmp": [
+  "3-(methylthio)acetaminophen glucuronide",
+  "thiomethylacetaminophen glucuronide"
+ ],
+ "ibup__R": [
+  "(R)-ibuprofen"
+ ],
+ "ibup__S": [
+  "(S)-ibuprofen",
+  "dexibuprofen"
+ ],
+ "crvsm1": [
+  "cerivastatin metabolite M1",
+  "desmethylcerivastatin",
+  "demethylcerivastatin"
+ ],
+ "crvsm24": [
+  "cerivastatin metabolite M24"
+ ],
+ "lstnm1": [
+  "losartan metabolite M1"
+ ],
+ "crvsm23": [
+  "cerivastatin metabolite M23",
+  "hydroxycerivastatin"
+ ],
+ "lstnm2": [
+  "losartan metabolite M2"
+ ],
+ "lstnm4": [
+  "losartan metabolite M4"
+ ],
+ "lstnm5": [
+  "losartan metabolite M5"
+ ],
+ "crvsm22": [
+  "cerivastatin metabolite M22"
+ ],
+ "lstnm7": [
+  "losartan N2-glucuronide",
+  "losartan metabolite M7"
+ ],
+ "cvm1gluc": [
+  "desmethylcerivastatin glucuronide"
+ ],
+ "am19cs": [
+  "cyclosporine metabolite AM19",
+  "cyclosporin metabolite AM19",
+  "AM19"
+ ],
+ "cvm23gluc": [
+  "hydroxycerivastatin glucuronide"
+ ],
+ "meracmp": [
+  "acetaminophen mercapturate",
+  "3-(N-acetyl-L-cystein-S-yl)acetaminophen",
+  "paracetamol mercapturate",
+  "N-acetylcysteine-acetaminophen conjugate"
+ ],
+ "crvsm31": [
+  "cerivastatin metabolite M31"
+ ],
+ "nfdlac": [
+  "nifedipine lactone"
+ ],
+ "nfdnpy": [
+  "dehydronifedipine",
+  "nitrophenylpyridine metabolite of nifedipine"
+ ],
+ "nfdoh": [
+  "nifedipine hydroxy metabolite"
+ ],
+ "oxy1rb": [
+  "oxipurinol-1-riboside",
+  "1-ribosyloxypurinol"
+ ],
+ "oxy7rb": [
+  "oxipurinol-7-riboside",
+  "7-ribosyloxypurinol"
+ ],
+ "ptvstm3": [
+  "pitavastatin metabolite M3"
+ ],
+ "desfvs": [
+  "N-deisopropylfluvastatin"
+ ],
+ "rsvlac": [
+  "rosuvastatin lactone"
+ ],
+ "s3meacmp": [
+  "3-methoxyacetaminophen sulfate",
+  "3-methoxyparacetamol sulfate"
+ ],
+ "stacmp": [
+  "3-(methylthio)acetaminophen sulfate",
+  "thiomethylacetaminophen sulfate"
+ ],
+ "tauribup__S": [
+  "(S)-ibuprofen taurine conjugate",
+  "ibuprofen taurine conjugate",
+  "(S)-ibuprofenoyltaurine"
+ ],
+ "thrfvs": [
+  "threo-fluvastatin"
+ ],
+ "tlacfvs": [
+  "fluvastatin trans-lactone"
+ ],
+ "tsacmgluc": [
+  "3-(methylsulfinyl)acetaminophen glucuronide"
+ ],
+ "tsacmsul": [
+  "3-(methylsulfinyl)acetaminophen sulfate"
+ ],
+ "fvsgluc": [
+  "fluvastatin glucuronide"
+ ],
+ "udprib": [
+  "uridine diphosphate ribose",
+  "uridine 5'-diphosphate ribose",
+  "uridine diphosphoribose"
+ ],
+ "fvscoa": [
+  "fluvastatin-CoA",
+  "fluvastatinyl-CoA"
+ ],
+ "tmacmp": [
+  "3-(methylthio)acetaminophen",
+  "thiomethylacetaminophen",
+  "3-(methylthio)paracetamol"
+ ],
+ "ibupcoa__R": [
+  "(R)-ibuprofen-CoA",
+  "(R)-ibuprofenoyl-CoA"
+ ],
+ "ptvstm13": [
+  "pitavastatin metabolite M13"
+ ],
+ "ibupcoa__S": [
+  "(S)-ibuprofen-CoA",
+  "(S)-ibuprofenoyl-CoA"
+ ],
+ "thsacmp": [
+  "thiomethylacetaminophen sulfoxide",
+  "3-(methylsulfinyl)acetaminophen"
+ ]
+}

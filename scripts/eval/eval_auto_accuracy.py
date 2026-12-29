@@ -35,7 +35,7 @@ from plain_to_recon.name_evidence import NameEvidence, load_synonyms
 from plain_to_recon.prefilter import ReconPrefilter
 from plain_to_recon.query_rules import split_candidate_list
 from plain_to_recon.stage1_hybrid import DEFAULT_SYNONYMS
-from reconcile import Reconciler
+from reconcile import SYNONYMS_V2, SYNONYMS_V3, Reconciler
 from scripts.eval.score_real import SETS, load
 
 FRESH = ROOT / "data" / "real_fresh.csv"
@@ -45,9 +45,10 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="AUTO accuracy with and without the name check.")
     ap.add_argument("--sets", nargs="+", choices=[*SETS, "fresh"], default=[*SETS, "fresh"])
     ap.add_argument("--regimes", nargs="+", choices=["on", "holdout"], default=["on", "holdout"])
+    ap.add_argument("--dictionary", choices=["v1", "v2", "v3"], default="v3")
     args = ap.parse_args()
     rec = Reconciler(curation=False)
-    syns = load_synonyms(DEFAULT_SYNONYMS)
+    syns = load_synonyms({"v1": DEFAULT_SYNONYMS, "v2": SYNONYMS_V2, "v3": SYNONYMS_V3}[args.dictionary])
     model_score = rec.score
     sets = {k: load(p) for k, p in SETS.items() if k in args.sets}
     if "fresh" in args.sets:
@@ -67,7 +68,7 @@ def main() -> None:
             rec.score = lambda _flat, output=output: output  # both rules judge the same model output
             for rule, ev in (("probability", None), ("name check", check)):
                 rec.evidence = ev
-                res = rec.match(names)
+                res = rec.match(names, review=True)
                 inr = [(r, m) for r, m in zip(rows, res) if r["label_status"] == "in_recon"]
                 out = [(r, m) for r, m in zip(rows, res) if r["label_status"] != "in_recon"]
                 auto = [(r, m) for r, m in inr if m.status == "AUTO"]

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plain-to-Recon: bu haftaki ilerlemeler</title>
+<style>
+:root{color-scheme:light;--ink:#1a2330;--soft:#566273;--line:#d9dee6;--blue:#1f5fbf;--tint:#eaf1fb;--grey:#b3bcc8}
+*{box-sizing:border-box;margin:0}
+body{font:1.0625rem/1.6 system-ui,"Segoe UI","Noto Sans",Arial,sans-serif;color:var(--ink);background:#fff}
+main{max-width:62rem;margin:0 auto;padding:3.5rem 1.5rem 4rem}
+h1{font-size:clamp(2rem,5vw,2.9rem);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:1.5rem;line-height:1.3;letter-spacing:-.01em;margin:3.2rem 0 1rem;text-wrap:balance}
+h3{font-size:1.1rem;margin-bottom:.3rem}
+p{max-width:44rem}
+.date{color:var(--soft);margin-bottom:.6rem}
+.lead{font-size:1.2rem;color:var(--soft);margin-top:1rem}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));gap:1.8rem 3rem}
+.work>div{border-top:3px solid var(--blue);padding-top:.8rem}
+.key{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;color:var(--soft);font-size:.95rem;margin-bottom:1.2rem}
+.key i{display:inline-block;width:.85rem;height:.85rem;border-radius:.2rem;margin-right:.45rem;vertical-align:-.08rem;background:var(--grey)}
+.key i.n,.bar i.n{background:var(--blue)}
+.group{display:grid;grid-template-columns:16rem 1fr;gap:.4rem 1.5rem;align-items:center;margin-bottom:1.4rem}
+.group small{display:block;color:var(--soft);font-size:.9rem;line-height:1.4}
+.bars{display:grid;gap:2px}
+.bar{display:grid;grid-template-columns:1fr 4.2rem;gap:.7rem;align-items:center;font-variant-numeric:tabular-nums;font-weight:650}
+.bar i{display:block;height:1.4rem;border-radius:0 4px 4px 0;background:var(--grey)}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:46rem;font-variant-numeric:tabular-nums;font-size:1rem}
+th{font-size:.9rem;color:var(--soft);font-weight:600;text-align:right;padding:.5rem .7rem;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:.6rem .7rem;border-bottom:1px solid var(--line);text-align:right;vertical-align:top;white-space:nowrap}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left;white-space:normal}
+th:first-child,td:first-child{padding-left:0}
+td small{display:block;color:var(--soft);font-size:.9rem}
+tr.sum td{background:var(--tint);font-weight:650}
+tr.sum td:first-child{padding-left:.7rem}
+.note{color:var(--soft);font-size:.95rem;margin-top:.9rem}
+ul{padding-left:1.2rem;display:grid;gap:.6rem;max-width:46rem}
+@media(max-width:40rem){.group{grid-template-columns:1fr}main{padding-top:2.2rem}}
+@media print{@page{margin:14mm}main{padding:0;max-width:none}body{font-size:10.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h2{margin-top:1.6rem;break-after:avoid}tr,.group,.work>div{break-inside:avoid}table{min-width:0;font-size:9pt}td,th{padding:.35rem .4rem}}
+</style>
+</head>
+<body>
+<main>
+<p class="date">Plain-to-Recon · 22–29 Aralık 2026</p>
+<h1>Bu hafta daha çok adı eşledik, doğruluk düşmedi</h1>
+<p class="lead">Sözlüğü büyüttük, uzmanların hazırladığı test setleri ekledik ve insan onayı beklemeyen yeni bir mod yaptık.</p>
+
+<h2>Neler yaptık?</h2>
+<div class="work">
+<div><h3>Eş anlamlı ad sözlüğü büyüdü</h3>
+<p>Ek adı bilinen metabolit sayısı 784'ten 2.163'e çıktı (Recon3D'de 2.797 metabolit var). Adlar HMDB, ChEBI, LIPID MAPS ve VMH gibi kaynaklardan, bir kısmı da peptit ve lipit adlandırma kurallarından geldi.</p></div>
+<div><h3>Uzmanların hazırladığı test setleri eklendi</h3>
+<p>Parkinson çalışmaları, besin tabloları, Human-GEM ve Metabolon. Doğru cevapları biz değil, metabolik modelleme grupları belirledi.</p></div>
+<div><h3>“REVIEW” etiketi olmayan bir mod geldi</h3>
+<p>Her ad ya eşleşiyor ya eşleşmiyor, insan onayı bekleyen ad kalmıyor. Daha çok ad eşleniyor, karşılığında biraz daha fazla yanlış çıkıyor. Artık varsayılan mod bu; REVIEW'lu mod da seçenek olarak duruyor.</p></div>
+<div><h3>Hatalı kayıtlar temizlendi</h3>
+<p>Recon3D bazı metabolitlere başka bileşiğin numarasını yazmış. Örneğin laboratuvar tamponu HEPES bir yağ asidi türevine gidiyordu. Sözlükten 234 yanlış adı çıkardık, MetaboLights'ta 72 hatalı test cevabını düzelttik.</p></div>
+</div>
+
+<h2>Eşleşen ad oranı iki grupta da arttı</h2>
+<div class="key"><span><i></i>Eski sözlük</span><span><i class="n"></i>Yeni sözlük</span></div>
+<div class="group"><div><b>MetaboLights</b><small>1.800 ad · doğruluk %98,4 → %98,7</small></div>
+<div class="bars"><div class="bar"><i style="width:93.3%"></i>%93,3</div><div class="bar"><i class="n" style="width:95.4%"></i>%95,4</div></div></div>
+<div class="group"><div><b>Yeni uzman setleri</b><small>1.469 ad · doğruluk %92,7 → %94,5</small></div>
+<div class="bars"><div class="bar"><i style="width:66.4%"></i>%66,4</div><div class="bar"><i class="n" style="width:79.9%"></i>%79,9</div></div></div>
+<p class="note">Varsayılan (REVIEW'suz) mod. İki sözlük de aynı, düzeltilmiş cevaplarla puanlandı. Uzman setleri: Parkinson, besin tabloları ve Human-GEM'in Recon3D'dekinden farklı yazılan adları.</p>
+
+<h2>Üç yöntemin güncel sonuçları</h2>
+<div class="wrap"><table>
+<thead><tr><th>Test seti</th><th>Doğru cevapları kim hazırladı?</th><th>REVIEW yok</th><th>REVIEW var</th><th>Metabolitics</th></tr></thead>
+<tbody>
+<tr><td>MetaboLights<small>1.800 ad</small></td><td>Veriyi yükleyen araştırmacılar<small>72 cevabı Claude düzeltti</small></td><td>%95,4 / %98,7<small>22 yanlış</small></td><td>%90,4 / %99,9<small>1 yanlış</small></td><td>%89,6 / %95,1<small>79 yanlış</small></td></tr>
+<tr><td>Parkinson çalışmaları<small>448 ad</small></td><td>Recon3D'yi geliştiren grup<small>Thiele / Fleming</small></td><td>%90,6 / %98,3<small>7 yanlış</small></td><td>%82,8 / %99,2<small>3 yanlış</small></td><td>%83,7 / %93,1<small>26 yanlış</small></td></tr>
+<tr><td>Besin tabloları<small>218 ad</small></td><td>Aynı grup<small>Thiele / Fleming</small></td><td>%65,6 / %95,1<small>7 yanlış</small></td><td>%56,0 / %96,7<small>4 yanlış</small></td><td>%52,8 / %91,3<small>10 yanlış</small></td></tr>
+<tr><td>Human-GEM, farklı yazılan adlar<small>803 ad</small></td><td>Human-GEM ekibi<small>SysBioChalmers</small></td><td>%77,8 / %92,0<small>50 yanlış</small></td><td>%63,1 / %97,8<small>11 yanlış</small></td><td>%59,9 / %92,5<small>36 yanlış</small></td></tr>
+<tr><td>Human-GEM, aynı yazılan adlar<small>1.920 ad</small></td><td>Human-GEM ekibi<small>SysBioChalmers</small></td><td>%99,9 / %99,5<small>10 yanlış</small></td><td>%98,4 / %100<small>0 yanlış</small></td><td>%80,8 / %97,5<small>39 yanlış</small></td></tr>
+<tr><td>Metabolon<small>354 ad</small></td><td>Recon3D'yi geliştiren grup<small>Thiele</small></td><td>%88,4 / %96,5<small>11 yanlış</small></td><td>%79,9 / %99,3<small>2 yanlış</small></td><td>%80,8 / %93,0<small>20 yanlış</small></td></tr>
+<tr class="sum"><td>Toplam<small>5.543 ad</small></td><td></td><td>%92,4 / %97,9<small>107 yanlış</small></td><td>%86,6 / %99,6<small>21 yanlış</small></td><td>%79,8 / %95,2<small>210 yanlış</small></td></tr>
+</tbody></table></div>
+<p class="note">Her hücre: eşleşen ad oranı / eşleşenlerin doğruluğu. “REVIEW var” sütunu yalnızca onaylı eşleşmeleri sayar; 513 ad ayrıca öneriyle birlikte insana bırakıldı.</p>
+
+<h2>Sonuçları okurken</h2>
+<ul>
+<li>Düzelttiğimiz 72 test cevabını ve çıkardığımız adları henüz bir uzman kontrol etmedi.</li>
+<li>Kurallarımızı Metabolon dışındaki setlerin hatalarına bakarak geliştirdik; Metabolitics'e böyle bir ayar yapılmadı. Gerçek fark biraz daha küçük olabilir.</li>
+<li>Toplam satırı iyimser: üçte birinden fazlası Recon3D'dekiyle aynı yazılan adlar, setler de kısmen aynı adları içeriyor.</li>
+<li>Yüzdeler Recon3D'de karşılığı olan adlar için. Karşılığı bilinmeyen adlarda REVIEW'suz mod daha riskli: orada fazladan yaptığı eşleşmelerden 50'sini inceledik, yaklaşık üçte biri yanlıştı.</li>
+<li>Farklı yazılan Human-GEM adlarında REVIEW'suz mod Metabolitics'ten daha çok yanlış yapıyor (50'ye 36), ama 144 ad fazla eşliyor.</li>
+</ul>
+</main>
+</body>
+</html>

@@ -45,7 +45,7 @@ def main() -> None:
     tau = rec.tau["greedy"]
     t0 = time.perf_counter()
     whole, _ = rec.score(names)  # before: the cell scored as one name
-    after = rec.match(names)
+    after = rec.match(names, review=True)
     print(f"{len(inr)} in-Recon list cells, {len(out)} sampled out-of-Recon list cells; {time.perf_counter() - t0:.0f}s")
 
     def summarize(idx: list[int]) -> dict:

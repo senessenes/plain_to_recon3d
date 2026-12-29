@@ -50,7 +50,7 @@ def by_name(path: Path, rec: Reconciler, maps: dict[str, dict[str, str]]) -> Non
     with path.open(encoding="utf-8-sig", newline="") as f:
         names = [r[0] for r in csv.reader(f) if r][1:]
     out = ROOT / "results" / f"compare_{path.stem}.csv"
-    res = rec.match(names)
+    res = rec.match(names, review=True)
     counts = {m: {"found": 0, "same_auto": 0, "other_auto": 0, "same_review": 0, "other_review": 0, "we_unmatched": 0} for m in maps}
     with out.open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
@@ -82,7 +82,7 @@ def by_label(sets: list[str], rec: Reconciler, maps: dict[str, dict[str, str]]) 
         rows = [r for r in load(path) if r["label_status"] == "in_recon"]
         names = [r["query"] for r in rows]
         accepted = [set(r["accepted_base_ids"].split("|")) for r in rows]
-        answers = {"ours AUTO": [r.base_id if r.status == "AUTO" else None for r in rec.match(names)]}
+        answers = {"ours AUTO": [r.base_id if r.status == "AUTO" else None for r in rec.match(names, review=True)]}
         answers |= {m: [ask(d, n) for n in names] for m, d in maps.items()}
         for m, a in answers.items():
             given = [(x, ok, n) for x, ok, n in zip(a, accepted, names) if x]

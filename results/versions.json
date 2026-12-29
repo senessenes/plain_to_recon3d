@@ -1,0 +1,1622 @@
+[
+ {
+  "dict": "v1",
+  "set": "set1",
+  "mode": "AUTO",
+  "n": 1214,
+  "given": 1080,
+  "right": 1079,
+  "out_n": 1011,
+  "out_given": 49
+ },
+ {
+  "dict": "v1",
+  "set": "set1",
+  "mode": "AUTO+REVIEW",
+  "n": 1214,
+  "given": 1186,
+  "right": 1161,
+  "out_n": 1011,
+  "out_given": 212
+ },
+ {
+  "dict": "v1",
+  "set": "set1",
+  "mode": "no-review",
+  "n": 1214,
+  "given": 1153,
+  "right": 1139,
+  "out_n": 1011,
+  "out_given": 85
+ },
+ {
+  "dict": "v1",
+  "set": "holdout",
+  "mode": "AUTO",
+  "n": 409,
+  "given": 309,
+  "right": 308,
+  "out_n": 1025,
+  "out_given": 24
+ },
+ {
+  "dict": "v1",
+  "set": "holdout",
+  "mode": "AUTO+REVIEW",
+  "n": 409,
+  "given": 385,
+  "right": 366,
+  "out_n": 1025,
+  "out_given": 171
+ },
+ {
+  "dict": "v1",
+  "set": "holdout",
+  "mode": "no-review",
+  "n": 409,
+  "given": 363,
+  "right": 353,
+  "out_n": 1025,
+  "out_given": 57
+ },
+ {
+  "dict": "v1",
+  "set": "fresh",
+  "mode": "AUTO",
+  "n": 177,
+  "given": 140,
+  "right": 139,
+  "out_n": 2011,
+  "out_given": 63
+ },
+ {
+  "dict": "v1",
+  "set": "fresh",
+  "mode": "AUTO+REVIEW",
+  "n": 177,
+  "given": 168,
+  "right": 163,
+  "out_n": 2011,
+  "out_given": 332
+ },
+ {
+  "dict": "v1",
+  "set": "fresh",
+  "mode": "no-review",
+  "n": 177,
+  "given": 163,
+  "right": 160,
+  "out_n": 2011,
+  "out_given": 127
+ },
+ {
+  "dict": "v1",
+  "set": "metapd",
+  "mode": "AUTO",
+  "n": 448,
+  "given": 316,
+  "right": 314,
+  "out_n": 782,
+  "out_given": 17
+ },
+ {
+  "dict": "v1",
+  "set": "metapd",
+  "mode": "AUTO+REVIEW",
+  "n": 448,
+  "given": 403,
+  "right": 378,
+  "out_n": 782,
+  "out_given": 142
+ },
+ {
+  "dict": "v1",
+  "set": "metapd",
+  "mode": "no-review",
+  "n": 448,
+  "given": 360,
+  "right": 352,
+  "out_n": 782,
+  "out_given": 48
+ },
+ {
+  "dict": "v1",
+  "set": "nutrition",
+  "mode": "AUTO",
+  "n": 218,
+  "given": 116,
+  "right": 112,
+  "out_n": 436,
+  "out_given": 11
+ },
+ {
+  "dict": "v1",
+  "set": "nutrition",
+  "mode": "AUTO+REVIEW",
+  "n": 218,
+  "given": 154,
+  "right": 140,
+  "out_n": 436,
+  "out_given": 70
+ },
+ {
+  "dict": "v1",
+  "set": "nutrition",
+  "mode": "no-review",
+  "n": 218,
+  "given": 137,
+  "right": 129,
+  "out_n": 436,
+  "out_given": 33
+ },
+ {
+  "dict": "v1",
+  "set": "humangem",
+  "mode": "AUTO",
+  "n": 803,
+  "given": 341,
+  "right": 333,
+  "out_n": 1245,
+  "out_given": 18
+ },
+ {
+  "dict": "v1",
+  "set": "humangem",
+  "mode": "AUTO+REVIEW",
+  "n": 803,
+  "given": 667,
+  "right": 517,
+  "out_n": 1245,
+  "out_given": 372
+ },
+ {
+  "dict": "v1",
+  "set": "humangem",
+  "mode": "no-review",
+  "n": 803,
+  "given": 478,
+  "right": 423,
+  "out_n": 1245,
+  "out_given": 126
+ },
+ {
+  "dict": "v1",
+  "set": "humangem_same",
+  "mode": "AUTO",
+  "n": 1920,
+  "given": 1886,
+  "right": 1886,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v1",
+  "set": "humangem_same",
+  "mode": "AUTO+REVIEW",
+  "n": 1920,
+  "given": 1920,
+  "right": 1911,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v1",
+  "set": "humangem_same",
+  "mode": "no-review",
+  "n": 1920,
+  "given": 1919,
+  "right": 1910,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v1",
+  "set": "metabolon",
+  "mode": "AUTO",
+  "n": 354,
+  "given": 246,
+  "right": 244,
+  "out_n": 853,
+  "out_given": 18
+ },
+ {
+  "dict": "v1",
+  "set": "metabolon",
+  "mode": "AUTO+REVIEW",
+  "n": 354,
+  "given": 313,
+  "right": 294,
+  "out_n": 853,
+  "out_given": 154
+ },
+ {
+  "dict": "v1",
+  "set": "metabolon",
+  "mode": "no-review",
+  "n": 354,
+  "given": 272,
+  "right": 264,
+  "out_n": 853,
+  "out_given": 70
+ },
+ {
+  "dict": "v1",
+  "set": "set1_labels1",
+  "mode": "AUTO",
+  "n": 1225,
+  "given": 1085,
+  "right": 1080,
+  "out_n": 1000,
+  "out_given": 44
+ },
+ {
+  "dict": "v1",
+  "set": "set1_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 1225,
+  "given": 1192,
+  "right": 1162,
+  "out_n": 1000,
+  "out_given": 206
+ },
+ {
+  "dict": "v1",
+  "set": "set1_labels1",
+  "mode": "no-review",
+  "n": 1225,
+  "given": 1158,
+  "right": 1140,
+  "out_n": 1000,
+  "out_given": 80
+ },
+ {
+  "dict": "v1",
+  "set": "holdout_labels1",
+  "mode": "AUTO",
+  "n": 434,
+  "given": 312,
+  "right": 309,
+  "out_n": 1000,
+  "out_given": 21
+ },
+ {
+  "dict": "v1",
+  "set": "holdout_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 434,
+  "given": 398,
+  "right": 372,
+  "out_n": 1000,
+  "out_given": 158
+ },
+ {
+  "dict": "v1",
+  "set": "holdout_labels1",
+  "mode": "no-review",
+  "n": 434,
+  "given": 369,
+  "right": 354,
+  "out_n": 1000,
+  "out_given": 51
+ },
+ {
+  "dict": "v1",
+  "set": "fresh_labels1",
+  "mode": "AUTO",
+  "n": 188,
+  "given": 141,
+  "right": 139,
+  "out_n": 2000,
+  "out_given": 62
+ },
+ {
+  "dict": "v1",
+  "set": "fresh_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 188,
+  "given": 172,
+  "right": 164,
+  "out_n": 2000,
+  "out_given": 328
+ },
+ {
+  "dict": "v1",
+  "set": "fresh_labels1",
+  "mode": "no-review",
+  "n": 188,
+  "given": 164,
+  "right": 160,
+  "out_n": 2000,
+  "out_given": 126
+ },
+ {
+  "dict": "v1",
+  "set": "metabolon_ok",
+  "mode": "AUTO",
+  "n": 340,
+  "given": 244,
+  "right": 244,
+  "out_n": 853,
+  "out_given": 18
+ },
+ {
+  "dict": "v1",
+  "set": "metabolon_ok",
+  "mode": "AUTO+REVIEW",
+  "n": 340,
+  "given": 304,
+  "right": 289,
+  "out_n": 853,
+  "out_given": 154
+ },
+ {
+  "dict": "v1",
+  "set": "metabolon_ok",
+  "mode": "no-review",
+  "n": 340,
+  "given": 267,
+  "right": 262,
+  "out_n": 853,
+  "out_given": 70
+ },
+ {
+  "dict": "v1",
+  "set": "metabolon_new",
+  "mode": "AUTO",
+  "n": 82,
+  "given": 21,
+  "right": 21,
+  "out_n": 837,
+  "out_given": 4
+ },
+ {
+  "dict": "v1",
+  "set": "metabolon_new",
+  "mode": "AUTO+REVIEW",
+  "n": 82,
+  "given": 56,
+  "right": 46,
+  "out_n": 837,
+  "out_given": 138
+ },
+ {
+  "dict": "v1",
+  "set": "metabolon_new",
+  "mode": "no-review",
+  "n": 82,
+  "given": 36,
+  "right": 31,
+  "out_n": 837,
+  "out_given": 55
+ },
+ {
+  "dict": "v2",
+  "set": "set1",
+  "mode": "AUTO",
+  "n": 1214,
+  "given": 1114,
+  "right": 1112,
+  "out_n": 1011,
+  "out_given": 74
+ },
+ {
+  "dict": "v2",
+  "set": "set1",
+  "mode": "AUTO+REVIEW",
+  "n": 1214,
+  "given": 1191,
+  "right": 1169,
+  "out_n": 1011,
+  "out_given": 237
+ },
+ {
+  "dict": "v2",
+  "set": "set1",
+  "mode": "no-review",
+  "n": 1214,
+  "given": 1165,
+  "right": 1153,
+  "out_n": 1011,
+  "out_given": 105
+ },
+ {
+  "dict": "v2",
+  "set": "holdout",
+  "mode": "AUTO",
+  "n": 409,
+  "given": 350,
+  "right": 349,
+  "out_n": 1025,
+  "out_given": 37
+ },
+ {
+  "dict": "v2",
+  "set": "holdout",
+  "mode": "AUTO+REVIEW",
+  "n": 409,
+  "given": 397,
+  "right": 382,
+  "out_n": 1025,
+  "out_given": 205
+ },
+ {
+  "dict": "v2",
+  "set": "holdout",
+  "mode": "no-review",
+  "n": 409,
+  "given": 382,
+  "right": 372,
+  "out_n": 1025,
+  "out_given": 79
+ },
+ {
+  "dict": "v2",
+  "set": "fresh",
+  "mode": "AUTO",
+  "n": 177,
+  "given": 166,
+  "right": 165,
+  "out_n": 2011,
+  "out_given": 113
+ },
+ {
+  "dict": "v2",
+  "set": "fresh",
+  "mode": "AUTO+REVIEW",
+  "n": 177,
+  "given": 174,
+  "right": 171,
+  "out_n": 2011,
+  "out_given": 411
+ },
+ {
+  "dict": "v2",
+  "set": "fresh",
+  "mode": "no-review",
+  "n": 177,
+  "given": 172,
+  "right": 170,
+  "out_n": 2011,
+  "out_given": 182
+ },
+ {
+  "dict": "v2",
+  "set": "metapd",
+  "mode": "AUTO",
+  "n": 448,
+  "given": 372,
+  "right": 369,
+  "out_n": 782,
+  "out_given": 23
+ },
+ {
+  "dict": "v2",
+  "set": "metapd",
+  "mode": "AUTO+REVIEW",
+  "n": 448,
+  "given": 425,
+  "right": 408,
+  "out_n": 782,
+  "out_given": 161
+ },
+ {
+  "dict": "v2",
+  "set": "metapd",
+  "mode": "no-review",
+  "n": 448,
+  "given": 407,
+  "right": 400,
+  "out_n": 782,
+  "out_given": 53
+ },
+ {
+  "dict": "v2",
+  "set": "nutrition",
+  "mode": "AUTO",
+  "n": 218,
+  "given": 121,
+  "right": 117,
+  "out_n": 436,
+  "out_given": 14
+ },
+ {
+  "dict": "v2",
+  "set": "nutrition",
+  "mode": "AUTO+REVIEW",
+  "n": 218,
+  "given": 157,
+  "right": 145,
+  "out_n": 436,
+  "out_given": 79
+ },
+ {
+  "dict": "v2",
+  "set": "nutrition",
+  "mode": "no-review",
+  "n": 218,
+  "given": 142,
+  "right": 135,
+  "out_n": 436,
+  "out_given": 33
+ },
+ {
+  "dict": "v2",
+  "set": "humangem",
+  "mode": "AUTO",
+  "n": 803,
+  "given": 506,
+  "right": 494,
+  "out_n": 1245,
+  "out_given": 29
+ },
+ {
+  "dict": "v2",
+  "set": "humangem",
+  "mode": "AUTO+REVIEW",
+  "n": 803,
+  "given": 710,
+  "right": 611,
+  "out_n": 1245,
+  "out_given": 408
+ },
+ {
+  "dict": "v2",
+  "set": "humangem",
+  "mode": "no-review",
+  "n": 803,
+  "given": 623,
+  "right": 575,
+  "out_n": 1245,
+  "out_given": 135
+ },
+ {
+  "dict": "v2",
+  "set": "humangem_same",
+  "mode": "AUTO",
+  "n": 1920,
+  "given": 1886,
+  "right": 1886,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v2",
+  "set": "humangem_same",
+  "mode": "AUTO+REVIEW",
+  "n": 1920,
+  "given": 1920,
+  "right": 1911,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v2",
+  "set": "humangem_same",
+  "mode": "no-review",
+  "n": 1920,
+  "given": 1919,
+  "right": 1910,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v2",
+  "set": "metabolon",
+  "mode": "AUTO",
+  "n": 354,
+  "given": 283,
+  "right": 281,
+  "out_n": 853,
+  "out_given": 28
+ },
+ {
+  "dict": "v2",
+  "set": "metabolon",
+  "mode": "AUTO+REVIEW",
+  "n": 354,
+  "given": 338,
+  "right": 321,
+  "out_n": 853,
+  "out_given": 221
+ },
+ {
+  "dict": "v2",
+  "set": "metabolon",
+  "mode": "no-review",
+  "n": 354,
+  "given": 309,
+  "right": 300,
+  "out_n": 853,
+  "out_given": 94
+ },
+ {
+  "dict": "v2",
+  "set": "set1_labels1",
+  "mode": "AUTO",
+  "n": 1225,
+  "given": 1119,
+  "right": 1113,
+  "out_n": 1000,
+  "out_given": 69
+ },
+ {
+  "dict": "v2",
+  "set": "set1_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 1225,
+  "given": 1197,
+  "right": 1169,
+  "out_n": 1000,
+  "out_given": 231
+ },
+ {
+  "dict": "v2",
+  "set": "set1_labels1",
+  "mode": "no-review",
+  "n": 1225,
+  "given": 1170,
+  "right": 1153,
+  "out_n": 1000,
+  "out_given": 100
+ },
+ {
+  "dict": "v2",
+  "set": "holdout_labels1",
+  "mode": "AUTO",
+  "n": 434,
+  "given": 354,
+  "right": 351,
+  "out_n": 1000,
+  "out_given": 33
+ },
+ {
+  "dict": "v2",
+  "set": "holdout_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 434,
+  "given": 412,
+  "right": 388,
+  "out_n": 1000,
+  "out_given": 190
+ },
+ {
+  "dict": "v2",
+  "set": "holdout_labels1",
+  "mode": "no-review",
+  "n": 434,
+  "given": 390,
+  "right": 375,
+  "out_n": 1000,
+  "out_given": 71
+ },
+ {
+  "dict": "v2",
+  "set": "fresh_labels1",
+  "mode": "AUTO",
+  "n": 188,
+  "given": 167,
+  "right": 160,
+  "out_n": 2000,
+  "out_given": 112
+ },
+ {
+  "dict": "v2",
+  "set": "fresh_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 188,
+  "given": 178,
+  "right": 166,
+  "out_n": 2000,
+  "out_given": 407
+ },
+ {
+  "dict": "v2",
+  "set": "fresh_labels1",
+  "mode": "no-review",
+  "n": 188,
+  "given": 173,
+  "right": 164,
+  "out_n": 2000,
+  "out_given": 181
+ },
+ {
+  "dict": "v2",
+  "set": "metabolon_ok",
+  "mode": "AUTO",
+  "n": 340,
+  "given": 281,
+  "right": 281,
+  "out_n": 853,
+  "out_given": 28
+ },
+ {
+  "dict": "v2",
+  "set": "metabolon_ok",
+  "mode": "AUTO+REVIEW",
+  "n": 340,
+  "given": 327,
+  "right": 316,
+  "out_n": 853,
+  "out_given": 221
+ },
+ {
+  "dict": "v2",
+  "set": "metabolon_ok",
+  "mode": "no-review",
+  "n": 340,
+  "given": 304,
+  "right": 299,
+  "out_n": 853,
+  "out_given": 94
+ },
+ {
+  "dict": "v2",
+  "set": "metabolon_new",
+  "mode": "AUTO",
+  "n": 82,
+  "given": 39,
+  "right": 39,
+  "out_n": 837,
+  "out_given": 14
+ },
+ {
+  "dict": "v2",
+  "set": "metabolon_new",
+  "mode": "AUTO+REVIEW",
+  "n": 82,
+  "given": 74,
+  "right": 65,
+  "out_n": 837,
+  "out_given": 205
+ },
+ {
+  "dict": "v2",
+  "set": "metabolon_new",
+  "mode": "no-review",
+  "n": 82,
+  "given": 56,
+  "right": 51,
+  "out_n": 837,
+  "out_given": 79
+ },
+ {
+  "dict": "v3",
+  "set": "set1",
+  "mode": "AUTO",
+  "n": 1214,
+  "given": 1112,
+  "right": 1111,
+  "out_n": 1011,
+  "out_given": 76
+ },
+ {
+  "dict": "v3",
+  "set": "set1",
+  "mode": "AUTO+REVIEW",
+  "n": 1214,
+  "given": 1190,
+  "right": 1168,
+  "out_n": 1011,
+  "out_given": 247
+ },
+ {
+  "dict": "v3",
+  "set": "set1",
+  "mode": "no-review",
+  "n": 1214,
+  "given": 1163,
+  "right": 1151,
+  "out_n": 1011,
+  "out_given": 106
+ },
+ {
+  "dict": "v3",
+  "set": "holdout",
+  "mode": "AUTO",
+  "n": 409,
+  "given": 350,
+  "right": 350,
+  "out_n": 1025,
+  "out_given": 36
+ },
+ {
+  "dict": "v3",
+  "set": "holdout",
+  "mode": "AUTO+REVIEW",
+  "n": 409,
+  "given": 397,
+  "right": 383,
+  "out_n": 1025,
+  "out_given": 210
+ },
+ {
+  "dict": "v3",
+  "set": "holdout",
+  "mode": "no-review",
+  "n": 409,
+  "given": 382,
+  "right": 373,
+  "out_n": 1025,
+  "out_given": 78
+ },
+ {
+  "dict": "v3",
+  "set": "fresh",
+  "mode": "AUTO",
+  "n": 177,
+  "given": 166,
+  "right": 166,
+  "out_n": 2011,
+  "out_given": 119
+ },
+ {
+  "dict": "v3",
+  "set": "fresh",
+  "mode": "AUTO+REVIEW",
+  "n": 177,
+  "given": 174,
+  "right": 172,
+  "out_n": 2011,
+  "out_given": 420
+ },
+ {
+  "dict": "v3",
+  "set": "fresh",
+  "mode": "no-review",
+  "n": 177,
+  "given": 172,
+  "right": 171,
+  "out_n": 2011,
+  "out_given": 187
+ },
+ {
+  "dict": "v3",
+  "set": "metapd",
+  "mode": "AUTO",
+  "n": 448,
+  "given": 371,
+  "right": 368,
+  "out_n": 782,
+  "out_given": 27
+ },
+ {
+  "dict": "v3",
+  "set": "metapd",
+  "mode": "AUTO+REVIEW",
+  "n": 448,
+  "given": 425,
+  "right": 408,
+  "out_n": 782,
+  "out_given": 168
+ },
+ {
+  "dict": "v3",
+  "set": "metapd",
+  "mode": "no-review",
+  "n": 448,
+  "given": 406,
+  "right": 399,
+  "out_n": 782,
+  "out_given": 60
+ },
+ {
+  "dict": "v3",
+  "set": "nutrition",
+  "mode": "AUTO",
+  "n": 218,
+  "given": 122,
+  "right": 118,
+  "out_n": 436,
+  "out_given": 14
+ },
+ {
+  "dict": "v3",
+  "set": "nutrition",
+  "mode": "AUTO+REVIEW",
+  "n": 218,
+  "given": 156,
+  "right": 145,
+  "out_n": 436,
+  "out_given": 77
+ },
+ {
+  "dict": "v3",
+  "set": "nutrition",
+  "mode": "no-review",
+  "n": 218,
+  "given": 143,
+  "right": 136,
+  "out_n": 436,
+  "out_given": 33
+ },
+ {
+  "dict": "v3",
+  "set": "humangem",
+  "mode": "AUTO",
+  "n": 803,
+  "given": 507,
+  "right": 496,
+  "out_n": 1245,
+  "out_given": 31
+ },
+ {
+  "dict": "v3",
+  "set": "humangem",
+  "mode": "AUTO+REVIEW",
+  "n": 803,
+  "given": 713,
+  "right": 613,
+  "out_n": 1245,
+  "out_given": 408
+ },
+ {
+  "dict": "v3",
+  "set": "humangem",
+  "mode": "no-review",
+  "n": 803,
+  "given": 625,
+  "right": 575,
+  "out_n": 1245,
+  "out_given": 136
+ },
+ {
+  "dict": "v3",
+  "set": "humangem_same",
+  "mode": "AUTO",
+  "n": 1920,
+  "given": 1890,
+  "right": 1890,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v3",
+  "set": "humangem_same",
+  "mode": "AUTO+REVIEW",
+  "n": 1920,
+  "given": 1920,
+  "right": 1910,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v3",
+  "set": "humangem_same",
+  "mode": "no-review",
+  "n": 1920,
+  "given": 1919,
+  "right": 1909,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v3",
+  "set": "metabolon",
+  "mode": "AUTO",
+  "n": 354,
+  "given": 283,
+  "right": 281,
+  "out_n": 853,
+  "out_given": 26
+ },
+ {
+  "dict": "v3",
+  "set": "metabolon",
+  "mode": "AUTO+REVIEW",
+  "n": 354,
+  "given": 339,
+  "right": 320,
+  "out_n": 853,
+  "out_given": 225
+ },
+ {
+  "dict": "v3",
+  "set": "metabolon",
+  "mode": "no-review",
+  "n": 354,
+  "given": 313,
+  "right": 302,
+  "out_n": 853,
+  "out_given": 94
+ },
+ {
+  "dict": "v3",
+  "set": "set1_labels1",
+  "mode": "AUTO",
+  "n": 1225,
+  "given": 1114,
+  "right": 1108,
+  "out_n": 1000,
+  "out_given": 74
+ },
+ {
+  "dict": "v3",
+  "set": "set1_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 1225,
+  "given": 1195,
+  "right": 1167,
+  "out_n": 1000,
+  "out_given": 242
+ },
+ {
+  "dict": "v3",
+  "set": "set1_labels1",
+  "mode": "no-review",
+  "n": 1225,
+  "given": 1165,
+  "right": 1148,
+  "out_n": 1000,
+  "out_given": 104
+ },
+ {
+  "dict": "v3",
+  "set": "holdout_labels1",
+  "mode": "AUTO",
+  "n": 434,
+  "given": 350,
+  "right": 346,
+  "out_n": 1000,
+  "out_given": 36
+ },
+ {
+  "dict": "v3",
+  "set": "holdout_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 434,
+  "given": 410,
+  "right": 384,
+  "out_n": 1000,
+  "out_given": 197
+ },
+ {
+  "dict": "v3",
+  "set": "holdout_labels1",
+  "mode": "no-review",
+  "n": 434,
+  "given": 386,
+  "right": 370,
+  "out_n": 1000,
+  "out_given": 74
+ },
+ {
+  "dict": "v3",
+  "set": "fresh_labels1",
+  "mode": "AUTO",
+  "n": 188,
+  "given": 166,
+  "right": 158,
+  "out_n": 2000,
+  "out_given": 119
+ },
+ {
+  "dict": "v3",
+  "set": "fresh_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 188,
+  "given": 178,
+  "right": 165,
+  "out_n": 2000,
+  "out_given": 416
+ },
+ {
+  "dict": "v3",
+  "set": "fresh_labels1",
+  "mode": "no-review",
+  "n": 188,
+  "given": 172,
+  "right": 162,
+  "out_n": 2000,
+  "out_given": 187
+ },
+ {
+  "dict": "v3",
+  "set": "metabolon_ok",
+  "mode": "AUTO",
+  "n": 340,
+  "given": 281,
+  "right": 281,
+  "out_n": 853,
+  "out_given": 26
+ },
+ {
+  "dict": "v3",
+  "set": "metabolon_ok",
+  "mode": "AUTO+REVIEW",
+  "n": 340,
+  "given": 328,
+  "right": 315,
+  "out_n": 853,
+  "out_given": 225
+ },
+ {
+  "dict": "v3",
+  "set": "metabolon_ok",
+  "mode": "no-review",
+  "n": 340,
+  "given": 308,
+  "right": 301,
+  "out_n": 853,
+  "out_given": 94
+ },
+ {
+  "dict": "v3",
+  "set": "metabolon_new",
+  "mode": "AUTO",
+  "n": 82,
+  "given": 39,
+  "right": 39,
+  "out_n": 837,
+  "out_given": 13
+ },
+ {
+  "dict": "v3",
+  "set": "metabolon_new",
+  "mode": "AUTO+REVIEW",
+  "n": 82,
+  "given": 75,
+  "right": 64,
+  "out_n": 837,
+  "out_given": 209
+ },
+ {
+  "dict": "v3",
+  "set": "metabolon_new",
+  "mode": "no-review",
+  "n": 82,
+  "given": 60,
+  "right": 53,
+  "out_n": 837,
+  "out_given": 80
+ },
+ {
+  "dict": "v3_claude",
+  "set": "set1",
+  "mode": "AUTO",
+  "n": 1214,
+  "given": 1112,
+  "right": 1111,
+  "out_n": 1011,
+  "out_given": 81
+ },
+ {
+  "dict": "v3_claude",
+  "set": "set1",
+  "mode": "AUTO+REVIEW",
+  "n": 1214,
+  "given": 1189,
+  "right": 1168,
+  "out_n": 1011,
+  "out_given": 249
+ },
+ {
+  "dict": "v3_claude",
+  "set": "set1",
+  "mode": "no-review",
+  "n": 1214,
+  "given": 1163,
+  "right": 1151,
+  "out_n": 1011,
+  "out_given": 110
+ },
+ {
+  "dict": "v3_claude",
+  "set": "holdout",
+  "mode": "AUTO",
+  "n": 409,
+  "given": 350,
+  "right": 350,
+  "out_n": 1025,
+  "out_given": 36
+ },
+ {
+  "dict": "v3_claude",
+  "set": "holdout",
+  "mode": "AUTO+REVIEW",
+  "n": 409,
+  "given": 397,
+  "right": 383,
+  "out_n": 1025,
+  "out_given": 213
+ },
+ {
+  "dict": "v3_claude",
+  "set": "holdout",
+  "mode": "no-review",
+  "n": 409,
+  "given": 382,
+  "right": 373,
+  "out_n": 1025,
+  "out_given": 78
+ },
+ {
+  "dict": "v3_claude",
+  "set": "fresh",
+  "mode": "AUTO",
+  "n": 177,
+  "given": 166,
+  "right": 166,
+  "out_n": 2011,
+  "out_given": 119
+ },
+ {
+  "dict": "v3_claude",
+  "set": "fresh",
+  "mode": "AUTO+REVIEW",
+  "n": 177,
+  "given": 174,
+  "right": 172,
+  "out_n": 2011,
+  "out_given": 422
+ },
+ {
+  "dict": "v3_claude",
+  "set": "fresh",
+  "mode": "no-review",
+  "n": 177,
+  "given": 172,
+  "right": 171,
+  "out_n": 2011,
+  "out_given": 186
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metapd",
+  "mode": "AUTO",
+  "n": 448,
+  "given": 371,
+  "right": 368,
+  "out_n": 782,
+  "out_given": 27
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metapd",
+  "mode": "AUTO+REVIEW",
+  "n": 448,
+  "given": 425,
+  "right": 408,
+  "out_n": 782,
+  "out_given": 170
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metapd",
+  "mode": "no-review",
+  "n": 448,
+  "given": 406,
+  "right": 399,
+  "out_n": 782,
+  "out_given": 60
+ },
+ {
+  "dict": "v3_claude",
+  "set": "nutrition",
+  "mode": "AUTO",
+  "n": 218,
+  "given": 122,
+  "right": 118,
+  "out_n": 436,
+  "out_given": 14
+ },
+ {
+  "dict": "v3_claude",
+  "set": "nutrition",
+  "mode": "AUTO+REVIEW",
+  "n": 218,
+  "given": 156,
+  "right": 145,
+  "out_n": 436,
+  "out_given": 76
+ },
+ {
+  "dict": "v3_claude",
+  "set": "nutrition",
+  "mode": "no-review",
+  "n": 218,
+  "given": 143,
+  "right": 136,
+  "out_n": 436,
+  "out_given": 33
+ },
+ {
+  "dict": "v3_claude",
+  "set": "humangem",
+  "mode": "AUTO",
+  "n": 803,
+  "given": 532,
+  "right": 520,
+  "out_n": 1245,
+  "out_given": 34
+ },
+ {
+  "dict": "v3_claude",
+  "set": "humangem",
+  "mode": "AUTO+REVIEW",
+  "n": 803,
+  "given": 722,
+  "right": 631,
+  "out_n": 1245,
+  "out_given": 411
+ },
+ {
+  "dict": "v3_claude",
+  "set": "humangem",
+  "mode": "no-review",
+  "n": 803,
+  "given": 645,
+  "right": 596,
+  "out_n": 1245,
+  "out_given": 140
+ },
+ {
+  "dict": "v3_claude",
+  "set": "humangem_same",
+  "mode": "AUTO",
+  "n": 1920,
+  "given": 1890,
+  "right": 1890,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v3_claude",
+  "set": "humangem_same",
+  "mode": "AUTO+REVIEW",
+  "n": 1920,
+  "given": 1920,
+  "right": 1911,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v3_claude",
+  "set": "humangem_same",
+  "mode": "no-review",
+  "n": 1920,
+  "given": 1919,
+  "right": 1910,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metabolon",
+  "mode": "AUTO",
+  "n": 354,
+  "given": 285,
+  "right": 283,
+  "out_n": 853,
+  "out_given": 30
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metabolon",
+  "mode": "AUTO+REVIEW",
+  "n": 354,
+  "given": 339,
+  "right": 321,
+  "out_n": 853,
+  "out_given": 228
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metabolon",
+  "mode": "no-review",
+  "n": 354,
+  "given": 315,
+  "right": 304,
+  "out_n": 853,
+  "out_given": 97
+ },
+ {
+  "dict": "v3_claude",
+  "set": "set1_labels1",
+  "mode": "AUTO",
+  "n": 1225,
+  "given": 1114,
+  "right": 1108,
+  "out_n": 1000,
+  "out_given": 79
+ },
+ {
+  "dict": "v3_claude",
+  "set": "set1_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 1225,
+  "given": 1194,
+  "right": 1167,
+  "out_n": 1000,
+  "out_given": 244
+ },
+ {
+  "dict": "v3_claude",
+  "set": "set1_labels1",
+  "mode": "no-review",
+  "n": 1225,
+  "given": 1165,
+  "right": 1148,
+  "out_n": 1000,
+  "out_given": 108
+ },
+ {
+  "dict": "v3_claude",
+  "set": "holdout_labels1",
+  "mode": "AUTO",
+  "n": 434,
+  "given": 350,
+  "right": 346,
+  "out_n": 1000,
+  "out_given": 36
+ },
+ {
+  "dict": "v3_claude",
+  "set": "holdout_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 434,
+  "given": 410,
+  "right": 384,
+  "out_n": 1000,
+  "out_given": 200
+ },
+ {
+  "dict": "v3_claude",
+  "set": "holdout_labels1",
+  "mode": "no-review",
+  "n": 434,
+  "given": 386,
+  "right": 370,
+  "out_n": 1000,
+  "out_given": 74
+ },
+ {
+  "dict": "v3_claude",
+  "set": "fresh_labels1",
+  "mode": "AUTO",
+  "n": 188,
+  "given": 166,
+  "right": 158,
+  "out_n": 2000,
+  "out_given": 119
+ },
+ {
+  "dict": "v3_claude",
+  "set": "fresh_labels1",
+  "mode": "AUTO+REVIEW",
+  "n": 188,
+  "given": 178,
+  "right": 165,
+  "out_n": 2000,
+  "out_given": 418
+ },
+ {
+  "dict": "v3_claude",
+  "set": "fresh_labels1",
+  "mode": "no-review",
+  "n": 188,
+  "given": 172,
+  "right": 162,
+  "out_n": 2000,
+  "out_given": 186
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metabolon_ok",
+  "mode": "AUTO",
+  "n": 340,
+  "given": 283,
+  "right": 283,
+  "out_n": 853,
+  "out_given": 30
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metabolon_ok",
+  "mode": "AUTO+REVIEW",
+  "n": 340,
+  "given": 328,
+  "right": 316,
+  "out_n": 853,
+  "out_given": 228
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metabolon_ok",
+  "mode": "no-review",
+  "n": 340,
+  "given": 310,
+  "right": 303,
+  "out_n": 853,
+  "out_given": 97
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metabolon_new",
+  "mode": "AUTO",
+  "n": 82,
+  "given": 40,
+  "right": 40,
+  "out_n": 837,
+  "out_given": 17
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metabolon_new",
+  "mode": "AUTO+REVIEW",
+  "n": 82,
+  "given": 75,
+  "right": 65,
+  "out_n": 837,
+  "out_given": 212
+ },
+ {
+  "dict": "v3_claude",
+  "set": "metabolon_new",
+  "mode": "no-review",
+  "n": 82,
+  "given": 61,
+  "right": 54,
+  "out_n": 837,
+  "out_given": 83
+ },
+ {
+  "dict": "v2_no_vmh",
+  "set": "metapd",
+  "mode": "AUTO",
+  "n": 448,
+  "given": 348,
+  "right": 344,
+  "out_n": 782,
+  "out_given": 22
+ },
+ {
+  "dict": "v2_no_vmh",
+  "set": "metapd",
+  "mode": "AUTO+REVIEW",
+  "n": 448,
+  "given": 419,
+  "right": 399,
+  "out_n": 782,
+  "out_given": 159
+ },
+ {
+  "dict": "v2_no_vmh",
+  "set": "metapd",
+  "mode": "no-review",
+  "n": 448,
+  "given": 390,
+  "right": 382,
+  "out_n": 782,
+  "out_given": 54
+ },
+ {
+  "dict": "v2_no_vmh",
+  "set": "nutrition",
+  "mode": "AUTO",
+  "n": 218,
+  "given": 119,
+  "right": 115,
+  "out_n": 436,
+  "out_given": 12
+ },
+ {
+  "dict": "v2_no_vmh",
+  "set": "nutrition",
+  "mode": "AUTO+REVIEW",
+  "n": 218,
+  "given": 156,
+  "right": 144,
+  "out_n": 436,
+  "out_given": 79
+ },
+ {
+  "dict": "v2_no_vmh",
+  "set": "nutrition",
+  "mode": "no-review",
+  "n": 218,
+  "given": 140,
+  "right": 133,
+  "out_n": 436,
+  "out_given": 32
+ }
+]

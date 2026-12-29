@@ -33,6 +33,7 @@ from plain_to_recon.paths import ROOT
 from plain_to_recon.query_rules import clean_query
 from plain_to_recon.recon_loader import ReconMetabolite
 from plain_to_recon.review_policy import heavy_formula
+from plain_to_recon.wrong_links import WRONG_CHEBI, WRONG_NAMES
 
 CHEBI_NAMES = ROOT / "data" / "chebi_names.tsv.gz"
 
@@ -69,6 +70,7 @@ _PAREN_RE = re.compile(r"^(?P<main>.+?)\s*\((?P<note>[^()]+)\)$")
 _CHAIN_LENGTH_RE = re.compile(r"^C?\d+(?::\d+)?(?:[\s-]?(?:n-?\d+|DC|OH))?$", re.I)  # "(C4-DC)", "(16:0)"
 _HARMLESS_NOTE_RE = re.compile(r"^(?:vitamin\s+[a-z]\d*|(?:hydrate|anhydrous))$", re.I)
 _OPPOSITE = {"d": "l", "l": "d", "r": "s", "s": "r", "e": "z", "z": "e", "cis": "trans", "trans": "cis", "+": "-", "-": "+"}
+_LIPID_SHORTHAND_RE = re.compile(r"[a-z]{0,6}[\s(-]*[cdtmop]?-?\d+:\d", re.I)  # "C24:0", "SM(d18:1/16:0)", "CE 18:1"
 _BOTH_FORMS_NATURAL_RE = re.compile(r"(?:ose|itol|ulose)$")
 
 
@@ -166,7 +168,9 @@ class NameEvidence:
         self._own_names: dict[str, set[str]] = {}
         self._desc_own: dict[str, set[str]] = {}
         self._desc_any: dict[str, set[str]] = {}
-        self._chebi_of = {m.base_id: {c.replace("CHEBI:", "").strip() for c in m.annotations.get("chebi", [])} for m in metabolites}
+        self._chebi_of = {m.base_id: {c.replace("CHEBI:", "").strip() for c in m.annotations.get("chebi", [])}
+                          - set(WRONG_CHEBI.get(m.base_id, ())) for m in metabolites}
+        self._wrong = {b: {name_key(n) for n in ns if n != "*"} for b, ns in WRONG_NAMES.items()}
         for m in metabolites:
             own = {m.name, m.clean_name}
             for pat in _RECON_NOISE_RES:
@@ -263,6 +267,8 @@ class NameEvidence:
         return any(self._geometry_token(t) for t in descriptors(query))
 
     def _check_plain(self, query: str, base_id: str) -> str:
+        if name_key(query) in self._wrong.get(base_id, ()):
+            return CONFLICT
         verdict = self._match_name(query, base_id)
         return CONFLICT if verdict in SUPPORTED and self._acid_clash(query, base_id) else verdict
 
@@ -394,8 +400,11 @@ class NameEvidence:
     def spelling_candidates(self, query: str) -> dict[str, str]:
         """Metabolites whose name is one letter away from a name no dictionary knows: {base id: name}.
 
-        One letter also separates real compounds (folic / oleic), so this is only a suggestion."""
+        One letter also separates real compounds (folic / oleic), so this is only a suggestion. In lipid
+        shorthand a letter is the class ("C24:0", "CE 24:0"), never a typo."""
         q = self._reorder(clean_query(query))
+        if _LIPID_SHORTHAND_RE.match(q):
+            return {}
         key = name_key(q)
         if len(key) < MIN_LOOKUP_KEY or q in self.ids or self._any.get(key) or self._chebi_ids(key):
             return {}
@@ -413,7 +422,11 @@ class NameEvidence:
         return {b: next((n for n in self._linked[b] if name_key(n) == k), self._names[b]) for b, k in found.items()}
 
 
-def load_synonyms(path: str | Path | None) -> dict[str, list[str]]:
-    if not path or not Path(path).exists():
-        return {}
-    return json.loads(Path(path).read_text(encoding="utf-8"))
+def load_synonyms(*paths: str | Path | None) -> dict[str, list[str]]:
+    """{base id: names}; the names of several files are put together."""
+    out: dict[str, list[str]] = {}
+    for path in paths:
+        if path and Path(path).exists():
+            for b, names in json.loads(Path(path).read_text(encoding="utf-8")).items():
+                out[b] = [*out.get(b, []), *names]
+    return out

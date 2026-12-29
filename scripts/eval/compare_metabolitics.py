@@ -13,6 +13,7 @@ are kept in results/refmet_answers.json, so a second run needs no network.
 
   python scripts/eval/compare_metabolitics.py names breastcancer_test.csv
   python scripts/eval/compare_metabolitics.py labels [--sets set1 holdout fresh]
+  python scripts/eval/compare_metabolitics.py versions     # the eight sets of eval_versions.py, against its saved results
 """
 
 from __future__ import annotations
@@ -84,7 +85,7 @@ def read_names(path: Path) -> list[str]:
 
 def by_name(path: Path, rec: Reconciler) -> None:
     names = read_names(path)
-    theirs, ours = metabolitics(names), rec.match(names)
+    theirs, ours = metabolitics(names), rec.match(names, review=True)
     out = ROOT / "results" / f"compare_metabolitics_{path.stem}.csv"
     with out.open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
@@ -105,7 +106,7 @@ def by_label(sets: list[str]) -> None:
         rows = [r for r in load(SETS.get(s, ROOT / "data" / "real_fresh.csv")) if r["label_status"] == "in_recon"]
         names = [r["query"] for r in rows]
         theirs = metabolitics(names)
-        ours = rec.match(names)
+        ours = rec.match(names, review=True)
         answers = {
             "Metabolitics local": [base(t) if step == "local" else None for t, step in theirs],
             "Metabolitics RefMet": [base(t) if step == "refmet" else None for t, step in theirs],
@@ -124,12 +125,41 @@ def by_label(sets: list[str]) -> None:
     print(f"Saved -> {out.relative_to(ROOT)}")
 
 
+def by_version(tag: str = "v3") -> None:
+    """Metabolitics on the names of eval_versions.py (run that first); both are judged by the same labels."""
+    from scripts.eval.eval_versions import ALL_SETS, EXT, VIEWS, counts, read
+
+    report = []
+    for s in ALL_SETS:
+        rows = read(tag, s)
+        theirs = metabolitics([r["query"] for r in rows])
+        with (EXT / f"metabolitics_{s}.csv").open("w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(["query", "label_status", "accepted", "metabolitics", "step", "ours_status", "ours", "ours_no_review"])
+            for r, (t, step) in zip(rows, theirs):
+                r["m"], r["step"] = base(t) or "", step
+                w.writerow([r["query"], r["label_status"], r["accepted"], r["m"], step, r["status"], r["base_id"], r["full_base_id"]])
+        views = {"Metabolitics local": lambda r: r["m"] if r["step"] == "local" else "",
+                 "Metabolitics RefMet": lambda r: r["m"] if r["step"] == "refmet" else "",
+                 "Metabolitics all": lambda r: r["m"], **{f"ours {k}": v for k, v in VIEWS.items()}}
+        for m, given in views.items():
+            c = counts(rows, given)
+            report.append({"set": s, "method": m, **c})
+            print(f"{s:13s} {m:20s} matched {c['given']:5d}/{c['n']:<5d} {100 * c['given'] / c['n']:5.1f}%  right "
+                  f"{100 * c['right'] / max(1, c['given']):5.1f}%  wrong {c['given'] - c['right']:3d} | no id: {c['out_given']}/{c['out_n']}", flush=True)
+    (ROOT / "results" / "compare_metabolitics_versions.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="mode", required=True)
     sub.add_parser("names").add_argument("files", nargs="+", type=Path)
     sub.add_parser("labels").add_argument("--sets", nargs="+", choices=[*SETS, "fresh"], default=[*SETS, "fresh"])
+    sub.add_parser("versions")
     args = ap.parse_args()
+    if args.mode == "versions":
+        by_version()
+        return
     if args.mode == "labels":
         by_label(args.sets)
         return

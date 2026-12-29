@@ -44,6 +44,7 @@ class HybridStage1Retriever:
         cache_path: str | Path = DEFAULT_CACHE,
         synonyms_path: str | Path | None = DEFAULT_SYNONYMS,
         device: str | None = None,
+        synonyms: dict[str, list[str]] | None = None,  # used instead of synonyms_path
     ) -> None:
         self.metabolites = (
             metabolites if metabolites is not None else load_recon3d(recon_path)
@@ -51,8 +52,8 @@ class HybridStage1Retriever:
         self.met_by_id = {m.base_id: m for m in self.metabolites}
         self.met_idx_map = {m.base_id: i for i, m in enumerate(self.metabolites)}
 
-        extra_syns = None
-        if synonyms_path and Path(synonyms_path).exists():
+        extra_syns = synonyms
+        if synonyms is None and synonyms_path and Path(synonyms_path).exists():
             with Path(synonyms_path).open("r", encoding="utf-8") as f:
                 extra_syns = json.load(f)
 

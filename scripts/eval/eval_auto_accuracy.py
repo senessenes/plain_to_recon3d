@@ -47,7 +47,7 @@ def main() -> None:
     ap.add_argument("--regimes", nargs="+", choices=["on", "holdout"], default=["on", "holdout"])
     ap.add_argument("--dictionary", choices=["v1", "v2", "v3"], default="v3")
     args = ap.parse_args()
-    rec = Reconciler(curation=False)
+    rec = Reconciler(curation=False, recon="bigg", synonyms_path=SYNONYMS_V3)  # v4 only adds codes and Recon3D names, which cannot be held out
     syns = load_synonyms({"v1": DEFAULT_SYNONYMS, "v2": SYNONYMS_V2, "v3": SYNONYMS_V3}[args.dictionary])
     model_score = rec.score
     sets = {k: load(p) for k, p in SETS.items() if k in args.sets}

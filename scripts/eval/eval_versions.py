@@ -28,6 +28,8 @@ from scripts.eval.score_real import SETS, load
 EXT = ROOT / "data" / "external"
 DICTS = {"v1": ROOT / "data" / "recon3d_chebi_synonyms.json", "v2": ROOT / "data" / "recon3d_synonyms_v2.json",
          "v3": ROOT / "data" / "recon3d_synonyms_v3.json",
+         "v4": ROOT / "data" / "recon3d_synonyms_v4.json",
+         "v5": ROOT / "data" / "recon3d_synonyms_v5.json",  # with the compounds of Recon3D 3.01
          "v3_claude": ROOT / "data" / "recon3d_synonyms_v3.json",  # v3 with --claude-names
          "v2_no_vmh": EXT / "synonyms_v2_no_vmh.json"}  # made by run: metapd and nutrition were labelled by VMH's own lab
 REAL = {"set1": "test", "holdout": "holdout", "fresh": "fresh"}  # MetaboLights sets -> data/real_<part>[_v2].csv
@@ -45,6 +47,19 @@ def rows_of(name: str) -> list[dict]:
     return rows
 
 
+def remember(rec) -> None:
+    """Both modes judge the same model output."""
+    score, cache = rec.score, {}
+
+    def cached(names: list[str]):
+        missing = list(dict.fromkeys(n for n in names if n not in cache))
+        if missing:
+            cache.update(zip(missing, zip(*score(missing))))
+        return [cache[n][0] for n in names], [cache[n][1] for n in names]
+
+    rec.score = cached
+
+
 def run(tags: list[str], sets: list[str]) -> None:
     from reconcile import Reconciler
 
@@ -54,16 +69,10 @@ def run(tags: list[str], sets: list[str]) -> None:
         DICTS["v2_no_vmh"].write_text(json.dumps(
             {b: kept for b, ns in names.items() if (kept := [n for n in ns if source.get(b, {}).get(n) != "vmh"])}), encoding="utf-8")
     for tag in tags:
-        rec = Reconciler(curation=False, synonyms_path=DICTS[tag], claude_names=tag.endswith("_claude"))
-        score, cache = rec.score, {}
-
-        def cached(names: list[str]):  # both modes judge the same model output
-            missing = list(dict.fromkeys(n for n in names if n not in cache))
-            if missing:
-                cache.update(zip(missing, zip(*score(missing))))
-            return [cache[n][0] for n in names], [cache[n][1] for n in names]
-
-        rec.score = cached
+        rec = Reconciler(curation=False, synonyms_path=DICTS[tag], claude_names=tag.endswith("_claude"), recon="3.01" if tag == "v5" else "bigg")
+        remember(rec)
+        if rec.bigg:
+            remember(rec.bigg)
         for name in sets:
             rows = rows_of(name)
             names = [r["query"] for r in rows]
@@ -129,7 +138,7 @@ def report() -> None:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["run", "report"])
-    ap.add_argument("--dict", nargs="+", choices=list(DICTS), default=["v1", "v2", "v3"])
+    ap.add_argument("--dict", nargs="+", choices=list(DICTS), default=["v1", "v2", "v3", "v4"])
     ap.add_argument("--sets", nargs="+", choices=ALL_SETS, default=list(ALL_SETS))
     a = ap.parse_args()
     run(a.dict, a.sets) if a.cmd == "run" else report()

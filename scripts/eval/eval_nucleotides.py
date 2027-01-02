@@ -34,7 +34,7 @@ def main() -> None:
     ap.add_argument("--no-query-rules", action="store_true")
     args = ap.parse_args()
 
-    rec = Reconciler(use_chebi=False, query_rules=not args.no_query_rules)
+    rec = Reconciler(use_chebi=False, recon="bigg", query_rules=not args.no_query_rules)
     nuc = {m.base_id for m in rec.metabolites if NUCLEOTIDE_ABBREV_RE.match(m.clean_name.replace(" ", ""))}
     chebi = json.loads((ROOT / "data" / "recon3d_chebi_synonyms.json").read_text(encoding="utf-8"))
     owners: dict[str, set[str]] = defaultdict(set)

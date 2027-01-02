@@ -1,7 +1,7 @@
 """Corrected end-to-end evaluation protocol (Stage 1 -> Stage 2 -> Stage 3).
 
 Fixes the problems of eval_stage3_e2e.py (which is kept unchanged for reproducing the
-historical README numbers):
+historical numbers of results/deney_raporu.md):
 
   1. DEV / TEST separation: every choice (tau, method) is made on DEV only; TEST is
      reported once, at the DEV-selected setting.

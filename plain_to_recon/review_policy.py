@@ -9,8 +9,8 @@ A proposed match is
 
 The model's probability alone is not enough for AUTO: it is high for near-identical names of
 different compounds. T_AUTO and SIBLING_P were chosen on the first MetaboLights set
-(threshold_curve.py, README 5g); the effect of the name check is measured by
-scripts/eval/eval_auto_accuracy.py (README 5i).
+(threshold_curve.py, results/deney_raporu.md 5g); the effect of the name check is measured by
+scripts/eval/eval_auto_accuracy.py (results/deney_raporu.md 5i).
 """
 
 from __future__ import annotations
@@ -31,6 +31,9 @@ REASON_CONFLICT = "name_of_another_compound"
 REASON_AMBIGUOUS = "name_shared_with"
 REASON_RELATED = "related_dictionary_name"  # ChEBI connects the names only loosely (stereo form, wider name)
 REASON_TYPO = "possible_typo"  # one letter away from a dictionary name: "Olic acid" -> oleate / folate
+REASON_CODE = "code_also_a_name"  # "nac" is the code of nicotinate and an abbreviation of N-acetylcysteine
+REASON_LISTED = "one_of_the_listed_isomers"  # "sphingomyelin (d18:1/14:0, d16:1/16:0)" -> the record of d18:1/14:0
+REASON_CLASS = "only_lipid_class_in_recon"  # "ceramide (d18:1/20:0)" -> "Ceramide": the fatty acids are not in Recon3D
 REASON_ISOMER = "isomer_not_stated_in_recon"  # "cis-vaccenic acid" -> "Vaccenic acid"
 
 
@@ -49,12 +52,14 @@ def review_reasons(
     top_k: int = 3,
     evidence: str | None = None,
     sharers: list[str] | None = None,
+    only_class: bool = False,
 ) -> list[str]:
     """Why a proposed match should be checked by a curator ([] means AUTO).
 
     evidence: verdict of NameEvidence.check for the chosen metabolite; None skips the name check.
+    only_class: result of NameEvidence.only_class.
     """
-    reasons: list[str] = []
+    reasons: list[str] = [f"{REASON_CLASS}:{chosen}"] if only_class else []
     if probability < t_auto:
         reasons.append(REASON_LOW_CONFIDENCE)
     if evidence == "none":
@@ -82,13 +87,16 @@ def accept_without_review(reasons: list[str], probability: float, t_model: float
 
     Decided by what the reasons say about the name, not by the probability alone:
       the name belongs to another compound            -> no match, however sure the model is
+      the name states the fatty acids, the record is
+      the whole lipid class                           -> no match, however sure the model is
+      one of the isomers in the name has a record     -> match
       no dictionary knows the name                    -> match if P >= t_model
       one letter away from a dictionary name          -> the same, and only if there is one such name
       a dictionary connects the name only loosely     -> match if P >= tau
       everything else (the name fits this metabolite, but also another one, or the model is unsure) -> match
     Measured per reason in scripts/eval/eval_versions.py (yenilikler.md)."""
     kinds = {r.split(":")[0]: r for r in reasons}
-    if REASON_CONFLICT in kinds:
+    if REASON_CONFLICT in kinds or REASON_CLASS in kinds:
         return False
     if REASON_TYPO in kinds:
         return "," not in kinds[REASON_TYPO] and probability >= t_model

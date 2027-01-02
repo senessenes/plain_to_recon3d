@@ -45,6 +45,7 @@ class HybridStage1Retriever:
         synonyms_path: str | Path | None = DEFAULT_SYNONYMS,
         device: str | None = None,
         synonyms: dict[str, list[str]] | None = None,  # used instead of synonyms_path
+        encoder: SapBERTRetriever | None = None,  # shares its loaded model
     ) -> None:
         self.metabolites = (
             metabolites if metabolites is not None else load_recon3d(recon_path)
@@ -63,6 +64,7 @@ class HybridStage1Retriever:
             model_name=model_name,
             cache_path=cache_path,
             device=device,
+            encoder=encoder,
         )
 
     def retrieve_batch(

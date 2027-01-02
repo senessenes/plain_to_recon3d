@@ -42,15 +42,20 @@ class SapBERTRetriever:
         model_name: str = DEFAULT_MODEL,
         cache_path: str | Path | None = None,
         device: str | None = None,
+        encoder: SapBERTRetriever | None = None,
     ) -> None:
+        """encoder: a retriever whose loaded model is used instead of loading it again."""
         self.metabolites = metabolites
         self.model_name = model_name
         self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
 
         revision = {"revision": SAPBERT_REVISION} if model_name == SAPBERT_HUB else {}
-        self.tokenizer = AutoTokenizer.from_pretrained(model_name, **revision)
-        self.model = AutoModel.from_pretrained(model_name, **revision).to(self.device)
-        self.model.eval()
+        if encoder:
+            self.tokenizer, self.model = encoder.tokenizer, encoder.model
+        else:
+            self.tokenizer = AutoTokenizer.from_pretrained(model_name, **revision)
+            self.model = AutoModel.from_pretrained(model_name, **revision).to(self.device)
+            self.model.eval()
 
         texts = [m.clean_name or m.name for m in metabolites]
         # The cache is valid only for exactly these texts and this model: a row-count check

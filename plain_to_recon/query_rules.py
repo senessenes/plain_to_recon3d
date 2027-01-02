@@ -12,7 +12,7 @@
    Recon3D metabolite are candidates (BiGG ids ...__L / ...__D), the biological default form
    (D for sugars and sugar acids/alcohols, otherwise L) receives the probability of both.
 
-The rules were written after looking at errors on the MetaboLights set (README 5c/5d), so gains
+The rules were written after looking at errors on the MetaboLights set (results/deney_raporu.md 5c/5d), so gains
 measured on that set are optimistic.
 """
 

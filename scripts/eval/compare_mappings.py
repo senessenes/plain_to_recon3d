@@ -98,7 +98,7 @@ def main() -> None:
     sub.add_parser("labels").add_argument("--sets", nargs="+", choices=[*SETS, "fresh"], default=[*SETS, "fresh"])
     args = ap.parse_args()
     maps = load_mappings({m.base_id for m in load_recon3d(ROOT / "data" / "Recon3D.json")})
-    rec = Reconciler(curation=False)
+    rec = Reconciler(curation=False, recon="bigg")
     if args.mode == "names":
         by_name(args.file, rec, maps)
     else:

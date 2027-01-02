@@ -42,7 +42,7 @@ def load(path: Path) -> list[dict]:
 
 
 def main() -> None:
-    rec = Reconciler()
+    rec = Reconciler(recon="bigg")
     chebi = json.loads((ROOT / "data" / "recon3d_chebi_synonyms.json").read_text(encoding="utf-8"))
     for set_name, path in SETS.items():
         rows = load(path)

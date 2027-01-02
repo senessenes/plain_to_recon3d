@@ -21,13 +21,13 @@ Library:
 Status, by default: every name is MATCHED or UNMATCHED. review_reasons is still filled, so MATCHED rows
 without a reason are the confirmed ones (AUTO below) and the others are the model's best guess.
 
-Status with --review / match(..., review=True) (review_policy.py + name_evidence.py, README 5g and 5i):
+Status with --review / match(..., review=True) (review_policy.py + name_evidence.py, results/deney_raporu.md 5g and 5i):
   AUTO       the written name is a known name of the proposed metabolite, and either no other
              metabolite has it or P >= 0.60 with no reason for review: accept
   REVIEW     a proposed match a curator should check; review_reasons says why
              (low_confidence, name_not_in_dictionary, name_of_another_compound,
              name_shared_with:<ids>, isomer_not_stated_in_recon, same_formula_alternative:<ids>, several_names_in_query,
-             related_dictionary_name, possible_typo:<ids>)
+             related_dictionary_name, possible_typo:<ids>, one_of_the_listed_isomers, only_lipid_class_in_recon:<id>)
   UNMATCHED  no candidate reaches tau (0.25): most likely not in Recon3D
 The default mode makes AUTO a MATCHED and settles a REVIEW by its reason (review_policy.accept_without_review).
 source: model, dictionary (an exact name decided against or without the model) or curated.
@@ -52,15 +52,15 @@ from pathlib import Path
 
 import numpy as np
 
-from plain_to_recon.recon_loader import load_recon3d
-from plain_to_recon.stage1_hybrid import DEFAULT_RECON, DEFAULT_SYNONYMS, HybridStage1Retriever
+from plain_to_recon.recon_loader import RECON_VERSIONS, load_recon_version
+from plain_to_recon.stage1_hybrid import DEFAULT_CACHE, DEFAULT_SYNONYMS, HybridStage1Retriever
 from plain_to_recon.curation import NONE, CurationStore, import_decisions
 from plain_to_recon.input_filter import repair_symbols
 from plain_to_recon.hub import ensure_ce_model
-from plain_to_recon.name_evidence import CHEBI_NAMES, CONFLICT, NO_EVIDENCE, NameEvidence, load_synonyms
+from plain_to_recon.name_evidence import AMBIGUOUS, CHEBI_NAMES, CONFLICT, NO_EVIDENCE, NameEvidence, load_synonyms, split_recon_entries
 from plain_to_recon.query_rules import apply_stereo_default, clean_query, split_candidate_list
 from plain_to_recon.review_policy import (
-    REASON_CANDIDATE_LIST, REASON_LIST_HITS, REASON_RELATED, REASON_TYPO, T_AUTO, T_MODEL, accept_without_review,
+    REASON_AMBIGUOUS, REASON_CANDIDATE_LIST, REASON_CODE, REASON_LIST_HITS, REASON_LISTED, REASON_NO_EVIDENCE, REASON_RELATED, REASON_TYPO, T_AUTO, T_MODEL, accept_without_review,
     heavy_formula, review_reasons,
 )
 from plain_to_recon.stage2 import FEATURE_NAMES, FEATURE_VERSION, CEScorer, query_slices, run_pipeline
@@ -70,6 +70,11 @@ ROOT = Path(__file__).parent
 DEFAULT_CALIBRATOR = ROOT / "models" / "calibrator_ce_listwise_v2.json"
 SYNONYMS_V2 = ROOT / "data" / "recon3d_synonyms_v2.json"  # ChEBI + VMH, HMDB, LIPID MAPS, SwissLipids, RefMet
 SYNONYMS_V3 = ROOT / "data" / "recon3d_synonyms_v3.json"  # v2 + rule-made and VMH-linked names for metabolites v2 lacks
+SYNONYMS_V4 = ROOT / "data" / "recon3d_synonyms_v4.json"  # v3 + the Recon3D code and name of all 2,797 metabolites
+SYNONYMS_V5 = ROOT / "data" / "recon3d_synonyms_v5.json"  # v4 + the compounds that only Recon3D 3.01 has
+# Recon3D version -> its dictionary and its vectors
+T_301 = 0.90  # least probability for a compound that only 3.01 has, if no dictionary knows the name (without --review)
+VERSION_FILES = {"bigg": (SYNONYMS_V4, DEFAULT_CACHE), "3.01": (SYNONYMS_V5, ROOT / "data" / "recon3d_301_sapbert_fp16.npz")}
 CLAUDE_NAMES = ROOT / "data" / "recon3d_names_claude.json"  # written by Claude, not checked by an expert; off by default
 
 
@@ -112,11 +117,17 @@ class Reconciler:
         query_rules: bool = True,
         curation: str | Path | None | bool = True,
         name_check: bool = True,
-        synonyms_path: str | Path = SYNONYMS_V3,
+        synonyms_path: str | Path | None = None,
         claude_names: bool = False,
+        recon: str = "3.01",
+        share: Reconciler | None = None,
     ) -> None:
         """curation: True = default store (curation/decisions.tsv), a path, or False/None = ignore decisions.
         name_check: require the name itself to confirm a match before AUTO (name_evidence.py).
+        recon: "3.01" (default) = all compounds of Recon3D 3.01; "bigg" = only those of the BiGG version.
+        With 3.01 each name is first decided among the BiGG compounds, exactly as with "bigg"; see _with_301.
+        share: a Reconciler whose loaded models are used (internal).
+        synonyms_path: another dictionary than the one of that version.
         claude_names: add the names that Claude wrote by hand (recon3d_names_claude.json) to the dictionary."""
         self.query_rules = query_rules
         if curation is True:
@@ -138,11 +149,13 @@ class Reconciler:
             )
         self.tau: dict[str, float] = self.meta["tau"]
 
-        self.metabolites = load_recon3d(DEFAULT_RECON)
+        self.metabolites = load_recon_version(recon)
+        self.only_301 = {m.base_id for m in self.metabolites} - {m.base_id for m in load_recon_version("bigg")}
         self.met_by_id = {m.base_id: m for m in self.metabolites}
         self._names = {m.base_id: m.name for m in self.metabolites}
         self._heavy = {m.base_id: heavy_formula(m.formula) for m in self.metabolites}
-        synonyms = load_synonyms(synonyms_path, CLAUDE_NAMES if claude_names else None) if use_chebi else None
+        synonyms = load_synonyms(synonyms_path or VERSION_FILES[recon][0], CLAUDE_NAMES if claude_names else None) if use_chebi else None
+        self.codes, self.recon_names, synonyms = split_recon_entries(synonyms or {}, self.metabolites)
         self.evidence: NameEvidence | None = None
         if name_check:
             self.evidence = NameEvidence(
@@ -154,9 +167,15 @@ class Reconciler:
             metabolites=self.metabolites,
             synonyms_path=None,
             synonyms=synonyms,
+            cache_path=VERSION_FILES[recon][1],
             device=device,
+            encoder=share.retriever.dense if share else None,
         )
-        self.scorer = CEScorer(ensure_ce_model(model_dir), device=device)
+        self.scorer = share.scorer if share else CEScorer(ensure_ce_model(model_dir), device=device)
+        self.bigg: Reconciler | None = None
+        if recon != "bigg":
+            self.bigg = Reconciler(calibrator_path, model_dir, use_chebi, device, query_rules, False, name_check,
+                                   synonyms_path, claude_names, "bigg", share=self)
 
     def score(self, names: list[str]) -> tuple[list[list[tuple[str, float]]], np.ndarray]:
         """Calibrated candidate lists [(base_id, P)] (best first) and P(none) per name."""
@@ -198,12 +217,34 @@ class Reconciler:
         review=True: AUTO, REVIEW or UNMATCHED."""
         if method not in ("greedy", "hungarian"):
             raise ValueError("method must be 'greedy' or 'hungarian'")
+        args = (names, method, tau, top_n, t_auto, review, t_model)
+        found = self._match(*args)
+        return [self._with_301(r, b) for r, b in zip(found, self.bigg._match(*args))] if self.bigg else found
+
+    def _with_301(self, r: MatchResult, b: MatchResult) -> MatchResult:
+        """r: decided among all compounds of 3.01, b: among those of the BiGG version. A compound that only 3.01 has
+        is the answer if the name confirms it and is not as well a confirmed name of b (its exact name always wins),
+        or if b has no answer; a name that no dictionary knows needs P >= T_301 then. In all other cases b stands: the added candidates must not change a known match."""
+        if r.source == "curated":
+            return r
+        if r.base_id not in self.only_301:
+            return b
+        exact = r.source == "dictionary" or not self.evidence or self.evidence.lookup(r.query) == r.base_id
+        # That a cell lists several names says nothing about how sure the best of them is
+        r_why, b_why = ([k for x in m.review_reasons if (k := x.split(":")[0]) not in (REASON_CANDIDATE_LIST, REASON_LIST_HITS)] for m in (r, b))
+        if b.base_id is None:
+            guess = REASON_NO_EVIDENCE in r_why or REASON_TYPO in r_why
+            return b if guess and r.status == "MATCHED" and r.probability < T_301 else r
+        return r if not r_why and (exact or b_why) else b
+
+    def _match(self, names, method, tau, top_n, t_auto, review, t_model) -> list[MatchResult]:
+        """match() among the compounds of this one list."""
         if not review:
             return self._match_without_review(names, method, tau, top_n, t_auto, t_model)
         tau = float(self.tau[method] if tau is None else tau)
 
         # Candidate-list cells ("A;B;C") are scored part by part; everything else as one name.
-        parts_of = [split_candidate_list(n) for n in names]
+        parts_of = [self._parts(n) for n in names]
         flat: list[str] = []
         spans: list[tuple[int, int]] = []
         for name, parts in zip(names, parts_of):
@@ -238,12 +279,26 @@ class Reconciler:
             bridged = by_name.bridge(name) if by_name and exact is None else None
             if bridged and bridged[1] == "exact":
                 exact = bridged[0]
+            written = " ".join(name.split()) if by_name else ""
+            code, recon_name = self.codes.get(written), self.recon_names.get(written)
             curated = self.curation.get(name) if self.curation and name else None
             if curated is not None:
                 source = "curated"
                 bid = None if curated == NONE else curated
                 p = dict(cl).get(bid, 0.0) if bid else 0.0
                 status = "AUTO" if bid else "UNMATCHED"
+            elif code or (recon_name and recon_name != bid):
+                # Written exactly as in Recon3D: the code, or a name the model did not give to its owner
+                target = code or recon_name
+                if target != bid or p < t_auto:
+                    source = "dictionary"
+                bid, p = target, dict(cl).get(target, 0.0)
+                if code:
+                    other = by_name.code_reads_as(code) if written == code else None
+                    reasons = [f"{REASON_CODE}:{other}"] if other else []
+                elif by_name.check(name, bid) == AMBIGUOUS:
+                    reasons = [f"{REASON_AMBIGUOUS}:{','.join(by_name.sharers(name, bid))}"]
+                status = "REVIEW" if reasons else "AUTO"
             elif exact is not None:
                 # The name is a known name of exactly one Recon3D metabolite: that settles it, even
                 # where the model is unsure or prefers a similar name. p stays the model's own estimate.
@@ -282,11 +337,11 @@ class Reconciler:
         """The same decisions as match(), with each REVIEW settled as MATCHED or UNMATCHED. An "A;B;C" cell
         gets the best match among its parts (a confirmed name before a model guess)."""
         tau = float(self.tau[method] if tau is None else tau)
-        lists = {i: parts for i, n in enumerate(names) if (parts := split_candidate_list(n))}
+        lists = {i: parts for i, n in enumerate(names) if (parts := self._parts(n))}
         # Parts are matched as names of their own; a decision stored for the whole cell still counts
         whole = {i: self.curation.get(names[i]) if self.curation else None for i in lists}
         flat = [n for i, n in enumerate(names) if i not in lists] + [p for i, ps in lists.items() for p in ps]
-        results = iter(self.match(flat, method, tau, top_n, t_auto, review=True))
+        results = iter(self._match(flat, method, tau, top_n, t_auto, True, t_model))
 
         def settle(r: MatchResult) -> MatchResult:
             confirmed = r.status == "AUTO"
@@ -315,8 +370,14 @@ class Reconciler:
         rest = iter(singles)
         return [out_lists[i] if i in lists else next(rest) for i in range(len(names))]
 
+    def _parts(self, name: str) -> list[str] | None:
+        """Names of an "A;B;C" cell; None for one name, also if Recon3D itself writes it with a ";"."""
+        return None if " ".join((name or "").split()) in self.recon_names else split_candidate_list(name)
+
     def _suggest(self, name: str, bridged: tuple[str, str] | None, cl: list[tuple[str, float]]) -> tuple[str, str] | None:
-        """(base id, review reason) for a related dictionary name or a one-letter typo."""
+        """(base id, review reason) for a listed isomer, a related dictionary name or a one-letter typo."""
+        if listed := self.evidence.listed_isomer(name):
+            return listed, REASON_LISTED
         if bridged:
             return bridged[0], REASON_RELATED
         near = self.evidence.spelling_candidates(name)
@@ -329,7 +390,8 @@ class Reconciler:
     def _reasons(self, name: str, bid: str, p: float, cl: list[tuple[str, float]], t_auto: float) -> list[str]:
         verdict = self.evidence.check(name, bid) if self.evidence else None
         sharers = self.evidence.sharers(name, bid) if verdict == "ambiguous" else None
-        return review_reasons(name, bid, p, cl, self._heavy, t_auto=t_auto, evidence=verdict, sharers=sharers)
+        only_class = bool(self.evidence) and self.evidence.only_class(name, bid)
+        return review_reasons(name, bid, p, cl, self._heavy, t_auto=t_auto, evidence=verdict, sharers=sharers, only_class=only_class)
 
     def _list_result(
         self,
@@ -397,16 +459,17 @@ def _read_names(path: Path, column: str | None) -> list[str]:
         return [line.strip() for line in f if line.strip()]
 
 
-def _rows(results: list[MatchResult], top_n: int) -> tuple[list[str], list[list[str]]]:
+def _rows(results: list[MatchResult], top_n: int, only_301: set[str] = frozenset()) -> tuple[list[str], list[list[str]]]:
     header = ["query", "status", "base_id", "recon_name", "probability", "p_none", "review_reasons", "source",
-              "decision", "note", "list_parts"]
+              "decision", "note", "list_parts", "recon3d_version"]
     for k in range(1, top_n + 1):
         header += [f"alt{k}_base_id", f"alt{k}_name", f"alt{k}_probability"]
     rows = []
     for r in results:
         row = [r.query, r.status, r.base_id or "", r.recon_name or "", f"{r.probability:.4f}", f"{r.p_none:.4f}",
                "; ".join(r.review_reasons), r.source, "", "",
-               " | ".join(f"{pm.part} -> {pm.base_id or '-'}" + (f" {pm.probability:.2f}" if pm.base_id else "") for pm in r.parts)]
+               " | ".join(f"{pm.part} -> {pm.base_id or '-'}" + (f" {pm.probability:.2f}" if pm.base_id else "") for pm in r.parts),
+               "" if not r.base_id else "3.01 only" if r.base_id in only_301 else "BiGG and 3.01"]
         for k in range(top_n):
             if k < len(r.alternatives):
                 a = r.alternatives[k]
@@ -432,9 +495,13 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--no-query-rules", action="store_true", help="Disable name cleaning (GC-MS derivatives, m/z-RT tags, peptides) and the stereo default")
     ap.add_argument("--device", choices=["cpu", "cuda"], help="Default: cuda if available")
     ap.add_argument("--t-auto", type=float, default=T_AUTO, help=f"AUTO threshold (default {T_AUTO}); below it a match goes to REVIEW (with --review)")
-    ap.add_argument("--dictionary", choices=["v1", "v2", "v3"], default="v3",
+    ap.add_argument("--dictionary", choices=["v1", "v2", "v3", "v4", "v5"],
                     help="Synonym dictionary: v1 = ChEBI only; v2 = v1 + VMH, HMDB, LIPID MAPS, SwissLipids, RefMet; "
-                         "v3 (default) = v2 + names for metabolites that v2 has no other name for")
+                         "v3 = v2 + names for metabolites that v2 has no other name for; "
+                         "v4 (default with --recon bigg) = v3 + the Recon3D code and name of every metabolite; "
+                         "v5 (default) = v4 + the compounds that only Recon3D 3.01 has")
+    ap.add_argument("--recon", choices=RECON_VERSIONS, default="3.01",
+                    help="3.01 (default): all compounds of Recon3D 3.01; bigg: only those of the BiGG version, for work with the BiGG model")
     ap.add_argument("--claude-names", action="store_true",
                     help="Also use the names that Claude wrote by hand (data/recon3d_names_claude.json; not checked by an expert)")
     mode = ap.add_mutually_exclusive_group()
@@ -454,7 +521,7 @@ def main(argv: list[str] | None = None) -> None:
 
     if args.import_decisions:
         store = CurationStore(args.curation) if args.curation else CurationStore()
-        valid = {m.base_id for m in load_recon3d(DEFAULT_RECON)}
+        valid = {m.base_id for m in load_recon_version(args.recon)}
         n, problems = import_decisions(Path(args.import_decisions), store, valid)
         for msg in problems:
             print(f"[reconcile] {msg}", file=sys.stderr)
@@ -473,7 +540,8 @@ def main(argv: list[str] | None = None) -> None:
 
     t0 = time.perf_counter()
     rec = Reconciler(args.calibrator, model_dir=args.model_dir, use_chebi=not args.no_chebi, device=args.device,
-                     synonyms_path={"v1": DEFAULT_SYNONYMS, "v2": SYNONYMS_V2, "v3": SYNONYMS_V3}[args.dictionary],
+                     synonyms_path={"v1": DEFAULT_SYNONYMS, "v2": SYNONYMS_V2, "v3": SYNONYMS_V3, "v4": SYNONYMS_V4, "v5": SYNONYMS_V5}.get(args.dictionary),
+                     recon=args.recon,
                      claude_names=args.claude_names,
                      query_rules=not args.no_query_rules,
                      name_check=not args.no_name_check,
@@ -483,7 +551,7 @@ def main(argv: list[str] | None = None) -> None:
                         review=args.review, t_model=args.t_model)
     t2 = time.perf_counter()
 
-    header, rows = _rows(results, args.top_n)
+    header, rows = _rows(results, args.top_n, rec.only_301)
     if args.output:
         out = Path(args.output)
         delim = "\t" if out.suffix.lower() == ".tsv" else ","

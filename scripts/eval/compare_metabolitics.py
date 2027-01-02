@@ -100,7 +100,7 @@ def by_name(path: Path, rec: Reconciler) -> None:
 
 
 def by_label(sets: list[str]) -> None:
-    rec = Reconciler(curation=False)
+    rec = Reconciler(curation=False, recon="bigg")
     report = []
     for s in sets:
         rows = [r for r in load(SETS.get(s, ROOT / "data" / "real_fresh.csv")) if r["label_status"] == "in_recon"]
@@ -125,7 +125,7 @@ def by_label(sets: list[str]) -> None:
     print(f"Saved -> {out.relative_to(ROOT)}")
 
 
-def by_version(tag: str = "v3") -> None:
+def by_version(tag: str = "v4") -> None:
     """Metabolitics on the names of eval_versions.py (run that first); both are judged by the same labels."""
     from scripts.eval.eval_versions import ALL_SETS, EXT, VIEWS, counts, read
 
@@ -163,7 +163,7 @@ def main() -> None:
     if args.mode == "labels":
         by_label(args.sets)
         return
-    rec = Reconciler(curation=False)
+    rec = Reconciler(curation=False, recon="bigg")
     for path in args.files:
         by_name(path, rec)
 

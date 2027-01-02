@@ -8,6 +8,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from plain_to_recon.chem_normalizer import OPAQUE_ID_RE
+from plain_to_recon.paths import ROOT
+
+DATA_DIR = ROOT / "data"
+RECON_VERSIONS = ("3.01", "bigg")
 
 
 # Trailing embedded organic formula like "C3H12N2", "C9H9O4" or "C62H88CoN13O14P" that does
@@ -77,6 +81,15 @@ def format_candidate_text(m: ReconMetabolite) -> str:
     ):
         return f"{name} ({bid})"
     return name
+
+
+def load_recon_version(version: str = "3.01") -> list[ReconMetabolite]:
+    """"bigg": Recon3D as in BiGG (2,797 compounds). "3.01": these, in the same order, and after them the compounds that
+    only Recon3D 3.01 has (scripts/data/build_recon301.py)."""
+    if version not in RECON_VERSIONS:
+        raise ValueError(f"Recon3D version must be one of {RECON_VERSIONS}")
+    mets = load_recon3d(DATA_DIR / "Recon3D.json")
+    return mets + load_recon3d(DATA_DIR / "recon3d_301_extra.json") if version == "3.01" else mets
 
 
 def load_recon3d(json_path: str | Path) -> list[ReconMetabolite]:

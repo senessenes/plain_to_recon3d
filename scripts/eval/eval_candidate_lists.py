@@ -41,7 +41,7 @@ def main() -> None:
     rows = inr + out
     names = [r["query"] for r in rows]
 
-    rec = Reconciler(curation=False)
+    rec = Reconciler(curation=False, recon="bigg")
     tau = rec.tau["greedy"]
     t0 = time.perf_counter()
     whole, _ = rec.score(names)  # before: the cell scored as one name

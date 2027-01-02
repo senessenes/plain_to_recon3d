@@ -1,6 +1,6 @@
 """Build the corrected evaluation splits from test_1000.csv.
 
-Why this exists (see README, section "Düzeltilmiş Değerlendirme Protokolü"):
+Why this exists (see results/deney_raporu.md, section "Düzeltilmiş Değerlendirme Protokolü"):
   * test_1000.csv was used both for tuning (T2 penalty, slot layout, interleave ratio,
     K, fusion weights, tau) and for reporting. From now on it is split into a DEV part
     (all tuning / threshold selection happens here) and a locked TEST part.

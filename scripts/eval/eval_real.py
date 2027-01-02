@@ -197,7 +197,7 @@ def main() -> None:
     rows = in_rows + out_rows[: args.n_out]
     print(f"{len(in_rows)} in-Recon3D names + {min(args.n_out, len(out_rows))}/{len(out_rows)} sampled id_not_in_recon names")
 
-    rec = Reconciler(args.calibrator, query_rules=not args.no_query_rules)
+    rec = Reconciler(args.calibrator, recon="bigg", query_rules=not args.no_query_rules)
     chebi = json.loads(CHEBI_JSON.read_text(encoding="utf-8"))
     banned = {normalize_text(r["query"]) for r in rows}
     holdout = {}

@@ -86,7 +86,7 @@ def test_check(calibrator: Path, tau: dict, test: list[dict], device: str, query
 
     print(f"\nTEST check through reconcile.Reconciler (locked split, query rules {'on' if query_rules else 'off'}):")
     for use_chebi in (True, False):
-        rec = Reconciler(calibrator, use_chebi=use_chebi, device=device, query_rules=query_rules,
+        rec = Reconciler(calibrator, recon="bigg", use_chebi=use_chebi, device=device, query_rules=query_rules,
                          synonyms_path=DEFAULT_SYNONYMS)  # the saved calibrator was fitted with dictionary v1
         lists, _ = rec.score([r["query"] for r in test])
         rep = top1_report(test, lists)

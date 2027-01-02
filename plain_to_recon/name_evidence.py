@@ -26,6 +26,7 @@ import json
 import re
 import unicodedata
 from collections import defaultdict
+from functools import lru_cache
 from pathlib import Path
 
 from plain_to_recon.nomenclature import builtin_synonyms
@@ -71,6 +72,12 @@ _CHAIN_LENGTH_RE = re.compile(r"^C?\d+(?::\d+)?(?:[\s-]?(?:n-?\d+|DC|OH))?$", re
 _HARMLESS_NOTE_RE = re.compile(r"^(?:vitamin\s+[a-z]\d*|(?:hydrate|anhydrous))$", re.I)
 _OPPOSITE = {"d": "l", "l": "d", "r": "s", "s": "r", "e": "z", "z": "e", "cis": "trans", "trans": "cis", "+": "-", "-": "+"}
 _LIPID_SHORTHAND_RE = re.compile(r"[a-z]{0,6}[\s(-]*[cdtmop]?-?\d+:\d", re.I)  # "C24:0", "SM(d18:1/16:0)", "CE 18:1"
+# A name that says which fatty acids the lipid has: "ceramide (d18:1/20:0)", "1-oleoyl-..."
+_CHAIN_RE = re.compile(
+    r"\d+:\d|(?:laur|myrist|palmit|stear|ole|linol|linole|linolen|arachid|arachidon|behen|lignocer|nervon"
+    r"|(?:do|tetra|penta|hexa|hepta|octa|nona)dec|[ei]*icos|(?:hen|do|tri|tetra|penta|hexa)cos)[a-z]*yl(?![a-z]*ate\b)", re.I)
+# "sphingomyelin (d18:1/14:0, d16:1/16:0)*": the measurement cannot tell these isomers apart
+_ISOMERS_RE = re.compile(r"^(?P<head>[^()]+?)\s*\((?P<parts>[^()]*\d+:\d[^()]*,[^()]*\d+:\d[^()]*)\)\s*(?:\[\d+\])?\s*\*?$")
 _BOTH_FORMS_NATURAL_RE = re.compile(r"(?:ose|itol|ulose)$")
 
 
@@ -144,6 +151,34 @@ def _is_abbreviation(note: str, main: str) -> bool:
     return all(c in it for c in note.lower())
 
 
+@lru_cache(maxsize=1)  # the two candidate lists of Reconciler read the same file
+def _read_chebi(path: Path | None, ignore: frozenset[str]) -> tuple[dict, dict, dict, dict]:
+    """(name key -> compounds, compound -> names, compound -> systematic names, acid key -> compounds)"""
+    keys: dict[str, set[str]] = defaultdict(set)
+    names: dict[str, list[str]] = defaultdict(list)
+    systematic: dict[str, list[str]] = defaultdict(list)
+    acids: dict[str, set[str]] = defaultdict(set)
+    if path is not None and path.exists():
+        with gzip.open(path, "rt", encoding="utf-8", errors="replace") as f:
+            next(f, None)
+            for line in f:
+                p = line.rstrip("\n").split("\t")
+                if len(p) < 8 or (p[6] and p[6].lower() != "en"):
+                    continue
+                n = p[7] or p[2]
+                if len(n) > MAX_NAME:
+                    continue
+                k = name_key(n)
+                if k and k not in ignore:
+                    keys[k].add(p[1])
+                    names[p[1]].append(n)
+                    if p[3] == "IUPAC NAME":
+                        systematic[p[1]].append(n)
+                    if "ic acid" in n.lower():
+                        acids[acid_key(n) or ""].add(p[1])
+    return keys, names, systematic, acids
+
+
 class NameEvidence:
     def __init__(
         self,
@@ -201,29 +236,7 @@ class NameEvidence:
     # ------------------------------------------------------------------ full ChEBI dictionary
     def _chebi_ids(self, key: str) -> set[str]:
         if self._chebi is None:
-            self._chebi = defaultdict(set)
-            names: dict[str, list[str]] = defaultdict(list)
-            systematic: dict[str, list[str]] = defaultdict(list)
-            acids: dict[str, set[str]] = defaultdict(set)
-            if self._chebi_path is not None and self._chebi_path.exists():
-                with gzip.open(self._chebi_path, "rt", encoding="utf-8", errors="replace") as f:
-                    next(f, None)
-                    for line in f:
-                        p = line.rstrip("\n").split("\t")
-                        if len(p) < 8 or (p[6] and p[6].lower() != "en"):
-                            continue
-                        n = p[7] or p[2]
-                        if len(n) > MAX_NAME:
-                            continue
-                        k = name_key(n)
-                        if k and k not in self._ignore:
-                            self._chebi[k].add(p[1])
-                            names[p[1]].append(n)
-                            if p[3] == "IUPAC NAME":
-                                systematic[p[1]].append(n)
-                            if "ic acid" in n.lower():
-                                acids[acid_key(n) or ""].add(p[1])
-            self._chebi_names, self._chebi_systematic, self._chebi_acids = names, systematic, acids
+            self._chebi, self._chebi_names, self._chebi_systematic, self._chebi_acids = _read_chebi(self._chebi_path, frozenset(self._ignore))
         return self._chebi.get(key, set())
 
     def _acid_clash(self, query: str, base_id: str) -> bool:
@@ -350,6 +363,16 @@ class NameEvidence:
         v_note = self._check_plain(note, base_id)
         return v_main if v_note in SUPPORTED else (CONFLICT if v_note == CONFLICT else NO_EVIDENCE)
 
+    def code_reads_as(self, code: str) -> str | None:
+        """What else a Recon3D code may mean when it is read as a name: ids of other metabolites ("nac"), or
+        "ChEBI" if it is a name of a compound that is not linked to this metabolite ("dopa" for dopamine)."""
+        key = name_key(code)
+        own = self._own.get(key, set())
+        hits = own if code in own else self._any.get(key, set())  # "iodine" is also the Recon3D name of iodine
+        if hits - {code}:
+            return ",".join(sorted(hits - {code}))
+        return "ChEBI" if not hits and self._chebi_ids(key) - self._chebi_of[code] else None
+
     def lookup(self, query: str) -> str | None:
         """The one metabolite this exact name belongs to, if the dictionaries leave no doubt."""
         q = self._reorder(clean_query(query))
@@ -361,6 +384,21 @@ class NameEvidence:
             return None
         base_id = next(iter(hits))
         return None if self._acid_clash(q, base_id) else base_id
+
+    def only_class(self, query: str, base_id: str) -> bool:
+        """True if the name states the fatty acids and the metabolite is the record of the whole lipid class, as
+        "ceramide (d18:1/20:0)" and "Ceramide". A dictionary that lists this very name for the record outranks this."""
+        return (base_id in self._pool and bool(_CHAIN_RE.search(query)) and not _CHAIN_RE.search(self._names[base_id])
+                and self.check(query, base_id) not in SUPPORTED)
+
+    def listed_isomer(self, query: str) -> str | None:
+        """The one metabolite that is named among the isomers in "sphingomyelin (d18:1/14:0, d16:1/16:0)*"."""
+        m = _ISOMERS_RE.match(clean_query(query))
+        if not m:
+            return None
+        parts = [re.sub(r"\s*\[\d+\]", "", p).strip() for p in m["parts"].split(",")]
+        hits = {b for p in parts if (b := self.lookup(f"{m['head']} ({p})"))} - self._pool
+        return next(iter(hits)) if len(hits) == 1 else None
 
     def bridge(self, query: str) -> tuple[str, str] | None:
         """(base id, exact | stereo): the one metabolite reached through another ChEBI name of the compound.
@@ -420,6 +458,28 @@ class NameEvidence:
                     near.add(head + tail[1] + tail[0] + tail[2:])
         found = {b: k for k in sorted(near) if len(k) >= MIN_LOOKUP_KEY for b in self._any.get(k, ())}
         return {b: next((n for n in self._linked[b] if name_key(n) == k), self._names[b]) for b, k in found.items()}
+
+
+def split_recon_entries(
+    synonyms: dict[str, list[str]], metabolites: list[ReconMetabolite]
+) -> tuple[dict[str, str], dict[str, str], dict[str, list[str]]]:
+    """(codes, Recon3D names, other names) of a dictionary whose entries start with code and Recon3D name (v4).
+
+    codes: {"glc__D" or, as in Recon3D.json, "glc__D_c": base id}, to be compared exactly as written. Recon3D names:
+    {name: base id}, without the names that Recon3D gives to several metabolites. Both are empty for v1-v3."""
+    codes: dict[str, str] = {}
+    owners: dict[str, set[str]] = defaultdict(set)
+    other = dict(synonyms)
+    for m in metabolites:
+        names = synonyms.get(m.base_id, [])
+        if names[:2] != [m.base_id, m.name]:
+            continue
+        other[m.base_id] = names[2:]
+        owners[" ".join(m.name.split())].add(m.base_id)
+        for c in m.compartments:
+            codes.setdefault(f"{m.base_id}_{c}", m.base_id)
+    codes.update({b: b for bs in owners.values() for b in bs})  # a code itself outranks code + compartment
+    return codes, {n: next(iter(bs)) for n, bs in owners.items() if len(bs) == 1}, other
 
 
 def load_synonyms(*paths: str | Path | None) -> dict[str, list[str]]:

@@ -1,0 +1,77 @@
+id_301,name_301,formula_301,id_used,name_used,formula_used,why
+3hppa,3-Hydroxyphenylpropionic Acid (3-Hppa),C9H9O3,3hpppn,3-(3-hydroxy-phenyl)propionate,C9H9O3,same MetaNetX compound
+C04308,Phosphatidyl-N-Dimethylethanolamine,C9H15NO8PR2,M02758,Phosphatidyl-N-Dimethylethanolamine,C9H15NO8PR2,same name
+C08276,3-(Methylthio)Propionate,C4H7O2S,3mtp,3 Methylthiopropionate C4H7O2S,C4H8OS,read
+CE0469,Gama-L-Glutamyl-L-Alanine,C8H13N2O5,gluala,5 L Glutamyl L alanine C8H13N2O5,C8H13N2O5,read
+CE0784,Cis-Myrist-7-Enoyl Coenzyme A,C35H56N7O17P3S,HC10784,Cis-Myrist-7-Enoyl Coenzyme A,C35H56O17P3SN7,same name
+CE2414,"(3S,7R,11R)-Phytanate",C20H39O2,phyt,Phytanic acid,C20H39O2,same MetaNetX compound
+CE2516,"(8Z,11Z,14Z)-Eicosatrienoic Acid",C20H33O2,dlnlcg,Dihomo-gamma-linolenic acid (n-6),C20H33O2,listed name
+CE2725,"9,10-Epoxy-12Z-Octadecenoic Acid",C18H31O3,C14825,9(10)-EpOME,C18H31O3,listed name
+CE2754,"3,3,5 - Triiodothyronine",C15H12I3NO4,HC02187,Reverse-triiodthyronine,C15H12I3NO4,listed name
+CE2949,Oxoxanthurenate,C10H5NO4,C02470,Xanthurenic acid,C10H6NO4,listed name
+CE2954,4-Oxo-All-Trans-Retinoate,C20H25O3,oretn,4-oxo-retonoic acid,C20H27O3,same MetaNetX compound
+CE2956,4-Hydroxy-All-Trans-Retinoate,C20H27O3,hretn,4 hydroxy retinoic acid,C20H27O3,listed name
+CE4805,"4(R),8-Dimethyl-Nonanoyl Coenzyme A",C32H52N7O17P3S,dmnoncoa,"4,8 dimethylnonanoyl-CoA",C32H54N7O17P3S,listed name
+CE4824,"Tetracosa-9,12,15,18,21-All-Cis-Pentaenoyl Coenzyme A",C45H68N7O17P3S,tetpent3coa,"Tetracosapentaenoyl coenzyme A, n-3",C45H68N7O17P3S,same MetaNetX compound
+CE4827,"Docosa-4,7,10,13,16,19-All-Cis-Hexaenoyl Coenzyme A",C43H62N7O17P3S,c226coa,Cervonyl coenzyme A,C43H62N7O17P3S,same MetaNetX compound
+CE4837,"Tetracosa-9,12,15,18-All-Cis-Tetraenoyl Coenzyme A",C45H70N7O17P3S,tettet6coa,Tetracosatetraenoyl coenzyme A,C45H70N7O17P3S,same MetaNetX compound
+CE5122,3(S)-Phytanoyl Coenzyme A,C41H70N7O17P3S,phytcoa,Phytanoyl-CoA(4-),C41H70N7O17P3S,same MetaNetX compound
+CE5123,3(S)-2-Hydroxyphytanoyl Coenzyme A,C41H70N7O18P3S,phyt2ohcoa,2-Hydroxyphytanoyl-CoA,C41H70N7O18P3S,listed name
+CE5169,24-Oxo-25(R)-Trihydroxycoprostanoyl Coenzyme A,C48H74N7O21P3S,cholcoaone,"3alpha,7alpha,12alpha-Trihydroxy-5beta-24-oxocholestanoyl-CoA",C48H74N7O21P3S,same MetaNetX compound
+CE5350,"6,7-Dihydro-12-Epi-Leukotriene B4",C20H33O4,CE4988,"10,11-dihydro-12-epi-leukotriene B4",C20H33O4,listed name
+CE5530,"7Alpha,27-Dihydroxycholesterol",C27H46O3,xoltri27,"7-alpha,27-Dihydroxycholesterol",C27H46O3,same name
+CE5654,4-Oxo-13-Cis-Retinoate,C20H25O3,13_cis_oretn,13-cis-oxo-retinoic acid,C20H27O3,read
+CE5775,Iso-A2E(9-Cis),C42H58NO,CE5754,Iso-A2E(9-Cis),C42H58NO,same name
+CE5776,Iso-A2E(11-Cis),C42H58NO,CE5753,Iso-A2E(11-Cis),C42H58NO,same name
+CE5924,"9,11,15-Trihydroxyprosta-5Z,13E-Dien-1-Oate",C20H33O5,prostgf2,Prostaglandin F2alpha,C20H33O5,listed name
+CE7084,"5,12-Dihydroxy-6E-Ltb5",C20H29O4,CE7083,Leukotriene B5,C20H29O4,listed name
+HC00958,Chenodiol,C24H39O4,C02528,Chenodeoxycholate,C24H39O4,listed name
+HC01161,Apo-ACP,X,nrpphr,Norepinephrine,C8H12NO3,same MetaNetX compound
+HC02115,Proton-Gradient,X,h,H+,H,same MetaNetX compound
+HC10695,Cis-Laur-5-Enoyl Coenzyme A,C33H52N7O17P3S,CE0695,Cis-Laur-5-Enoyl Coenzyme A,C33H52N7O17P3S,same name
+HC10782,3-Oxomyrist-7-Enoyl Coenzyme A,X,CE0782,3-Oxomyrist-7-Enoyl Coenzyme A,C35H54N7O18P3S,same name
+HC10853,3-Oxopalmitoleoyl Coenzyme A,X,CE0853,3-Oxopalmitoleoyl Coenzyme A,C37H58N7O18P3S,same name
+HC12594,"Trans,Cis-Myristo-2,7-Dienoyl Coenzyme A",X,CE2594,"Trans,Cis-Myristo-2,7-Dienoyl Coenzyme A",C35H54N7O17P3S,same name
+Lcystin,L-Cystine,C6H12N2O4S2,cysi__L,L Cystine C6H12N2O4S2,C6H12N2O4S2,read
+M00005,"(5Z,8Z,12E,14Z)-(11R)-Hydroperoxyeicosa-5,8,12,14-Tetraenoic Acid (11(R)-HPETE)",C20H31O4,CE5537,"11-Peroxy-5Z,8Z,12E,14Z-Eicosatetraenoate",C20H30O4,same MetaNetX compound
+M00030,"(1Aalpha,2Beta,3Alpha,11Calpha)-1A,2,3,11C-Tetrahydro-6,11-Dimethylbenzo[6,7]Phenanthro[3,4-B]Oxirene-2,3-Diol",C20H18O3,CN0023,"7,12-Dimethylbenz[A]Anthracene-3,4-Diol-1,2-Epoxide",C20H18O3,same MetaNetX compound
+M00208,Protein N6-(Dihydrolipoyl)Lysine,C8H16NOS2R,dhlpro,Dihydrolipolprotein H2S2X,H2S2X,read
+M00209,Protein N6-(Lipoyl)Lysine,C8H14NOS2R,lpro,Lipoylprotein S2X,S2X,read
+M00382,"9S-Hydroxy-11-Oxo-5Z,12E,14E-Prostatrienoic Acid",C20H29O4,CE5304,15-deoxy-PGD2,C20H29O4,listed name
+M00383,"11-Oxo-5Z,9,12E,14E-Prostatetraenoic Acid",C20H27O3,CE4877,15-deoxy-prostaglandin J2,C20H27O3,listed name
+M00392,"9S,11R-Dihydroxy-15-Oxo-5Z,13E-Prostadienoic Acid",C20H31O5,15kprostgf2,15-Keto-Prostaglandin F2A,C20H31O5,same MetaNetX compound
+M00426,"18-Hydroxy-5Z,8Z,11Z,14Z-Eicosatetraenoic Acid",C20H31O3,18harachd,18 hydroxy arachidonic acid,C20H31O3,listed name
+M00431,19-Hydroxyandrostenedione,C19H26O3,and19one,"19-Hydroxyandrost-4-Ene-3,17-Dione",C19H26O3,listed name
+M00435,"1A,11B-Dihydro-4,9-Dimethylbenz[A]Anthra[3,4-B]Oxirene",C20H16O,CN0021,"7,12-Dimethylbenz[A]Anthracene-3,4-Oxide",C20H16O,same MetaNetX compound
+M00653,2-Hydroxyglutarate,C5H6O5,2hydog,2-Hydroxy-Glutarate,C5H6O5,same name
+M00684,3-(Methylthio)Propionic Acid,C4H7O2S,3mtp,3 Methylthiopropionate C4H7O2S,C4H8OS,read
+M00759,3Alpha-Hydroxy-5Alpha-Pregnan-20-One,C21H34O2,CE2211,Allopregnanolone,C21H34O2,listed name
+M01092,"5Beta-Cholestane-3Alpha,7Alpha,12Alpha,27-Tetraol",C27H48O4,xoltetrol,"3alpha,7alpha,12alpha,26-Tetrahydroxy-5beta-cholestane",C27H48O4,listed name
+M01094,"5Beta-Cholestane-3Alpha,7Alpha,27-Triol",C27H48O3,CE0233,"5beta-cholestane-3alpha,7alpha,27-triol",C27H48O3,same name
+M01436,Chitin(N-1),X,chtn,Chtn c,C24H41N3O16,same MetaNetX compound
+M01437,Chitin,C24H41N3O16,chtn,Chtn c,C24H41N3O16,listed name
+M01511,Cholesterol-Star,C27H46O,chsterol,Chsterol c,C27H46O,same MetaNetX compound
+M01886,(Gal)4 (Glc)1 (GlcNAc)3 (LFuc)2 (Cer)1,X,fucfucgalacglcgalacglcgal14acglcgalgluside_hs,(Gal)4 (Glc)1 (GlcNAc)3 (LFuc)2 (Cer)1,C84H145N4O50RCO,same name
+M02144,Hydrochloric Acid,HCl,cl,Chloride,Cl,listed name
+M02146,Hydroiodic Acid,I,i,I c,I,listed name
+M02723,Phenylacetylglycine,C10H11NO3,phacgly,Phenylacetylglycine,C10H10NO3,same name
+M02749,Phytosphingosine,C18H40NO3,phsphings,Phytosphingosine,C18H40NO3,same name
+M02767,Procollagen 5-Hydroxy-L-Lysine,C7H13N3O3R2,pcollg5hlys,Procollagen 5-hydroxy-L-lysine,C6H14N2O3,read
+M03032,"Trans-3,4-Dihydro-3,4-Dihydroxy-7,12-Dimethylbenz[A]Anthracene",C20H18O2,CN0022,"7,12-Dimethylbenz[A]Anthracene-3,4-Diol",C20H18O2,same MetaNetX compound
+M03132,"V3Fuc,III3Fuc-nLc6Cer ((Gal)3 (Glc)1 (GlcNAc)2 (LFuc)2 (Cer)1)",X,M03122,(S)-Ureidoglycolate,C3H5N2O4,same MetaNetX compound
+M03163,"Indole-5,6-Quinone",C8H5NO2,ind56qn,"Indole-5,6-Quinone",C8H5NO2,same name
+M03164,D-Alanyl-D-Alanine,C6H12N2O3,alaala,D-Alanyl-D-alanine,C6H12N2O3,same name
+dmhepcoa,"2,6-Dimethyl Heptanoyl Coenzyme A",C30H48N7O17P3S,dmhptcoa,"2,6 dimethylheptanoyl-CoA",C30H52N7O17P3S,same name
+formcoa,Formyl Coenzyme A,C22H32N7O17P3S,forcoa,Formyl-CoA(4-),C22H32N7O17P3S,same name
+guln,L-Gulonate,C6H11O7,guln__L,L-gulonate,C6H11O7,read
+m5masnB2,(Alpha-D-Mannosyl)5-Beta-D-Mannosyl-Diacetylchitobiosyl-L-Asparagine (Protein),C52H87N2O40X,m5masnB1,(Alpha-D-Mannosyl)5-Beta-D-Mannosyl-Diacetylchitobiosyl-L-Asparagine (Protein),C52H87N2O40X,same name
+m5masnC,(Alpha-D-Mannosyl)5-Beta-D-Mannosyl-Diacetylchitobiosyl-L-Asparagine (Protein),C52H87N2O40X,m5masnB1,(Alpha-D-Mannosyl)5-Beta-D-Mannosyl-Diacetylchitobiosyl-L-Asparagine (Protein),C52H87N2O40X,same name
+m6masnB1,(Alpha-D-Mannosyl)6-Beta-D-Mannosyl-Diacetylchitobiosyl-L-Asparagine (Protein),C58H97N2O45X,m6masnA,(Alpha-D-Mannosyl)6-Beta-D-Mannosyl-Diacetylchitobiosyl-L-Asparagine (Protein),C58H97N2O45X,same name
+m6masnB2,(Alpha-D-Mannosyl)6-Beta-D-Mannosyl-Diacetylchitobiosyl-L-Asparagine (Protein),C58H97N2O45X,m6masnA,(Alpha-D-Mannosyl)6-Beta-D-Mannosyl-Diacetylchitobiosyl-L-Asparagine (Protein),C58H97N2O45X,same name
+m6masnC,(Alpha-D-Mannosyl)6-Beta-D-Mannosyl-Diacetylchitobiosyl-L-Asparagine (Protein),C58H97N2O45X,m6masnA,(Alpha-D-Mannosyl)6-Beta-D-Mannosyl-Diacetylchitobiosyl-L-Asparagine (Protein),C58H97N2O45X,same name
+m_em_3gacpail_hs,Mannosyl-3-(Phosphoethanolaminyl-Mannosyl)-Glucosaminyl-Acylphosphatidylinositol (M4A)),C61H116N4O43P4FULLRCO2FULLR2CO2,m_em_3gacpail,Mannosyl-3-(Phosphoethanolaminyl-Mannosyl)-Glucosaminyl-Acylphosphatidylinositol (M4A),C61H116N4O43P4FULLRCO2FULLR2CO2,same name
+neuromelanin,Neuromelanin,X,CE4888,Dopaminochrome,C8H7NO2,same MetaNetX compound
+ocdcya,Octadecadienoate (N-C18:2),C18H31O2,lnlc,Linoleic acid (all cis C18:2) n-6,C18H31O2,same MetaNetX compound
+phyQ,Phylloquinone,C31H46O2,phllqne,Phylloquinone,C31H46O2,same name
+tagat_D,D-Tagatose,C6H12O6,tag__D,D-Tagatose,C6H12O6,same name
+yvite,(+)-Gama-Tocopherol,C28H48O2,gtocophe,Gamma-Tocopherol,C28H48O2,read

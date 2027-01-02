@@ -1,0 +1,926 @@
+[
+ {
+  "set": "BRCA1",
+  "method": "metabolitics",
+  "names": 356,
+  "given": 230,
+  "right": 202,
+  "class_only": 0,
+  "judged_by_reading": 29,
+  "without_absent": {
+   "names": 309,
+   "given": 230,
+   "right": 202,
+   "class_only": 0,
+   "judged_by_reading": 29
+  },
+  "without_absent_keeping_classes": {
+   "names": 311,
+   "given": 230,
+   "right": 202,
+   "class_only": 0,
+   "judged_by_reading": 29
+  },
+  "labelled_only": {
+   "n": 230,
+   "given": 196,
+   "right": 191
+  },
+  "labelled_before_fixes": {
+   "n": 236,
+   "given": 201,
+   "right": 189
+  }
+ },
+ {
+  "set": "BRCA1",
+  "method": "ours",
+  "names": 356,
+  "given": 243,
+  "right": 239,
+  "class_only": 0,
+  "judged_by_reading": 16,
+  "without_absent": {
+   "names": 309,
+   "given": 242,
+   "right": 239,
+   "class_only": 0,
+   "judged_by_reading": 15
+  },
+  "without_absent_keeping_classes": {
+   "names": 311,
+   "given": 242,
+   "right": 239,
+   "class_only": 0,
+   "judged_by_reading": 15
+  },
+  "labelled_only": {
+   "n": 230,
+   "given": 222,
+   "right": 222
+  },
+  "labelled_before_fixes": {
+   "n": 236,
+   "given": 223,
+   "right": 219
+  }
+ },
+ {
+  "set": "BRCA2",
+  "method": "metabolitics",
+  "names": 399,
+  "given": 247,
+  "right": 211,
+  "class_only": 0,
+  "judged_by_reading": 39,
+  "without_absent": {
+   "names": 338,
+   "given": 247,
+   "right": 211,
+   "class_only": 0,
+   "judged_by_reading": 39
+  },
+  "without_absent_keeping_classes": {
+   "names": 341,
+   "given": 247,
+   "right": 211,
+   "class_only": 0,
+   "judged_by_reading": 39
+  },
+  "labelled_only": {
+   "n": 245,
+   "given": 202,
+   "right": 196
+  },
+  "labelled_before_fixes": {
+   "n": 247,
+   "given": 204,
+   "right": 195
+  }
+ },
+ {
+  "set": "BRCA2",
+  "method": "ours",
+  "names": 399,
+  "given": 267,
+  "right": 261,
+  "class_only": 0,
+  "judged_by_reading": 24,
+  "without_absent": {
+   "names": 338,
+   "given": 266,
+   "right": 261,
+   "class_only": 0,
+   "judged_by_reading": 23
+  },
+  "without_absent_keeping_classes": {
+   "names": 341,
+   "given": 266,
+   "right": 261,
+   "class_only": 0,
+   "judged_by_reading": 23
+  },
+  "labelled_only": {
+   "n": 245,
+   "given": 234,
+   "right": 234
+  },
+  "labelled_before_fixes": {
+   "n": 247,
+   "given": 234,
+   "right": 231
+  }
+ },
+ {
+  "set": "ccRCC1",
+  "method": "metabolitics",
+  "names": 577,
+  "given": 320,
+  "right": 255,
+  "class_only": 0,
+  "judged_by_reading": 77,
+  "without_absent": {
+   "names": 433,
+   "given": 320,
+   "right": 255,
+   "class_only": 0,
+   "judged_by_reading": 77
+  },
+  "without_absent_keeping_classes": {
+   "names": 438,
+   "given": 320,
+   "right": 255,
+   "class_only": 0,
+   "judged_by_reading": 77
+  },
+  "labelled_only": {
+   "n": 288,
+   "given": 239,
+   "right": 231
+  },
+  "labelled_before_fixes": {
+   "n": 290,
+   "given": 241,
+   "right": 229
+  }
+ },
+ {
+  "set": "ccRCC1",
+  "method": "ours",
+  "names": 577,
+  "given": 322,
+  "right": 309,
+  "class_only": 0,
+  "judged_by_reading": 40,
+  "without_absent": {
+   "names": 433,
+   "given": 319,
+   "right": 309,
+   "class_only": 0,
+   "judged_by_reading": 37
+  },
+  "without_absent_keeping_classes": {
+   "names": 438,
+   "given": 321,
+   "right": 309,
+   "class_only": 0,
+   "judged_by_reading": 39
+  },
+  "labelled_only": {
+   "n": 288,
+   "given": 276,
+   "right": 276
+  },
+  "labelled_before_fixes": {
+   "n": 290,
+   "given": 277,
+   "right": 274
+  }
+ },
+ {
+  "set": "ccRCC2",
+  "method": "metabolitics",
+  "names": 787,
+  "given": 330,
+  "right": 278,
+  "class_only": 0,
+  "judged_by_reading": 56,
+  "without_absent": {
+   "names": 491,
+   "given": 330,
+   "right": 278,
+   "class_only": 0,
+   "judged_by_reading": 56
+  },
+  "without_absent_keeping_classes": {
+   "names": 611,
+   "given": 330,
+   "right": 278,
+   "class_only": 0,
+   "judged_by_reading": 56
+  },
+  "labelled_only": {
+   "n": 333,
+   "given": 269,
+   "right": 262
+  },
+  "labelled_before_fixes": {
+   "n": 341,
+   "given": 274,
+   "right": 266
+  }
+ },
+ {
+  "set": "ccRCC2",
+  "method": "ours",
+  "names": 787,
+  "given": 341,
+  "right": 327,
+  "class_only": 0,
+  "judged_by_reading": 30,
+  "without_absent": {
+   "names": 491,
+   "given": 331,
+   "right": 327,
+   "class_only": 0,
+   "judged_by_reading": 20
+  },
+  "without_absent_keeping_classes": {
+   "names": 611,
+   "given": 337,
+   "right": 327,
+   "class_only": 0,
+   "judged_by_reading": 26
+  },
+  "labelled_only": {
+   "n": 333,
+   "given": 306,
+   "right": 306
+  },
+  "labelled_before_fixes": {
+   "n": 341,
+   "given": 307,
+   "right": 305
+  }
+ },
+ {
+  "set": "ccRCC4",
+  "method": "metabolitics",
+  "names": 1030,
+  "given": 411,
+  "right": 336,
+  "class_only": 0,
+  "judged_by_reading": 76,
+  "without_absent": {
+   "names": 623,
+   "given": 411,
+   "right": 336,
+   "class_only": 0,
+   "judged_by_reading": 76
+  },
+  "without_absent_keeping_classes": {
+   "names": 732,
+   "given": 411,
+   "right": 336,
+   "class_only": 0,
+   "judged_by_reading": 76
+  },
+  "labelled_only": {
+   "n": 402,
+   "given": 332,
+   "right": 318
+  },
+  "labelled_before_fixes": {
+   "n": 411,
+   "given": 337,
+   "right": 322
+  }
+ },
+ {
+  "set": "ccRCC4",
+  "method": "ours",
+  "names": 1030,
+  "given": 418,
+  "right": 391,
+  "class_only": 0,
+  "judged_by_reading": 45,
+  "without_absent": {
+   "names": 623,
+   "given": 402,
+   "right": 391,
+   "class_only": 0,
+   "judged_by_reading": 29
+  },
+  "without_absent_keeping_classes": {
+   "names": 732,
+   "given": 406,
+   "right": 391,
+   "class_only": 0,
+   "judged_by_reading": 33
+  },
+  "labelled_only": {
+   "n": 402,
+   "given": 371,
+   "right": 370
+  },
+  "labelled_before_fixes": {
+   "n": 411,
+   "given": 372,
+   "right": 368
+  }
+ },
+ {
+  "set": "COAD",
+  "method": "metabolitics",
+  "names": 161,
+  "given": 144,
+  "right": 134,
+  "class_only": 0,
+  "judged_by_reading": 6,
+  "without_absent": {
+   "names": 152,
+   "given": 144,
+   "right": 134,
+   "class_only": 0,
+   "judged_by_reading": 6
+  },
+  "without_absent_keeping_classes": {
+   "names": 152,
+   "given": 144,
+   "right": 134,
+   "class_only": 0,
+   "judged_by_reading": 6
+  },
+  "labelled_only": {
+   "n": 138,
+   "given": 136,
+   "right": 132
+  },
+  "labelled_before_fixes": {
+   "n": 139,
+   "given": 137,
+   "right": 133
+  }
+ },
+ {
+  "set": "COAD",
+  "method": "ours",
+  "names": 161,
+  "given": 136,
+  "right": 135,
+  "class_only": 0,
+  "judged_by_reading": 1,
+  "without_absent": {
+   "names": 152,
+   "given": 136,
+   "right": 135,
+   "class_only": 0,
+   "judged_by_reading": 1
+  },
+  "without_absent_keeping_classes": {
+   "names": 152,
+   "given": 136,
+   "right": 135,
+   "class_only": 0,
+   "judged_by_reading": 1
+  },
+  "labelled_only": {
+   "n": 138,
+   "given": 133,
+   "right": 133
+  },
+  "labelled_before_fixes": {
+   "n": 139,
+   "given": 134,
+   "right": 134
+  }
+ },
+ {
+  "set": "DLBCL",
+  "method": "metabolitics",
+  "names": 596,
+  "given": 326,
+  "right": 266,
+  "class_only": 0,
+  "judged_by_reading": 65,
+  "without_absent": {
+   "names": 445,
+   "given": 326,
+   "right": 266,
+   "class_only": 0,
+   "judged_by_reading": 65
+  },
+  "without_absent_keeping_classes": {
+   "names": 457,
+   "given": 326,
+   "right": 266,
+   "class_only": 0,
+   "judged_by_reading": 65
+  },
+  "labelled_only": {
+   "n": 306,
+   "given": 258,
+   "right": 249
+  },
+  "labelled_before_fixes": {
+   "n": 310,
+   "given": 260,
+   "right": 246
+  }
+ },
+ {
+  "set": "DLBCL",
+  "method": "ours",
+  "names": 596,
+  "given": 342,
+  "right": 322,
+  "class_only": 0,
+  "judged_by_reading": 45,
+  "without_absent": {
+   "names": 445,
+   "given": 335,
+   "right": 322,
+   "class_only": 0,
+   "judged_by_reading": 38
+  },
+  "without_absent_keeping_classes": {
+   "names": 457,
+   "given": 338,
+   "right": 322,
+   "class_only": 0,
+   "judged_by_reading": 41
+  },
+  "labelled_only": {
+   "n": 306,
+   "given": 294,
+   "right": 294
+  },
+  "labelled_before_fixes": {
+   "n": 310,
+   "given": 295,
+   "right": 291
+  }
+ },
+ {
+  "set": "HurthleCC",
+  "method": "metabolitics",
+  "names": 737,
+  "given": 308,
+  "right": 262,
+  "class_only": 0,
+  "judged_by_reading": 49,
+  "without_absent": {
+   "names": 443,
+   "given": 308,
+   "right": 262,
+   "class_only": 0,
+   "judged_by_reading": 49
+  },
+  "without_absent_keeping_classes": {
+   "names": 558,
+   "given": 308,
+   "right": 262,
+   "class_only": 0,
+   "judged_by_reading": 49
+  },
+  "labelled_only": {
+   "n": 314,
+   "given": 255,
+   "right": 248
+  },
+  "labelled_before_fixes": {
+   "n": 319,
+   "given": 258,
+   "right": 251
+  }
+ },
+ {
+  "set": "HurthleCC",
+  "method": "ours",
+  "names": 737,
+  "given": 325,
+  "right": 309,
+  "class_only": 0,
+  "judged_by_reading": 30,
+  "without_absent": {
+   "names": 443,
+   "given": 313,
+   "right": 309,
+   "class_only": 0,
+   "judged_by_reading": 18
+  },
+  "without_absent_keeping_classes": {
+   "names": 558,
+   "given": 319,
+   "right": 309,
+   "class_only": 0,
+   "judged_by_reading": 24
+  },
+  "labelled_only": {
+   "n": 314,
+   "given": 290,
+   "right": 289
+  },
+  "labelled_before_fixes": {
+   "n": 319,
+   "given": 291,
+   "right": 288
+  }
+ },
+ {
+  "set": "LiverCancer",
+  "method": "metabolitics",
+  "names": 127,
+  "given": 68,
+  "right": 64,
+  "class_only": 0,
+  "judged_by_reading": 6,
+  "without_absent": {
+   "names": 94,
+   "given": 68,
+   "right": 64,
+   "class_only": 0,
+   "judged_by_reading": 6
+  },
+  "without_absent_keeping_classes": {
+   "names": 94,
+   "given": 68,
+   "right": 64,
+   "class_only": 0,
+   "judged_by_reading": 6
+  },
+  "labelled_only": {
+   "n": 70,
+   "given": 62,
+   "right": 62
+  },
+  "labelled_before_fixes": {
+   "n": 72,
+   "given": 63,
+   "right": 63
+  }
+ },
+ {
+  "set": "LiverCancer",
+  "method": "ours",
+  "names": 127,
+  "given": 77,
+  "right": 72,
+  "class_only": 0,
+  "judged_by_reading": 10,
+  "without_absent": {
+   "names": 94,
+   "given": 77,
+   "right": 72,
+   "class_only": 0,
+   "judged_by_reading": 10
+  },
+  "without_absent_keeping_classes": {
+   "names": 94,
+   "given": 77,
+   "right": 72,
+   "class_only": 0,
+   "judged_by_reading": 10
+  },
+  "labelled_only": {
+   "n": 70,
+   "given": 67,
+   "right": 67
+  },
+  "labelled_before_fixes": {
+   "n": 72,
+   "given": 69,
+   "right": 69
+  }
+ },
+ {
+  "set": "OV",
+  "method": "metabolitics",
+  "names": 374,
+  "given": 236,
+  "right": 207,
+  "class_only": 0,
+  "judged_by_reading": 36,
+  "without_absent": {
+   "names": 313,
+   "given": 236,
+   "right": 207,
+   "class_only": 0,
+   "judged_by_reading": 36
+  },
+  "without_absent_keeping_classes": {
+   "names": 317,
+   "given": 236,
+   "right": 207,
+   "class_only": 0,
+   "judged_by_reading": 36
+  },
+  "labelled_only": {
+   "n": 236,
+   "given": 200,
+   "right": 196
+  },
+  "labelled_before_fixes": {
+   "n": 238,
+   "given": 201,
+   "right": 194
+  }
+ },
+ {
+  "set": "OV",
+  "method": "ours",
+  "names": 374,
+  "given": 247,
+  "right": 240,
+  "class_only": 0,
+  "judged_by_reading": 22,
+  "without_absent": {
+   "names": 313,
+   "given": 246,
+   "right": 240,
+   "class_only": 0,
+   "judged_by_reading": 21
+  },
+  "without_absent_keeping_classes": {
+   "names": 317,
+   "given": 246,
+   "right": 240,
+   "class_only": 0,
+   "judged_by_reading": 21
+  },
+  "labelled_only": {
+   "n": 236,
+   "given": 225,
+   "right": 225
+  },
+  "labelled_before_fixes": {
+   "n": 238,
+   "given": 225,
+   "right": 222
+  }
+ },
+ {
+  "set": "PDAC",
+  "method": "metabolitics",
+  "names": 355,
+  "given": 227,
+  "right": 192,
+  "class_only": 0,
+  "judged_by_reading": 37,
+  "without_absent": {
+   "names": 304,
+   "given": 227,
+   "right": 192,
+   "class_only": 0,
+   "judged_by_reading": 37
+  },
+  "without_absent_keeping_classes": {
+   "names": 306,
+   "given": 227,
+   "right": 192,
+   "class_only": 0,
+   "judged_by_reading": 37
+  },
+  "labelled_only": {
+   "n": 225,
+   "given": 188,
+   "right": 183
+  },
+  "labelled_before_fixes": {
+   "n": 226,
+   "given": 188,
+   "right": 182
+  }
+ },
+ {
+  "set": "PDAC",
+  "method": "ours",
+  "names": 355,
+  "given": 236,
+  "right": 228,
+  "class_only": 0,
+  "judged_by_reading": 19,
+  "without_absent": {
+   "names": 304,
+   "given": 235,
+   "right": 228,
+   "class_only": 0,
+   "judged_by_reading": 18
+  },
+  "without_absent_keeping_classes": {
+   "names": 306,
+   "given": 235,
+   "right": 228,
+   "class_only": 0,
+   "judged_by_reading": 18
+  },
+  "labelled_only": {
+   "n": 225,
+   "given": 215,
+   "right": 215
+  },
+  "labelled_before_fixes": {
+   "n": 226,
+   "given": 215,
+   "right": 214
+  }
+ },
+ {
+  "set": "PRAD",
+  "method": "metabolitics",
+  "names": 476,
+  "given": 262,
+  "right": 224,
+  "class_only": 0,
+  "judged_by_reading": 40,
+  "without_absent": {
+   "names": 363,
+   "given": 262,
+   "right": 224,
+   "class_only": 0,
+   "judged_by_reading": 40
+  },
+  "without_absent_keeping_classes": {
+   "names": 370,
+   "given": 262,
+   "right": 224,
+   "class_only": 0,
+   "judged_by_reading": 40
+  },
+  "labelled_only": {
+   "n": 268,
+   "given": 219,
+   "right": 211
+  },
+  "labelled_before_fixes": {
+   "n": 271,
+   "given": 221,
+   "right": 209
+  }
+ },
+ {
+  "set": "PRAD",
+  "method": "ours",
+  "names": 476,
+  "given": 291,
+  "right": 278,
+  "class_only": 0,
+  "judged_by_reading": 31,
+  "without_absent": {
+   "names": 363,
+   "given": 286,
+   "right": 278,
+   "class_only": 0,
+   "judged_by_reading": 26
+  },
+  "without_absent_keeping_classes": {
+   "names": 370,
+   "given": 288,
+   "right": 278,
+   "class_only": 0,
+   "judged_by_reading": 28
+  },
+  "labelled_only": {
+   "n": 268,
+   "given": 257,
+   "right": 257
+  },
+  "labelled_before_fixes": {
+   "n": 271,
+   "given": 258,
+   "right": 255
+  }
+ },
+ {
+  "set": "TOTAL",
+  "method": "metabolitics",
+  "names": 5975,
+  "given": 3109,
+  "right": 2631,
+  "class_only": 0,
+  "judged_by_reading": 516,
+  "without_absent": {
+   "names": 4308,
+   "given": 3109,
+   "right": 2631,
+   "class_only": 0,
+   "judged_by_reading": 516
+  },
+  "without_absent_keeping_classes": {
+   "names": 4687,
+   "given": 3109,
+   "right": 2631,
+   "class_only": 0,
+   "judged_by_reading": 516
+  },
+  "labelled_only": {
+   "n": 3055,
+   "given": 2556,
+   "right": 2479
+  },
+  "labelled_before_fixes": {
+   "n": 3100,
+   "given": 2585,
+   "right": 2479
+  }
+ },
+ {
+  "set": "TOTAL",
+  "method": "ours",
+  "names": 5975,
+  "given": 3245,
+  "right": 3111,
+  "class_only": 0,
+  "judged_by_reading": 313,
+  "without_absent": {
+   "names": 4308,
+   "given": 3188,
+   "right": 3111,
+   "class_only": 0,
+   "judged_by_reading": 256
+  },
+  "without_absent_keeping_classes": {
+   "names": 4687,
+   "given": 3211,
+   "right": 3111,
+   "class_only": 0,
+   "judged_by_reading": 279
+  },
+  "labelled_only": {
+   "n": 3055,
+   "given": 2890,
+   "right": 2888
+  },
+  "labelled_before_fixes": {
+   "n": 3100,
+   "given": 2900,
+   "right": 2870
+  }
+ },
+ {
+  "set": "UNIQUE",
+  "method": "metabolitics",
+  "names": 1794,
+  "given": 728,
+  "right": 584,
+  "class_only": 0,
+  "judged_by_reading": 170,
+  "without_absent": {
+   "names": 1133,
+   "given": 728,
+   "right": 584,
+   "class_only": 0,
+   "judged_by_reading": 170
+  },
+  "without_absent_keeping_classes": {
+   "names": 1283,
+   "given": 728,
+   "right": 584,
+   "class_only": 0,
+   "judged_by_reading": 170
+  },
+  "labelled_only": {
+   "n": 679,
+   "given": 558,
+   "right": 539
+  },
+  "labelled_before_fixes": {
+   "n": 701,
+   "given": 571,
+   "right": 547
+  }
+ },
+ {
+  "set": "UNIQUE",
+  "method": "ours",
+  "names": 1794,
+  "given": 756,
+  "right": 698,
+  "class_only": 0,
+  "judged_by_reading": 124,
+  "without_absent": {
+   "names": 1133,
+   "given": 729,
+   "right": 698,
+   "class_only": 0,
+   "judged_by_reading": 97
+  },
+  "without_absent_keeping_classes": {
+   "names": 1283,
+   "given": 739,
+   "right": 698,
+   "class_only": 0,
+   "judged_by_reading": 107
+  },
+  "labelled_only": {
+   "n": 679,
+   "given": 632,
+   "right": 631
+  },
+  "labelled_before_fixes": {
+   "n": 701,
+   "given": 637,
+   "right": 632
+  }
+ }
+]

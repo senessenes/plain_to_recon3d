@@ -51,7 +51,7 @@
   "given": 1163,
   "right": 1151,
   "out_n": 1011,
-  "out_given": 106
+  "out_given": 105
  },
  {
   "set": "holdout",
@@ -105,7 +105,7 @@
   "given": 382,
   "right": 373,
   "out_n": 1025,
-  "out_given": 78
+  "out_given": 74
  },
  {
   "set": "fresh",
@@ -159,7 +159,7 @@
   "given": 172,
   "right": 171,
   "out_n": 2011,
-  "out_given": 187
+  "out_given": 181
  },
  {
   "set": "metapd",
@@ -300,8 +300,8 @@
   "set": "humangem",
   "method": "ours AUTO",
   "n": 803,
-  "given": 507,
-  "right": 496,
+  "given": 510,
+  "right": 499,
   "out_n": 1245,
   "out_given": 31
  },
@@ -310,7 +310,7 @@
   "method": "ours AUTO+REVIEW",
   "n": 803,
   "given": 713,
-  "right": 613,
+  "right": 614,
   "out_n": 1245,
   "out_given": 408
  },
@@ -318,8 +318,8 @@
   "set": "humangem",
   "method": "ours no-review",
   "n": 803,
-  "given": 625,
-  "right": 575,
+  "given": 626,
+  "right": 576,
   "out_n": 1245,
   "out_given": 136
  },
@@ -372,8 +372,8 @@
   "set": "humangem_same",
   "method": "ours no-review",
   "n": 1920,
-  "given": 1919,
-  "right": 1909,
+  "given": 1920,
+  "right": 1910,
   "out_n": 0,
   "out_given": 0
  },
@@ -418,7 +418,7 @@
   "method": "ours AUTO+REVIEW",
   "n": 354,
   "given": 339,
-  "right": 320,
+  "right": 322,
   "out_n": 853,
   "out_given": 225
  },
@@ -426,9 +426,9 @@
   "set": "metabolon",
   "method": "ours no-review",
   "n": 354,
-  "given": 313,
-  "right": 302,
+  "given": 312,
+  "right": 304,
   "out_n": 853,
-  "out_given": 94
+  "out_given": 74
  }
 ]

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metabolitics karşılaştırması: kanser veri setleri</title>
+<style>
+:root{color-scheme:light;--ink:#1a2330;--soft:#566273;--line:#d9dee6;--blue:#1f5fbf;--tint:#eaf1fb}
+*{box-sizing:border-box;margin:0}
+body{font:1.0625rem/1.6 system-ui,"Segoe UI","Noto Sans",Arial,sans-serif;color:var(--ink);background:#fff}
+main{max-width:64rem;margin:0 auto;padding:3.5rem 1.5rem 4rem}
+h1{font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:1.5rem;line-height:1.3;margin:3rem 0 1rem}
+h3{font-size:1.15rem;margin-bottom:.4rem}
+h3 span{color:var(--soft);font-weight:400;font-size:.95rem;margin-left:.4rem}
+p,ul{max-width:46rem}
+.lead{font-size:1.15rem;color:var(--soft);margin-top:1rem}
+.sets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:2.4rem 3rem}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+thead th{font-size:.9rem;line-height:1.35;color:var(--soft);font-weight:600;text-align:right;vertical-align:bottom}
+thead th,thead td{padding:.4rem .7rem;border-bottom:2px solid var(--ink)}
+tbody th{text-align:left;font-weight:500;white-space:nowrap}
+tbody th,tbody td{padding:.55rem .7rem;border-bottom:1px solid var(--line)}
+tbody td{text-align:right;font-weight:600;white-space:nowrap}
+td small{display:block;color:var(--soft);font-size:.85rem;font-weight:400;line-height:1.4}
+.us th,.us td{background:var(--tint)}
+.us th{font-weight:650}
+.total{max-width:46rem}
+.total tbody td{font-size:1.5rem;line-height:1.35}
+.total td small{font-size:.95rem}
+.after{margin-top:1rem}
+ul{padding-left:1.2rem;display:grid;gap:.6rem}
+@media(max-width:30rem){main{padding:2.2rem 1.1rem 3rem}thead th,thead td,tbody th,tbody td{padding-left:.4rem;padding-right:.4rem}}
+@media print{@page{size:A4;margin:14mm}main{padding:0;max-width:none}body{font-size:10pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}section,.total{break-inside:avoid}.sets{grid-template-columns:1fr 1fr;gap:1.2rem 2rem}h2{break-after:avoid;margin-top:1.6rem}}
+</style>
+</head>
+<body>
+<main>
+<h1>Kanser veri setlerinde Metabolitics ile karşılaştırma</h1>
+<p class="lead">Kaynak: pancancer_metabolomics v0.3.4. İki yöntem de yalnızca metabolit adını gördü. Bizim model REVIEW'suz (varsayılan) modda çalıştı.</p>
+
+<h2>Tablolar nasıl okunur?</h2>
+<ul>
+<li><b>Eşleşen adlar:</b> bütün adların ne kadarına bir Recon3D metaboliti verildi. Recon3D'de karşılığı olmayan adlar da sayıldığı için bu oranın %100 olması beklenmez.</li>
+<li><b>Eşleşenlerin doğruluğu:</b> verilen cevapların ne kadarı doğru.</li>
+<li><b>Doğru cevap nereden geliyor?</b> Önce laboratuvarın dosyaya yazdığı HMDB, KEGG ve Metabolon numaralarından. Numarayla doğrulanamayan cevapları Claude iki yöntem için aynı kuralla tek tek okudu.</li>
+<li><b>Her ad bir kez sayıldı.</b> Hiçbir sette aynı ad iki kez geçmiyor. Birden çok sette geçen adlar, sondaki toplam tabloda bir kez sayıldı.</li>
+</ul>
+
+<h2>Veri setleri</h2>
+<div class="sets">
+<section><h3>BRCA1 <span>Meme kanseri</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%64,6<small>230 / 356</small></td><td>%87,8<small>28 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%68,3<small>243 / 356</small></td><td>%98,4<small>4 yanlış</small></td></tr></tbody></table></section>
+<section><h3>BRCA2 <span>Meme kanseri</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%61,9<small>247 / 399</small></td><td>%85,4<small>36 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%66,9<small>267 / 399</small></td><td>%97,8<small>6 yanlış</small></td></tr></tbody></table></section>
+<section><h3>ccRCC1 <span>Böbrek kanseri</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%55,5<small>320 / 577</small></td><td>%79,7<small>65 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%55,8<small>322 / 577</small></td><td>%96,0<small>13 yanlış</small></td></tr></tbody></table></section>
+<section><h3>ccRCC2 <span>Böbrek kanseri</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%41,9<small>330 / 787</small></td><td>%84,2<small>52 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%43,3<small>341 / 787</small></td><td>%95,9<small>14 yanlış</small></td></tr></tbody></table></section>
+<section><h3>ccRCC4 <span>Böbrek kanseri</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%39,9<small>411 / 1.030</small></td><td>%81,8<small>75 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%40,6<small>418 / 1.030</small></td><td>%93,5<small>27 yanlış</small></td></tr></tbody></table></section>
+<section><h3>COAD <span>Kolon kanseri</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%89,4<small>144 / 161</small></td><td>%93,1<small>10 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%84,5<small>136 / 161</small></td><td>%99,3<small>1 yanlış</small></td></tr></tbody></table></section>
+<section><h3>DLBCL <span>Lenfoma</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%54,7<small>326 / 596</small></td><td>%81,6<small>60 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%57,4<small>342 / 596</small></td><td>%94,2<small>20 yanlış</small></td></tr></tbody></table></section>
+<section><h3>HurthleCC <span>Tiroit kanseri</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%41,8<small>308 / 737</small></td><td>%85,1<small>46 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%44,1<small>325 / 737</small></td><td>%95,1<small>16 yanlış</small></td></tr></tbody></table></section>
+<section><h3>LiverCancer <span>Karaciğer (HCC ve ICC)</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%53,5<small>68 / 127</small></td><td>%94,1<small>4 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%60,6<small>77 / 127</small></td><td>%93,5<small>5 yanlış</small></td></tr></tbody></table></section>
+<section><h3>OV <span>Yumurtalık kanseri</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%63,1<small>236 / 374</small></td><td>%87,7<small>29 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%66,0<small>247 / 374</small></td><td>%97,2<small>7 yanlış</small></td></tr></tbody></table></section>
+<section><h3>PDAC <span>Pankreas kanseri</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%63,9<small>227 / 355</small></td><td>%84,6<small>35 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%66,5<small>236 / 355</small></td><td>%96,6<small>8 yanlış</small></td></tr></tbody></table></section>
+<section><h3>PRAD <span>Prostat kanseri</span></h3>
+<table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%55,0<small>262 / 476</small></td><td>%85,5<small>38 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%61,1<small>291 / 476</small></td><td>%95,5<small>13 yanlış</small></td></tr></tbody></table></section>
+</div>
+
+<h2>Bütün veri setleri birlikte (her ad bir kez)</h2>
+<div class="total"><table><thead><tr><td></td><th scope="col">Eşleşen adlar</th><th scope="col">Eşleşenlerin doğruluğu</th></tr></thead><tbody><tr><th scope="row">Metabolitics</th><td>%40,6<small>728 / 1.794</small></td><td>%80,2<small>144 yanlış</small></td></tr><tr class="us"><th scope="row">Bizim model</th><td>%42,1<small>756 / 1.794</small></td><td>%92,3<small>58 yanlış</small></td></tr></tbody></table></div>
+<p class="after">Bu adların içinde doğru eşlenenlerin payı: bizim model %38,9, Metabolitics %32,6. Setlerdeki ad sayıları toplanırsa tekrarlarla birlikte 5.975 ad ediyor.</p>
+
+<h2>Bilinmesi gerekenler</h2>
+<ul>
+<li><b>Eşleşmeyen ad her zaman hata değildir.</b> Birçok bileşik Recon3D'de hiç yok (örneğin gabapentin adlı ilaç). Recon3D'deki karşılığını numarasından bildiğimiz 679 farklı ada bakınca bizim model %93,1 eşleşme ve %99,8 doğruluk, Metabolitics %82,2 eşleşme ve %96,6 doğruluk veriyor.</li>
+<li><b>Değerlendirmenin bir kısmı uzman kontrolünden geçmedi.</b> Bizim modelin 756 cevabından 124 tanesini, Metabolitics'in 728 cevabından 170 tanesini Claude okuyarak değerlendirdi. Claude, adla açıkça çelişen bazı numaraları da düzeltti (örneğin bir dosyada NAD+ satırında NADP+ numarası vardı).</li>
+<li><b>Model bu sonuçlara bakılarak bir kez düzeltildi.</b> Belirli bir zinciri olan lipitlere (örneğin belirli bir seramit) genel kayıt (“Ceramide”) veriyordu. Artık vermiyor. Düzeltmeden önce bu toplam tabloda %43,4 eşleşme ve %88,4 doğruluk vardı. Kural bu setlerdeki hatalar görülerek yazıldı, yani aradaki artış bağımsız bir testle ölçülmedi.</li>
+<li><b>Bazı adlar modele yabancı değil.</b> Geliştirirken kullandığımız eski test setlerinde de geçiyorlar.</li>
+<li><b>OV ve LiverCancer dosyalarında numara yok.</b> Bu iki sette, aynı adın öteki Metabolon dosyalarındaki numarası kullanıldı.</li>
+<li><b>Sayılmayanlar:</b> laboratuvarın tanımlayamadığı, “X - 12345” gibi adsız maddeler. Ayrıca GBM (numaraları addan otomatik bulunmuş), ayrıştırılmış yumurtalık hücreleri (dosyada ad yok) ve ccRCC3 (ad listesi ccRCC2 ile aynı).</li>
+</ul>
+</main>
+</body>
+</html>

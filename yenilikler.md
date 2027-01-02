@@ -1,11 +1,12 @@
-# Yenilikler (22–29 Aralık 2026)
+# Yenilikler (22 Aralık 2026 – 2 Ocak 2027)
 
 Sunumdan sonra yapılanlar. Kısa özet:
 
-- **Sözlük genişledi:** 784 metabolitin 10.570 ek adı vardı, şimdi 2.163 metabolitin 27.963 ek adı var. Claude'un elle yazdığı 460 ad ayrı bir dosyada ve varsayılan olarak kapalı (bölüm 2).
+- **Sözlük genişledi:** 784 metabolitin 10.570 ek adı vardı, şimdi 2.163 metabolitin 27.963 ek adı var. 29 Aralık'tan beri 2.797 metabolitin hepsi Recon3D kodu ve adıyla da sözlükte (v4). Claude'un elle yazdığı 460 ad ayrı bir dosyada ve varsayılan olarak kapalı (bölüm 2).
 - **Dört yeni test seti eklendi.** Etiketleri bizim sözlüğümüzden değil, metabolik modelleme gruplarından geliyor. Sonuncusu (Metabolon) modele hiç dokunulmadan ölçüldü.
 - **MetaboLights etiketleri düzeltildi:** 1.847 adın 72'sinde "doğru cevap" yanlıştı. Bu rapordaki MetaboLights sayıları düzeltilmiş etiketlerle (bölüm 1).
 - **REVIEW'suz yeni bir mod eklendi ve 29 Aralık'ta varsayılan yapıldı.** REVIEW'lu hali `--review` ile duruyor.
+- **Aday listesi Recon3D 3.01'i kapsıyor (2 Ocak):** 1.273 bileşik eklendi, eski davranış `--recon bigg` ile duruyor (bölüm 2).
 - **Eşleşme sayısı arttı:** varsayılan modda eşleşen ad oranı MetaboLights'ta %93,3'ten %95,4'e, yeni setlerin zor adlarında %66,4'ten %79,9'a çıktı; etiketle uyum %98,4 → %98,7 ve %92,7 → %94,5. REVIEW'lu modda onaylı eşleşmeler (AUTO) %84,9 → %90,4 ve %52,6 → %68,1; uyum %98–99'da kaldı.
 
 ---
@@ -82,7 +83,7 @@ Bu tablo, aşağıdaki biopterin düzeltmesinden önceki cevaplarla:
 
 ## 2. Sözlük genişletme
 
-Genişletme iki adımda yapıldı. İlk adım (v2) aşağıda; ikinci adım (v3) bu bölümün sonunda. Varsayılan artık v3. Eski sözlükler duruyor ve `--dictionary v1` ya da `--dictionary v2` ile kullanılabiliyor.
+Genişletme iki adımda yapıldı. İlk adım (v2) aşağıda; ikinci (v3) ve üçüncü adım (v4) bu bölümün devamında. Varsayılan artık v4. Eski sözlükler duruyor ve `--dictionary v1`, `v2` ya da `v3` ile kullanılabiliyor.
 
 | Kaynak | Eklenen ad | Ad eklenen metabolit | Kim hazırlıyor? |
 |---|---:|---:|---|
@@ -139,7 +140,7 @@ Recon3D'de 2.797 metabolit var. v2'de 1.047'sinin ek adı yoktu; sistem onları 
 .venv/bin/python reconcile.py metabolitler.csv --claude-names -o eslesmeler.csv
 ```
 
-| Test seti (AUTO) | v2 | v3 (varsayılan) | v3 + `--claude-names` | Uyumsuz (v2 / v3 / v3 + Claude) |
+| Test seti (AUTO) | v2 | v3 | v3 + `--claude-names` | Uyumsuz (v2 / v3 / v3 + Claude) |
 |---|---:|---:|---:|---:|
 | MetaboLights (1.800) | %90,6 | %90,4 | %90,4 | 4 / 1 / 1 |
 | Parkinson (448) | %83,0 | %82,8 | %82,8 | 3 / 3 / 3 |
@@ -153,6 +154,57 @@ v2 sütunu, aşağıdaki düzeltmeden önce ölçüldü.
 - **Claude'un listesiyle gelen artış iyimser:** O adlar, Human-GEM setindeki adların bir kısmı görüldükten sonra yazıldı.
 - **Recon3D karşılığı bilinmeyen 6.510 adda** AUTO eşleşmesi 290'dan 303'e çıktı. Yeni eşleşmelere baktım: "LPC(22:6)", "SM(d18:1/22:1)" gibi, adı kayıtla örtüşen lipitler ağırlıkta. "SM 34:1" gibi kısa gösterimler birden çok bileşik anlamına gelebilir; Recon3D'de o formülde tek kayıt olduğu için ona bağlanıyor.
 - **Düzeltilen yan etki:** Lipit kısaltmalarında tek harf farkı artık yazım hatası sayılmıyor ("C24:0" ile "CE 24:0" farklı bileşikler).
+
+### Üçüncü adım: her metabolitin Recon3D kodu ve adı (v4, 29 Aralık)
+
+v3'te 634 metabolitin hiç kaydı yoktu ve Recon3D kodları sözlükte yazmıyordu. Program Recon3D adlarını zaten ayrıca yüklüyordu, ama kodların 706'sı girdi olarak yazılınca bulunmuyordu (`ala__D`, `pi`, `ins`). v4'te 2.797 metabolitin hepsi var; her kayıt kod ve Recon3D adıyla başlıyor, ardından v3'ün adları geliyor. Bu 634 metabolitin hâlâ başka adı yok.
+
+| Programa sorulan (varsayılan mod) | v3: doğru | v4: doğru |
+|---|---:|---:|
+| 2.797 kod (`ala__D`) | 2.091 | **2.797** |
+| 2.797 kod, bölme ekiyle (`ala__D_c`) | 419 | **2.797** |
+| 2.797 Recon3D adı | 2.762 | **2.770** |
+
+- **Kalan 27 ad:** Recon3D aynı adı birden çok kayda vermiş ("Homocarnosine": `hmcarn` ve `HC00576`). Program aynı adlı kayıtlardan birini seçiyor ve `name_shared_with` uyarısı veriyor.
+- **Kod birebir yazılmalı.** Büyük/küçük harf ayrımı olmasaydı "NAC" (N-asetil-sistein) nikotinata giderdi, çünkü nikotinatın kodu `nac`.
+- **Riskli kodlar:** 54 kod aynı zamanda başka bir bileşiğin adı ya da kısaltması (`nac`, `dopa`, `ins`). Bunlar koda göre eşleşiyor ve `code_also_a_name` uyarısı alıyor; `--review` ile REVIEW oluyor.
+- **Test setleri:** Sekiz sette 4 adın sonucu değişti. Dördü de Recon3D koduyla yazılmıştı; ikisi REVIEW'dan AUTO'ya geçti, ikisi varsayılan modda ilk kez eşleşti, hepsi etiketle uyumlu. Meme kanseri listesinin çıktısı birebir aynı.
+
+### Dördüncü adım: Recon3D 3.01'in bütün bileşikleri (v5, 2 Ocak)
+
+Kullandığımız Recon3D dosyası BiGG'den geliyor ve 2.797 bileşik içeriyor. Recon3D'yi yapan ekibin yayımladığı 3.01 sürümünde daha fazlası var; TMAO, ADMA, indoksil sülfat ve sedoheptuloz bizde yoktu.
+
+| | Sayı |
+|---|---:|
+| 3.01'deki bileşik | 4.140 |
+| BiGG dosyasında aynı kodla olmayan | 1.349 |
+| Başka kodla zaten olan (ikiz), eklenmedi | 76 |
+| **Eklenen** | **1.273** |
+| Eklenenlerden ek adı olan | 505 |
+
+- **İkizler** `data/recon3d_301_twins.csv` içinde. Eklenselerdi aynı ad iki koda birden uyardı. 10 tanesine adları okuyarak ben (Claude) karar verdim; MetaNetX'in tek saydığı ama adı farklı izomer gösteren kayıtları ayrı tuttum. Uzman kontrolünden geçmedi.
+- **Ek adlar** VMH ve MetaNetX'ten (ChEBI, HMDB, LIPID MAPS, SwissLipids). Karşılaştırmalarda cevap anahtarı olan Metabolon tablosu, tümör atlası eşlemesi ve KEGG adları kullanılmadı.
+- **Model yeniden eğitilmedi.**
+
+**Karar kuralı.** Bütün bileşikleri tek listede yarıştırmak eski setlerde 19 doğru cevabı kaybettirdi. Bu yüzden her ad önce BiGG listesiyle, eskisi gibi karara bağlanıyor. 3.01'e özgü bir bileşik iki durumda seçiliyor:
+
+1. Ad sözlükte o bileşiğe aitse ve eski listede onaylı bir cevap yoksa (bileşiğin tam adı yazılmışsa her zaman).
+2. Eski liste cevapsız kaldıysa. Ad sözlükte yoksa ayrıca en az 0,90 olasılık aranıyor.
+
+| Varsayılan mod | Önce (v4, BiGG) | Sonra (v5, 3.01) |
+|---|---|---|
+| Etiketli 5.543 ad (sekiz set) | %92,4 eşleşti, %98,0 doğru, 104 yanlış | %92,5 eşleşti, %97,9 doğru, 109 yanlış |
+| Etiketi yalnızca 3.01'de olan Human-GEM adları, farklı yazılmış (266) | bulunamaz | %66,9 eşleşti, bunların %84,3'ü doğru |
+| Aynı, Recon3D adıyla yazılmış (950, kolay) | bulunamaz | 949 doğru |
+| Tümör atlası, karşılığı bilinen 458 ad | %88,2 bulundu, cevapların %99,5'i doğru | %91,0 bulundu, %99,3 doğru |
+
+- **Metabolitics aynı atlasta** (Recon3D, karşılığı bilinen 458 ad): %77,1 bulundu, cevapların %95,9'u doğru. Yalnızca bizim doğru bulduğumuz 81, yalnızca onun doğru bulduğu 17 ad var. Karşılığı doğrulanamayan 1.656 adda ise formülü tutmayan cevap onda 5, bizde 23. Ama formül tek başına yetmiyor: formülü tutan cevaplardan yapısı farklı görünenler Metabolitics'te 173'te 73, bizde 128'de 13, Claude eşlemesinde 164'te 21 (otomatik karşılaştırma; bir kısmı yanlış alarm).
+- **Gönderenin kendi cevap anahtarıyla** (Recon3D'de 383 ad): yalnızca listedeki kayıt sayılırsa Claude eşlemesi %95,8, bizim model %93,2, Metabolitics %78,6. Recon3D'de iki kez bulunan bileşikler de doğru sayılırsa %97,9, %94,8 ve %80,7. Çiftler Claude Science ile kontrol edildi: listedeki 23 çiftin 13'ü aynı, 9'u farklı, 1'i belirsiz; 2 çift eksikti. Anahtardaki 6 hatalı cevap da düzeltilince (378 ad) %99,2, %96,3 ve %81,2. Sıralama aynı; KEGG bu kontrolde yoktu, uzman onayı yok.
+- **Eski setlerde tek bir adın doğru cevabı değişti:** "5,6-dihydroxyindole" (iki sette). Etiket onu dopaminokroma bağlıyor, çünkü BiGG'de kendi kaydı yoktu; yeni cevap kendi kaydı. Yeni "yanlış"lardan "Vitamin K" ve "[protein]" de etikete uymuyor ama aynı adlı kayda gidiyor.
+- **Zor adlardaki %84,3, eski listedeki başarıdan düşük.** 3.01'e özgü kayıtların çoğunun ek adı yok.
+- **0,90 sınırı** ve ad süzgeçleri bu setlere bakılarak seçildi; sayılar biraz iyimser olabilir.
+- **Dikkat:** `recon3d_version` sütununda `3.01 only` yazan kodlar BiGG modelinde yok. Sonuçlar o modelde kullanılacaksa `--recon bigg` seçin.
+- **Hız:** her ad iki listede arandığı için eşleme yaklaşık iki kat sürüyor.
 
 ### Düzeltme: sözlükteki yanlış bileşik adları (27 Aralık)
 
@@ -192,6 +244,8 @@ Her ad ya `MATCHED` ya `UNMATCHED` olur. AUTO olanlar aynen kabul edilir. REVIEW
 | REVIEW nedeni | Karar |
 |---|---|
 | Ad başka bir bileşiğe ait | Eşleşme yok (model ne kadar emin olursa olsun) |
+| Ad belirli bir zincir söylüyor, kayıt ise bütün lipit sınıfının (31 Aralık) | Eşleşme yok |
+| Adda sayılan izomerlerden yalnızca birinin kaydı var (31 Aralık) | O kayıt seçilir |
 | Ad hiçbir sözlükte yok | Model en az %50 eminse eşleşir (`--t-model` ile değişir) |
 | Sözlükteki bir addan bir harf farklı | Tek aday varsa ve model en az %50 eminse eşleşir |
 | Sözlük adı gevşek biçimde bağlıyor | Model en az %25 eminse eşleşir |
@@ -200,7 +254,9 @@ Her ad ya `MATCHED` ya `UNMATCHED` olur. AUTO olanlar aynen kabul edilir. REVIEW
 
 `review_reasons` sütunu yine dolduruluyor. Nedeni boş olan `MATCHED` satırları onaylı eşleşmelerdir; dolu olanlar modelin tahminidir.
 
-### Sonuçlar (varsayılan v3 sözlükle, Claude'un adları olmadan)
+### Sonuçlar (v3 sözlükle, Claude'un adları olmadan)
+
+v4 ile yalnızca Human-GEM değişiyor: zor adlarda AUTO %63,1 → %63,5, REVIEW'suz mod %77,8 → %78,0; kolay adlarda REVIEW'suz mod %99,9 → %100. Yanlış sayıları aynı. Güncel tablo: `results/son_test_sonuclari.md`.
 
 | Test seti | Yalnızca AUTO | **REVIEW'suz mod** | AUTO + tüm REVIEW önerileri |
 |---|---|---|---|
@@ -226,6 +282,21 @@ Bu ölçüm yapılırken modelde, sözlükte ve kurallarda hiçbir şey değişt
 - **Yeni adlarda kapsam belirgin düşük** (%82,6 yerine %47,6). Tanımadığı adda sistem yanlış cevap vermiyor, susuyor ya da REVIEW diyor. Tüm sette eşleşme oranının yüksek olmasında, adların çoğunun eski setlerde de geçmesinin payı var.
 - **Uzman etiketi olmayan 853 ad:** AUTO 28'ine cevap verdi. Yapıya bakınca en az 2'si yanlış: "argininate" → arjinin (Metabolon'daki bileşik başka) ve "chiro-inositol" → miyo-inositol (izomeri). İkisi de sözlükteki eş anlamlı adlardan geliyordu; ölçümden sonra düzeltildi, şimdi 26 cevap veriyor.
 - **Aynı 853 adda REVIEW'suz mod 96 cevap verdi:** en az 29'u yanlış bileşik, 27'si "sphingomyelin" gibi genel sınıf kaydı. Metabolitics 93 cevap verdi, en az 61'i yanlış bileşik (örneğin prednisolone → kortizon). Burada yalnızca molekül iskeleti karşılaştırıldı; izomer hataları bu sayılara girmiyor.
+
+### Genel lipit kayıtları (31 Aralık)
+
+REVIEW'suz mod, "ceramide (d18:1/20:0, …)" gibi zinciri belli bir lipide Recon3D'nin genel "Ceramide" kaydını veriyordu. İki kural eklendi, model yeniden eğitilmedi:
+
+1. Ad zinciri söylüyor, kayıt ise bütün sınıfın kaydıysa eşleşme verilmez. `--review` ile öneri olarak kalır (`only_lipid_class_in_recon`). Sözlük tam bu adı o kayda bağlıyorsa sözlük geçerlidir.
+2. "sphingomyelin (d18:1/14:0, d16:1/16:0)" gibi birkaç izomeri birlikte yazan adda, izomerlerden yalnızca birinin kaydı varsa o seçilir (`one_of_the_listed_isomers`).
+
+| REVIEW'suz mod (eşleşen / doğru) | Önce | Sonra |
+|---|---|---|
+| Kanser setleri, bütün farklı adlar (1.794) | %43,4 / %88,4 | %42,1 / **%92,3** |
+| Kanser setleri, formülü Recon3D'de hiç olmayan adlar çıkınca (1.133 farklı ad) | %64,7 / %94,0 | %64,3 / **%95,7** |
+| Metabolon (354) | %88,4 / %96,5 | %88,1 / **%97,4** |
+
+Öteki yedi etiketli sette, cevabı Recon3D'de olan adların hiçbirinin sonucu değişmedi. AUTO kararları da aynı kaldı. Kurallar kanser ve Metabolon setlerindeki hatalar görülerek yazıldı; artış bağımsız bir testle ölçülmedi. Yukarıdaki Metabolon tablosu bu kurallardan önceki ölçümdür.
 
 ### Breast_Cancer_v3 (227 ad)
 
@@ -352,15 +423,17 @@ Bu tablo v2 sözlüğüyle ölçüldü. 29 Aralık'ta aynı testi güncel v3 ile
 .venv/bin/python scripts/data/build_expert_testsets.py    # uzman test setleri
 .venv/bin/python scripts/data/build_synonyms_v2.py        # sözlük v2, ~20 sn
 .venv/bin/python scripts/data/build_synonyms_v3.py        # sözlük v3 (v2'nin üstüne), ~25 sn
-.venv/bin/python scripts/eval/eval_versions.py run --dict v1 v2 v3 v3_claude   # ölçüm
+.venv/bin/python scripts/data/build_synonyms_v4.py        # sözlük v4 (v3 + kodlar ve Recon3D adları), birkaç sn
+.venv/bin/python scripts/data/build_recon301.py           # 3.01 bileşikleri ve sözlük v5 (Recon3D_301.xml gerekir, betiğin başına bakın), ~20 sn
+.venv/bin/python scripts/eval/eval_versions.py run --dict v1 v2 v3 v4 v5 v3_claude   # ölçüm
 .venv/bin/python scripts/eval/eval_versions.py report     # tablolar, results/versions.json
 .venv/bin/python scripts/eval/compare_metabolitics.py versions   # Metabolitics aynı setlerde (RefMet için internet gerekir)
 ```
 
 ## 8. Sınırlar
 
-- **Kurallar aynı setlere bakılarak düzeltildi** (Metabolon seti hariç). Sözlük ve REVIEW'suz mod kurallarını, bu setlerdeki hataları gördükten sonra iyileştirdim. Sayılar biraz iyimser olabilir. Metabolon seti bakılmadan ölçüldü, ama adlarının çoğu eski setlerde de geçiyor.
+- **Kurallar aynı setlere bakılarak düzeltildi** (Metabolon seti yalnızca 31 Aralık'taki lipit kuralında). Sözlük ve REVIEW'suz mod kurallarını, bu setlerdeki hataları gördükten sonra iyileştirdim. Sayılar biraz iyimser olabilir. Metabolon seti bakılmadan ölçüldü, ama adlarının çoğu eski setlerde de geçiyor.
 - **Sözlükte olmayan adlar zor.** MetaboLights setlerinde etiketler ChEBI/HMDB numarasından geliyor, sözlük de aynı kaynakları içeriyor. Test adlarını sözlükten silip ölçünce AUTO oranı ilk sette %66,8'e, ikinci sette %44,9'a düşüyor; uyum %99,0 ve %97,4 (ilk etiketlerle ölçüldü).
 - **Kalibratör eski sözlükle ayarlandı.** Yeni sözlükle yeniden ayarlanmadı.
-- **Lisans:** `recon3d_synonyms_v2.json` ve `_v3.json` git'e girecek ve depo herkese açık. İçindeki HMDB adlarının ticari kullanımı kısıtlı. Paylaşmadan önce HMDB koşullarını kontrol edin ve kaynakları belirtin; HMDB'nin sitesi otomatik erişimi engellediği için ben doğrulayamadım.
+- **Lisans:** `recon3d_synonyms_v2.json`, `_v3.json`, `_v4.json` ve `_v5.json` git'e girecek ve depo herkese açık. İçindeki HMDB adlarının ticari kullanımı kısıtlı. Paylaşmadan önce HMDB koşullarını kontrol edin ve kaynakları belirtin; HMDB'nin sitesi otomatik erişimi engellediği için ben doğrulayamadım.
 - Breast_Cancer_v3 kararlarını bir uzmanın gözden geçirmesi iyi olur.

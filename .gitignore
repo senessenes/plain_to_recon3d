@@ -28,3 +28,7 @@ breastcancer_test.csv
 
 # Expert-curated outside sources, as downloaded (scripts/data/fetch_external.py recreates them)
 data/external/
+
+# Private: mail drafts, and the row-by-row comparison with a colleague's mapping (not ours to share)
+sunum/hoca_mailleri.txt
+results/claude_map_comparison.csv

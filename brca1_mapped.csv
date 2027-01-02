@@ -1,0 +1,333 @@
+query,status,base_id,recon_name,probability,p_none,review_reasons,source,decision,note,list_parts,alt1_base_id,alt1_name,alt1_probability,alt2_base_id,alt2_name,alt2_probability,alt3_base_id,alt3_name,alt3_probability
+1-arachidonoylglycerophosphoinositol*,MATCHED,pailar_hs,1-Arachidonoylglycerophosphoinositol,0.9991,0.0007,,model,,,,pailar_hs,1-Arachidonoylglycerophosphoinositol,0.9991,pcholar_hs,1-Arachidonoyl-Glycero-3-Phosphocholine,0.0001,pailpalm_hs,1-Palmitoylglycerophosphoinositol,0.0000
+1-linoleoylglycerophosphocholine,MATCHED,pchollinl_hs,"1-Linoleoylglycerophosphocholine (Delta 9,12)",0.9690,0.0062,,model,,,,pchollinl_hs,"1-Linoleoylglycerophosphocholine (Delta 9,12)",0.9690,pchol2linl_hs,2-Linoleoylglycerophosphocholine,0.0127,pcholole_hs,1-Oleoylglycerophosphocholine (Delta 9),0.0027
+1-methylimidazoleacetate,MATCHED,3mlda,3-Methylimidazoleacetic acid,0.5721,0.3301,low_confidence; name_not_in_dictionary,model,,,,3mlda,3-Methylimidazoleacetic acid,0.5721,im4ac,Imidazole-4-acetate,0.0664,3mldz,3-Methylimidazole acetaldehyde,0.0266
+1-methylnicotinamide,MATCHED,1mncam,1 Methylnicotinamide C7H9N2O,0.9998,0.0001,,model,,,,1mncam,1 Methylnicotinamide C7H9N2O,0.9998,ncam,Nicotinamide,0.0001,rnam,N Ribosylnicotinamide C11H15N2O5,0.0000
+1-myristoylglycerophosphocholine,MATCHED,pcholmyr_hs,1-Myristoylglycerophosphocholine,0.9988,0.0007,,model,,,,pcholmyr_hs,1-Myristoylglycerophosphocholine,0.9988,pe14_hs,1-Myristoylglycerophosphoethanolamine (C14:0 Pe),0.0001,pcholpalm_hs,1-Palmitoylglycerophosphocholine,0.0001
+1-oleoylglycerol (1-monoolein),MATCHED,magole_hs,1-Oleoylglycerol,0.9669,0.0282,,model,,,,magole_hs,1-Oleoylglycerol,0.9669,maglinl_hs,1-Linoleoylglycerol,0.0023,pcholole_hs,1-Oleoylglycerophosphocholine (Delta 9),0.0008
+1-oleoylglycerophosphocholine,MATCHED,pcholole_hs,1-Oleoylglycerophosphocholine (Delta 9),0.9915,0.0026,,model,,,,pcholole_hs,1-Oleoylglycerophosphocholine (Delta 9),0.9915,pchol2ole_hs,2-Oleoylglycerophosphocholine,0.0022,peole_hs,1-Oleoylglycerophosphoethanolamine (Delta 9),0.0006
+1-oleoylglycerophosphoethanolamine,MATCHED,peole_hs,1-Oleoylglycerophosphoethanolamine (Delta 9),0.9947,0.0018,name_not_in_dictionary,model,,,,peole_hs,1-Oleoylglycerophosphoethanolamine (Delta 9),0.9947,pelinl_hs,"1-Linoleoylglycerophosphoethanolamine (Delta 9,12)",0.0012,pe2linl_hs,2-Linoleoylglycerophosphoethanolamine,0.0007
+1-palmitoylglycerol (1-monopalmitin),MATCHED,magpalm_hs,1-Palmitoylglycerol,0.9939,0.0031,name_not_in_dictionary,model,,,,magpalm_hs,1-Palmitoylglycerol,0.9939,pailpalm_hs,1-Palmitoylglycerophosphoinositol,0.0010,pcholpalm_hs,1-Palmitoylglycerophosphocholine,0.0010
+1-palmitoylglycerophosphocholine,MATCHED,pcholpalm_hs,1-Palmitoylglycerophosphocholine,0.9966,0.0004,,model,,,,pcholpalm_hs,1-Palmitoylglycerophosphocholine,0.9966,pepalm_hs,1-Palmitoylglycerophosphoethanolamine,0.0008,pcholpalme_hs,1-Palmitoleoylglycerophosphocholine (Delta 9),0.0007
+1-stearoylglycerol (1-monostearin),MATCHED,magste_hs,1-Stearoylglycerol,0.9550,0.0216,name_not_in_dictionary,model,,,,magste_hs,1-Stearoylglycerol,0.9550,peste_hs,1-Stearoylglycerophosphoethanolamine,0.0083,pailste_hs,1-Stearoylglycerophosphoinositol,0.0080
+1-stearoylglycerophosphocholine,MATCHED,pcholste_hs,1-Stearoylglycerophosphocholine,0.9951,0.0007,,model,,,,pcholste_hs,1-Stearoylglycerophosphocholine,0.9951,peste_hs,1-Stearoylglycerophosphoethanolamine,0.0021,pailste_hs,1-Stearoylglycerophosphoinositol,0.0009
+1-stearoylglycerophosphoethanolamine,MATCHED,peste_hs,1-Stearoylglycerophosphoethanolamine,0.9993,0.0002,,model,,,,peste_hs,1-Stearoylglycerophosphoethanolamine,0.9993,pcholste_hs,1-Stearoylglycerophosphocholine,0.0002,magste_hs,1-Stearoylglycerol,0.0000
+1-stearoylglycerophosphoinositol,MATCHED,pailste_hs,1-Stearoylglycerophosphoinositol,0.9988,0.0004,,model,,,,pailste_hs,1-Stearoylglycerophosphoinositol,0.9988,pcholste_hs,1-Stearoylglycerophosphocholine,0.0005,peste_hs,1-Stearoylglycerophosphoethanolamine,0.0001
+"1,3-dihydroxyacetone",MATCHED,dha,Dihydroxyacetone,0.9930,0.0019,,model,,,,dha,Dihydroxyacetone,0.9930,dhap,Dihydroxyacetone phosphate,0.0048,acetol,Acetol cytosol,0.0003
+"1,5-anhydroglucitol (1,5-AG)",UNMATCHED,,,0.0000,0.9104,,model,,,,sbt__D,D-Sorbitol,0.0722,abt__D,D-Arabitol,0.0046,glc__D,D-Glucose,0.0034
+10-heptadecenoate (17:1n7),MATCHED,M00003,10Z-Heptadecenoic Acid,0.9922,0.0072,,model,,,,M00003,10Z-Heptadecenoic Acid,0.9922,M01238,9Z-Heptadecenoic Acid,0.0002,hpdca,Heptadecanoate  C170  C17H33O2,0.0001
+10-nonadecenoate (19:1n9),UNMATCHED,,,0.0000,0.8259,,model,,,,M02613,Nonadecanoic Acid,0.1092,ocdcea,Octadecenoate (n-C18:1),0.0117,hdcea,Hexadecenoate (n-C16:1),0.0111
+2'-deoxyguanosine,MATCHED,dgsn,Deoxyguanosine,0.9888,0.0051,,model,,,,dgsn,Deoxyguanosine,0.9888,dgdp,DGDP C10H12N5O10P2,0.0025,dgtp,DGTP C10H12N5O13P3,0.0020
+2'-deoxyinosine,MATCHED,din,Deoxyinosine,0.9869,0.0087,,model,,,,din,Deoxyinosine,0.9869,ditp,DITP(4-),0.0014,didp,DIDP; 2'-deoxyinosine-5'-diphosphate(3-),0.0011
+2'-O-methylguanosine,UNMATCHED,,,0.0000,0.8305,,model,,,,M02467,Metformin,0.1190,gsn,Guanosine,0.0333,dgsn,Deoxyguanosine,0.0042
+2-aminoadipate,MATCHED,L2aadp,L 2 Aminoadipate C6H10NO4,0.9878,0.0037,,model,,,,L2aadp,L 2 Aminoadipate C6H10NO4,0.9878,HC01496,2-Amino-3-Oxoadipate,0.0082,2oxoadp,2 Oxoadipate C6H6O5,0.0001
+2-aminobutyrate,MATCHED,C02356,(S)-2-Aminobutanoate,0.9873,0.0069,,model,,,,C02356,(S)-2-Aminobutanoate,0.9873,4aabutn,4 Acetamidobutanoate C6H10NO3,0.0026,4abut,4-Aminobutanoate,0.0020
+2-arachidonoylglycerophosphocholine*,UNMATCHED,,,0.0000,0.4083,low_confidence; name_not_in_dictionary,model,,,,pcholar_hs,1-Arachidonoyl-Glycero-3-Phosphocholine,0.2817,C13856,2-Arachidonoylglycerol,0.1378,pchol2ole_hs,2-Oleoylglycerophosphocholine,0.0242
+2-arachidonoylglycerophosphoethanolamine*,UNMATCHED,,,0.0000,0.3744,,model,,,,C13856,2-Arachidonoylglycerol,0.2114,pear_hs,1-Arachidonoyl-Sn-Glycero-3-Phosphoethanolamine,0.1461,pe2linl_hs,2-Linoleoylglycerophosphoethanolamine,0.0425
+2-docosahexaenoylglycerophosphoethanolamine*,UNMATCHED,,,0.0000,0.4802,,model,,,,pe2linl_hs,2-Linoleoylglycerophosphoethanolamine,0.1046,pcholdoc_hs,1-Docosahexaenoylglycerophosphocholine,0.0822,pepalm_hs,1-Palmitoylglycerophosphoethanolamine,0.0441
+2-docosapentaenoylglycerophosphoethanolamine*,UNMATCHED,,,0.0000,0.5153,,model,,,,pe2linl_hs,2-Linoleoylglycerophosphoethanolamine,0.1324,pe224_hs,"1-Docosatetraenoyglycerophosphoethanolamine (22:4, Delta 7, 10, 13, 16)",0.0446,peste_hs,1-Stearoylglycerophosphoethanolamine,0.0435
+2-hydroxyacetaminophen sulfate*,UNMATCHED,,,0.0000,0.5093,low_confidence; name_of_another_compound,model,,,,sulpacmp,Sulphate-conjugate-acetaminophen,0.4504,tsacmsul,Thiomethyl-sulphoxide-acetaminophen-sulphate,0.0181,tymsf,Tyramine O-sulfate,0.0032
+2-hydroxybutyrate (AHB),MATCHED,2hb,2 Hydroxybutyrate C4H7O3,0.9982,0.0009,name_not_in_dictionary,model,,,,2hb,2 Hydroxybutyrate C4H7O3,0.9982,bhb,(R)-3-Hydroxybutanoate,0.0004,2hiv,2-Hydroxy-Isovalerate,0.0002
+2-hydroxyglutarate,MATCHED,2hydog,2-Hydroxy-Glutarate,0.1612,0.0089,,dictionary,,,,4h2oglt,4 Hydroxy 2 oxoglutarate C5H4O6,0.8121,2hydog,2-Hydroxy-Glutarate,0.1612,3ohglutac,3-Hydroxy-Glutarate,0.0092
+2-hydroxyhippurate (salicylurate),UNMATCHED,,,0.0000,0.9277,,model,,,,CE2934,O-methylhippurate,0.0277,bgly,N-Benzoylglycine,0.0149,HC00460,"2,5-dihydroxybenzoate",0.0107
+2-hydroxypalmitate,UNMATCHED,,,0.0000,0.6767,,model,,,,whhdca,Omega hydroxy hexadecanoate (n-C16:0),0.2237,hdca,Hexadecanoate (n-C16:0),0.0487,glyclt,Glycolate C2H3O3,0.0157
+2-hydroxystearate,UNMATCHED,,,0.0000,0.8422,,model,,,,ocdca,Octadecanoate (n-C18:0),0.1008,2hydog,2-Hydroxy-Glutarate,0.0165,glyclt,Glycolate C2H3O3,0.0149
+2-linoleoylglycerophosphocholine*,MATCHED,pchol2linl_hs,2-Linoleoylglycerophosphocholine,0.9914,0.0026,,model,,,,pchol2linl_hs,2-Linoleoylglycerophosphocholine,0.9914,pe2linl_hs,2-Linoleoylglycerophosphoethanolamine,0.0021,pchol2ole_hs,2-Oleoylglycerophosphocholine,0.0021
+2-linoleoylglycerophosphoethanolamine*,MATCHED,pe2linl_hs,2-Linoleoylglycerophosphoethanolamine,0.9985,0.0004,,model,,,,pe2linl_hs,2-Linoleoylglycerophosphoethanolamine,0.9985,pelinl_hs,"1-Linoleoylglycerophosphoethanolamine (Delta 9,12)",0.0006,pchol2linl_hs,2-Linoleoylglycerophosphocholine,0.0001
+2-methoxyacetaminophen sulfate*,UNMATCHED,,,0.0000,0.6897,,model,,,,sulpacmp,Sulphate-conjugate-acetaminophen,0.2410,tsacmsul,Thiomethyl-sulphoxide-acetaminophen-sulphate,0.0275,s3meacmp,Sulphate-conjugate-3-methoxy-acetaminophen,0.0222
+2-methylbutyroylcarnitine,UNMATCHED,,,0.0000,0.6933,,model,,,,ivcrn,Isovaleryl carnitine,0.1059,c4crn,Butyryl carnitine,0.0726,M02051,Heneicosanoylcarnitine,0.0215
+2-methylmalonyl carnitine,UNMATCHED,,,0.0000,0.4695,low_confidence; name_of_another_compound,model,,,,c3dc,Malonyl Carnitine,0.3795,crn,L-Carnitine,0.0200,adrncrn,Adrenyl carnitine,0.0189
+2-myristoylglycerophosphocholine*,UNMATCHED,,,0.0000,0.3445,low_confidence; name_not_in_dictionary,model,,,,pcholmyr_hs,1-Myristoylglycerophosphocholine,0.4994,pchol2palm_hs,2-Palmitoylglycerophosphocholine,0.0218,pchol2ste_hs,2-Stearoylglycerophosphocholine,0.0189
+2-oleoylglycerol (2-monoolein),UNMATCHED,,,0.0000,0.3172,low_confidence; name_of_another_compound; same_formula_alternative:maglinl_hs,model,,,,magole_hs,1-Oleoylglycerol,0.4632,pchol2ole_hs,2-Oleoylglycerophosphocholine,0.1159,maglinl_hs,1-Linoleoylglycerol,0.0311
+2-oleoylglycerophosphocholine*,MATCHED,pchol2ole_hs,2-Oleoylglycerophosphocholine,0.9961,0.0017,,model,,,,pchol2ole_hs,2-Oleoylglycerophosphocholine,0.9961,pcholole_hs,1-Oleoylglycerophosphocholine (Delta 9),0.0008,pchol2linl_hs,2-Linoleoylglycerophosphocholine,0.0007
+2-oleoylglycerophosphoethanolamine*,UNMATCHED,,,0.0000,0.1479,low_confidence; name_not_in_dictionary; same_formula_alternative:peole_hs,model,,,,pe2linl_hs,2-Linoleoylglycerophosphoethanolamine,0.3860,peole_hs,1-Oleoylglycerophosphoethanolamine (Delta 9),0.2495,pchol2ole_hs,2-Oleoylglycerophosphocholine,0.0636
+2-palmitoleoylglycerophosphocholine*,MATCHED,pchol2palm_hs,2-Palmitoylglycerophosphocholine,0.5849,0.1151,"low_confidence; name_not_in_dictionary; same_formula_alternative:pcholpalme_hs,pcholpalm_hs",model,,,,pchol2palm_hs,2-Palmitoylglycerophosphocholine,0.5849,pcholpalme_hs,1-Palmitoleoylglycerophosphocholine (Delta 9),0.1443,pcholpalm_hs,1-Palmitoylglycerophosphocholine,0.0451
+2-palmitoleoylglycerophosphoethanolamine*,UNMATCHED,,,0.0000,0.3671,,model,,,,pepalm_hs,1-Palmitoylglycerophosphoethanolamine,0.2287,pe2linl_hs,2-Linoleoylglycerophosphoethanolamine,0.1322,peole_hs,1-Oleoylglycerophosphoethanolamine (Delta 9),0.0678
+2-palmitoylglycerol (2-monopalmitin),MATCHED,magpalm_hs,1-Palmitoylglycerol,0.7701,0.1087,name_not_in_dictionary,model,,,,magpalm_hs,1-Palmitoylglycerol,0.7701,pchol2palm_hs,2-Palmitoylglycerophosphocholine,0.0991,pcholpalm_hs,1-Palmitoylglycerophosphocholine,0.0061
+2-palmitoylglycerophosphocholine*,MATCHED,pchol2palm_hs,2-Palmitoylglycerophosphocholine,0.9981,0.0007,,model,,,,pchol2palm_hs,2-Palmitoylglycerophosphocholine,0.9981,pcholpalm_hs,1-Palmitoylglycerophosphocholine,0.0008,pcholpalme_hs,1-Palmitoleoylglycerophosphocholine (Delta 9),0.0001
+3-(4-hydroxyphenyl)lactate,MATCHED,34hpl,3  4 Hydroxyphenyl lactate C9H9O4,0.9998,0.0001,,model,,,,34hpl,3  4 Hydroxyphenyl lactate C9H9O4,0.9998,vanillac,Vanil-Lactate,0.0001,lac__L,L-Lactate,0.0000
+3-aminoisobutyrate,MATCHED,3aib__D,D-3-Amino-isobutanoate,0.5950,0.0225,low_confidence; name_shared_with:3aib; same_formula_alternative:3aib,model,,,,3aib__D,D-3-Amino-isobutanoate,0.5950,3aib,L-3-Amino-isobutanoate,0.3446,3uib,3-Ureidoisobutyrate,0.0329
+3-carboxy-4-methyl-5-propyl-2-furanpropanoate (CMPF),UNMATCHED,,,0.0000,0.9830,,model,,,,oaa,Oxaloacetate,0.0034,caribup_s,S-carboxy ibuprofen,0.0033,succ,Succinate,0.0033
+3-dehydrocarnitine*,UNMATCHED,,,0.0000,0.8868,,model,,,,crn,L-Carnitine,0.0418,M01724,Docosanoylcarnitine,0.0140,M01727,Docosenoylcarnitine,0.0133
+3-hydroxybutyrate (BHBA),MATCHED,bhb,(R)-3-Hydroxybutanoate,0.9797,0.0068,,model,,,,bhb,(R)-3-Hydroxybutanoate,0.9797,CE2028,Beta-hydroxy-beta-methylbutyrate,0.0072,2hb,2 Hydroxybutyrate C4H7O3,0.0023
+3-hydroxydecanoate,UNMATCHED,,,0.0000,0.3331,low_confidence; name_of_another_compound,model,,,,3hdcoa,(S)-3-Hydroxydecanoyl-CoA,0.3936,omhdecacid,W-hydroxydecanoicacid,0.1295,3deccrn,3-hydroxydecanoylcarnitine,0.0322
+3-methyl-2-oxobutyrate,MATCHED,3mob,3-Methyl-2-oxobutanoate,0.9955,0.0029,,model,,,,3mob,3-Methyl-2-oxobutanoate,0.9955,2mop,2-Methyl-3-oxopropanoate,0.0005,2obut,2-Oxobutanoate,0.0003
+3-methyl-2-oxovalerate,MATCHED,3mop,(S)-3-Methyl-2-oxopentanoate,0.8871,0.0211,,model,,,,3mop,(S)-3-Methyl-2-oxopentanoate,0.8871,3mob,3-Methyl-2-oxobutanoate,0.0528,4mop,4-Methyl-2-oxopentanoate,0.0236
+3-methylhistidine,MATCHED,3mhis,3-Methylhistidine,0.9982,0.0005,,model,,,,3mhis,3-Methylhistidine,0.9982,mhista,N-Methylhistamine,0.0013,his__L,L-Histidine,0.0000
+3-phenylpropionate (hydrocinnamate),UNMATCHED,,,0.0000,0.1506,name_of_another_compound; same_formula_alternative:phpyr,model,,,,3hpppn,3-(3-hydroxy-phenyl)propionate,0.6273,phpyr,Phenylpyruvate,0.1640,3hpp,3-Hydroxypropanoate,0.0147
+3-phosphoglycerate,MATCHED,3pg,3-Phospho-D-glycerate,0.9937,0.0030,,model,,,,3pg,3-Phospho-D-glycerate,0.9937,glyc3p,Glycerol 3-phosphate,0.0011,2pg,D-Glycerate 2-phosphate,0.0010
+4-acetaminophen sulfate,MATCHED,sulpacmp,Sulphate-conjugate-acetaminophen,0.9943,0.0051,,model,,,,sulpacmp,Sulphate-conjugate-acetaminophen,0.9943,tsacmsul,Thiomethyl-sulphoxide-acetaminophen-sulphate,0.0004,acmp,Acetaminophen/paracetamol,0.0001
+"4-androsten-3beta,17beta-diol disulfate 1*",UNMATCHED,,,0.0000,0.9624,,model,,,,CE6031,Androsterone Sulfate,0.0077,5adtststerones,5alpha-Dihydrotestosterone sulfate,0.0075,dheas,Dehydroepiandrosterone sulfate,0.0073
+4-hydroxybutyrate (GHB),MATCHED,4ohbut,4-Hydroxy-Butyrate,0.6344,0.1101,,model,,,,4ohbut,4-Hydroxy-Butyrate,0.6344,bhb,(R)-3-Hydroxybutanoate,0.0944,2hb,2 Hydroxybutyrate C4H7O3,0.0933
+4-hydroxyphenylpyruvate,MATCHED,34hpp,3-(4-Hydroxyphenyl)pyruvate,0.9766,0.0112,,model,,,,34hpp,3-(4-Hydroxyphenyl)pyruvate,0.9766,phpyr,Phenylpyruvate,0.0049,hpyr,Hydroxypyruvate,0.0025
+4-methyl-2-oxopentanoate,MATCHED,4mop,4-Methyl-2-oxopentanoate,0.9990,0.0005,,model,,,,4mop,4-Methyl-2-oxopentanoate,0.9990,3mop,(S)-3-Methyl-2-oxopentanoate,0.0003,2kmb,2-keto-4-methylthiobutyrate,0.0001
+4-octenedioate,UNMATCHED,,,0.0000,0.8984,,model,,,,subeac,Suberic acid,0.0514,sebacid,Sebacicacid,0.0160,4mlacac,4 Maleylacetoacetate C8H6O6,0.0101
+5-aminovalerate,UNMATCHED,,,0.0000,0.0327,name_of_another_compound; same_formula_alternative:5aop,model,,,,5a2opntn,5-Amino-2-oxopentanoate,0.9067,5aop,5-Amino-4-oxopentanoate,0.0463,M03134,Valeric Acid,0.0094
+5-methylthioadenosine (MTA),MATCHED,5mta,5-Methylthioadenosine,0.9988,0.0011,,model,,,,5mta,5-Methylthioadenosine,0.9988,M00245,"1,2-Dihydroxy-5-(Methylthio)Pent-1-En-3-One",0.0000,ametam,S-Adenosylmethioninamine,0.0000
+5-oxoproline,MATCHED,5oxpro,5-Oxoproline,0.9999,0.0001,,model,,,,5oxpro,5-Oxoproline,0.9999,pro__L,L-Proline,0.0000,4hpro_LT,Trans 4 Hydroxy L proline C5H9NO3,0.0000
+"5,6-dihydrouracil",MATCHED,56dura,"5,6-dihydrouracil",0.9984,0.0011,,model,,,,56dura,"5,6-dihydrouracil",0.9984,56dthm,"5,6-Dihydrothymine",0.0003,ura,Uracil,0.0002
+"5alpha-pregnan-3beta,20alpha-diol disulfate",UNMATCHED,,,0.0000,0.9751,,model,,,,prgnlones,Pregnenolone sulfate,0.0050,5adtststerones,5alpha-Dihydrotestosterone sulfate,0.0046,CE6031,Androsterone Sulfate,0.0032
+6-phosphogluconate,MATCHED,6pgc,6-Phospho-D-gluconate,0.9970,0.0025,,model,,,,6pgc,6-Phospho-D-gluconate,0.9970,6pgl,"6-phospho-D-glucono-1,5-lactone",0.0002,gam6p,D-Glucosamine 6-phosphate,0.0002
+7-alpha-hydroxy-3-oxo-4-cholestenoate (7-Hoca),UNMATCHED,,,0.0000,0.7381,,model,,,,xol7aone,7alpha-Hydroxycholest-4-en-3-one,0.0932,xol7a,7 alpha-Hydroxycholesterol,0.0797,M00978,"7Alpha,24-Dihydroxycholest-4-En-3-One",0.0163
+7-beta-hydroxycholesterol,UNMATCHED,,,0.0000,0.0467,"name_of_another_compound; same_formula_alternative:M00625,xol27oh",model,,,,xol7a,7 alpha-Hydroxycholesterol,0.8554,M00625,27-Hydroxycholesterol,0.0459,xol27oh,27-Hydroxycholesterol,0.0314
+acetylcarnitine,MATCHED,acrn,O Acetylcarnitine C9H17NO4,0.9997,0.0002,,model,,,,acrn,O Acetylcarnitine C9H17NO4,0.9997,crn,L-Carnitine,0.0000,c4crn,Butyryl carnitine,0.0000
+adenine,MATCHED,ade,Adenine,0.9997,0.0002,,model,,,,ade,Adenine,0.9997,adn,Adenosine,0.0001,dad_2,Deoxyadenosine,0.0000
+adenosine,MATCHED,adn,Adenosine,0.9995,0.0003,,model,,,,adn,Adenosine,0.9995,amp,AMP C10H12N5O7P,0.0001,camp,CAMP C10H11N5O6P,0.0000
+adenosine 2'-monophosphate (2'-AMP),UNMATCHED,,,0.0000,0.0023,name_of_another_compound,model,,,,amp,AMP C10H12N5O7P,0.9443,damp,DAMP C10H12N5O6P,0.0285,camp,CAMP C10H11N5O6P,0.0187
+adenosine 3'-monophosphate (3'-AMP),UNMATCHED,,,0.0000,0.0019,name_of_another_compound,model,,,,amp,AMP C10H12N5O7P,0.9481,camp,CAMP C10H11N5O6P,0.0230,damp,DAMP C10H12N5O6P,0.0217
+adenosine 5'-monophosphate (AMP),MATCHED,amp,AMP C10H12N5O7P,0.9985,0.0002,,model,,,,amp,AMP C10H12N5O7P,0.9985,camp,CAMP C10H11N5O6P,0.0006,ump,UMP C9H11N2O9P,0.0002
+adenosine 5'diphosphoribose,MATCHED,adprib,ADPribose C15H21N5O14P2,0.9930,0.0019,,model,,,,adprib,ADPribose C15H21N5O14P2,0.9930,adp,ADP C10H12N5O10P2,0.0028,adpman,Adenosine-5'-Diphosphate-D-Mannose,0.0014
+adrenate (22:4n6),MATCHED,adrn,Adrenic acid,0.9965,0.0034,,model,,,,adrn,Adrenic acid,0.9965,adrnl,Adrenaline,0.0000,nrpphr,Norepinephrine,0.0000
+ADSGEGDFXAEGGGVR*,UNMATCHED,,,0.0000,0.9958,,model,,,,aspasnglu,Aspartyl-Asparaginyl-Glutamate,0.0003,glnasngln,Glutaminyl-Asparaginyl-Glutamine,0.0003,arggluglu,Arginyl-Glutamyl-Glutamate,0.0003
+alanine,MATCHED,ala__L,L-Alanine,0.9135,0.0002,,model,,,,ala__L,L-Alanine,0.9135,ala_B,Beta-Alanine,0.0854,alaala,D-Alanyl-D-alanine,0.0009
+alanylhistidine,UNMATCHED,,,0.0000,0.3714,low_confidence; name_of_another_compound,model,,,,carn,L-Carnosine,0.5047,alahisala,Alanyl-Histidyl-Alanine,0.0561,3mhis,3-Methylhistidine,0.0275
+alanylleucine,UNMATCHED,,,0.0000,0.4592,,model,,,,alaasnleu,Alanyl-Asparaginyl-Leucine,0.2010,leuleu,Leucylleucine,0.0838,alaarggly,Alanyl-Arginyl-Glycine,0.0670
+allo-threonine,MATCHED,thr__L,L-Threonine,0.2697,0.6645,low_confidence,model,,,,thr__L,L-Threonine,0.2697,thrnt,L-Threonate,0.0273,acthr__L,Acetyl-Threonine ,0.0155
+alpha-ketoglutarate,MATCHED,akg,2-Oxoglutarate,0.9511,0.0062,,model,,,,akg,2-Oxoglutarate,0.9511,HC00591,2-oxoglutaramate,0.0307,4h2oglt,4 Hydroxy 2 oxoglutarate C5H4O6,0.0106
+alpha-tocopherol,MATCHED,avite1,Alpha-Tocopherol,0.9571,0.0040,,model,,,,avite1,Alpha-Tocopherol,0.9571,bvite,Beta-Tocopherol,0.0354,CE5022,Alpha-tocopheryl quinone,0.0022
+andro steroid monosulfate 1*,UNMATCHED,,,0.0000,0.8751,,model,,,,CE6031,Androsterone Sulfate,0.1058,dheas,Dehydroepiandrosterone sulfate,0.0094,estrones,Estrone 3-sulfate,0.0030
+andro steroid monosulfate 2*,UNMATCHED,,,0.0000,0.8533,,model,,,,CE6031,Androsterone Sulfate,0.1272,dheas,Dehydroepiandrosterone sulfate,0.0094,estrones,Estrone 3-sulfate,0.0025
+androsterone sulfate,MATCHED,CE6031,Androsterone Sulfate,0.9998,0.0001,,model,,,,CE6031,Androsterone Sulfate,0.9998,5adtststerones,5alpha-Dihydrotestosterone sulfate,0.0001,dheas,Dehydroepiandrosterone sulfate,0.0000
+arachidonate (20:4n6),MATCHED,arachd,Arachidonic acid,0.9282,0.0212,,model,,,,arachd,Arachidonic acid,0.9282,eicostet,Eicosatetranoic acid,0.0329,M00008,"11Z,14Z-Eicosadienoic Acid",0.0045
+arginine,MATCHED,arg__L,L-Arginine,0.9933,0.0002,,model,,,,arg__L,L-Arginine,0.9933,argarg,Arginyl-Arginine,0.0065,argphearg,Arginyl-Phenylalanine-Arginine,0.0000
+ascorbate (Vitamin C),MATCHED,ascb__L,L-Ascorbate,0.9962,0.0030,,model,,,,ascb__L,L-Ascorbate,0.9962,dhdascb,Dehydroascorbate,0.0004,C01041,Monodehydroascorbate,0.0002
+asparagine,MATCHED,asn__L,L-Asparagine,0.9991,0.0003,,model,,,,asn__L,L-Asparagine,0.9991,asnasnarg,Asparaginyl-Asparaginyl-Arginine,0.0005,CE1556,N-acetyl-L-asparagine,0.0000
+aspartate,MATCHED,asp__L,L-Aspartate,0.9992,0.0001,,model,,,,asp__L,L-Aspartate,0.9992,aspmetasp,Aspartyl-Methionyl-Aspartate,0.0004,asn__L,L-Asparagine,0.0001
+aspartylphenylalanine,UNMATCHED,,,0.0000,0.4808,,model,,,,asntyrphe,Asparaginyl-Tyrosyl-Phenylalanine,0.2035,asnpheasp,Asparaginyl-Phenylalanyl-Aspartate,0.1189,cysaspphe,Cystyl-Aspartyl-Phenylalanine,0.0764
+behenate (22:0),MATCHED,docosac,"Behenate, Docosanoate",0.8859,0.1000,,model,,,,docosac,"Behenate, Docosanoate",0.8859,M03045,Tricosanoic Acid,0.0083,crvnc,"Cervonic acid, C22:6 n-3",0.0012
+beta-alanine,MATCHED,ala_B,Beta-Alanine,0.8413,0.0004,,model,,,,ala_B,Beta-Alanine,0.8413,ala__L,L-Alanine,0.1575,alaala,D-Alanyl-D-alanine,0.0006
+beta-tocopherol,MATCHED,bvite,Beta-Tocopherol,0.9873,0.0011,,model,,,,bvite,Beta-Tocopherol,0.9873,avite1,Alpha-Tocopherol,0.0113,gtocophe,Gamma-Tocopherol,0.0002
+betaine,MATCHED,glyb,Glycine betaine,0.9966,0.0028,,model,,,,glyb,Glycine betaine,0.9966,betald,Betaine aldehyde,0.0004,4tmeabutn,4-Trimethylammoniobutanoate,0.0000
+"bilirubin (E,E)*",MATCHED,bilirub,Bilirubin cytosol,0.9847,0.0123,name_not_in_dictionary,model,,,,bilirub,Bilirubin cytosol,0.9847,biliverd,Biliverdin cytosol,0.0023,bilglcur,Bilirubin monoglucuronide,0.0004
+butyrylcarnitine,MATCHED,c4crn,Butyryl carnitine,0.9993,0.0003,,model,,,,c4crn,Butyryl carnitine,0.9993,3bcrn,3-hydroxy butyryl carnitine,0.0002,ivcrn,Isovaleryl carnitine,0.0001
+C-glycosyltryptophan*,UNMATCHED,,,0.0000,0.9386,,model,,,,trpiletrp,Tryptophanyl-Isoleucyl-Tryptophan,0.0077,cysglutrp,Cystyl-Glutamyl-Tryptophan,0.0052,trpglugly,Tryptophanyl-Glutamyl-Glycine,0.0047
+caproate (6:0),MATCHED,caproic,Caproic Acid,0.5381,0.0087,,dictionary,,,,caproic,Caproic Acid,0.5381,hxa,Hexanoate (n-C6:0),0.4524,hdca,Hexadecanoate (n-C16:0),0.0003
+carnitine,MATCHED,crn,L-Carnitine,0.9975,0.0005,,model,,,,crn,L-Carnitine,0.9975,c4crn,Butyryl carnitine,0.0005,adrncrn,Adrenyl carnitine,0.0003
+catechol sulfate,UNMATCHED,,,0.0000,0.7642,,model,,,,pcs,P-Cresol Sulfate,0.1228,so4,Sulfate,0.0303,4nphsf,4-Nitrophenyl sulfate,0.0249
+cholesterol,MATCHED,chsterol,Chsterol c,0.7372,0.0954,,model,,,,chsterol,Chsterol c,0.7372,xolest_hs,Cholesterol ester,0.0675,xolest2_hs,Cholesterol ester (from FULLR2),0.0251
+choline,MATCHED,chol,Choline C5H14NO,0.9995,0.0004,,model,,,,chol,Choline C5H14NO,0.9995,ach,Acetylcholine,0.0001,cholp,Choline phosphate C5H13NO4P,0.0000
+choline phosphate,MATCHED,cholp,Choline phosphate C5H13NO4P,0.9999,0.0001,,model,,,,cholp,Choline phosphate C5H13NO4P,0.9999,ethamp,Ethanolamine phosphate C2H7NO4P,0.0000,g3pc,Sn-Glycero-3-phosphocholine,0.0000
+cis-vaccenate (18:1n7),MATCHED,vacc,Vaccenic acid,0.7507,0.2365,isomer_not_stated_in_recon,model,,,,vacc,Vaccenic acid,0.7507,octd11ecoa,11-Octadecenoyl Coenzyme A,0.0058,M02638,Octadecenoylcarnitine(11),0.0016
+citrate,MATCHED,cit,Citrate,0.9998,0.0002,,model,,,,cit,Citrate,0.9998,icit,Isocitrate,0.0000,2mcit,2-Methylcitrate,0.0000
+citrulline,MATCHED,citr__L,L-Citrulline,0.9998,0.0001,,model,,,,citr__L,L-Citrulline,0.9998,hmcr,Homocitrulline,0.0001,cit,Citrate,0.0000
+"conjugated linoleate (18:2n7; 9Z,11E)",UNMATCHED,,,0.0000,0.9453,,model,,,"conjugated linoleate (18:2n7 -> - | 9Z,11E) -> -",,,,,,,,,
+cortisol,MATCHED,crtsl,Crtsl c,0.9479,0.0218,,model,,,,crtsl,Crtsl c,0.9479,crtstrn,Corticosterone,0.0166,M00603,"4-Pregnene-11Beta,17Alpha-Diol-3,20-Dione",0.0085
+creatine,MATCHED,creat,Creatine cytosol,0.9771,0.0047,,model,,,,creat,Creatine cytosol,0.9771,crtn,Creatinine,0.0108,pcreat,Phosphocreatine,0.0074
+creatinine,MATCHED,crtn,Creatinine,0.9990,0.0003,,model,,,,crtn,Creatinine,0.9990,creat,Creatine cytosol,0.0006,pcreat,Phosphocreatine,0.0001
+cystathionine,MATCHED,cyst__L,L-Cystathionine,0.9998,0.0001,,model,,,,cyst__L,L-Cystathionine,0.9998,cyssermet,Cystyl-Seryl-Methionine,0.0000,met__L,L-Methionine,0.0000
+cysteine,MATCHED,cys__L,L-Cysteine,0.9976,0.0002,,model,,,,cys__L,L-Cysteine,0.9976,cyscys,Cystyl-Cysteine,0.0018,cysam,Cysteamine C2H8NS,0.0002
+cysteine-glutathione disulfide,UNMATCHED,,,0.0000,0.6036,low_confidence; name_not_in_dictionary,model,,,,gthox,Oxidized glutathione,0.3587,gthrd,Reduced glutathione,0.0080,HC02121,S-(hydroxymethyl)glutathione(1-),0.0067
+cystine,MATCHED,cysi__L,L Cystine C6H12N2O4S2,0.9995,0.0004,,model,,,,cysi__L,L Cystine C6H12N2O4S2,0.9995,cysam,Cysteamine C2H8NS,0.0001,cys__L,L-Cysteine,0.0000
+cytidine,MATCHED,cytd,Cytidine,0.9996,0.0002,,model,,,,cytd,Cytidine,0.9996,cmp,CMP C9H12N3O8P,0.0001,dcyt,Deoxycytidine,0.0000
+cytidine 5'-diphosphocholine,MATCHED,cdpchol,CDPcholine C14H25N4O11P2,0.9855,0.0130,,model,,,,cdpchol,CDPcholine C14H25N4O11P2,0.9855,cdp,CDP C9H12N3O11P2,0.0007,cytd,Cytidine,0.0003
+cytidine 5'-monophosphate (5'-CMP),MATCHED,cmp,CMP C9H12N3O8P,0.9982,0.0002,,model,,,,cmp,CMP C9H12N3O8P,0.9982,dcmp,DCMP C9H12N3O7P,0.0005,ump,UMP C9H11N2O9P,0.0004
+dehydroisoandrosterone sulfate (DHEA-S),MATCHED,dheas,Dehydroepiandrosterone sulfate,0.9982,0.0004,,model,,,,dheas,Dehydroepiandrosterone sulfate,0.9982,CE6031,Androsterone Sulfate,0.0009,dhea,Dehydroepiandrosterone,0.0005
+deoxycarnitine,MATCHED,4tmeabutn,4-Trimethylammoniobutanoate,0.5480,0.4109,,dictionary,,,,4tmeabutn,4-Trimethylammoniobutanoate,0.5480,crn,L-Carnitine,0.0109,M01727,Docosenoylcarnitine,0.0053
+desmethylnaproxen sulfate*,UNMATCHED,,,0.0000,0.9754,,model,,,,HC02198,"2-[(4R)-4-[(1S,2S,5R,7R,10R,11S,14R,15R)-2,15-dimethyl-5-(sulfonatooxy)tetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadecan-14-yl]pentanamido]ethane-1-sulfonate",0.0041,tsacmsul,Thiomethyl-sulphoxide-acetaminophen-sulphate,0.0029,sulpacmp,Sulphate-conjugate-acetaminophen,0.0024
+dihomo-linoleate (20:2n6),UNMATCHED,,,0.0000,0.1826,name_of_another_compound,model,,,,dlnlcg,Dihomo-gamma-linolenic acid (n-6),0.7583,lnlc,Linoleic acid (all cis C18:2) n-6,0.0177,diholineth,Dihomo-Gamma-Linolenoyl Ethanolamide,0.0069
+dihomo-linolenate (20:3n3 or n6),MATCHED,dlnlcg,Dihomo-gamma-linolenic acid (n-6),0.7106,0.2234,name_not_in_dictionary,model,,,,dlnlcg,Dihomo-gamma-linolenic acid (n-6),0.7106,M00010,"11Z,14Z,17Z-Eicosatrienoic Acid",0.0194,diholineth,Dihomo-Gamma-Linolenoyl Ethanolamide,0.0150
+dimethylarginine (SDMA + ADMA),UNMATCHED,,,0.0000,0.8486,,model,,,,arg__L,L-Arginine,0.0822,dmgly,"N,N-Dimethylglycine",0.0404,argarg,Arginyl-Arginine,0.0137
+docosadienoate (22:2n6),MATCHED,M00021,"13Z,16Z-Docosadienoic Acid",0.9150,0.0788,,model,,,,M00021,"13Z,16Z-Docosadienoic Acid",0.9150,crvnc,"Cervonic acid, C22:6 n-3",0.0012,M00008,"11Z,14Z-Eicosadienoic Acid",0.0009
+docosahexaenoate (DHA; 22:6n3),MATCHED,crvnc,"Cervonic acid, C22:6 n-3",0.5370,0.4595,several_names_in_query; low_confidence,model,,,docosahexaenoate (DHA -> - | 22:6n3) -> crvnc 0.54,crvnc,"Cervonic acid, C22:6 n-3",0.5370,,,,,,
+docosapentaenoate (n3 DPA; 22:5n3),UNMATCHED,,,0.0000,0.8613,,model,,,docosapentaenoate (n3 DPA -> - | 22:5n3) -> -,,,,,,,,,
+docosatrienoate (22:3n3),UNMATCHED,,,0.0000,0.7501,,model,,,,M00265,"10Z,13Z,16Z-Docosatriynoic Acid",0.0741,M00341,"13Z,16Z,19Z-Docosatrienoic Acid",0.0349,crvnc,"Cervonic acid, C22:6 n-3",0.0260
+eicosapentaenoate (EPA; 20:5n3),MATCHED,tmndnc,"Timnodonic acid C20:5, n-3",0.5309,0.1975,several_names_in_query; low_confidence; name_not_in_dictionary,model,,,eicosapentaenoate (EPA -> - | 20:5n3) -> tmndnc 0.53,tmndnc,"Timnodonic acid C20:5, n-3",0.5309,,,,,,
+eicosenoate (20:1n9 or 11),MATCHED,CE2510,11-cis-eicosenoate,0.9391,0.0452,name_not_in_dictionary,model,,,,CE2510,11-cis-eicosenoate,0.9391,M01235,9Z-Eicosenoic Acid,0.0046,M00008,"11Z,14Z-Eicosadienoic Acid",0.0021
+epiandrosterone sulfate,UNMATCHED,,,0.0000,0.0648,name_of_another_compound; same_formula_alternative:dheas,model,,,,CE6031,Androsterone Sulfate,0.7469,dheas,Dehydroepiandrosterone sulfate,0.1740,5adtststerones,5alpha-Dihydrotestosterone sulfate,0.0058
+erythronate*,UNMATCHED,,,0.0000,0.9298,related_dictionary_name,dictionary,,,,e4hglu,L erythro 4 Hydroxyglutamate C5H8NO5,0.0250,e4p,D-Erythrose 4-phosphate,0.0145,thrnt,L-Threonate,0.0103
+ethanolamine,MATCHED,etha,Ethanolamine,0.9998,0.0001,,model,,,,etha,Ethanolamine,0.9998,ethamp,Ethanolamine phosphate C2H7NO4P,0.0001,etoh,Ethanol,0.0000
+flavin adenine dinucleotide (FAD),MATCHED,fad,Flavin adenine dinucleotide oxidized,0.9905,0.0037,,model,,,,fad,Flavin adenine dinucleotide oxidized,0.9905,fmn,FMN C17H19N4O9P,0.0035,fadh2,Flavin adenine dinucleotide reduced,0.0016
+fluoxitine,UNMATCHED,,,0.0000,0.9910,,model,,,,CE2172,"6,7-dihydroxy-1,2,3,4-tetrahydroisoquinoline",0.0019,forglu,N-Formimidoyl-L-glutamate,0.0008,xylt,Xylitol C5H12O5,0.0008
+folate,MATCHED,fol,Folate,0.9997,0.0002,,model,,,,fol,Folate,0.9997,5fthf,5-Formyltetrahydrofolate,0.0000,thf,"5,6,7,8-Tetrahydrofolate",0.0000
+fructose,MATCHED,fru,D-Fructose,0.9994,0.0005,,model,,,,fru,D-Fructose,0.9994,f1p,D-Fructose 1-phosphate,0.0001,fdp,"D-Fructose 1,6-bisphosphate",0.0000
+fructose-6-phosphate,MATCHED,f6p,D-Fructose 6-phosphate,0.9972,0.0015,,model,,,,f6p,D-Fructose 6-phosphate,0.9972,f1p,D-Fructose 1-phosphate,0.0010,M01389,Beta-D-Glucose-6-Phosphate,0.0000
+fucose,MATCHED,fuc__L,L-Fucose,0.9998,0.0002,,model,,,,fuc__L,L-Fucose,0.9998,fuc1p__L,L-Fucose 1-phosphate,0.0000,isomal,Isomaltose C12H22O11,0.0000
+fumarate,MATCHED,fum,Fumarate,0.9998,0.0001,,model,,,,fum,Fumarate,0.9998,succ,Succinate,0.0000,mescon,Mesaconate;(E)-2-Methyl-2-butenedioic acid,0.0000
+galactose,MATCHED,gal,D-Galactose,0.9976,0.0012,,model,,,,gal,D-Galactose,0.9976,HC01440,3-Keto-beta-D-galactose,0.0004,galam,D Galactosamine C6H13NO5,0.0003
+gamma-aminobutyrate (GABA),MATCHED,4abut,4-Aminobutanoate,0.9899,0.0030,,model,,,,4abut,4-Aminobutanoate,0.9899,4aabutn,4 Acetamidobutanoate C6H10NO3,0.0057,C02356,(S)-2-Aminobutanoate,0.0009
+gamma-glutamylalanine,MATCHED,gluala,5 L Glutamyl L alanine C8H13N2O5,0.8922,0.0368,,model,,,,gluala,5 L Glutamyl L alanine C8H13N2O5,0.8922,HC01577,Gamma-Glutamyl-beta-cyanoalanine,0.0632,gln__L,L-Glutamine,0.0031
+gamma-glutamylglutamate,UNMATCHED,,,0.0000,0.0271,name_of_another_compound,model,,,,gluglu,Glutamyl-Glutamate,0.7430,gln__L,L-Glutamine,0.1500,M01111,5-L-Gamma-Glutamyl Amino Acid,0.0277
+gamma-glutamylglutamine,MATCHED,gln__L,L-Glutamine,0.6666,0.1205,name_not_in_dictionary,model,,,,gln__L,L-Glutamine,0.6666,M01111,5-L-Gamma-Glutamyl Amino Acid,0.0642,glucys,Gamma-L-Glutamyl-L-cysteine,0.0550
+gamma-glutamylisoleucine*,UNMATCHED,,,0.0000,0.7737,,model,,,,gluleu,Glutamyl-Leucine,0.0446,gln__L,L-Glutamine,0.0331,glucys,Gamma-L-Glutamyl-L-cysteine,0.0318
+gamma-glutamylleucine,UNMATCHED,,,0.0000,0.4328,low_confidence; name_of_another_compound,model,,,,gluleu,Glutamyl-Leucine,0.3349,gluala,5 L Glutamyl L alanine C8H13N2O5,0.0426,M01111,5-L-Gamma-Glutamyl Amino Acid,0.0417
+gamma-glutamylmethionine*,MATCHED,glumet,Glutamyl-Methionine,0.7592,0.1535,name_not_in_dictionary,model,,,,glumet,Glutamyl-Methionine,0.7592,gluala,5 L Glutamyl L alanine C8H13N2O5,0.0221,glucys,Gamma-L-Glutamyl-L-cysteine,0.0193
+gamma-glutamyltyrosine,UNMATCHED,,,0.0000,0.6796,,model,,,,HC01700,Gamma-Glutamyl-3-aminopropiononitrile,0.0617,M01111,5-L-Gamma-Glutamyl Amino Acid,0.0523,glucys,Gamma-L-Glutamyl-L-cysteine,0.0484
+gamma-tocopherol,MATCHED,gtocophe,Gamma-Tocopherol,0.9982,0.0014,,model,,,,gtocophe,Gamma-Tocopherol,0.9982,bvite,Beta-Tocopherol,0.0002,avite1,Alpha-Tocopherol,0.0001
+gluconate,MATCHED,glcn,D-Gluconate,0.9997,0.0002,,model,,,,glcn,D-Gluconate,0.9997,glcur,D-Glucuronate,0.0000,glutcon,Glutaconate,0.0000
+glucose,MATCHED,glc__D,D-Glucose,0.9993,0.0005,,model,,,,glc__D,D-Glucose,0.9993,udpg,UDPglucose,0.0001,glcn,D-Gluconate,0.0000
+glucose-6-phosphate (G6P),MATCHED,g6p,D-Glucose 6-phosphate,0.5961,0.0012,low_confidence; name_not_in_dictionary; same_formula_alternative:M01389,model,,,,g6p,D-Glucose 6-phosphate,0.5961,M01389,Beta-D-Glucose-6-Phosphate,0.4016,6pgc,6-Phospho-D-gluconate,0.0006
+glucuronate,MATCHED,glcur,D-Glucuronate,0.9953,0.0023,,model,,,,glcur,D-Glucuronate,0.9953,glcur1p,D-Glucuronate 1-phosphate,0.0024,5adtststeroneglc,5alpha-Dihydrotestosterone glucuronide,0.0000
+glutamate,MATCHED,glu__L,L-Glutamate,0.9908,0.0003,,model,,,,glu__L,L-Glutamate,0.9908,gluglu,Glutamyl-Glutamate,0.0082,gln__L,L-Glutamine,0.0005
+glutamine,MATCHED,gln__L,L-Glutamine,0.9996,0.0002,,model,,,,gln__L,L-Glutamine,0.9996,glu__L,L-Glutamate,0.0001,gluglu,Glutamyl-Glutamate,0.0001
+"glutathione, oxidized (GSSG)",MATCHED,gthox,Oxidized glutathione,0.9917,0.0052,,model,,,,gthox,Oxidized glutathione,0.9917,gthrd,Reduced glutathione,0.0018,HC02121,S-(hydroxymethyl)glutathione(1-),0.0004
+"glutathione, reduced (GSH)",MATCHED,gthrd,Reduced glutathione,0.9998,0.0002,,model,,,,gthrd,Reduced glutathione,0.9998,gthox,Oxidized glutathione,0.0000,HC02121,S-(hydroxymethyl)glutathione(1-),0.0000
+glycerate,MATCHED,glyc__R,(R)-Glycerate,0.4958,0.0001,,dictionary,,,,glyc__S,(S)-Glycerate,0.5039,glyc__R,(R)-Glycerate,0.4958,glyc,Glycerol,0.0000
+glycerol,MATCHED,glyc,Glycerol,0.9992,0.0003,,model,,,,glyc,Glycerol,0.9992,dha,Dihydroxyacetone,0.0001,glyc__R,(R)-Glycerate,0.0001
+glycerol 2-phosphate,MATCHED,glyc2p,Glycerol 2-phosphate,0.9995,0.0002,,model,,,,glyc2p,Glycerol 2-phosphate,0.9995,2pg,D-Glycerate 2-phosphate,0.0002,glyc3p,Glycerol 3-phosphate,0.0001
+glycerol 3-phosphate (G3P),MATCHED,glyc3p,Glycerol 3-phosphate,0.9896,0.0020,name_not_in_dictionary,model,,,,glyc3p,Glycerol 3-phosphate,0.9896,g3p,Glyceraldehyde 3-phosphate,0.0066,3pg,3-Phospho-D-glycerate,0.0007
+glycerophosphorylcholine (GPC),MATCHED,g3pc,Sn-Glycero-3-phosphocholine,0.9453,0.0458,,model,,,,g3pc,Sn-Glycero-3-phosphocholine,0.9453,pcholpalm_hs,1-Palmitoylglycerophosphocholine,0.0024,pcholste_hs,1-Stearoylglycerophosphocholine,0.0021
+glycine,MATCHED,gly,Glycine,0.9997,0.0001,,model,,,,gly,Glycine,0.9997,glygly,Glycylglycine C4H8N2O3,0.0001,glyb,Glycine betaine,0.0001
+glycochenodeoxycholate,MATCHED,dgchol,Chenodeoxyglycocholate,0.9259,0.0068,,model,,,,dgchol,Chenodeoxyglycocholate,0.9259,gcdca3s,Glycochenodeoxycholic acid 3-sulfate,0.0628,M01989,Glycodeoxycholic Acid,0.0013
+glycocholate,MATCHED,gchola,Glycocholate,0.9997,0.0001,,model,,,,gchola,Glycocholate,0.9997,gca3s,Glycocholic acid 3-sulfate,0.0001,M01989,Glycodeoxycholic Acid,0.0000
+glycodeoxycholate,MATCHED,M01989,Glycodeoxycholic Acid,0.9973,0.0003,,model,,,,M01989,Glycodeoxycholic Acid,0.9973,gdca3s,Glycodeoxycholic acid 3-sulfate,0.0020,dgchol,Chenodeoxyglycocholate,0.0002
+glycolithocholate sulfate*,MATCHED,HC02197,Sulfoglycolithocholate(2-),0.9697,0.0252,,model,,,,HC02197,Sulfoglycolithocholate(2-),0.9697,HC02193,Glycolithocholate,0.0030,lca3s,Lithocholic acid 3-sulfate,0.0017
+glycylglycine,MATCHED,glygly,Glycylglycine C4H8N2O3,0.9996,0.0001,,model,,,,glygly,Glycylglycine C4H8N2O3,0.9996,glysar,Glycylsarcosine,0.0001,gly,Glycine,0.0001
+glycylleucine,MATCHED,glyleu,Glycylleucine,0.9999,0.0001,,model,,,,glyleu,Glycylleucine,0.9999,leuleu,Leucylleucine,0.0000,glygly,Glycylglycine C4H8N2O3,0.0000
+glycylproline,MATCHED,glypro,Glycylproline,0.9999,0.0001,,model,,,,glypro,Glycylproline,0.9999,progly,L-Prolinylglycine,0.0000,glygly,Glycylglycine C4H8N2O3,0.0000
+glycylvaline,UNMATCHED,,,0.0000,0.9175,,model,,,,glypro,Glycylproline,0.0229,trpglyval,Tryptophanyl-Glycyl-Valine,0.0209,glygly,Glycylglycine C4H8N2O3,0.0127
+guanine,MATCHED,gua,Guanine,0.9994,0.0002,,model,,,,gua,Guanine,0.9994,gsn,Guanosine,0.0002,M02035,Guanidine,0.0001
+guanosine,MATCHED,gsn,Guanosine,0.9980,0.0005,,model,,,,gsn,Guanosine,0.9980,gua,Guanine,0.0007,gmp,GMP C10H12N5O8P,0.0004
+heme*,MATCHED,pheme,Protoheme C34H30FeN4O4,0.9971,0.0029,,model,,,,pheme,Protoheme C34H30FeN4O4,0.9971,ficytC,Ferricytochrome c,0.0000,fe3,Iron (Fe3+),0.0000
+hexanoylcarnitine,MATCHED,c6crn,Hexanoyl Carnitine,0.8433,0.0299,,model,,,,c6crn,Hexanoyl Carnitine,0.8433,pmtcrn,L-Palmitoylcarnitine,0.0174,M02973,Tetradecanoylcarnitine,0.0144
+hippurate,MATCHED,bgly,N-Benzoylglycine,0.8035,0.1261,,model,,,,bgly,N-Benzoylglycine,0.8035,CE2934,O-methylhippurate,0.0697,urate,Urate C5H4N4O3,0.0003
+histamine,MATCHED,hista,Histamine extracellular,0.9864,0.0079,,model,,,,hista,Histamine extracellular,0.9864,his__L,L-Histidine,0.0038,mhista,N-Methylhistamine,0.0019
+histidine,MATCHED,his__L,L-Histidine,0.9996,0.0002,,model,,,,his__L,L-Histidine,0.9996,prohis,Prolyl-Histidine,0.0001,3mhis,3-Methylhistidine,0.0000
+homocarnosine,MATCHED,hmcarn,Homocarnosine,0.5075,0.0001,low_confidence; name_shared_with:HC00576; same_formula_alternative:HC00576,model,,,,hmcarn,Homocarnosine,0.5075,HC00576,Homocarnosine,0.4924,carn,L-Carnosine,0.0000
+homocysteine,MATCHED,hcys__L,L-Homocysteine,0.9992,0.0003,,model,,,,hcys__L,L-Homocysteine,0.9992,met__L,L-Methionine,0.0002,Lhcystin,L-Homocystine,0.0001
+hydroxyisovaleroyl carnitine,MATCHED,3ivcrn,3-Hydroxy-Isovaleryl Carnitine,0.7800,0.1299,name_not_in_dictionary,model,,,,3ivcrn,3-Hydroxy-Isovaleryl Carnitine,0.7800,ivcrn,Isovaleryl carnitine,0.0519,3bcrn,3-hydroxy butyryl carnitine,0.0052
+hypoxanthine,MATCHED,hxan,Hypoxanthine,0.9998,0.0001,,model,,,,hxan,Hypoxanthine,0.9998,ins,Inosine,0.0000,gua,Guanine,0.0000
+ibuprofen,MATCHED,ibup__S,Ibuprofen-S,0.5017,0.0001,low_confidence; name_shared_with:ibup__R; same_formula_alternative:ibup__R,model,,,,ibup__S,Ibuprofen-S,0.5017,ibup__R,Ibuprofen-R,0.4975,caribup_s,S-carboxy ibuprofen,0.0005
+inosine,MATCHED,ins,Inosine,0.9997,0.0001,,model,,,,ins,Inosine,0.9997,imp,IMP C10H11N4O8P,0.0001,din,Deoxyinosine,0.0001
+inositol 1-phosphate (I1P),MATCHED,mi1p__D,1D-myo-Inositol 1-phosphate,0.9531,0.0259,,model,,,,mi1p__D,1D-myo-Inositol 1-phosphate,0.9531,mi4p__D,1D-myo-Inositol 4-phosphate,0.0062,mi3p__D,1D-myo-Inositol 3-phosphate,0.0053
+"Isobar: fructose 1,6-diphosphate, glucose 1,6-diphosphate",UNMATCHED,,,0.0000,0.9378,,model,,,,M01966,"D-Glucose 1,6-Bisphosphate",0.0228,fdp,"D-Fructose 1,6-bisphosphate",0.0141,prpp,5-Phospho-alpha-D-ribose 1-diphosphate,0.0072
+"Isobar: ribulose 5-phosphate, xylulose 5-phosphate",UNMATCHED,,,0.0000,0.7332,,model,,,,xu5p__D,D-Xylulose 5-phosphate,0.1178,ru5p__D,D-Ribulose 5-phosphate,0.1017,xu1p__D,D-Xylulose 1-phosphate,0.0221
+isobutyrylcarnitine,UNMATCHED,,,0.0000,0.1268,name_of_another_compound,model,,,,c4crn,Butyryl carnitine,0.6669,ivcrn,Isovaleryl carnitine,0.1550,3bcrn,3-hydroxy butyryl carnitine,0.0165
+isoleucine,MATCHED,ile__L,L-Isoleucine,0.9992,0.0003,,model,,,,ile__L,L-Isoleucine,0.9992,ileargile,Isoleucyl-Arginyl-Isoleucine,0.0005,acile__L,Acetyl Isoleucine (Chemspider Id: 9964364),0.0000
+isovalerylcarnitine,MATCHED,ivcrn,Isovaleryl carnitine,0.9654,0.0205,,model,,,,ivcrn,Isovaleryl carnitine,0.9654,3ivcrn,3-Hydroxy-Isovaleryl Carnitine,0.0070,c4crn,Butyryl carnitine,0.0022
+kynurenine,MATCHED,Lkynr,L Kynurenine C10H12N2O3,0.9992,0.0007,,model,,,,Lkynr,L Kynurenine C10H12N2O3,0.9992,hLkynr,3 Hydroxy L kynurenine C10H12N2O4,0.0000,kynate,4-Hydroxy-2-quinolinecarboxylic acid,0.0000
+lactate,MATCHED,lac__L,L-Lactate,0.9998,0.0002,,model,,,,lac__L,L-Lactate,0.9998,vanillac,Vanil-Lactate,0.0000,34hpl,3  4 Hydroxyphenyl lactate C9H9O4,0.0000
+laurate (12:0),MATCHED,ddca,Dodecanoate (n-C12:0),0.9093,0.0562,,model,,,,ddca,Dodecanoate (n-C12:0),0.9093,dodecanac,Dodecanedioic Acid,0.0168,didecaeth,"C12:0-Ethanolamide, Didecanoyl Ethanolamide",0.0064
+laurylcarnitine,MATCHED,M01729,Dodecanoylcarnitine,0.6934,0.0013,name_shared_with:ddeccrn; same_formula_alternative:ddeccrn,model,,,,M01729,Dodecanoylcarnitine,0.6934,ddeccrn,Lauroyl Carnitine,0.3048,M02973,Tetradecanoylcarnitine,0.0001
+leucine,MATCHED,leu__L,L-Leucine,0.9996,0.0002,,model,,,,leu__L,L-Leucine,0.9996,leuleu,Leucylleucine,0.0001,leugly,Leucylglycine,0.0000
+lidocaine,UNMATCHED,,,0.0000,0.9895,,model,,,,coke,Cocaine,0.0068,guln__L,L-gulonate,0.0004,chsterol,Chsterol c,0.0004
+linoleate (18:2n6),MATCHED,lnlc,Linoleic acid (all cis C18:2) n-6,0.9799,0.0124,,model,,,,lnlc,Linoleic acid (all cis C18:2) n-6,0.9799,lnlnca,"Alpha-Linolenic acid, C18:3, n-3",0.0020,M00127,9E-Octadecenoic Acid,0.0011
+linolenate [alpha or gamma; (18:3n3 or 6)],UNMATCHED,,,0.0000,0.2026,,model,,,linolenate [alpha or gamma -> - | (18:3n3 or 6)] -> -,,,,,,,,,
+lysine,MATCHED,lys__L,L-Lysine,0.9995,0.0003,,model,,,,lys__L,L-Lysine,0.9995,lyslyslys,Lysyl-Lysyl-Lysine,0.0002,peplys,Peptidyl-L-lysine,0.0000
+malate,MATCHED,mal__L,L-Malate,0.9997,0.0003,,model,,,,mal__L,L-Malate,0.9997,HC00319,Malonate; propanedioate,0.0000,glx,Glyoxylate,0.0000
+malonate (propanedioate),MATCHED,HC00319,Malonate; propanedioate,0.9996,0.0003,,model,,,,HC00319,Malonate; propanedioate,0.9996,HC00900,Methylmalonate,0.0000,ethmalac,Ethylmalonic Acid,0.0000
+maltopentaose,MATCHED,maltpt,Maltopentaose,0.5112,0.0001,low_confidence; name_shared_with:M02449; same_formula_alternative:M02449,model,,,,maltpt,Maltopentaose,0.5112,M02449,Maltopentaose,0.4886,malthp,Maltoheptaose,0.0000
+maltose,MATCHED,malt,Maltose C12H22O11,0.9995,0.0002,,model,,,,malt,Maltose C12H22O11,0.9995,malthp,Maltoheptaose,0.0001,isomal,Isomaltose C12H22O11,0.0001
+maltotetraose,MATCHED,maltttr,Maltotetraose,0.5113,0.0001,low_confidence; name_shared_with:M02451; same_formula_alternative:M02451,model,,,,maltttr,Maltotetraose,0.5113,M02451,Maltotetraose,0.4886,M02447,Maltohexaose,0.0000
+maltotriose,MATCHED,malttr,Maltotriose C18H32O16,0.9998,0.0001,,model,,,,malttr,Maltotriose C18H32O16,0.9998,maltttr,Maltotetraose,0.0000,M02451,Maltotetraose,0.0000
+mannitol,UNMATCHED,,,0.0000,0.4426,low_confidence; name_of_another_compound; same_formula_alternative:sbt__D,model,,,,man,D-Mannose,0.3200,sbt__D,D-Sorbitol,0.1573,xylt,Xylitol C5H12O5,0.0299
+mannose,MATCHED,man,D-Mannose,0.9993,0.0005,,model,,,,man,D-Mannose,0.9993,gdpmann,GDP-D-mannose,0.0001,acmana,N-Acetyl-D-mannosamine,0.0000
+mannose-6-phosphate,MATCHED,man6p,D-Mannose 6-phosphate,0.9982,0.0009,,model,,,,man6p,D-Mannose 6-phosphate,0.9982,man1p,D-Mannose 1-phosphate,0.0004,acmanap,N-Acetyl-D-mannosamine 6-phosphate,0.0004
+margarate (17:0),MATCHED,hpdca,Heptadecanoate  C170  C17H33O2,0.3980,0.5892,low_confidence,model,,,,hpdca,Heptadecanoate  C170  C17H33O2,0.3980,hpdcacoa,Heptadecanoyl coa,0.0072,M01238,9Z-Heptadecenoic Acid,0.0024
+methionine,MATCHED,met__L,L-Methionine,0.9993,0.0002,,model,,,,met__L,L-Methionine,0.9993,selmeth,Selenomethionine,0.0002,amet,S-Adenosyl-L-methionine,0.0001
+methionine sulfoxide,UNMATCHED,,,0.0000,0.9493,,model,,,,met__L,L-Methionine,0.0293,selmeth,Selenomethionine,0.0056,amet,S-Adenosyl-L-methionine,0.0044
+methyl-4-hydroxybenzoate,UNMATCHED,,,0.0000,0.4529,low_confidence; name_of_another_compound,model,,,,4hbz,4-Hydroxybenzoate,0.2968,HC00460,"2,5-dihydroxybenzoate",0.0600,3dphb,3-Decaprenyl-4-hydroxybenzoate,0.0597
+methylphosphate,UNMATCHED,,,0.0000,0.8513,,model,,,,HC00718,N-methylethanolaminium phosphate(1-),0.0419,ethamp,Ethanolamine phosphate C2H7NO4P,0.0278,cholp,Choline phosphate C5H13NO4P,0.0254
+metoprolol,UNMATCHED,,,0.0000,0.9819,,model,,,,meoh,Methanol,0.0062,crtstrn,Corticosterone,0.0019,pvs,Pravastatin,0.0017
+metoprolol acid metabolite*,UNMATCHED,,,0.0000,0.9870,,model,,,,thm,Thiamin,0.0035,tripvs,Triol metabolite of pravastatin,0.0027,nfdac,Acid metabolite of nifedipine,0.0018
+myo-inositol,MATCHED,inost,Myo-Inositol,0.9972,0.0016,,model,,,,inost,Myo-Inositol,0.9972,mi4p__D,1D-myo-Inositol 4-phosphate,0.0007,minohp,Myo-Inositol hexakisphosphate,0.0003
+myristate (14:0),MATCHED,ttdca,Tetradecanoate (n-C14:0),0.9858,0.0104,,model,,,,ttdca,Tetradecanoate (n-C14:0),0.9858,ttdcea,Tetradecenoate (n-C14:1),0.0012,tetdecaeth,"C14:0-Ethanolamide, Tetradecanoyl Ethanolamide",0.0007
+myristoleate (14:1n5),MATCHED,ttdcea,Tetradecenoate (n-C14:1),0.8887,0.0820,,model,,,,ttdcea,Tetradecenoate (n-C14:1),0.8887,ttdca,Tetradecanoate (n-C14:0),0.0142,M02745,5Z-Tetradecenoic Acid,0.0058
+N-acetyl-aspartyl-glutamate (NAAG),UNMATCHED,,,0.0000,0.3404,low_confidence; name_of_another_compound,model,,,,acglu,N-Acetyl-L-glutamate,0.3189,aspglu,Aspartyl-Glutamate,0.1643,aspasnglu,Aspartyl-Asparaginyl-Glutamate,0.0725
+N-acetylalanine,UNMATCHED,,,0.0000,0.6145,,model,,,,nacvanala,N-Acetylvanilalanine,0.1941,actyr,N-Acetyl-Tyrosine,0.0553,CE1310,N-acetyl-L-cysteine,0.0198
+N-acetylaspartate (NAA),MATCHED,Nacasp,N-Acetyl-L-aspartate,0.9950,0.0029,,model,,,,Nacasp,N-Acetyl-L-aspartate,0.9950,CE1556,N-acetyl-L-asparagine,0.0010,CE5868,N-acetyl-seryl-aspartate,0.0008
+N-acetylglucosamine,MATCHED,acgam,N-Acetyl-D-glucosamine,0.9892,0.0025,,model,,,,acgam,N-Acetyl-D-glucosamine,0.9892,acgam1p,N-Acetyl-D-glucosamine 1-phosphate,0.0050,uacgam,UDP-N-acetyl-D-glucosamine,0.0022
+N-acetylglucosamine 6-phosphate,MATCHED,acgam6p,N-Acetyl-D-glucosamine 6-phosphate,0.9660,0.0054,,model,,,,acgam6p,N-Acetyl-D-glucosamine 6-phosphate,0.9660,acgam1p,N-Acetyl-D-glucosamine 1-phosphate,0.0167,gam6p,D-Glucosamine 6-phosphate,0.0053
+N-acetylisoleucine,UNMATCHED,,,0.0000,0.0192,name_of_another_compound; same_formula_alternative:acleu__L,model,,,,acile__L,Acetyl Isoleucine (Chemspider Id: 9964364),0.9139,acleu__L,N-Acetylleucine,0.0606,acorn,N2-Acetyl-L-ornithine,0.0022
+N-acetylmannosamine,MATCHED,acmana,N-Acetyl-D-mannosamine,0.9903,0.0032,,model,,,,acmana,N-Acetyl-D-mannosamine,0.9903,acmanap,N-Acetyl-D-mannosamine 6-phosphate,0.0038,acgam,N-Acetyl-D-glucosamine,0.0022
+N-acetylmethionine,MATCHED,C02712,N-Acetylmethionine,0.9994,0.0005,,model,,,,C02712,N-Acetylmethionine,0.9994,amet,S-Adenosyl-L-methionine,0.0000,met__L,L-Methionine,0.0000
+N-acetylneuraminate,MATCHED,acnam,N-Acetylneuraminate,0.9873,0.0016,,model,,,,acnam,N-Acetylneuraminate,0.9873,acnamp,N-Acetylneuraminate 9-phosphate,0.0058,cmpacna,CMP-N-acetylneuraminate,0.0052
+N-acetylornithine,MATCHED,acorn,N2-Acetyl-L-ornithine,0.9993,0.0006,,model,,,,acorn,N2-Acetyl-L-ornithine,0.9993,orn,Ornithine,0.0000,orn__D,D-Ornithine,0.0000
+N-acetylserine,UNMATCHED,,,0.0000,0.3064,low_confidence; name_of_another_compound,model,,,,Nacsertn,N-Acetylserotonin,0.5262,achom__L,Acetylhomoserine,0.1026,CE1556,N-acetyl-L-asparagine,0.0097
+N-acetylthreonine,UNMATCHED,,,0.0000,0.0160,name_of_another_compound,model,,,,acthr__L,Acetyl-Threonine ,0.9765,C02712,N-Acetylmethionine,0.0021,Nacsertn,N-Acetylserotonin,0.0020
+N-acetyltryptophan,UNMATCHED,,,0.0000,0.4882,low_confidence; name_of_another_compound,model,,,,Nacsertn,N-Acetylserotonin,0.4354,trp__L,L-Tryptophan,0.0307,actyr,N-Acetyl-Tyrosine,0.0122
+N-ethylglycinexylidide*,UNMATCHED,,,0.0000,0.9793,,model,,,,dmgly,"N,N-Dimethylglycine",0.0052,glygly,Glycylglycine C4H8N2O3,0.0039,sarcs,Sarcosine C3H7NO2,0.0026
+N-formylmethionine,UNMATCHED,,,0.0000,0.8659,,model,,,,amet,S-Adenosyl-L-methionine,0.0326,C02712,N-Acetylmethionine,0.0272,met__L,L-Methionine,0.0259
+N1-methyladenosine,UNMATCHED,,,0.0000,0.9159,,model,,,,5mta,5-Methylthioadenosine,0.0461,adn,Adenosine,0.0146,ametam,S-Adenosylmethioninamine,0.0063
+N1-methylguanosine,UNMATCHED,,,0.0000,0.7735,,model,,,,M02467,Metformin,0.1721,gsn,Guanosine,0.0254,1mncam,1 Methylnicotinamide C7H9N2O,0.0061
+"N2,N2-dimethylguanosine",UNMATCHED,,,0.0000,0.7750,,model,,,,M02467,Metformin,0.1589,dmgly,"N,N-Dimethylglycine",0.0252,gsn,Guanosine,0.0165
+N6-acetyllysine,UNMATCHED,,,0.0000,0.1389,name_of_another_compound,model,,,,aclys,Acetyl-L-Lysine,0.8558,tmlys,"N6,N6,N6-Trimethyl-L-lysine",0.0014,acleu__L,N-Acetylleucine,0.0012
+naproxen,UNMATCHED,,,0.0000,0.9415,,model,,,,npthl,Naphthalene,0.0314,napqi,NAPQI,0.0070,acmp,Acetaminophen/paracetamol,0.0059
+nicotinamide,MATCHED,ncam,Nicotinamide,0.9636,0.0005,,model,,,,ncam,Nicotinamide,0.9636,nac,Nicotinate,0.0331,nmn,NMN C11H14N2O8P,0.0011
+nicotinamide adenine dinucleotide (NAD+),MATCHED,nad,Nicotinamide adenine dinucleotide,0.9986,0.0002,,model,,,,nad,Nicotinamide adenine dinucleotide,0.9986,nmn,NMN C11H14N2O8P,0.0005,nadp,Nicotinamide adenine dinucleotide phosphate,0.0003
+nicotinate,MATCHED,nac,Nicotinate,0.9911,0.0002,,model,,,,nac,Nicotinate,0.9911,ncam,Nicotinamide,0.0082,nicrnt,Nicotinate D-ribonucleotide,0.0003
+octanoylcarnitine,MATCHED,c8crn,Octanoyl carnitine,0.9945,0.0011,,model,,,,c8crn,Octanoyl carnitine,0.9945,stcrn,Stearoylcarnitine,0.0014,M02637,Octadecatrienoylcarnitine,0.0011
+oleate (18:1n9),MATCHED,ocdcea,Octadecenoate (n-C18:1),0.8738,0.0654,,model,,,,ocdcea,Octadecenoate (n-C18:1),0.8738,M00127,9E-Octadecenoic Acid,0.0140,lnlc,Linoleic acid (all cis C18:2) n-6,0.0092
+oleoylcarnitine,MATCHED,odecrn,Octadecenoyl carnitine,0.5004,0.0235,low_confidence; name_shared_with:octdececrn; same_formula_alternative:octdececrn,model,,,,odecrn,Octadecenoyl carnitine,0.5004,octdececrn,"Octadecenoyl Carnitine (Hypothetical, Position Of Double Bond Unknown)",0.4541,c8crn,Octanoyl carnitine,0.0048
+ophthalmate,UNMATCHED,,,0.0000,0.9608,,model,,,,retinal,All-trans-Retinal,0.0204,itacon,Itaconate C5H4O4,0.0055,npthl,Naphthalene,0.0032
+ornithine,MATCHED,orn,Ornithine,0.5379,0.0001,,dictionary,,,,orn,Ornithine,0.5379,orn__D,D-Ornithine,0.4620,citr__L,L-Citrulline,0.0000
+p-acetamidophenylglucuronide,MATCHED,acmpglu,Acetaminophen glucuronide,0.9591,0.0399,,model,,,,acmpglu,Acetaminophen glucuronide,0.9591,andrstrnglc,Androsterone glucuronide,0.0002,gtacmp,Glucuronide-thiomethyl-acetaminophen conjugate,0.0002
+p-cresol sulfate,MATCHED,pcs,P-Cresol Sulfate,0.9997,0.0003,,model,,,,pcs,P-Cresol Sulfate,0.9997,pcresol,P-Cresol,0.0000,4nphsf,4-Nitrophenyl sulfate,0.0000
+palmitate (16:0),MATCHED,hdca,Hexadecanoate (n-C16:0),0.8989,0.0652,,model,,,,hdca,Hexadecanoate (n-C16:0),0.8989,M02837,Retinyl Palmitate,0.0138,hdcea,Hexadecenoate (n-C16:1),0.0048
+palmitoleate (16:1n7),MATCHED,hdcea,Hexadecenoate (n-C16:1),0.8638,0.1078,,model,,,,hdcea,Hexadecenoate (n-C16:1),0.8638,M01197,7Z-Hexadecenoic Acid,0.0101,hdca,Hexadecanoate (n-C16:0),0.0087
+palmitoylcarnitine,MATCHED,pmtcrn,L-Palmitoylcarnitine,0.9997,0.0001,,model,,,,pmtcrn,L-Palmitoylcarnitine,0.9997,3hexdcrn,3-hydroxyhexadecanoylcarnitine,0.0000,hdcecrn,Hexadecenoyl carnitine,0.0000
+pantothenate,MATCHED,pnto__R,(R)-Pantothenate,0.9998,0.0002,,model,,,,pnto__R,(R)-Pantothenate,0.9998,4ppan,D-4'-Phosphopantothenate,0.0001,4ppcys,N-((R)-4-Phosphopantothenoyl)-L-cysteine,0.0000
+phenol red,UNMATCHED,,,0.0000,0.9651,,model,,,,4nph,4-Nitrophenol,0.0068,pcresol,P-Cresol,0.0044,24nph,"2,4 dihydroxy nitrophenol",0.0044
+phenol sulfate,UNMATCHED,,,0.0000,0.1091,name_of_another_compound,model,,,,4nphsf,4-Nitrophenyl sulfate,0.6593,pcs,P-Cresol Sulfate,0.1265,so4,Sulfate,0.0849
+phenylacetylglutamine,MATCHED,pheacgln,Alpha-N-Phenylacetyl-L-glutamine,0.8840,0.0093,,model,,,,pheacgln,Alpha-N-Phenylacetyl-L-glutamine,0.8840,pheacgly,Phenylacetylglycine,0.0529,phacgly,Phenylacetylglycine,0.0515
+phenylacetylglycine,MATCHED,pheacgly,Phenylacetylglycine,0.5113,0.0001,low_confidence; name_shared_with:phacgly; same_formula_alternative:phacgly,model,,,,pheacgly,Phenylacetylglycine,0.5113,phacgly,Phenylacetylglycine,0.4886,acgly,Acetyl-Glycine,0.0000
+phenylalanine,MATCHED,phe__L,L-Phenylalanine,0.9873,0.0003,,model,,,,phe__L,L-Phenylalanine,0.9873,phephe,Phenylalanyl-Phenylalanine,0.0116,pheglnphe,Phenylalanyl-Glutaminyl-Phenylalanine,0.0004
+phenyllactate (PLA),MATCHED,phlac,Phenyllactate,0.9989,0.0008,,model,,,,phlac,Phenyllactate,0.9989,pac,Phenylacetic acid,0.0001,vanillac,Vanil-Lactate,0.0000
+phenylpyruvate,MATCHED,phpyr,Phenylpyruvate,0.9993,0.0001,,model,,,,phpyr,Phenylpyruvate,0.9993,34hpp,3-(4-Hydroxyphenyl)pyruvate,0.0002,pyr,Pyruvate,0.0001
+phosphate,MATCHED,pi,Phosphate,0.0059,0.2170,,dictionary,,,,cbp,Carbamoyl phosphate,0.1563,cholp,Choline phosphate C5H13NO4P,0.1318,pydx5p,Pyridoxal 5'-phosphate,0.1254
+phosphoenolpyruvate (PEP),MATCHED,pep,Phosphoenolpyruvate,0.9996,0.0001,,model,,,,pep,Phosphoenolpyruvate,0.9996,pyr,Pyruvate,0.0002,phpyr,Phenylpyruvate,0.0000
+phosphoethanolamine,MATCHED,ethamp,Ethanolamine phosphate C2H7NO4P,0.9581,0.0375,,model,,,,ethamp,Ethanolamine phosphate C2H7NO4P,0.9581,HC01842,Phosphodimethylethanolamine,0.0018,pear_hs,1-Arachidonoyl-Sn-Glycero-3-Phosphoethanolamine,0.0007
+phytosphingosine,MATCHED,phsphings,Phytosphingosine,0.9979,0.0002,,model,,,,phsphings,Phytosphingosine,0.9979,phsph1p,Phytosphingosine-1-Phosphate,0.0020,sphgn,Sphinganine C18H40NO2,0.0000
+pipecolate,MATCHED,Lpipecol,L-pipecolic acid; piperidine-2-carboxylic acid,0.8929,0.1004,,model,,,,Lpipecol,L-pipecolic acid; piperidine-2-carboxylic acid,0.8929,1pipdn2c,Delta1-Piperideine-2-carboxylate,0.0062,4abut,4-Aminobutanoate,0.0003
+pregn steroid monosulfate*,UNMATCHED,,,0.0000,0.8563,,model,,,,prgnlones,Pregnenolone sulfate,0.0714,CE6031,Androsterone Sulfate,0.0372,estrones,Estrone 3-sulfate,0.0086
+pregnen-diol disulfate*,UNMATCHED,,,0.0000,0.9586,,model,,,,prgnlones,Pregnenolone sulfate,0.0277,CE1352,17Alpha-Hydroxypregnenolone Sulfate,0.0055,dheas,Dehydroepiandrosterone sulfate,0.0012
+proline,MATCHED,pro__L,L-Proline,0.9994,0.0002,,model,,,,pro__L,L-Proline,0.9994,propropro,Prolyl-Prolyl-Proline,0.0003,5oxpro,5-Oxoproline,0.0000
+propionylcarnitine,MATCHED,pcrn,Propionyl-carnitine,0.9092,0.0466,,model,,,,pcrn,Propionyl-carnitine,0.9092,acrn,O Acetylcarnitine C9H17NO4,0.0117,pmtcrn,L-Palmitoylcarnitine,0.0099
+pseudouridine,UNMATCHED,,,0.0000,0.7685,,model,,,,urea,Urea CH4N2O,0.1405,uri,Uridine,0.0728,ppa,Propionate (n-C3:0),0.0055
+putrescine,MATCHED,ptrc,Putrescine,0.9998,0.0001,,model,,,,ptrc,Putrescine,0.9998,aprut,N Acetylputrescine C6H15N2O,0.0000,spmd,Spermidine,0.0000
+pyridoxate,MATCHED,4pyrdx,4-Pyridoxate,0.9439,0.0091,,model,,,,4pyrdx,4-Pyridoxate,0.9439,pydx,Pyridoxal,0.0304,pydxn,Pyridoxine,0.0103
+pyridoxine (Vitamin B6),MATCHED,pydxn,Pyridoxine,0.9992,0.0002,,model,,,,pydxn,Pyridoxine,0.9992,pydx,Pyridoxal,0.0003,pdx5p,Pyridoxine 5'-phosphate,0.0002
+pyroglutamine*,UNMATCHED,,,0.0000,0.5652,low_confidence; name_not_in_dictionary,model,,,,5oxpro,5-Oxoproline,0.4004,gln__L,L-Glutamine,0.0214,glu__L,L-Glutamate,0.0025
+pyroglutamylvaline,UNMATCHED,,,0.0000,0.9507,,model,,,,5oxpro,5-Oxoproline,0.0282,gluglu,Glutamyl-Glutamate,0.0039,gluleu,Glutamyl-Leucine,0.0026
+pyrophosphate (PPi),MATCHED,ppi,Diphosphate,0.9990,0.0003,,model,,,,ppi,Diphosphate,0.9990,thmpp,Thiamine diphosphate,0.0005,adp,ADP C10H12N5O10P2,0.0001
+pyruvate,MATCHED,pyr,Pyruvate,0.9994,0.0002,,model,,,,pyr,Pyruvate,0.9994,phpyr,Phenylpyruvate,0.0002,hpyr,Hydroxypyruvate,0.0001
+quinolinate,MATCHED,quln,Quinolinate,0.9998,0.0002,,model,,,,quln,Quinolinate,0.9998,kynate,4-Hydroxy-2-quinolinecarboxylic acid,0.0000,nac,Nicotinate,0.0000
+ribitol,MATCHED,rbt,Ribitol,0.9999,0.0001,,model,,,,rbt,Ribitol,0.9999,rib__D,D-Ribose,0.0000,sbt__D,D-Sorbitol,0.0000
+riboflavin (Vitamin B2),MATCHED,ribflv,Riboflavin C17H20N4O6,0.9993,0.0005,,model,,,,ribflv,Riboflavin C17H20N4O6,0.9993,fmn,FMN C17H19N4O9P,0.0002,fad,Flavin adenine dinucleotide oxidized,0.0000
+ribose,MATCHED,rib__D,D-Ribose,0.9997,0.0003,,model,,,,rib__D,D-Ribose,0.9997,udprib,Udp-ribose,0.0000,drib,Deoxyribose C5H10O4,0.0000
+ribulose,MATCHED,rbl__D,D-Ribulose,0.9992,0.0003,,model,,,,rbl__D,D-Ribulose,0.9992,ru5p__D,D-Ribulose 5-phosphate,0.0005,rib__D,D-Ribose,0.0000
+S-adenosylhomocysteine (SAH),MATCHED,ahcys,S-Adenosyl-L-homocysteine,0.9929,0.0054,,model,,,,ahcys,S-Adenosyl-L-homocysteine,0.9929,ametam,S-Adenosylmethioninamine,0.0011,hcys__L,L-Homocysteine,0.0003
+S-adenosylmethionine (SAM),MATCHED,amet,S-Adenosyl-L-methionine,0.9779,0.0052,,model,,,,amet,S-Adenosyl-L-methionine,0.9779,ametam,S-Adenosylmethioninamine,0.0165,met__L,L-Methionine,0.0003
+salicylate,UNMATCHED,,,0.0000,0.2516,low_confidence; name_of_another_compound,model,,,,4hbz,4-Hydroxybenzoate,0.5129,HC00460,"2,5-dihydroxybenzoate",0.2195,sebacid,Sebacicacid,0.0043
+sarcosine (N-Methylglycine),MATCHED,sarcs,Sarcosine C3H7NO2,0.9476,0.0487,,model,,,,sarcs,Sarcosine C3H7NO2,0.9476,dmgly,"N,N-Dimethylglycine",0.0019,glysar,Glycylsarcosine,0.0007
+scyllo-inositol,UNMATCHED,,,0.0000,0.9176,related_dictionary_name,dictionary,,,,inost,Myo-Inositol,0.0722,galt,Galactitol,0.0013,mi1p__D,1D-myo-Inositol 1-phosphate,0.0013
+sebacate (decanedioate),MATCHED,sebacid,Sebacicacid,0.9818,0.0142,,model,,,,sebacid,Sebacicacid,0.9818,3ohsebac,3-Hydroxy-Sebacic Acid,0.0029,hexdiac,Hexadecanediocacid,0.0004
+sedoheptulose-7-phosphate,MATCHED,s7p,Sedoheptulose 7-phosphate,0.9990,0.0010,,model,,,,s7p,Sedoheptulose 7-phosphate,0.9990,M01389,Beta-D-Glucose-6-Phosphate,0.0000,g1p,D-Glucose 1-phosphate,0.0000
+serine,MATCHED,ser__L,L-Serine,0.9998,0.0001,,model,,,,ser__L,L-Serine,0.9998,hom__L,L-Homoserine,0.0000,cys__L,L-Cysteine,0.0000
+sorbitol,MATCHED,sbt__D,D-Sorbitol,0.9998,0.0002,,model,,,,sbt__D,D-Sorbitol,0.9998,abt__D,D-Arabitol,0.0000,rbt,Ribitol,0.0000
+spermidine,MATCHED,spmd,Spermidine,0.9989,0.0002,,model,,,,spmd,Spermidine,0.9989,sprm,Spermine C10H30N4,0.0007,CE5586,"N-[(E)-4-ammoniobutylidene]propane-1,3-diaminium",0.0001
+spermine,MATCHED,sprm,Spermine C10H30N4,0.9989,0.0002,,model,,,,sprm,Spermine C10H30N4,0.9989,spmd,Spermidine,0.0008,CE1936,Spermine dialdehyde,0.0000
+sphinganine,MATCHED,sphgn,Sphinganine C18H40NO2,0.9994,0.0002,,model,,,,sphgn,Sphinganine C18H40NO2,0.9994,sph1p,Sphinganine 1 phosphate C18H39NO5P,0.0003,3dsphgn,3 Dehydrosphinganine C18H38NO2,0.0000
+sphingosine,MATCHED,sphings,Sphingosine cytosol,0.9814,0.0049,,model,,,,sphings,Sphingosine cytosol,0.9814,sphs1p,Sphingosine 1-phosphate,0.0059,spc_hs,Sphingosylphosphorylcholine (homo sapiens),0.0047
+squalene,MATCHED,sql,Squalene C30H50,0.9998,0.0001,,model,,,,sql,Squalene C30H50,0.9998,Ssq23epx, S  Squalene 2 3 epoxide C30H50O,0.0001,HC01118,Presqualene Diphosphate,0.0000
+stachydrine,UNMATCHED,,,0.0000,0.9727,,model,,,,ts3,Tachysterol 3,0.0062,adrnl,Adrenaline,0.0046,sprm,Spermine C10H30N4,0.0029
+stearate (18:0),MATCHED,ocdca,Octadecanoate (n-C18:0),0.8544,0.1038,,model,,,,ocdca,Octadecanoate (n-C18:0),0.8544,strdnc,"Stearidonic acid C18:4, n-3",0.0118,ocdcea,Octadecenoate (n-C18:1),0.0073
+stearidonate (18:4n3),MATCHED,strdnc,"Stearidonic acid C18:4, n-3",0.9933,0.0062,,model,,,,strdnc,"Stearidonic acid C18:4, n-3",0.9933,ocdca,Octadecanoate (n-C18:0),0.0003,strdnccoa,Stearidonyl coenzyme A,0.0001
+stearoyl sphingomyelin,UNMATCHED,,,0.0000,0.1006,related_dictionary_name,dictionary,,,,sphmyln_hs,Sphingomyelin (homo sapiens),0.2499,sphmyln181181_hs,"Sm (D18:1/18:1), Sphingomyelin",0.0605,sphmyln18118_hs,"Sm (D18:1/18:0), Sphingomyelin",0.0464
+stearoylcarnitine,MATCHED,stcrn,Stearoylcarnitine,0.9998,0.0001,,model,,,,stcrn,Stearoylcarnitine,0.9998,strdnccrn,Stearidonyl carnitine,0.0000,M01729,Dodecanoylcarnitine,0.0000
+suberylglycine,MATCHED,subgly,Suberyl-Glycine,0.9953,0.0036,,model,,,,subgly,Suberyl-Glycine,0.9953,CE4970,2-methylbutyrylglycine,0.0002,CE4968,Isovalerylglycine,0.0002
+succinate,MATCHED,succ,Succinate,0.9988,0.0003,,model,,,,succ,Succinate,0.9988,methsucc,Methyl-Succinate,0.0007,argsuc,N(omega)-(L-Arginino)succinate,0.0001
+succinylcarnitine,MATCHED,c4dc,Succinyl carnitine,0.9984,0.0015,,model,,,,c4dc,Succinyl carnitine,0.9984,stcrn,Stearoylcarnitine,0.0000,M01727,Docosenoylcarnitine,0.0000
+taurine,MATCHED,taur,Taurine C2H7NO3S,0.9998,0.0001,,model,,,,taur,Taurine C2H7NO3S,0.9998,tchola,Taurocholic acid C26H45NO7S,0.0000,HC02195,Tauroursodeoxycholate,0.0000
+taurochenodeoxycholate,MATCHED,tdchola,Taurochenodeoxycholate,0.9897,0.0004,,model,,,,tdchola,Taurochenodeoxycholate,0.9897,tcdca3s,Taurochenodeoxycholic acid 3-sulfate,0.0094,tdechola,Taurodeoxycholate,0.0002
+taurocholate,MATCHED,tchola,Taurocholic acid C26H45NO7S,0.9835,0.0012,,model,,,,tchola,Taurocholic acid C26H45NO7S,0.9835,tca3s,Taurocholic acid 3-sulfate,0.0084,tdchola,Taurochenodeoxycholate,0.0059
+taurolithocholate 3-sulfate,MATCHED,HC02198,"2-[(4R)-4-[(1S,2S,5R,7R,10R,11S,14R,15R)-2,15-dimethyl-5-(sulfonatooxy)tetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadecan-14-yl]pentanamido]ethane-1-sulfonate",0.1358,0.3475,,dictionary,,,,tca3s,Taurocholic acid 3-sulfate,0.2429,HC02192,Taurolithocholate,0.1494,HC02198,"2-[(4R)-4-[(1S,2S,5R,7R,10R,11S,14R,15R)-2,15-dimethyl-5-(sulfonatooxy)tetracyclo[8.7.0.0^{2,7}.0^{11,15}]heptadecan-14-yl]pentanamido]ethane-1-sulfonate",0.1358
+threonate,MATCHED,thrnt,L-Threonate,0.9997,0.0002,,model,,,,thrnt,L-Threonate,0.9997,thr__L,L-Threonine,0.0001,thrthrarg,Threonyl-Threonyl-Arginine,0.0000
+threonine,MATCHED,thr__L,L-Threonine,0.9984,0.0002,,model,,,,thr__L,L-Threonine,0.9984,thrnt,L-Threonate,0.0012,tyrthr,Tyrosyl-Threonine,0.0001
+thymine,MATCHED,thym,Thymine C5H6N2O2,0.9997,0.0001,,model,,,,thym,Thymine C5H6N2O2,0.9997,thymd,Thymidine C10H14N2O5,0.0001,56dthm,"5,6-Dihydrothymine",0.0000
+thymol sulfate,UNMATCHED,,,0.0000,0.9233,,model,,,,so4,Sulfate,0.0178,pcs,P-Cresol Sulfate,0.0175,chsterols,Cholesterol sulfate,0.0064
+trans-4-hydroxyproline,MATCHED,4hpro_LT,Trans 4 Hydroxy L proline C5H9NO3,0.9977,0.0022,,model,,,,4hpro_LT,Trans 4 Hydroxy L proline C5H9NO3,0.9977,pro__L,L-Proline,0.0001,T4hcinnm,Trans 4 Hydroxycinnamate C9H7O3,0.0000
+tryptophan,MATCHED,trp__L,L-Tryptophan,0.9981,0.0003,,model,,,,trp__L,L-Tryptophan,0.9981,trpiletrp,Tryptophanyl-Isoleucyl-Tryptophan,0.0009,5htrp,5-Hydroxy-L-tryptophan,0.0005
+tryptophan betaine,UNMATCHED,,,0.0000,0.8002,,model,,,,trp__L,L-Tryptophan,0.0678,trplys,Tryptophanyl-Lysine,0.0275,trpiletrp,Tryptophanyl-Isoleucyl-Tryptophan,0.0144
+tyrosine,MATCHED,tyr__L,L-Tyrosine,0.9967,0.0004,,model,,,,tyr__L,L-Tyrosine,0.9967,tyrtyr,Tyrosyl-Tyrosine,0.0027,tym,Tyramine,0.0001
+UDP-glucuronate,MATCHED,udpglcur,UDP-D-glucuronate,0.9997,0.0002,,model,,,,udpglcur,UDP-D-glucuronate,0.9997,udpg,UDPglucose,0.0000,glcur,D-Glucuronate,0.0000
+uracil,MATCHED,ura,Uracil,0.9996,0.0002,,model,,,,ura,Uracil,0.9996,uri,Uridine,0.0001,56dura,"5,6-dihydrouracil",0.0001
+urate,MATCHED,urate,Urate C5H4N4O3,0.9997,0.0002,,model,,,,urate,Urate C5H4N4O3,0.9997,urcan,Urocanate C6H5N2O2,0.0001,CE6252,Urate Radical,0.0000
+urea,MATCHED,urea,Urea CH4N2O,0.9998,0.0002,,model,,,,urea,Urea CH4N2O,0.9998,M02035,Guanidine,0.0000,alltn,Allantoin,0.0000
+uridine,MATCHED,uri,Uridine,0.9996,0.0002,,model,,,,uri,Uridine,0.9996,ump,UMP C9H11N2O9P,0.0001,3ump,3  UMP C9H11N2O9P,0.0000
+ursodeoxycholate,MATCHED,HC02194,Ursodeoxycholate,0.9985,0.0001,,model,,,,HC02194,Ursodeoxycholate,0.9985,udca3s,Ursodeoxycholic acid 3-sulfate,0.0010,urscholcoa,Ursodeoxycholyl Coenzyme A,0.0003
+valerylcarnitine,UNMATCHED,,,0.0000,0.4904,,model,,,,ivcrn,Isovaleryl carnitine,0.2312,ddeccrn,Lauroyl Carnitine,0.0500,c4crn,Butyryl carnitine,0.0426
+valine,MATCHED,val__L,L-Valine,0.9994,0.0003,,model,,,,val__L,L-Valine,0.9994,valval,Valyl-Valine,0.0003,M03134,Valeric Acid,0.0000
+xanthine,MATCHED,xan,Xanthine,0.9998,0.0002,,model,,,,xan,Xanthine,0.9998,xtsn,Xanthosine,0.0000,hxan,Hypoxanthine,0.0000
+xanthosine,MATCHED,xtsn,Xanthosine,0.9996,0.0002,,model,,,,xtsn,Xanthosine,0.9996,xmp,Xanthosine 5'-phosphate,0.0003,xan,Xanthine,0.0000
+xylitol,MATCHED,xylt,Xylitol C5H12O5,0.9998,0.0002,,model,,,,xylt,Xylitol C5H12O5,0.9998,xyl__D,D-Xylose,0.0000,xylu__D,D-Xylulose,0.0000
+xylulose,MATCHED,xylu__D,D-Xylulose,0.9996,0.0001,name_shared_with:xylu__L,model,,,,xylu__D,D-Xylulose,0.9996,xu1p__D,D-Xylulose 1-phosphate,0.0002,xu5p__D,D-Xylulose 5-phosphate,0.0000

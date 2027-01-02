@@ -203,3 +203,7 @@ To switch rules off for a test, use `--no-query-rules` (name cleaning and the D/
 - A compound that is not in Recon3D can still get a wrong match, most often if its name is in no dictionary. Use `--review` for important work.
 - KEGG data is not in this repository because of its license. You need it only to train the model again: `scripts/data/fetch_kegg_compounds.py`.
 - Test results and the history of the project are in separate files (in Turkish): [yenilikler.md](yenilikler.md), [results/son_test_sonuclari.md](results/son_test_sonuclari.md) and [results/deney_raporu.md](results/deney_raporu.md).
+
+## License
+
+The code is under the [MIT license](LICENSE). The data in `data/` comes from other projects and keeps their terms; some of them allow only non-commercial use. See [data/LICENSES.md](data/LICENSES.md).

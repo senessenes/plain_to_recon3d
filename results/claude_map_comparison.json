@@ -1,0 +1,1742 @@
+[
+ {
+  "model": "recon",
+  "group": "key of the colleague",
+  "claude_map": {
+   "strict": {
+    "names": 383,
+    "given": 377,
+    "right": 367
+   },
+   "double": {
+    "names": 383,
+    "given": 377,
+    "right": 375
+   },
+   "same": {
+    "names": 383,
+    "given": 377,
+    "right": 375
+   },
+   "corrected": {
+    "names": 378,
+    "given": 376,
+    "right": 375
+   }
+  },
+  "ours": {
+   "strict": {
+    "names": 383,
+    "given": 364,
+    "right": 357
+   },
+   "double": {
+    "names": 383,
+    "given": 364,
+    "right": 364
+   },
+   "same": {
+    "names": 383,
+    "given": 364,
+    "right": 363
+   },
+   "corrected": {
+    "names": 378,
+    "given": 364,
+    "right": 364
+   }
+  },
+  "ours_bigg": {
+   "strict": {
+    "names": 383,
+    "given": 356,
+    "right": 349
+   },
+   "double": {
+    "names": 383,
+    "given": 356,
+    "right": 356
+   },
+   "same": {
+    "names": 383,
+    "given": 356,
+    "right": 355
+   },
+   "corrected": {
+    "names": 378,
+    "given": 356,
+    "right": 356
+   }
+  },
+  "metabolitics": {
+   "strict": {
+    "names": 383,
+    "given": 319,
+    "right": 301
+   },
+   "double": {
+    "names": 383,
+    "given": 319,
+    "right": 310
+   },
+   "same": {
+    "names": 383,
+    "given": 319,
+    "right": 309
+   },
+   "corrected": {
+    "names": 378,
+    "given": 317,
+    "right": 307
+   }
+  }
+ },
+ {
+  "model": "recon",
+  "group": "known",
+  "claude_map": {
+   "names": 458,
+   "given": 445,
+   "right": 438
+  },
+  "ours": {
+   "names": 458,
+   "given": 420,
+   "right": 417
+  },
+  "ours_bigg": {
+   "names": 458,
+   "given": 406,
+   "right": 404
+  },
+  "metabolitics": {
+   "names": 458,
+   "given": 368,
+   "right": 353
+  },
+  "only_claude_right": 26,
+  "only_ours_right": 5
+ },
+ {
+  "model": "recon",
+  "group": "weak included",
+  "claude_map": {
+   "names": 574,
+   "given": 555,
+   "right": 524
+  },
+  "ours": {
+   "names": 574,
+   "given": 492,
+   "right": 484
+  },
+  "ours_bigg": {
+   "names": 574,
+   "given": 475,
+   "right": 468
+  },
+  "metabolitics": {
+   "names": 574,
+   "given": 436,
+   "right": 407
+  },
+  "only_claude_right": 47,
+  "only_ours_right": 7
+ },
+ {
+  "model": "recon",
+  "group": "known, in the BiGG version",
+  "claude_map": {
+   "names": 432,
+   "given": 423,
+   "right": 419
+  },
+  "ours": {
+   "names": 432,
+   "given": 406,
+   "right": 404
+  },
+  "ours_bigg": {
+   "names": 432,
+   "given": 406,
+   "right": 404
+  },
+  "metabolitics": {
+   "names": 432,
+   "given": 366,
+   "right": 353
+  },
+  "only_claude_right": 20,
+  "only_ours_right": 5
+ },
+ {
+  "model": "recon",
+  "group": "known, only in 3.01",
+  "claude_map": {
+   "names": 26,
+   "given": 22,
+   "right": 19
+  },
+  "ours": {
+   "names": 26,
+   "given": 14,
+   "right": 13
+  },
+  "ours_bigg": {
+   "names": 26,
+   "given": 0,
+   "right": 0
+  },
+  "metabolitics": {
+   "names": 26,
+   "given": 2,
+   "right": 0
+  },
+  "only_claude_right": 6,
+  "only_ours_right": 0
+ },
+ {
+  "model": "recon",
+  "group": "known, name not in our dictionary",
+  "claude_map": {
+   "names": 157,
+   "given": 146,
+   "right": 139
+  },
+  "ours": {
+   "names": 157,
+   "given": 119,
+   "right": 116
+  },
+  "ours_bigg": {
+   "names": 157,
+   "given": 114,
+   "right": 112
+  },
+  "metabolitics": {
+   "names": 157,
+   "given": 81,
+   "right": 71
+  },
+  "only_claude_right": 26,
+  "only_ours_right": 3
+ },
+ {
+  "model": "recon",
+  "group": "cohort BRCA1",
+  "claude_map": {
+   "names": 210,
+   "given": 206,
+   "right": 203
+  },
+  "ours": {
+   "names": 210,
+   "given": 200,
+   "right": 198
+  },
+  "ours_bigg": {
+   "names": 210,
+   "given": 199,
+   "right": 197
+  },
+  "metabolitics": {
+   "names": 210,
+   "given": 178,
+   "right": 170
+  },
+  "only_claude_right": 6,
+  "only_ours_right": 1
+ },
+ {
+  "model": "recon",
+  "group": "cohort BRCA2",
+  "claude_map": {
+   "names": 217,
+   "given": 214,
+   "right": 211
+  },
+  "ours": {
+   "names": 217,
+   "given": 206,
+   "right": 204
+  },
+  "ours_bigg": {
+   "names": 217,
+   "given": 205,
+   "right": 203
+  },
+  "metabolitics": {
+   "names": 217,
+   "given": 175,
+   "right": 166
+  },
+  "only_claude_right": 8,
+  "only_ours_right": 1
+ },
+ {
+  "model": "recon",
+  "group": "cohort COAD",
+  "claude_map": {
+   "names": 125,
+   "given": 124,
+   "right": 124
+  },
+  "ours": {
+   "names": 125,
+   "given": 124,
+   "right": 124
+  },
+  "ours_bigg": {
+   "names": 125,
+   "given": 123,
+   "right": 123
+  },
+  "metabolitics": {
+   "names": 125,
+   "given": 109,
+   "right": 106
+  },
+  "only_claude_right": 1,
+  "only_ours_right": 1
+ },
+ {
+  "model": "recon",
+  "group": "cohort DLBCL",
+  "claude_map": {
+   "names": 269,
+   "given": 264,
+   "right": 260
+  },
+  "ours": {
+   "names": 269,
+   "given": 257,
+   "right": 254
+  },
+  "ours_bigg": {
+   "names": 269,
+   "given": 253,
+   "right": 251
+  },
+  "metabolitics": {
+   "names": 269,
+   "given": 222,
+   "right": 211
+  },
+  "only_claude_right": 9,
+  "only_ours_right": 3
+ },
+ {
+  "model": "recon",
+  "group": "cohort GBM",
+  "claude_map": {
+   "names": 70,
+   "given": 69,
+   "right": 66
+  },
+  "ours": {
+   "names": 70,
+   "given": 62,
+   "right": 62
+  },
+  "ours_bigg": {
+   "names": 70,
+   "given": 62,
+   "right": 62
+  },
+  "metabolitics": {
+   "names": 70,
+   "given": 53,
+   "right": 49
+  },
+  "only_claude_right": 5,
+  "only_ours_right": 1
+ },
+ {
+  "model": "recon",
+  "group": "cohort HCC",
+  "claude_map": {
+   "names": 65,
+   "given": 63,
+   "right": 61
+  },
+  "ours": {
+   "names": 65,
+   "given": 60,
+   "right": 58
+  },
+  "ours_bigg": {
+   "names": 65,
+   "given": 57,
+   "right": 56
+  },
+  "metabolitics": {
+   "names": 65,
+   "given": 55,
+   "right": 55
+  },
+  "only_claude_right": 4,
+  "only_ours_right": 1
+ },
+ {
+  "model": "recon",
+  "group": "cohort HurthleCC",
+  "claude_map": {
+   "names": 275,
+   "given": 270,
+   "right": 267
+  },
+  "ours": {
+   "names": 275,
+   "given": 255,
+   "right": 253
+  },
+  "ours_bigg": {
+   "names": 275,
+   "given": 247,
+   "right": 245
+  },
+  "metabolitics": {
+   "names": 275,
+   "given": 224,
+   "right": 217
+  },
+  "only_claude_right": 16,
+  "only_ours_right": 2
+ },
+ {
+  "model": "recon",
+  "group": "cohort ICC",
+  "claude_map": {
+   "names": 65,
+   "given": 63,
+   "right": 61
+  },
+  "ours": {
+   "names": 65,
+   "given": 60,
+   "right": 58
+  },
+  "ours_bigg": {
+   "names": 65,
+   "given": 57,
+   "right": 56
+  },
+  "metabolitics": {
+   "names": 65,
+   "given": 55,
+   "right": 55
+  },
+  "only_claude_right": 4,
+  "only_ours_right": 1
+ },
+ {
+  "model": "recon",
+  "group": "cohort OV",
+  "claude_map": {
+   "names": 211,
+   "given": 208,
+   "right": 205
+  },
+  "ours": {
+   "names": 211,
+   "given": 201,
+   "right": 199
+  },
+  "ours_bigg": {
+   "names": 211,
+   "given": 199,
+   "right": 197
+  },
+  "metabolitics": {
+   "names": 211,
+   "given": 177,
+   "right": 170
+  },
+  "only_claude_right": 8,
+  "only_ours_right": 2
+ },
+ {
+  "model": "recon",
+  "group": "cohort PDAC",
+  "claude_map": {
+   "names": 198,
+   "given": 196,
+   "right": 195
+  },
+  "ours": {
+   "names": 198,
+   "given": 190,
+   "right": 189
+  },
+  "ours_bigg": {
+   "names": 198,
+   "given": 188,
+   "right": 187
+  },
+  "metabolitics": {
+   "names": 198,
+   "given": 161,
+   "right": 153
+  },
+  "only_claude_right": 6,
+  "only_ours_right": 0
+ },
+ {
+  "model": "recon",
+  "group": "cohort PRAD",
+  "claude_map": {
+   "names": 230,
+   "given": 227,
+   "right": 224
+  },
+  "ours": {
+   "names": 230,
+   "given": 221,
+   "right": 219
+  },
+  "ours_bigg": {
+   "names": 230,
+   "given": 219,
+   "right": 217
+  },
+  "metabolitics": {
+   "names": 230,
+   "given": 187,
+   "right": 176
+  },
+  "only_claude_right": 7,
+  "only_ours_right": 2
+ },
+ {
+  "model": "recon",
+  "group": "cohort ccRCC1",
+  "claude_map": {
+   "names": 248,
+   "given": 243,
+   "right": 240
+  },
+  "ours": {
+   "names": 248,
+   "given": 239,
+   "right": 237
+  },
+  "ours_bigg": {
+   "names": 248,
+   "given": 236,
+   "right": 234
+  },
+  "metabolitics": {
+   "names": 248,
+   "given": 205,
+   "right": 195
+  },
+  "only_claude_right": 7,
+  "only_ours_right": 4
+ },
+ {
+  "model": "recon",
+  "group": "cohort ccRCC2",
+  "claude_map": {
+   "names": 292,
+   "given": 284,
+   "right": 282
+  },
+  "ours": {
+   "names": 292,
+   "given": 267,
+   "right": 265
+  },
+  "ours_bigg": {
+   "names": 292,
+   "given": 259,
+   "right": 257
+  },
+  "metabolitics": {
+   "names": 292,
+   "given": 236,
+   "right": 228
+  },
+  "only_claude_right": 19,
+  "only_ours_right": 2
+ },
+ {
+  "model": "recon",
+  "group": "cohort ccRCC3",
+  "claude_map": {
+   "names": 292,
+   "given": 284,
+   "right": 282
+  },
+  "ours": {
+   "names": 292,
+   "given": 267,
+   "right": 265
+  },
+  "ours_bigg": {
+   "names": 292,
+   "given": 259,
+   "right": 257
+  },
+  "metabolitics": {
+   "names": 292,
+   "given": 236,
+   "right": 228
+  },
+  "only_claude_right": 19,
+  "only_ours_right": 2
+ },
+ {
+  "model": "recon",
+  "group": "cohort ccRCC4",
+  "claude_map": {
+   "names": 346,
+   "given": 338,
+   "right": 334
+  },
+  "ours": {
+   "names": 346,
+   "given": 321,
+   "right": 318
+  },
+  "ours_bigg": {
+   "names": 346,
+   "given": 311,
+   "right": 309
+  },
+  "metabolitics": {
+   "names": 346,
+   "given": 278,
+   "right": 268
+  },
+  "only_claude_right": 18,
+  "only_ours_right": 2
+ },
+ {
+  "model": "recon",
+  "group": "no known link, formula check",
+  "method": "claude_map",
+  "names": 1656,
+  "agrees": 164,
+  "unknown": 115,
+  "differs": 3,
+  "structure_if_agrees": {
+   "same": 137,
+   "other": 21,
+   "unknown": 4,
+   "bonds": 2
+  }
+ },
+ {
+  "model": "recon",
+  "group": "no known link, formula check",
+  "method": "ours",
+  "names": 1656,
+  "agrees": 128,
+  "unknown": 77,
+  "differs": 23,
+  "structure_if_agrees": {
+   "same": 108,
+   "other": 13,
+   "bonds": 4,
+   "unknown": 3
+  }
+ },
+ {
+  "model": "recon",
+  "group": "no known link, formula check",
+  "method": "ours_bigg",
+  "names": 1656,
+  "agrees": 123,
+  "unknown": 75,
+  "differs": 23,
+  "structure_if_agrees": {
+   "same": 103,
+   "other": 13,
+   "bonds": 4,
+   "unknown": 3
+  }
+ },
+ {
+  "model": "recon",
+  "group": "no known link, formula check",
+  "method": "metabolitics",
+  "names": 1656,
+  "agrees": 173,
+  "unknown": 102,
+  "differs": 5,
+  "structure_if_agrees": {
+   "same": 88,
+   "other": 73,
+   "unknown": 7,
+   "bonds": 5
+  }
+ },
+ {
+  "model": "humangem",
+  "group": "key of the colleague",
+  "claude_map": {
+   "strict": {
+    "names": 460,
+    "given": 449,
+    "right": 445
+   },
+   "double": {
+    "names": 460,
+    "given": 449,
+    "right": 445
+   },
+   "same": {
+    "names": 460,
+    "given": 449,
+    "right": 445
+   },
+   "corrected": {
+    "names": 454,
+    "given": 448,
+    "right": 446
+   }
+  },
+  "ours": {
+   "strict": {
+    "names": 460,
+    "given": 433,
+    "right": 427
+   },
+   "double": {
+    "names": 460,
+    "given": 433,
+    "right": 428
+   },
+   "same": {
+    "names": 460,
+    "given": 433,
+    "right": 428
+   },
+   "corrected": {
+    "names": 454,
+    "given": 433,
+    "right": 429
+   }
+  },
+  "ours_bigg": {
+   "strict": {
+    "names": 460,
+    "given": 418,
+    "right": 412
+   },
+   "double": {
+    "names": 460,
+    "given": 418,
+    "right": 413
+   },
+   "same": {
+    "names": 460,
+    "given": 418,
+    "right": 413
+   },
+   "corrected": {
+    "names": 454,
+    "given": 418,
+    "right": 414
+   }
+  },
+  "metabolitics": {
+   "strict": {
+    "names": 460,
+    "given": 382,
+    "right": 363
+   },
+   "double": {
+    "names": 460,
+    "given": 382,
+    "right": 364
+   },
+   "same": {
+    "names": 460,
+    "given": 382,
+    "right": 364
+   },
+   "corrected": {
+    "names": 454,
+    "given": 379,
+    "right": 362
+   }
+  }
+ },
+ {
+  "model": "humangem",
+  "group": "known",
+  "claude_map": {
+   "names": 458,
+   "given": 446,
+   "right": 439
+  },
+  "ours": {
+   "names": 458,
+   "given": 424,
+   "right": 420
+  },
+  "ours_bigg": {
+   "names": 458,
+   "given": 412,
+   "right": 409
+  },
+  "metabolitics": {
+   "names": 458,
+   "given": 372,
+   "right": 353
+  },
+  "only_claude_right": 26,
+  "only_ours_right": 7
+ },
+ {
+  "model": "humangem",
+  "group": "weak included",
+  "claude_map": {
+   "names": 683,
+   "given": 663,
+   "right": 635
+  },
+  "ours": {
+   "names": 683,
+   "given": 517,
+   "right": 501
+  },
+  "ours_bigg": {
+   "names": 683,
+   "given": 500,
+   "right": 485
+  },
+  "metabolitics": {
+   "names": 683,
+   "given": 465,
+   "right": 423
+  },
+  "only_claude_right": 143,
+  "only_ours_right": 9
+ },
+ {
+  "model": "humangem",
+  "group": "cohort BRCA1",
+  "claude_map": {
+   "names": 206,
+   "given": 204,
+   "right": 200
+  },
+  "ours": {
+   "names": 206,
+   "given": 198,
+   "right": 196
+  },
+  "ours_bigg": {
+   "names": 206,
+   "given": 198,
+   "right": 196
+  },
+  "metabolitics": {
+   "names": 206,
+   "given": 177,
+   "right": 168
+  },
+  "only_claude_right": 6,
+  "only_ours_right": 2
+ },
+ {
+  "model": "humangem",
+  "group": "cohort BRCA2",
+  "claude_map": {
+   "names": 217,
+   "given": 215,
+   "right": 212
+  },
+  "ours": {
+   "names": 217,
+   "given": 208,
+   "right": 205
+  },
+  "ours_bigg": {
+   "names": 217,
+   "given": 207,
+   "right": 204
+  },
+  "metabolitics": {
+   "names": 217,
+   "given": 174,
+   "right": 164
+  },
+  "only_claude_right": 9,
+  "only_ours_right": 2
+ },
+ {
+  "model": "humangem",
+  "group": "cohort COAD",
+  "claude_map": {
+   "names": 120,
+   "given": 119,
+   "right": 119
+  },
+  "ours": {
+   "names": 120,
+   "given": 119,
+   "right": 119
+  },
+  "ours_bigg": {
+   "names": 120,
+   "given": 118,
+   "right": 118
+  },
+  "metabolitics": {
+   "names": 120,
+   "given": 104,
+   "right": 101
+  },
+  "only_claude_right": 1,
+  "only_ours_right": 1
+ },
+ {
+  "model": "humangem",
+  "group": "cohort DLBCL",
+  "claude_map": {
+   "names": 270,
+   "given": 266,
+   "right": 261
+  },
+  "ours": {
+   "names": 270,
+   "given": 259,
+   "right": 255
+  },
+  "ours_bigg": {
+   "names": 270,
+   "given": 255,
+   "right": 252
+  },
+  "metabolitics": {
+   "names": 270,
+   "given": 220,
+   "right": 207
+  },
+  "only_claude_right": 10,
+  "only_ours_right": 4
+ },
+ {
+  "model": "humangem",
+  "group": "cohort GBM",
+  "claude_map": {
+   "names": 65,
+   "given": 65,
+   "right": 65
+  },
+  "ours": {
+   "names": 65,
+   "given": 64,
+   "right": 64
+  },
+  "ours_bigg": {
+   "names": 65,
+   "given": 64,
+   "right": 64
+  },
+  "metabolitics": {
+   "names": 65,
+   "given": 52,
+   "right": 49
+  },
+  "only_claude_right": 1,
+  "only_ours_right": 0
+ },
+ {
+  "model": "humangem",
+  "group": "cohort HCC",
+  "claude_map": {
+   "names": 65,
+   "given": 64,
+   "right": 63
+  },
+  "ours": {
+   "names": 65,
+   "given": 61,
+   "right": 60
+  },
+  "ours_bigg": {
+   "names": 65,
+   "given": 59,
+   "right": 59
+  },
+  "metabolitics": {
+   "names": 65,
+   "given": 55,
+   "right": 54
+  },
+  "only_claude_right": 4,
+  "only_ours_right": 1
+ },
+ {
+  "model": "humangem",
+  "group": "cohort HurthleCC",
+  "claude_map": {
+   "names": 290,
+   "given": 285,
+   "right": 279
+  },
+  "ours": {
+   "names": 290,
+   "given": 268,
+   "right": 265
+  },
+  "ours_bigg": {
+   "names": 290,
+   "given": 260,
+   "right": 257
+  },
+  "metabolitics": {
+   "names": 290,
+   "given": 234,
+   "right": 225
+  },
+  "only_claude_right": 19,
+  "only_ours_right": 5
+ },
+ {
+  "model": "humangem",
+  "group": "cohort ICC",
+  "claude_map": {
+   "names": 65,
+   "given": 64,
+   "right": 63
+  },
+  "ours": {
+   "names": 65,
+   "given": 61,
+   "right": 60
+  },
+  "ours_bigg": {
+   "names": 65,
+   "given": 59,
+   "right": 59
+  },
+  "metabolitics": {
+   "names": 65,
+   "given": 55,
+   "right": 54
+  },
+  "only_claude_right": 4,
+  "only_ours_right": 1
+ },
+ {
+  "model": "humangem",
+  "group": "cohort OV",
+  "claude_map": {
+   "names": 206,
+   "given": 204,
+   "right": 200
+  },
+  "ours": {
+   "names": 206,
+   "given": 198,
+   "right": 195
+  },
+  "ours_bigg": {
+   "names": 206,
+   "given": 196,
+   "right": 193
+  },
+  "metabolitics": {
+   "names": 206,
+   "given": 172,
+   "right": 164
+  },
+  "only_claude_right": 9,
+  "only_ours_right": 4
+ },
+ {
+  "model": "humangem",
+  "group": "cohort PDAC",
+  "claude_map": {
+   "names": 203,
+   "given": 203,
+   "right": 200
+  },
+  "ours": {
+   "names": 203,
+   "given": 196,
+   "right": 195
+  },
+  "ours_bigg": {
+   "names": 203,
+   "given": 195,
+   "right": 194
+  },
+  "metabolitics": {
+   "names": 203,
+   "given": 163,
+   "right": 155
+  },
+  "only_claude_right": 6,
+  "only_ours_right": 1
+ },
+ {
+  "model": "humangem",
+  "group": "cohort PRAD",
+  "claude_map": {
+   "names": 233,
+   "given": 231,
+   "right": 226
+  },
+  "ours": {
+   "names": 233,
+   "given": 224,
+   "right": 221
+  },
+  "ours_bigg": {
+   "names": 233,
+   "given": 222,
+   "right": 219
+  },
+  "metabolitics": {
+   "names": 233,
+   "given": 185,
+   "right": 172
+  },
+  "only_claude_right": 8,
+  "only_ours_right": 3
+ },
+ {
+  "model": "humangem",
+  "group": "cohort ccRCC1",
+  "claude_map": {
+   "names": 249,
+   "given": 247,
+   "right": 244
+  },
+  "ours": {
+   "names": 249,
+   "given": 242,
+   "right": 240
+  },
+  "ours_bigg": {
+   "names": 249,
+   "given": 239,
+   "right": 237
+  },
+  "metabolitics": {
+   "names": 249,
+   "given": 202,
+   "right": 190
+  },
+  "only_claude_right": 7,
+  "only_ours_right": 3
+ },
+ {
+  "model": "humangem",
+  "group": "cohort ccRCC2",
+  "claude_map": {
+   "names": 305,
+   "given": 299,
+   "right": 296
+  },
+  "ours": {
+   "names": 305,
+   "given": 280,
+   "right": 277
+  },
+  "ours_bigg": {
+   "names": 305,
+   "given": 274,
+   "right": 271
+  },
+  "metabolitics": {
+   "names": 305,
+   "given": 247,
+   "right": 236
+  },
+  "only_claude_right": 22,
+  "only_ours_right": 3
+ },
+ {
+  "model": "humangem",
+  "group": "cohort ccRCC3",
+  "claude_map": {
+   "names": 305,
+   "given": 299,
+   "right": 296
+  },
+  "ours": {
+   "names": 305,
+   "given": 280,
+   "right": 277
+  },
+  "ours_bigg": {
+   "names": 305,
+   "given": 274,
+   "right": 271
+  },
+  "metabolitics": {
+   "names": 305,
+   "given": 247,
+   "right": 236
+  },
+  "only_claude_right": 22,
+  "only_ours_right": 3
+ },
+ {
+  "model": "humangem",
+  "group": "cohort ccRCC4",
+  "claude_map": {
+   "names": 361,
+   "given": 353,
+   "right": 347
+  },
+  "ours": {
+   "names": 361,
+   "given": 334,
+   "right": 330
+  },
+  "ours_bigg": {
+   "names": 361,
+   "given": 326,
+   "right": 323
+  },
+  "metabolitics": {
+   "names": 361,
+   "given": 292,
+   "right": 277
+  },
+  "only_claude_right": 22,
+  "only_ours_right": 5
+ },
+ {
+  "model": "kegg",
+  "group": "key of the colleague",
+  "claude_map": {
+   "strict": {
+    "names": 363,
+    "given": 354,
+    "right": 351
+   },
+   "double": {
+    "names": 363,
+    "given": 354,
+    "right": 351
+   },
+   "same": {
+    "names": 363,
+    "given": 354,
+    "right": 351
+   },
+   "corrected": {
+    "names": 363,
+    "given": 354,
+    "right": 351
+   }
+  },
+  "ours": {
+   "strict": {
+    "names": 363,
+    "given": 346,
+    "right": 337
+   },
+   "double": {
+    "names": 363,
+    "given": 346,
+    "right": 337
+   },
+   "same": {
+    "names": 363,
+    "given": 346,
+    "right": 337
+   },
+   "corrected": {
+    "names": 363,
+    "given": 346,
+    "right": 337
+   }
+  },
+  "ours_bigg": {
+   "strict": {
+    "names": 363,
+    "given": 337,
+    "right": 329
+   },
+   "double": {
+    "names": 363,
+    "given": 337,
+    "right": 329
+   },
+   "same": {
+    "names": 363,
+    "given": 337,
+    "right": 329
+   },
+   "corrected": {
+    "names": 363,
+    "given": 337,
+    "right": 329
+   }
+  },
+  "metabolitics": {
+   "strict": {
+    "names": 363,
+    "given": 297,
+    "right": 281
+   },
+   "double": {
+    "names": 363,
+    "given": 297,
+    "right": 281
+   },
+   "same": {
+    "names": 363,
+    "given": 297,
+    "right": 281
+   },
+   "corrected": {
+    "names": 363,
+    "given": 297,
+    "right": 281
+   }
+  }
+ },
+ {
+  "model": "kegg",
+  "group": "known",
+  "claude_map": {
+   "names": 451,
+   "given": 435,
+   "right": 428
+  },
+  "ours": {
+   "names": 451,
+   "given": 410,
+   "right": 390
+  },
+  "ours_bigg": {
+   "names": 451,
+   "given": 397,
+   "right": 379
+  },
+  "metabolitics": {
+   "names": 451,
+   "given": 359,
+   "right": 330
+  },
+  "only_claude_right": 44,
+  "only_ours_right": 6
+ },
+ {
+  "model": "kegg",
+  "group": "weak included",
+  "claude_map": {
+   "names": 825,
+   "given": 789,
+   "right": 744
+  },
+  "ours": {
+   "names": 825,
+   "given": 476,
+   "right": 423
+  },
+  "ours_bigg": {
+   "names": 825,
+   "given": 460,
+   "right": 410
+  },
+  "metabolitics": {
+   "names": 825,
+   "given": 451,
+   "right": 357
+  },
+  "only_claude_right": 330,
+  "only_ours_right": 9
+ },
+ {
+  "model": "kegg",
+  "group": "cohort BRCA1",
+  "claude_map": {
+   "names": 206,
+   "given": 198,
+   "right": 196
+  },
+  "ours": {
+   "names": 206,
+   "given": 195,
+   "right": 187
+  },
+  "ours_bigg": {
+   "names": 206,
+   "given": 195,
+   "right": 187
+  },
+  "metabolitics": {
+   "names": 206,
+   "given": 175,
+   "right": 165
+  },
+  "only_claude_right": 12,
+  "only_ours_right": 3
+ },
+ {
+  "model": "kegg",
+  "group": "cohort BRCA2",
+  "claude_map": {
+   "names": 213,
+   "given": 207,
+   "right": 205
+  },
+  "ours": {
+   "names": 213,
+   "given": 200,
+   "right": 192
+  },
+  "ours_bigg": {
+   "names": 213,
+   "given": 200,
+   "right": 192
+  },
+  "metabolitics": {
+   "names": 213,
+   "given": 172,
+   "right": 159
+  },
+  "only_claude_right": 15,
+  "only_ours_right": 2
+ },
+ {
+  "model": "kegg",
+  "group": "cohort COAD",
+  "claude_map": {
+   "names": 125,
+   "given": 124,
+   "right": 124
+  },
+  "ours": {
+   "names": 125,
+   "given": 124,
+   "right": 122
+  },
+  "ours_bigg": {
+   "names": 125,
+   "given": 123,
+   "right": 121
+  },
+  "metabolitics": {
+   "names": 125,
+   "given": 109,
+   "right": 104
+  },
+  "only_claude_right": 3,
+  "only_ours_right": 1
+ },
+ {
+  "model": "kegg",
+  "group": "cohort DLBCL",
+  "claude_map": {
+   "names": 268,
+   "given": 263,
+   "right": 260
+  },
+  "ours": {
+   "names": 268,
+   "given": 254,
+   "right": 241
+  },
+  "ours_bigg": {
+   "names": 268,
+   "given": 250,
+   "right": 239
+  },
+  "metabolitics": {
+   "names": 268,
+   "given": 218,
+   "right": 201
+  },
+  "only_claude_right": 22,
+  "only_ours_right": 3
+ },
+ {
+  "model": "kegg",
+  "group": "cohort GBM",
+  "claude_map": {
+   "names": 72,
+   "given": 72,
+   "right": 71
+  },
+  "ours": {
+   "names": 72,
+   "given": 64,
+   "right": 62
+  },
+  "ours_bigg": {
+   "names": 72,
+   "given": 64,
+   "right": 62
+  },
+  "metabolitics": {
+   "names": 72,
+   "given": 55,
+   "right": 49
+  },
+  "only_claude_right": 9,
+  "only_ours_right": 0
+ },
+ {
+  "model": "kegg",
+  "group": "cohort HCC",
+  "claude_map": {
+   "names": 61,
+   "given": 60,
+   "right": 59
+  },
+  "ours": {
+   "names": 61,
+   "given": 56,
+   "right": 53
+  },
+  "ours_bigg": {
+   "names": 61,
+   "given": 54,
+   "right": 52
+  },
+  "metabolitics": {
+   "names": 61,
+   "given": 52,
+   "right": 49
+  },
+  "only_claude_right": 6,
+  "only_ours_right": 0
+ },
+ {
+  "model": "kegg",
+  "group": "cohort HurthleCC",
+  "claude_map": {
+   "names": 264,
+   "given": 256,
+   "right": 254
+  },
+  "ours": {
+   "names": 264,
+   "given": 244,
+   "right": 230
+  },
+  "ours_bigg": {
+   "names": 264,
+   "given": 237,
+   "right": 223
+  },
+  "metabolitics": {
+   "names": 264,
+   "given": 212,
+   "right": 196
+  },
+  "only_claude_right": 26,
+  "only_ours_right": 2
+ },
+ {
+  "model": "kegg",
+  "group": "cohort ICC",
+  "claude_map": {
+   "names": 61,
+   "given": 60,
+   "right": 59
+  },
+  "ours": {
+   "names": 61,
+   "given": 56,
+   "right": 53
+  },
+  "ours_bigg": {
+   "names": 61,
+   "given": 54,
+   "right": 52
+  },
+  "metabolitics": {
+   "names": 61,
+   "given": 52,
+   "right": 49
+  },
+  "only_claude_right": 6,
+  "only_ours_right": 0
+ },
+ {
+  "model": "kegg",
+  "group": "cohort OV",
+  "claude_map": {
+   "names": 206,
+   "given": 201,
+   "right": 197
+  },
+  "ours": {
+   "names": 206,
+   "given": 195,
+   "right": 187
+  },
+  "ours_bigg": {
+   "names": 206,
+   "given": 194,
+   "right": 186
+  },
+  "metabolitics": {
+   "names": 206,
+   "given": 172,
+   "right": 161
+  },
+  "only_claude_right": 15,
+  "only_ours_right": 5
+ },
+ {
+  "model": "kegg",
+  "group": "cohort PDAC",
+  "claude_map": {
+   "names": 194,
+   "given": 192,
+   "right": 191
+  },
+  "ours": {
+   "names": 194,
+   "given": 184,
+   "right": 180
+  },
+  "ours_bigg": {
+   "names": 194,
+   "given": 183,
+   "right": 179
+  },
+  "metabolitics": {
+   "names": 194,
+   "given": 157,
+   "right": 149
+  },
+  "only_claude_right": 11,
+  "only_ours_right": 0
+ },
+ {
+  "model": "kegg",
+  "group": "cohort PRAD",
+  "claude_map": {
+   "names": 226,
+   "given": 220,
+   "right": 217
+  },
+  "ours": {
+   "names": 226,
+   "given": 214,
+   "right": 207
+  },
+  "ours_bigg": {
+   "names": 226,
+   "given": 213,
+   "right": 206
+  },
+  "metabolitics": {
+   "names": 226,
+   "given": 181,
+   "right": 168
+  },
+  "only_claude_right": 14,
+  "only_ours_right": 4
+ },
+ {
+  "model": "kegg",
+  "group": "cohort ccRCC1",
+  "claude_map": {
+   "names": 245,
+   "given": 240,
+   "right": 237
+  },
+  "ours": {
+   "names": 245,
+   "given": 235,
+   "right": 224
+  },
+  "ours_bigg": {
+   "names": 245,
+   "given": 233,
+   "right": 222
+  },
+  "metabolitics": {
+   "names": 245,
+   "given": 201,
+   "right": 186
+  },
+  "only_claude_right": 17,
+  "only_ours_right": 4
+ },
+ {
+  "model": "kegg",
+  "group": "cohort ccRCC2",
+  "claude_map": {
+   "names": 284,
+   "given": 273,
+   "right": 271
+  },
+  "ours": {
+   "names": 284,
+   "given": 258,
+   "right": 242
+  },
+  "ours_bigg": {
+   "names": 284,
+   "given": 252,
+   "right": 236
+  },
+  "metabolitics": {
+   "names": 284,
+   "given": 227,
+   "right": 207
+  },
+  "only_claude_right": 30,
+  "only_ours_right": 1
+ },
+ {
+  "model": "kegg",
+  "group": "cohort ccRCC3",
+  "claude_map": {
+   "names": 284,
+   "given": 273,
+   "right": 271
+  },
+  "ours": {
+   "names": 284,
+   "given": 258,
+   "right": 242
+  },
+  "ours_bigg": {
+   "names": 284,
+   "given": 252,
+   "right": 236
+  },
+  "metabolitics": {
+   "names": 284,
+   "given": 227,
+   "right": 207
+  },
+  "only_claude_right": 30,
+  "only_ours_right": 1
+ },
+ {
+  "model": "kegg",
+  "group": "cohort ccRCC4",
+  "claude_map": {
+   "names": 336,
+   "given": 323,
+   "right": 320
+  },
+  "ours": {
+   "names": 336,
+   "given": 309,
+   "right": 291
+  },
+  "ours_bigg": {
+   "names": 336,
+   "given": 301,
+   "right": 284
+  },
+  "metabolitics": {
+   "names": 336,
+   "given": 268,
+   "right": 245
+  },
+  "only_claude_right": 31,
+  "only_ours_right": 2
+ }
+]

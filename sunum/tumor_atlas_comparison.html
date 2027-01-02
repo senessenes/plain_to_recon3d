@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tumour atlas: Claude map, Metabolitics and Plain-to-Recon compared</title>
+<style>
+:root{color-scheme:light;--ink:#1a2330;--soft:#566273;--line:#d9dee6;--blue:#1f5fbf;--tint:#eaf1fb}
+*{box-sizing:border-box;margin:0}
+body{font:1.0625rem/1.6 system-ui,"Segoe UI","Noto Sans",Arial,sans-serif;color:var(--ink);background:#fff}
+main{max-width:64rem;margin:0 auto;padding:3.5rem 1.5rem 4rem}
+h1{font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:1.5rem;line-height:1.3;margin:3rem 0 1rem}
+h3{font-size:1.15rem;margin-bottom:.4rem}
+h3 span{color:var(--soft);font-weight:400;font-size:.95rem;margin-left:.4rem}
+p,ul{max-width:46rem}
+.lead{font-size:1.15rem;color:var(--soft);margin-top:1rem}
+.sets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:2.4rem 3rem}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+thead th{font-size:.9rem;line-height:1.35;color:var(--soft);font-weight:600;text-align:right;vertical-align:bottom}
+thead th,thead td{padding:.4rem .7rem;border-bottom:2px solid var(--ink)}
+tbody th{text-align:left;font-weight:500;white-space:nowrap}
+tbody th,tbody td{padding:.55rem .7rem;border-bottom:1px solid var(--line)}
+tbody td{text-align:right;font-weight:600;white-space:nowrap}
+td small{display:block;color:var(--soft);font-size:.85rem;font-weight:400;line-height:1.4}
+.us th,.us td{background:var(--tint)}
+.us th{font-weight:650}
+.total{max-width:46rem}
+.total tbody td{font-size:1.5rem;line-height:1.35}
+.total td small{font-size:.95rem}
+.after{margin-top:1rem}
+ul{padding-left:1.2rem;display:grid;gap:.6rem}
+@media(max-width:30rem){main{padding:2.2rem 1.1rem 3rem}thead th,thead td,tbody th,tbody td{padding-left:.4rem;padding-right:.4rem}}
+@media print{.newpage{break-before:page;margin-top:0}@page{size:A4;margin:14mm}main{padding:0;max-width:none}body{font-size:10pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}section,.total{break-inside:avoid}.sets{grid-template-columns:1fr 1fr;gap:1.2rem 2rem}h2{break-after:avoid;margin-top:1.6rem}}
+ul.after{margin-top:1.2rem}main p,main li,main ul,main ul.after{max-width:none!important}h2+p~p{margin-top:.6rem}td small{display:inline!important;margin-left:.6em}td{white-space:nowrap}.rkey tbody td{text-align:right!important;font-weight:500}.rkey thead th:nth-child(3){text-align:right}.rkey tr.us th{background:inherit}.rkey th small{display:inline;margin-left:.4em}.rkey{margin-top:1rem}.rkey thead th+th{width:15.5%}.allchk{margin-top:1rem}.allchk tbody td:nth-last-child(3){text-align:right}.allchk thead th:nth-child(3){text-align:right}.allchk tr.us th{background:inherit}tbody td:nth-last-child(3){text-align:left;font-weight:500}thead th:nth-child(3){text-align:left}tbody th[rowspan]{white-space:normal}@media print{.newpage{break-before:page;margin-top:0}body{zoom:.70}tbody{break-inside:avoid}h2{break-after:avoid}li{break-inside:avoid}}</style>
+</head><body><main>
+<h1>Tumour atlas metabolites: Claude map, Metabolitics and Plain-to-Recon compared</h1>
+<p class="lead">The same 2,114 names from 15 cohorts, the same models and the same answer key for all methods. Data and models were downloaded with the script in the package.</p>
+<h2>How to read the first table</h2>
+<p><b>Names with a known answer</b> are the names for which we know the correct entry, so we can check the methods. For Recon3D these are 458 of the 2,114 names. We know the answer from the database numbers in the data (HMDB, KEGG, PubChem, Metabolon): at least two kinds of number must point to the same entry. The methods saw only the names, not these numbers.</p>
+<p>The other 1,656 names are not counted in the first table. Some of them are really missing from Recon3D. For the others, the numbers are missing or do not confirm one entry, so we cannot tell which answer is correct.</p>
+<p><b>Example:</b> the extended Plain-to-Recon gave an answer for 420 of the 458 names, and 417 of these answers were correct. So it found 417 of 458 correct answers (91.0%), and 417 of its 420 answers were correct (99.3%).</p>
+<h2>Result</h2>
+<table><thead><tr><th scope="col" style="text-align:left">Searched in</th><th scope="col">Names with a known answer</th><th scope="col">Method</th><th scope="col">Correct answer found</th><th scope="col">Correct when it answered</th></tr></thead><tbody><tr><th scope="row" rowspan="4" style="background:#fff">Recon3D 3.01</th><td rowspan="4" style="background:#fff">458</td><td>Claude map</td><td>95.6%<small>438 of 458</small></td><td>98.4%<small>438 of 445</small></td></tr><tr><td>Metabolitics</td><td>77.1%<small>353 of 458</small></td><td>95.9%<small>353 of 368</small></td></tr><tr><td>Plain-to-Recon, first run</td><td>88.2%<small>404 of 458</small></td><td>99.5%<small>404 of 406</small></td></tr><tr class="us"><td>Plain-to-Recon, extended</td><td>91.0%<small>417 of 458</small></td><td>99.3%<small>417 of 420</small></td></tr></tbody><tbody><tr><th scope="row" rowspan="4" style="background:#fff">Human-GEM 2.2.0</th><td rowspan="4" style="background:#fff">458</td><td>Claude map</td><td>95.9%<small>439 of 458</small></td><td>98.4%<small>439 of 446</small></td></tr><tr><td>Metabolitics</td><td>77.1%<small>353 of 458</small></td><td>94.9%<small>353 of 372</small></td></tr><tr><td>Plain-to-Recon, first run</td><td>89.3%<small>409 of 458</small></td><td>99.3%<small>409 of 412</small></td></tr><tr class="us"><td>Plain-to-Recon, extended</td><td>91.7%<small>420 of 458</small></td><td>99.1%<small>420 of 424</small></td></tr></tbody><tbody><tr><th scope="row" rowspan="4" style="background:#fff">KEGG</th><td rowspan="4" style="background:#fff">451</td><td>Claude map</td><td>94.9%<small>428 of 451</small></td><td>98.4%<small>428 of 435</small></td></tr><tr><td>Metabolitics</td><td>73.2%<small>330 of 451</small></td><td>91.9%<small>330 of 359</small></td></tr><tr><td>Plain-to-Recon, first run</td><td>84.0%<small>379 of 451</small></td><td>95.5%<small>379 of 397</small></td></tr><tr class="us"><td>Plain-to-Recon, extended</td><td>86.5%<small>390 of 451</small></td><td>95.1%<small>390 of 410</small></td></tr></tbody></table>
+<ul class="after">
+<li><b>First run and extended version.</b> In the first run, Plain-to-Recon only knew the BiGG version of Recon3D with 2,797 compounds. We then added the 1,273 further compounds of Recon3D 3.01. This change was made after we had seen the first result.</li>
+<li><b>The Claude map still finds more correct answers.</b> In Recon3D, 26 names are now correct only in the Claude map and 5 only in Plain-to-Recon.</li>
+<li><b>Plain-to-Recon gives the fewest wrong answers</b> for these names in Recon3D and Human-GEM. For the other names this is different (see the second table).</li>
+<li><b>Metabolitics finds the fewest correct answers.</b> In Recon3D it finds 353 of 458. It knows only the BiGG version, like the first run of Plain-to-Recon (404).</li>
+<li><b>KEGG is the weakest point of Plain-to-Recon,</b> because it only knows compounds that are in Recon3D.</li>
+</ul>
+<h2 class="newpage">All answers we could check in Recon3D</h2>
+<p>This table adds the answers that we could only check by chemical formula. They belong to the other 1,656 names. If the formula of the answer does not fit the measured compound, the answer is wrong. If it fits, the answer can be correct, but it can also be another compound with the same formula.</p>
+<table class="allchk"><thead><tr><th scope="col" style="text-align:left">Method</th><th scope="col">Answers checked</th><th scope="col">Correct or formula fits</th><th scope="col">Wrong</th><th scope="col">Formula fits, but other structure</th></tr></thead><tbody><tr><th scope="row">Claude map</th><td>612</td><td>98.4%<small>438 + 164 = 602</small></td><td>10</td><td>21 of 164</td></tr><tr><th scope="row">Metabolitics</th><td>546</td><td>96.3%<small>353 + 173 = 526</small></td><td>20</td><td>73 of 173</td></tr><tr><th scope="row">Plain-to-Recon, first run</th><td>552</td><td>95.5%<small>404 + 123 = 527</small></td><td>25</td><td>13 of 123</td></tr><tr class="us"><th scope="row">Plain-to-Recon, extended</th><td>571</td><td>95.4%<small>417 + 128 = 545</small></td><td>26</td><td>13 of 128</td></tr></tbody></table>
+<ul class="after">
+<li><b>The last column is a warning.</b> In these answers the formula fits, but the atoms seem to be connected differently. Metabolitics has many of them, for example maltotriose for raffinose and L-leucine for 6-aminocaproate. So its share in this table is too high.</li>
+<li>The structures were compared automatically, without L/D differences. Some cases are false alarms, because the databases draw the same compound differently (for example AMP).</li>
+<li><b>Plain-to-Recon gives more answers with a wrong formula</b> (23; Claude map 3, Metabolitics 5). If a compound is missing from Recon3D, it sometimes picks a similar one, for example leucylglycine for leucylglutamine.</li>
+<li>Not in the table: answers whose formula we could not compare, and answers of the Claude map that name only a whole class (mostly lipids).</li>
+</ul>
+<h2>Check with the original answer key</h2>
+<p>We also used the exact answer key behind the README of the package. Recon3D contains some compounds twice, for example homocarnosine as hmcarn and HC00576. The key lists such double entries. We checked the lists for Recon3D and Human-GEM with Claude Science and applied the same rules to all methods.</p>
+<table class="rkey"><thead><tr><th scope="col" style="text-align:left">Correct answer found</th><th scope="col">Recon3D, listed entry only</th><th scope="col">Recon3D, real double entries count</th><th scope="col">Recon3D, key corrected</th><th scope="col">Human-GEM, key corrected</th><th scope="col">KEGG, key not checked</th></tr></thead><tbody><tr><th scope="row">Claude map</th><td>95.8%<small>367 of 383</small></td><td>97.9%<small>375 of 383</small></td><td>99.2%<small>375 of 378</small></td><td>98.2%<small>446 of 454</small></td><td>96.7%<small>351 of 363</small></td></tr><tr><th scope="row">Metabolitics</th><td>78.6%<small>301 of 383</small></td><td>80.7%<small>309 of 383</small></td><td>81.2%<small>307 of 378</small></td><td>79.7%<small>362 of 454</small></td><td>77.4%<small>281 of 363</small></td></tr><tr><th scope="row">Plain-to-Recon, first run</th><td>91.1%<small>349 of 383</small></td><td>92.7%<small>355 of 383</small></td><td>94.2%<small>356 of 378</small></td><td>91.2%<small>414 of 454</small></td><td>90.6%<small>329 of 363</small></td></tr><tr class="us"><th scope="row">Plain-to-Recon, extended</th><td>93.2%<small>357 of 383</small></td><td>94.8%<small>363 of 383</small></td><td>96.3%<small>364 of 378</small></td><td>94.5%<small>429 of 454</small></td><td>92.8%<small>337 of 363</small></td></tr></tbody></table>
+<ul class="after">
+<li><b>The ranking stays the same with every rule.</b></li>
+<li><b>Real double entries:</b> of the 23 pairs listed for Recon3D, 13 are the same compound, 9 are different (for example L- and D-lactate) and 1 is unclear. Two pairs were missing: gluala and CE0469, tmndnc and 5eipenc.</li>
+<li><b>Key corrected:</b> 6 correct entries in Recon3D and 8 in Human-GEM name another compound or isomer, for example hydroquinone for hydroquinone sulfate. We used the better entry, or left the name out if there is none. This also raises the percentages a little.</li>
+<li>Our own key in the first table comes from the same kind of numbers, so it can contain similar errors.</li>
+</ul>
+<h2>How we compared</h2>
+<ul>
+<li><b>Answer key:</b> HMDB, KEGG, PubChem and Metabolon numbers. The rule of two kinds of number is the same as in the README of the package, where these names are called "known links". We built our own key with this rule, so the number of names differs from the README.</li>
+<li><b>Claude map:</b> we judged the raw answers (field <i>claude</i>), because the final entries were already checked against database numbers.</li>
+<li><b>Metabolitics:</b> we ran only its name mapping, unchanged: its own dictionary first, then the RefMet service.</li>
+<li><b>Human-GEM and KEGG:</b> Plain-to-Recon and Metabolitics map to Recon3D only. Their answers were carried over with the cross-references in the models.</li>
+<li><b>The key is not perfect.</b> Some numbers belong to an isomer, for example 3-methylhistidine for 1-methylhistidine. Several of the answers counted as wrong may therefore be correct.</li>
+<li><b>Not fully independent:</b> the dictionary of Plain-to-Recon contains names from some of the same databases, and its rules were improved on earlier data sets that share many of these names. Metabolitics was not adjusted. This comparison was prepared with the help of Claude. No answer of the Claude map was added to the dictionary. No expert has checked the comparison yet.</li>
+</ul>
+</main></body></html>

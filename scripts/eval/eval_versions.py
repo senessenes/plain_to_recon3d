@@ -111,7 +111,7 @@ def counts(rows: list[dict], given) -> dict:
 
 VIEWS = {
     "AUTO": lambda r: r["base_id"] if r["status"] == "AUTO" else "",
-    "AUTO+REVIEW": lambda r: r["base_id"],
+    "AUTO+REVIEW": lambda r: r["base_id"] if r["status"] != "CLASS_ONLY" else "",
     "no-review": lambda r: r["full_base_id"] if r["full_status"] == "MATCHED" else "",
 }
 

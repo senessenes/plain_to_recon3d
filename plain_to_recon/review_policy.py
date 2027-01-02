@@ -34,6 +34,7 @@ REASON_TYPO = "possible_typo"  # one letter away from a dictionary name: "Olic a
 REASON_CODE = "code_also_a_name"  # "nac" is the code of nicotinate and an abbreviation of N-acetylcysteine
 REASON_LISTED = "one_of_the_listed_isomers"  # "sphingomyelin (d18:1/14:0, d16:1/16:0)" -> the record of d18:1/14:0
 REASON_CLASS = "only_lipid_class_in_recon"  # "ceramide (d18:1/20:0)" -> "Ceramide": the fatty acids are not in Recon3D
+REASON_NO_LIPID = "lipid_class_not_in_recon"  # "PC(P-16:0/18:1)": neither the lipid nor its class is in Recon3D
 REASON_ISOMER = "isomer_not_stated_in_recon"  # "cis-vaccenic acid" -> "Vaccenic acid"
 
 

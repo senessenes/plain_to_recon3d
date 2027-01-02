@@ -52,7 +52,7 @@ def main() -> None:
         n = len(idx)
         acc = {i: set(rows[i]["accepted_base_ids"].split("|")) - {""} for i in idx}
         b_prop = [i for i in idx if whole[i] and whole[i][0][1] >= tau]
-        a_prop = [i for i in idx if after[i].base_id]
+        a_prop = [i for i in idx if after[i].base_id and after[i].status != "CLASS_ONLY"]
         res = {
             "n": n,
             "before_proposal_rate": len(b_prop) / n,
@@ -62,7 +62,7 @@ def main() -> None:
             "after_proposal_consistent": sum(after[i].base_id in acc[i] for i in a_prop) / max(1, len(a_prop)),
             "after_label_among_hits": sum(bool({a.base_id for a in after[i].alternatives} & acc[i]) for i in idx) / n,
             "after_mean_hits": sum(len(after[i].alternatives) for i in idx) / n,
-            "after_status": {s: sum(after[i].status == s for i in idx) / n for s in ("AUTO", "REVIEW", "UNMATCHED")},
+            "after_status": {s: sum(after[i].status == s for i in idx) / n for s in ("AUTO", "REVIEW", "CLASS_ONLY", "UNMATCHED")},
         }
         return res
 

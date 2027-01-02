@@ -75,7 +75,8 @@ def run(version: str) -> None:
         w = csv.writer(f)
         w.writerow(["name", "ours", "p", "reasons", "in_dictionary"])
         for n, r in zip(names, rec.match(names)):
-            w.writerow([n, r.base_id or "", f"{r.probability:.4f}", "; ".join(r.review_reasons), rec.evidence.lookup(n) or ""])
+            entry = r.base_id if r.base_id and r.status != "CLASS_ONLY" else ""  # a lipid class is no exact match
+            w.writerow([n, entry, f"{r.probability:.4f}", "; ".join(r.review_reasons), rec.evidence.lookup(n) or ""])
     print(len(names), "names")
 
 

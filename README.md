@@ -7,6 +7,7 @@ Plain-to-Recon finds the **Recon3D** metabolite that belongs to a compound name.
 | `Grape sugar` | `glc__D` (D-Glucose) |
 | `2,5-Diaminovaleric acid` | `orn` (Ornithine) |
 | `TMAO` | `M03054` (Trimethylamine N-Oxide) |
+| `PC(16:0/18:1)` | `pchol_hs` (Phosphatidylcholine), labelled as class only |
 | `Caffeine` | no match, because it is not in Recon3D |
 
 It runs on your own computer. Your names are not sent anywhere.
@@ -61,16 +62,22 @@ To try it with a small table, use `examples/ornek_metabolitler.csv`.
 
 ### Read the result
 
-Every name is `MATCHED` or `UNMATCHED`. The most important columns are:
+Every name gets one of three labels:
+
+- `MATCHED`: the compound is in Recon3D.
+- `CLASS_ONLY`: the name is a lipid, and Recon3D has only the entry of its whole class. **This is not an exact match, so do not count it as one.**
+- `UNMATCHED`: no match.
+
+The most important columns are:
 
 | Column | Meaning |
 |---|---|
 | `query` | The name as you wrote it |
-| `status` | `MATCHED` or `UNMATCHED` |
-| `base_id`, `recon_name` | The Recon3D metabolite, without compartment |
-| `probability` | How sure the model is (0 to 1) |
+| `status` | `MATCHED`, `CLASS_ONLY` or `UNMATCHED` |
+| `base_id`, `recon_name` | The Recon3D metabolite, without compartment. For `CLASS_ONLY`: the entry of the lipid class |
+| `probability` | How sure the model is (0 to 1). Empty if the lipid rules decided |
 | `review_reasons` | **Empty: the name itself confirms the match.** Filled: check this match, the text says why |
-| `source` | Who decided: `model`, `dictionary` (the exact name or code is known) or `curated` (your own decision) |
+| `source` | Who decided: `model`, `dictionary` (the exact name or code is known), `lipid_rule` or `curated` (your own decision) |
 | `recon3d_version` | `3.01 only`: this compound is not in the BiGG version of Recon3D |
 | `alt1_…`, `alt2_…`, `alt3_…` | The best candidates |
 
@@ -80,6 +87,7 @@ Every name is `MATCHED` or `UNMATCHED`. The most important columns are:
 |---|---|
 | `--review` | Marks uncertain matches as `REVIEW` and confirmed ones as `AUTO`. Use it when a wrong match is costly |
 | `--recon bigg` | Uses only the 2,797 compounds of the BiGG version. Use it if you work with the BiGG model |
+| `--no-lipid-rules` | Turns the lipid step off: no `CLASS_ONLY` links |
 | `--device cpu` | Runs without a GPU |
 | `--help` | Shows all options |
 
@@ -109,11 +117,26 @@ for r in rec.match(["NADH", "Grape sugar", "Caffeine"]):
 ```mermaid
 flowchart TD
     A["Compound name"] --> B["Clean the name"]
-    B --> C["Step 1: find 20 candidates<br/>spelling + synonyms + SapBERT"]
+    B --> L{"A lipid with<br/>fatty acids?"}
+    L -->|yes| R["Lipid rules"]
+    R --> G["MATCHED, CLASS_ONLY or UNMATCHED"]
+    L -->|no| C["Step 1: find 20 candidates<br/>spelling + synonyms + SapBERT"]
     C --> D["Step 2: score the candidates<br/>cross-encoder + calibrator"]
     D --> E["Step 3: check the name and decide<br/>dictionaries + rules"]
     E --> F["MATCHED or UNMATCHED"]
 ```
+
+### Before the model: lipid rules
+
+Names such as `PC(16:0/18:1)` or `1-palmitoyl-2-oleoyl-GPC` say which class the lipid has and which fatty acids. Rules read both, so the model is not needed:
+
+| Recon3D has | Answer | Example |
+|---|---|---|
+| this exact lipid | `MATCHED` | `PC(16:0/0:0)` → `pcholpalm_hs` |
+| only the class | `CLASS_ONLY` | `PC(16:0/18:1)` → `pchol_hs` |
+| neither | `UNMATCHED` | `PC(P-16:0/18:1)` |
+
+If a name does not say where the double bonds are, the usual fatty acid is meant: `18:1` is oleic acid. A name that the rules cannot read completely goes to the model, like all other names.
 
 ### Step 1: Find candidates
 
@@ -141,7 +164,10 @@ The first line that fits decides:
 1. You made a decision for this name: use it.
 2. The name is exactly a Recon3D code or name: use that metabolite.
 3. The name is a known name of exactly one metabolite: use that metabolite.
-4. Otherwise: take the best candidate of the model and apply the rules below.
+4. The name is a lipid that the lipid rules can read: use their answer.
+5. Otherwise: take the best candidate of the model and apply the rules below.
+
+If a dictionary links a single lipid to the entry of a whole class, line 3 does not count, and the answer is `CLASS_ONLY`.
 
 ### The compound list
 
@@ -152,6 +178,7 @@ The list has the 2,797 compounds of Recon3D in BiGG and 1,273 more that only Rec
 | File | Content |
 |---|---|
 | `reconcile.py` | Command line, Python class and the order of the decisions |
+| `plain_to_recon/lipid_rules.py` | Lipid rules, with the table of the class entries |
 | `plain_to_recon/stage1_hybrid.py` | Step 1 |
 | `plain_to_recon/stage2.py`, `stage3_assigner.py` | Step 2: cross-encoder and calibrator |
 | `plain_to_recon/name_evidence.py`, `review_policy.py` | Step 3: name check and decision |
@@ -192,7 +219,6 @@ With these rules the answer is `UNMATCHED`, even if the model is sure.
 |---|---|---|
 | The name belongs to another compound | No match | `Lys-Glu` is not Lys-Glu-Glu |
 | The name is the other mirror form | No match | `D-Lysine` is not L-Lysine |
-| Recon3D has only the whole lipid class | No match | `ceramide (d18:1/20:0)` is not just "Ceramide" |
 | Recon3D links a compound to a wrong name | Ignore the links we found to be wrong | `chiro-inositol` is not myo-inositol |
 
 ### When the name does not settle it
@@ -206,7 +232,7 @@ With these rules the answer is `UNMATCHED`, even if the model is sure.
 
 With `--review`, the uncertain cases in the last two tables are marked `REVIEW`, so you can decide.
 
-To switch rules off for a test, use `--no-query-rules` (name cleaning and the D/L rule) or `--no-name-check` (the name check).
+To switch rules off for a test, use `--no-query-rules` (name cleaning and the D/L rule), `--no-name-check` (the name check) or `--no-lipid-rules` (the lipid step).
 
 ---
 

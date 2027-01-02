@@ -11,6 +11,7 @@ The hmdb/kegg/cheBl/pubChem files map database ids, not names, so they cannot be
 from __future__ import annotations
 
 import sys
+from dataclasses import replace
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -51,6 +52,7 @@ def by_name(path: Path, rec: Reconciler, maps: dict[str, dict[str, str]]) -> Non
         names = [r[0] for r in csv.reader(f) if r][1:]
     out = ROOT / "results" / f"compare_{path.stem}.csv"
     res = rec.match(names, review=True)
+    res = [replace(r, status="UNMATCHED", base_id=None, recon_name=None) if r.status == "CLASS_ONLY" else r for r in res]  # no exact match
     counts = {m: {"found": 0, "same_auto": 0, "other_auto": 0, "same_review": 0, "other_review": 0, "we_unmatched": 0} for m in maps}
     with out.open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)

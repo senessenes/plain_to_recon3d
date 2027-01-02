@@ -657,6 +657,7 @@ plain_to_recon/                        (proje kökü)
 │   │   ├── compare_claude_map.py      # Claude ile yapılmış tümör atlası eşlemesiyle karşılaştırma (15 kohort; Recon3D 3.01, Human-GEM, KEGG)
 │   │   ├── compare_metabolitics.py    # Metabolitics ad eşlemesiyle karşılaştırma (5k)
 │   │   ├── compare_mappings.py        # Hazır eşleme dosyalarıyla karşılaştırma (5j)
+│   │   ├── check_lipids.py            # Lipit adımı (lipid_rules.py) açık ve kapalı: atlas adları ve sekiz etiketli set
 │   │   ├── eval_versions.py           # Eski/yeni sözlük ve REVIEW'lu/REVIEW'suz mod, sekiz sette
 │   │   ├── eval_auto_accuracy.py      # AUTO doğruluğu: eski kural / ad kontrolü
 │   │   ├── eval_nucleotides.py        # Nükleotid adlarına hedefli test

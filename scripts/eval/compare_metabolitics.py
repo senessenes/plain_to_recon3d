@@ -95,7 +95,7 @@ def by_name(path: Path, rec: Reconciler) -> None:
             w.writerow([n, t or "", rec.met_by_id[t].name if t else "", step, o.base_id or "", o.recon_name or "", o.status])
     steps = [s for _, s in theirs]
     print(f"\n{path.name}: {len(names)} names | Metabolitics: {steps.count('local')} local + {steps.count('refmet')} RefMet = {sum(map(bool, steps))}")
-    print("ours:", {s: sum(o.status == s for o in ours) for s in ("AUTO", "REVIEW", "UNMATCHED")})
+    print("ours:", {s: sum(o.status == s for o in ours) for s in ("AUTO", "REVIEW", "CLASS_ONLY", "UNMATCHED")})
     print(f"Saved -> {out.relative_to(ROOT)}")
 
 
@@ -112,7 +112,7 @@ def by_label(sets: list[str]) -> None:
             "Metabolitics RefMet": [base(t) if step == "refmet" else None for t, step in theirs],
             "Metabolitics all": [base(t) for t, _ in theirs],
             "ours AUTO": [o.base_id if o.status == "AUTO" else None for o in ours],
-            "ours AUTO+REVIEW": [o.base_id for o in ours],
+            "ours AUTO+REVIEW": [o.base_id if o.status != "CLASS_ONLY" else None for o in ours],
         }
         for m, a in answers.items():
             given = [(x, r) for x, r in zip(a, rows) if x]

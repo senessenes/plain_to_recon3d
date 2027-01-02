@@ -7,6 +7,7 @@ Sunumdan sonra yapılanlar. Kısa özet:
 - **MetaboLights etiketleri düzeltildi:** 1.847 adın 72'sinde "doğru cevap" yanlıştı. Bu rapordaki MetaboLights sayıları düzeltilmiş etiketlerle (bölüm 1).
 - **REVIEW'suz yeni bir mod eklendi ve 29 Aralık'ta varsayılan yapıldı.** REVIEW'lu hali `--review` ile duruyor.
 - **Aday listesi Recon3D 3.01'i kapsıyor (2 Ocak):** 1.273 bileşik eklendi, eski davranış `--recon bigg` ile duruyor (bölüm 2).
+- **Lipitler artık modelden önce kurallarla okunuyor (2 Ocak):** Recon3D'de yalnızca sınıfı bulunan lipitler `CLASS_ONLY` etiketiyle sınıf kaydına bağlanıyor; bu, kesin eşleşme sayılmıyor (bölüm 3).
 - **Eşleşme sayısı arttı:** varsayılan modda eşleşen ad oranı MetaboLights'ta %93,3'ten %95,4'e, yeni setlerin zor adlarında %66,4'ten %79,9'a çıktı; etiketle uyum %98,4 → %98,7 ve %92,7 → %94,5. REVIEW'lu modda onaylı eşleşmeler (AUTO) %84,9 → %90,4 ve %52,6 → %68,1; uyum %98–99'da kaldı.
 
 ---
@@ -244,7 +245,7 @@ Her ad ya `MATCHED` ya `UNMATCHED` olur. AUTO olanlar aynen kabul edilir. REVIEW
 | REVIEW nedeni | Karar |
 |---|---|
 | Ad başka bir bileşiğe ait | Eşleşme yok (model ne kadar emin olursa olsun) |
-| Ad belirli bir zincir söylüyor, kayıt ise bütün lipit sınıfının (31 Aralık) | Eşleşme yok |
+| Ad belirli bir zincir söylüyor, kayıt ise bütün lipit sınıfının (31 Aralık) | Eşleşme yok; 2 Ocak'tan beri lipit kuralının okuduğu adlarda `CLASS_ONLY` |
 | Adda sayılan izomerlerden yalnızca birinin kaydı var (31 Aralık) | O kayıt seçilir |
 | Ad hiçbir sözlükte yok | Model en az %50 eminse eşleşir (`--t-model` ile değişir) |
 | Sözlükteki bir addan bir harf farklı | Tek aday varsa ve model en az %50 eminse eşleşir |
@@ -297,6 +298,36 @@ REVIEW'suz mod, "ceramide (d18:1/20:0, …)" gibi zinciri belli bir lipide Recon
 | Metabolon (354) | %88,4 / %96,5 | %88,1 / **%97,4** |
 
 Öteki yedi etiketli sette, cevabı Recon3D'de olan adların hiçbirinin sonucu değişmedi. AUTO kararları da aynı kaldı. Kurallar kanser ve Metabolon setlerindeki hatalar görülerek yazıldı; artış bağımsız bir testle ölçülmedi. Yukarıdaki Metabolon tablosu bu kurallardan önceki ölçümdür.
+
+### Lipit adımı: modelden önce kurallar (2 Ocak)
+
+Lipit adı sınıfını ve yağ asitlerini kendisi söylüyor. Yeni adım (`plain_to_recon/lipid_rules.py`) bunları okuyup sırayla üç şeye bakıyor:
+
+| Recon3D'de ne var? | Cevap | Örnek |
+|---|---|---|
+| Lipidin kendisi | `MATCHED` | `PC(16:0/0:0)` → `pcholpalm_hs` |
+| Yalnızca sınıfı | `CLASS_ONLY` | `PC(16:0/18:1)` → `pchol_hs` |
+| İkisi de yok | `UNMATCHED` | `PC(P-16:0/18:1)` |
+
+- **Elle yazılan tek tablo, sınıfların kayıtları.** Tek tek lipitlerin kayıtlarını aynı okuyucu, Recon3D adlarından ve sözlükten kendisi çıkarıyor.
+- **Okunamayan ad modele gidiyor.** Örnek: oksitlenmiş zincirler. Recon3D kodu, Recon3D adı, tek bir bileşiğin bilinen adı ve kendi kararların yine önce geliyor.
+- **Konum yazmıyorsa yaygın olan kabul ediliyor:** `LPC(18:1)` 1-oleoil kaydına gidiyor.
+- **Sınıf bağı kesin eşleşme değil.** Ayrı etiketi var ve test sayılarına girmiyor. `--no-lipid-rules` adımı kapatıyor.
+
+Tümör atlasının 2.114 adında, gönderenin Claude eşlemesiyle karşılaştırma:
+
+- O eşlemedeki 637 sınıf bağının 636'sı bizde de aynı kayda gidiyor (25 sınıf kaydı). Kalan ad üç izomer sayıyor ve birinin (d18:1/15:0) Recon3D'de kendi kaydı var; biz o kaydı veriyoruz.
+- Daha önce eşleşmeyen 52 lipit kesin eşleşme aldı, o eşlemeye göre yanlış olan 16 kesin eşleşme de kalktı. Örnek: `2-oleoylglycerophosphoserine` bir kolin lipidine bağlanıyordu.
+- Cevap anahtarındaki 383 adda sonuç değişmedi.
+
+Eski test setleri (v5, 5.543 etiketli ad):
+
+| | Adım kapalı | Adım açık |
+|---|---|---|
+| Varsayılan mod | 5.128 eşleşme, %97,9 doğru, 109 yanlış | 5.130 eşleşme, %97,9 doğru, 108 yanlış |
+| `--review`, AUTO | 4.806 eşleşme, %99,5 doğru, 25 yanlış | 4.815 eşleşme, %99,5 doğru, 25 yanlış |
+
+Etiketsiz 7.363 adda eşleşme 1.821'den 1.872'ye çıktı, 749 ad da sınıf kaydına bağlandı. Bunların doğruluğu etiketle ölçülemiyor. Kuralları bu adlara ve Claude eşlemesine bakarak düzelttim; yeni bir lipit listesinde uyum daha düşük olabilir. Sınıf bağlarına uzman bakmadı.
 
 ### Breast_Cancer_v3 (227 ad)
 
@@ -427,6 +458,7 @@ Bu tablo v2 sözlüğüyle ölçüldü. 29 Aralık'ta aynı testi güncel v3 ile
 .venv/bin/python scripts/data/build_recon301.py           # 3.01 bileşikleri ve sözlük v5 (Recon3D_301.xml gerekir, betiğin başına bakın), ~20 sn
 .venv/bin/python scripts/eval/eval_versions.py run --dict v1 v2 v3 v4 v5 v3_claude   # ölçüm
 .venv/bin/python scripts/eval/eval_versions.py report     # tablolar, results/versions.json
+.venv/bin/python scripts/eval/check_lipids.py labelled   # lipit adımı açık ve kapalı, ~1 dk (atlas: gönderenin dosyaları gerekir)
 .venv/bin/python scripts/eval/compare_metabolitics.py versions   # Metabolitics aynı setlerde (RefMet için internet gerekir)
 ```
 

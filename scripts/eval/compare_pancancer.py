@@ -163,7 +163,8 @@ def run() -> None:
         w = csv.writer(f)
         w.writerow(["query", "metabolitics", "step", "ours", "p", "reasons"])
         for q, (t, step), o in zip(todo, theirs, ours):
-            w.writerow([q, base(t) or "", step, o.base_id or "", f"{o.probability:.4f}", "; ".join(o.review_reasons)])
+            entry = o.base_id if o.base_id and o.status != "CLASS_ONLY" else ""  # a lipid class is no exact match
+            w.writerow([q, base(t) or "", step, entry, f"{o.probability:.4f}", "; ".join(o.review_reasons)])
     print(len(todo), "different names")
 
 

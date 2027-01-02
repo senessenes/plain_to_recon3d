@@ -49,6 +49,7 @@ from collections import defaultdict
 from multiprocessing import Pool
 
 from plain_to_recon.recon_loader import load_recon3d
+from plain_to_recon.review_policy import NOT_EXACT
 from scripts.data.build_expert_testsets import EXT, id_table, plain_id, read_xlsx
 from scripts.data.fix_real_labels import WRONG_LINKS
 
@@ -163,7 +164,7 @@ def run() -> None:
         w = csv.writer(f)
         w.writerow(["query", "metabolitics", "step", "ours", "p", "reasons"])
         for q, (t, step), o in zip(todo, theirs, ours):
-            entry = o.base_id if o.base_id and o.status != "CLASS_ONLY" else ""  # a lipid class is no exact match
+            entry = o.base_id if o.base_id and o.status not in NOT_EXACT else ""
             w.writerow([q, base(t) or "", step, entry, f"{o.probability:.4f}", "; ".join(o.review_reasons)])
     print(len(todo), "different names")
 

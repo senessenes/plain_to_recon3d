@@ -27,12 +27,16 @@ Status with --review / match(..., review=True) (review_policy.py + name_evidence
   REVIEW     a proposed match a curator should check; review_reasons says why
              (low_confidence, name_not_in_dictionary, name_of_another_compound,
              name_shared_with:<ids>, isomer_not_stated_in_recon, same_formula_alternative:<ids>, several_names_in_query,
-             related_dictionary_name, possible_typo:<ids>, one_of_the_listed_isomers, only_lipid_class_in_recon:<id>)
+             formula_differs, other_isomer, related_dictionary_name, possible_typo:<ids>, one_of_the_listed_isomers, only_lipid_class_in_recon:<id>)
   UNMATCHED  no candidate reaches tau (0.25): most likely not in Recon3D
 In both modes:
+  ONE_OF_SEVERAL  the name lists several lipids measured as one signal, "sphingomyelin (d18:1/14:0, d16:1/16:0)":
+             base_id (sphmyln18114_hs) is right for one of them only. Not an exact match; do not count it as one.
   CLASS_ONLY the name is a lipid such as "PC(16:0/18:1)" that Recon3D has only as a whole class: base_id is the
              record of the class (pchol_hs). Not an exact match; do not count it as one.
 Lipids are read by rules before the model (lipid_rules.py); --no-lipid-rules turns this off.
+A match of the model is dropped if the name implies another formula, as "leucylglutamine" for Leucyl-glycine
+(name_formula.py); --no-formula-check turns this off.
 The default mode makes AUTO a MATCHED and settles a REVIEW by its reason (review_policy.accept_without_review).
 source: model, dictionary (an exact name decided against or without the model), lipid_rule or curated.
 Curator decisions (curation.py, curation/decisions.tsv) override the model; source=curated.
@@ -60,13 +64,15 @@ from plain_to_recon.recon_loader import RECON_VERSIONS, load_recon_version
 from plain_to_recon.stage1_hybrid import DEFAULT_CACHE, DEFAULT_SYNONYMS, HybridStage1Retriever
 from plain_to_recon.curation import NONE, CurationStore, import_decisions
 from plain_to_recon.input_filter import repair_symbols
-from plain_to_recon.lipid_rules import LipidHit, LipidRules
+from plain_to_recon.lipid_rules import FATTY, LipidHit, LipidRules
 from plain_to_recon.hub import ensure_ce_model
 from plain_to_recon.name_evidence import AMBIGUOUS, CHEBI_NAMES, CONFLICT, NO_EVIDENCE, NameEvidence, load_synonyms, split_recon_entries
+from plain_to_recon.name_formula import NameFormula, other_isomer
 from plain_to_recon.query_rules import apply_stereo_default, clean_query, split_candidate_list
 from plain_to_recon.review_policy import (
+    NOT_EXACT,
     REASON_AMBIGUOUS, REASON_CANDIDATE_LIST, REASON_CLASS, REASON_CODE, REASON_LIST_HITS, REASON_LISTED, REASON_NO_EVIDENCE,
-    REASON_NO_LIPID, REASON_RELATED, REASON_TYPO, T_AUTO, T_MODEL, accept_without_review,
+    REASON_FORMULA, REASON_NO_FATTY, REASON_NO_LIPID, REASON_OTHER_ISOMER, REASON_RELATED, REASON_TYPO, T_AUTO, T_MODEL, accept_without_review,
     heavy_formula, review_reasons,
 )
 from plain_to_recon.stage2 import FEATURE_NAMES, FEATURE_VERSION, CEScorer, query_slices, run_pipeline
@@ -102,7 +108,7 @@ class PartMatch:
 @dataclass
 class MatchResult:
     query: str
-    status: str  # "MATCHED" or "UNMATCHED"; with review=True "AUTO", "REVIEW" or "UNMATCHED"; for lipids also "CLASS_ONLY"
+    status: str  # "MATCHED" or "UNMATCHED"; with review=True "AUTO", "REVIEW" or "UNMATCHED"; for lipids also "ONE_OF_SEVERAL", "CLASS_ONLY"
     base_id: str | None  # with CLASS_ONLY the record of the lipid class
     recon_name: str | None
     probability: float  # calibrated P(assigned candidate is correct); 0 when UNMATCHED; no estimate (0) for a lipid_rule
@@ -128,6 +134,7 @@ class Reconciler:
         recon: str = "3.01",
         share: Reconciler | None = None,
         lipid_rules: bool = True,
+        formula_check: bool = True,
     ) -> None:
         """curation: True = default store (curation/decisions.tsv), a path, or False/None = ignore decisions.
         name_check: require the name itself to confirm a match before AUTO (name_evidence.py).
@@ -135,6 +142,7 @@ class Reconciler:
         With 3.01 each name is first decided among the BiGG compounds, exactly as with "bigg"; see _with_301.
         share: a Reconciler whose loaded models are used (internal).
         lipid_rules: read lipid names by rules before the model (lipid_rules.py).
+        formula_check: drop a match whose formula is not the one the name implies (name_formula.py).
         synonyms_path: another dictionary than the one of that version.
         claude_names: add the names that Claude wrote by hand (recon3d_names_claude.json) to the dictionary."""
         self.query_rules = query_rules
@@ -172,6 +180,10 @@ class Reconciler:
                 CHEBI_NAMES if use_chebi else None,
             )
         self.lipids = LipidRules(self.metabolites, synonyms) if lipid_rules and not share else None
+        self.formulas: NameFormula | None = None
+        if formula_check:
+            self.formulas = share.formulas if share else NameFormula(self.metabolites, synonyms)
+            self._synonyms = synonyms or {}
         self.retriever = HybridStage1Retriever(
             metabolites=self.metabolites,
             synonyms_path=None,
@@ -184,7 +196,7 @@ class Reconciler:
         self.bigg: Reconciler | None = None
         if recon != "bigg":
             self.bigg = Reconciler(calibrator_path, model_dir, use_chebi, device, query_rules, False, name_check,
-                                   synonyms_path, claude_names, "bigg", share=self)
+                                   synonyms_path, claude_names, "bigg", share=self, formula_check=formula_check)
 
     def score(self, names: list[str]) -> tuple[list[list[tuple[str, float]]], np.ndarray]:
         """Calibrated candidate lists [(base_id, P)] (best first) and P(none) per name."""
@@ -233,43 +245,68 @@ class Reconciler:
         found = self._match(*args) if rest else []
         if self.bigg and rest:
             found = [self._with_301(r, b) for r, b in zip(found, self.bigg._match(*args))]
-        others = iter([self._lipid_in_list(r, review) for r in found] if method == "greedy" else found)
+        others = iter([self._one_of_several(self._lipid_in_list(r, review)) for r in found] if method == "greedy" else found)
         return [x or next(others) for x in lipids]
 
     # ------------------------------------------------------------ lipids (lipid_rules.py)
     def _lipid_hit(self, name: str) -> LipidHit | None:
         """What the lipid rules say. None: no lipid, or a name that Recon3D or a dictionary has for one single
         compound; such an exact name decides as before."""
-        if not self.lipids or not name or not (hit := self.lipids.find(clean_query(name) if self.query_rules else name)):
+        if not self.lipids or not name or not (hit := self._read_lipid(name)):
             return None
         written = " ".join(name.split())
         if written in self.codes or written in self.recon_names:
             return None
-        known = self.evidence.lookup(name) if self.evidence else None
+        if hit.kind == "one_of" and hit.lipids[0].cls in FATTY:
+            return None  # "(20:3n3 or n6)": decided as before
+        # "SM(d42:0)" gives only the sum: no dictionary can know which lipid that is
+        open_name = hit.kind == "one_of" or all(x.total for x in hit.lipids)
+        known = self.evidence.lookup(name) if self.evidence and not open_name else None
         return None if known and known not in self.lipids.class_entries else hit
+
+    def _read_lipid(self, name: str) -> LipidHit | None:
+        """The cleaned name, or else the name as written: cleaning takes "[alpha or gamma; (18:3n3 or 6)]" away."""
+        return (self.lipids.find(clean_query(name)) if self.query_rules else None) or self.lipids.find(name)
+
+    def _lipid_part(self, part: str) -> LipidHit | None:
+        """The same for one name of a cell; a lipid that is the known name of one compound counts as its exact record."""
+        if hit := self._lipid_hit(part):
+            return hit
+        read = self._read_lipid(part)
+        known = self.evidence.lookup(part) if read and self.evidence else None
+        return replace(read, kind="exact", base_id=known, records=(known,)) if known else None
 
     def _lipid_result(self, name: str, review: bool) -> MatchResult | None:
         """The result for a lipid, or for an "A;B;C" cell of lipids only; None: the name goes to the model."""
         if not self.lipids or (self.curation and name and self.curation.get(name) is not None):
             return None
-        parts = self._parts(name) or [name]
-        hits = [self._lipid_hit(p) for p in parts]
+        whole = name and self._read_lipid(name)  # "docosapentaenoate (n3 DPA; 22:5n3)" is one name
+        parts = [name] if whole else self._parts(name) or [name]
+        hits = [(self._lipid_part if len(parts) > 1 else self._lipid_hit)(p) for p in parts]
         if None in hits or (len(parts) > 1 and self.curation and any(self.curation.get(p) is not None for p in parts)):
             return None
-        kind, i = min((("exact", "class", "none").index(h.kind), i) for i, h in enumerate(hits))
-        hit = hits[i]
+        hit = self.lipids.together(hits)
         reasons = [REASON_CANDIDATE_LIST] if len(parts) > 1 and hit.base_id else []
-        if kind == 0:
-            reasons += [REASON_LISTED] if hit.listed else []
+        if hit.kind == "exact":
             status = "MATCHED" if not review else "REVIEW" if reasons else "AUTO"
+        elif hit.kind == "one_of":
+            found = list(dict.fromkeys(b for b in hit.records if b))
+            status = "ONE_OF_SEVERAL"
+            reasons.append(REASON_LISTED + (f":{','.join(found)}" if len(found) > 1 else ""))
         else:
-            status = "CLASS_ONLY" if kind == 1 else "UNMATCHED"
-            reasons.append(f"{REASON_CLASS}:{hit.base_id}" if kind == 1 else REASON_NO_LIPID)
+            status = "CLASS_ONLY" if hit.kind == "class" else "UNMATCHED"
+            reasons.append(f"{REASON_CLASS}:{hit.base_id}" if hit.kind == "class" else
+                           REASON_NO_FATTY if all(x.cls in FATTY for x in hit.lipids) else REASON_NO_LIPID)
         return MatchResult(
             query=name, status=status, base_id=hit.base_id, recon_name=self._names[hit.base_id] if hit.base_id else None,
             probability=0.0, p_none=0.0, review_reasons=reasons, source="lipid_rule",
             parts=[PartMatch(p, h.base_id, 0.0) for p, h in zip(parts, hits)] if len(parts) > 1 else [],
         )
+
+    def _one_of_several(self, r: MatchResult) -> MatchResult:
+        """The label also for listed isomers that only the name check could read."""
+        listed = self.lipids and r.base_id and r.source != "curated" and any(x.startswith(REASON_LISTED) for x in r.review_reasons)
+        return replace(r, status="ONE_OF_SEVERAL") if listed else r
 
     def _lipid_in_list(self, r: MatchResult, review: bool) -> MatchResult:
         """An "A;B;C" cell with other names beside lipids: a class record among them is no exact match."""
@@ -288,6 +325,8 @@ class Reconciler:
         matched = "REVIEW" if review else "MATCHED"
         if exact or others:  # the model had chosen a record that only fits the class of a lipid in the cell
             bid, p, why = (exact[0], 0.0, []) if exact else (others[0].base_id, others[0].probability, [])
+        elif one_of := [h.base_id for h in hits.values() if h.kind == "one_of"]:
+            matched, bid, p, why = "ONE_OF_SEVERAL", one_of[0], 0.0, [REASON_LISTED]
         else:
             bid, p = next((h.base_id for h in hits.values() if h.kind == "class"), None), 0.0
             matched, why = ("CLASS_ONLY", [f"{REASON_CLASS}:{bid}"]) if bid else ("UNMATCHED", [])
@@ -386,7 +425,7 @@ class Reconciler:
                     suggestion = self._suggest(name, bridged, cl)
                     if suggestion and suggestion[0] != bid:
                         source = "dictionary"
-                        bid, reasons = suggestion[0], [suggestion[1]]
+                        bid, reasons = suggestion[0], [suggestion[1], *self._contradicts(name, suggestion[0])]
                         p = dict(cl).get(bid, 0.0)
                 status = "UNMATCHED" if bid is None else "REVIEW" if reasons else "AUTO"
             out.append(
@@ -464,7 +503,15 @@ class Reconciler:
         verdict = self.evidence.check(name, bid) if self.evidence else None
         sharers = self.evidence.sharers(name, bid) if verdict == "ambiguous" else None
         only_class = bool(self.evidence) and self.evidence.only_class(name, bid)
-        return review_reasons(name, bid, p, cl, self._heavy, t_auto=t_auto, evidence=verdict, sharers=sharers, only_class=only_class)
+        reasons = review_reasons(name, bid, p, cl, self._heavy, t_auto=t_auto, evidence=verdict, sharers=sharers, only_class=only_class)
+        return reasons + self._contradicts(name, bid)
+
+    def _contradicts(self, name: str, bid: str) -> list[str]:
+        """Reasons against this metabolite that lie in the name itself: another formula, or another isomer."""
+        if not self.formulas:
+            return []
+        other = other_isomer(name, [self._names[bid], *self._synonyms.get(bid, [])])
+        return [REASON_FORMULA] * self.formulas.differs(name, bid) + [REASON_OTHER_ISOMER] * other
 
     def _list_result(
         self,
@@ -585,7 +632,9 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--t-model", type=float, default=T_MODEL,
                     help=f"Without --review: least probability for a name no dictionary knows (default {T_MODEL})")
     ap.add_argument("--no-lipid-rules", action="store_true",
-                    help="Leave lipids to the model: no CLASS_ONLY links to the record of a lipid class")
+                    help="Turn the lipid step off (it is on by default): lipids go to the model, no CLASS_ONLY and no ONE_OF_SEVERAL")
+    ap.add_argument("--no-formula-check", action="store_true",
+                    help="Keep matches whose formula is not the one the name implies (by default they are dropped)")
     ap.add_argument("--no-name-check", action="store_true",
                     help="Accept on model probability alone (more AUTO matches, more wrong ones)")
     ap.add_argument("--curation", default=None, help="Curator decision store (default curation/decisions.tsv)")
@@ -622,6 +671,7 @@ def main(argv: list[str] | None = None) -> None:
                          query_rules=not args.no_query_rules,
                          name_check=not args.no_name_check,
                          lipid_rules=not args.no_lipid_rules,
+                         formula_check=not args.no_formula_check,
                          curation=False if args.no_curation else (args.curation or True))
     except PermissionError as e:  # no access to the trained model on Hugging Face
         raise SystemExit(f"error: {e}") from None
@@ -646,11 +696,11 @@ def main(argv: list[str] | None = None) -> None:
             cur = f"  [{r.source}]" if r.source != "model" else ""
             p = "" if r.source == "lipid_rule" else f"{r.probability:.2f}"
             model = "" if r.source == "lipid_rule" else f"   [none={r.p_none:.2f} | {alt}]"
-            print(f"{r.status:10s} {p:>4s}  {r.query!r} -> {target}{model}{why}{cur}")
+            print(f"{r.status:14s} {p:>4s}  {r.query!r} -> {target}{model}{why}{cur}")
             for pm in r.parts:
                 print(f"            part {pm.part!r} -> {pm.base_id or '-'}" + (f" ({pm.probability:.2f})" if pm.base_id and pm.probability else ""))
 
-    shown = ("AUTO", "REVIEW", "CLASS_ONLY", "UNMATCHED") if args.review else ("MATCHED", "CLASS_ONLY", "UNMATCHED")
+    shown = (*(("AUTO", "REVIEW") if args.review else ("MATCHED",)), *NOT_EXACT, "UNMATCHED")
     count_by_status = ", ".join(f"{sum(r.status == s for r in results)} {s}" for s in shown)
     n_cur = sum(r.source == "curated" for r in results)
     tau_used = args.tau if args.tau is not None else rec.tau[args.method]

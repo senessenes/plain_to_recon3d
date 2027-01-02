@@ -194,7 +194,7 @@ Kullandığımız Recon3D dosyası BiGG'den geliyor ve 2.797 bileşik içeriyor.
 
 | Varsayılan mod | Önce (v4, BiGG) | Sonra (v5, 3.01) |
 |---|---|---|
-| Etiketli 5.543 ad (sekiz set) | %92,4 eşleşti, %98,0 doğru, 104 yanlış | %92,5 eşleşti, %97,9 doğru, 109 yanlış |
+| Etiketli 5.543 ad (sekiz set) | %92,4 eşleşti, %98,0 doğru, 104 yanlış | %92,5 eşleşti, %97,9 doğru, 110 yanlış |
 | Etiketi yalnızca 3.01'de olan Human-GEM adları, farklı yazılmış (266) | bulunamaz | %66,9 eşleşti, bunların %84,3'ü doğru |
 | Aynı, Recon3D adıyla yazılmış (950, kolay) | bulunamaz | 949 doğru |
 | Tümör atlası, karşılığı bilinen 458 ad | %88,2 bulundu, cevapların %99,5'i doğru | %91,0 bulundu, %99,3 doğru |
@@ -301,33 +301,66 @@ REVIEW'suz mod, "ceramide (d18:1/20:0, …)" gibi zinciri belli bir lipide Recon
 
 ### Lipit adımı: modelden önce kurallar (2 Ocak)
 
-Lipit adı sınıfını ve yağ asitlerini kendisi söylüyor. Yeni adım (`plain_to_recon/lipid_rules.py`) bunları okuyup sırayla üç şeye bakıyor:
+Lipit adı sınıfını ve yağ asitlerini kendisi söylüyor. Yeni adım (`plain_to_recon/lipid_rules.py`) bunları okuyup sırayla şunlara bakıyor:
 
 | Recon3D'de ne var? | Cevap | Örnek |
 |---|---|---|
 | Lipidin kendisi | `MATCHED` | `PC(16:0/0:0)` → `pcholpalm_hs` |
+| Adda sayılan birkaç lipitten biri | `ONE_OF_SEVERAL` | `sphingomyelin (d18:1/14:0, d16:1/16:0)` → `sphmyln18114_hs` |
 | Yalnızca sınıfı | `CLASS_ONLY` | `PC(16:0/18:1)` → `pchol_hs` |
 | İkisi de yok | `UNMATCHED` | `PC(P-16:0/18:1)` |
 
 - **Elle yazılan tek tablo, sınıfların kayıtları.** Tek tek lipitlerin kayıtlarını aynı okuyucu, Recon3D adlarından ve sözlükten kendisi çıkarıyor.
 - **Okunamayan ad modele gidiyor.** Örnek: oksitlenmiş zincirler. Recon3D kodu, Recon3D adı, tek bir bileşiğin bilinen adı ve kendi kararların yine önce geliyor.
 - **Konum yazmıyorsa yaygın olan kabul ediliyor:** `LPC(18:1)` 1-oleoil kaydına gidiyor.
-- **Sınıf bağı kesin eşleşme değil.** Ayrı etiketi var ve test sayılarına girmiyor. `--no-lipid-rules` adımı kapatıyor.
+- **Sınıf bağı kesin eşleşme değil.** Ayrı etiketi var ve test sayılarına girmiyor.
+- **Birleşik ad da kesin eşleşme değil.** Böyle bir ad, tek sinyal olarak ölçülen birkaç lipidi sayıyor; kayıt yalnızca biri için doğru. Etiketi meslektaş önerdi. Aynı şeyi `;` ile yazan adlar da bu etiketi alıyor (`SM(d16:1/16:0);SM(d18:1/14:0)`). Lipit olmayan birleşik adlara (`mannitol/sorbitol`) dokunulmadı.
+- **Adım varsayılan olarak açık**, `--no-lipid-rules` kapatıyor.
 
 Tümör atlasının 2.114 adında, gönderenin Claude eşlemesiyle karşılaştırma:
 
-- O eşlemedeki 637 sınıf bağının 636'sı bizde de aynı kayda gidiyor (25 sınıf kaydı). Kalan ad üç izomer sayıyor ve birinin (d18:1/15:0) Recon3D'de kendi kaydı var; biz o kaydı veriyoruz.
-- Daha önce eşleşmeyen 52 lipit kesin eşleşme aldı, o eşlemeye göre yanlış olan 16 kesin eşleşme de kalktı. Örnek: `2-oleoylglycerophosphoserine` bir kolin lipidine bağlanıyordu.
+- O eşlemedeki 637 sınıf bağının 636'sı bizde de aynı kayda gidiyor (25 sınıf kaydı). Kalan ad üç izomer sayıyor ve birinin (d18:1/15:0) Recon3D'de kendi kaydı var; biz o kaydı veriyoruz. Meslektaş bunun doğru olduğunu onayladı.
+- Daha önce eşleşmeyen 52 lipit kesin eşleşme aldı. 52'si de o eşlemeyle aynı ve hiçbiri birleşik ad değil. O eşlemeye göre yanlış olan 16 kesin eşleşme de kalktı. Örnek: `2-oleoylglycerophosphoserine` bir kolin lipidine bağlanıyordu.
+- 10 ad `ONE_OF_SEVERAL` oldu; 9'unda kayıt o eşlemedekiyle aynı, onuncusu yukarıdaki ad.
 - Cevap anahtarındaki 383 adda sonuç değişmedi.
+
+Bu sürümün adı **Plain-to-Recon + lipid rules**. Kuralların sınıf tablosu Claude'un yardımıyla yazıldı ve bu eşlemeye bakılarak düzeltildi; bu yüzden Claude ile karşılaştırma önceki sürümle, yani Plain-to-Recon ile kalıyor. O sürüm 2.114 adda karşılaştırmadaki cevapların aynısını veriyor. Yeni cevaplar ayrı dosyada: `data/external/compare_methods/inputs/plain_to_recon_lipid_rules.csv` (git dışında).
 
 Eski test setleri (v5, 5.543 etiketli ad):
 
 | | Adım kapalı | Adım açık |
 |---|---|---|
-| Varsayılan mod | 5.128 eşleşme, %97,9 doğru, 109 yanlış | 5.130 eşleşme, %97,9 doğru, 108 yanlış |
+| Varsayılan mod | 5.128 eşleşme, %97,9 doğru, 110 yanlış | 5.128 eşleşme, %97,9 doğru, 109 yanlış |
 | `--review`, AUTO | 4.806 eşleşme, %99,5 doğru, 25 yanlış | 4.815 eşleşme, %99,5 doğru, 25 yanlış |
 
-Etiketsiz 7.363 adda eşleşme 1.821'den 1.872'ye çıktı, 749 ad da sınıf kaydına bağlandı. Bunların doğruluğu etiketle ölçülemiyor. Kuralları bu adlara ve Claude eşlemesine bakarak düzelttim; yeni bir lipit listesinde uyum daha düşük olabilir. Sınıf bağlarına uzman bakmadı.
+Yanlış sayıları birer arttı: `octadecenoyl-CoA` adının kayıtlı cevabı eski koddan kalmıştı.
+
+Etiketsiz 7.363 adda eşleşme 1.821'den 1.864'e çıktı, 749 ad da sınıf kaydına bağlandı. Bunların doğruluğu etiketle ölçülemiyor. Kuralları bu adlara ve Claude eşlemesine bakarak düzelttim; yeni bir lipit listesinde uyum daha düşük olabilir. Sınıf bağlarına uzman bakmadı.
+
+### Formül kontrolü, karnitinler ve yağ asitleri (2 Ocak)
+
+Meslektaş bir önceki sürümün cevaplarını inceledi ve cevap anahtarı dışında 34 cevabın başka bir bileşik olduğunu yazdı. Çoğunda model adın bir parçasını atlıyordu. Önerdiği üç şey eklendi:
+
+- **Formül kontrolü** (`plain_to_recon/name_formula.py`): Araç yalnızca adı biliyor, bu yüzden formül adın parçalarından hesaplanıyor: `leucylglutamine` = lösil + glutamin. Seçilen kaydın formülü farklıysa eşleşme verilmiyor. Bilinmeyen bir parça varsa kontrol yapılmıyor. `--no-formula-check` kapatıyor.
+- **İzomerler:** `allo-threonine` artık treonine, `2',3'-cyclic` adlar 3',5' kayıtlarına gitmiyor. Formül bunları ayıramıyor.
+- **Karnitin ve yağ asidi kuralları** (`lipid_rules.py`): `carnitine(16:0)` → `pmtcrn` (önceden serbest karnitin), `mead acid (20:3n9)` → `M02457`. Etanolamidler de okunuyor.
+- **Yalnızca toplam zincir veren adlar** (`SM(d42:0)`) sözlükte olsa bile `CLASS_ONLY`.
+
+Formül hesabı, Recon3D'nin kendi adlarıyla denendi: parçalarından okunabilen 4.824 adın 4.676'sında (%96,9) kayıttaki formülü verdi. Farkların çoğunda eş ad ya da kayıttaki formül hatalı.
+
+| | Önceki sürüm (iki adım kapalı) | Yalnızca lipit adımı | Güncel |
+|---|---|---|---|
+| 5.543 etiketli ad, varsayılan | 5.128 eşleşme, 110 yanlış | 5.128 eşleşme, 109 yanlış | 5.158 eşleşme, 104 yanlış |
+| 5.543 etiketli ad, AUTO | 4.806 eşleşme, 25 yanlış | 4.815 eşleşme, 25 yanlış | 4.875 eşleşme, 30 yanlış |
+| Cevap anahtarı (383 ad) | 364 cevap, 355 doğru | 364 cevap, 355 doğru | 367 cevap, 357 doğru |
+| Anahtar, çift kayıtlar doğru sayılınca | 362 doğru | 362 doğru | 365 doğru |
+
+- **AUTO'daki 5 yeni yanlış:** Üçünde etiket hatalı görünüyor (`n6 DPA` iki sette, `hexadecenoylcarnitine(9)`), biri çift kayıt (`Caproic acid`), biri belirsiz (`FA C20:1`).
+- **Kaybedilen doğru:** 1 ad, `10-Formyl folic acid (10HCOFA)`. Etiket onu tetrahidrofolat kaydına bağlıyor, formülü farklı.
+- **Atlasta kalan hatalar:** En az beş cevap hâlâ başka bir bileşik: `pantethine`, `glycocholenate sulfate`, `taurocholenate sulfate`, `androstenediol … monosulfate (3)` ve `cytidine 2' or 3'-monophosphate`.
+- **Sınır:** Kurallar bu atlasın hataları görülerek yazıldı. Yeni bir veride etkisi daha küçük olabilir.
+
+Cevaplar: `data/external/compare_methods/inputs/plain_to_recon_lipid_rules_v2.csv` (git dışında). Karşılaştırmadaki önceki sürüm artık `--no-lipid-rules --no-formula-check` ile elde ediliyor; 2.114 adda aynı cevapları veriyor.
 
 ### Breast_Cancer_v3 (227 ad)
 
@@ -458,7 +491,7 @@ Bu tablo v2 sözlüğüyle ölçüldü. 29 Aralık'ta aynı testi güncel v3 ile
 .venv/bin/python scripts/data/build_recon301.py           # 3.01 bileşikleri ve sözlük v5 (Recon3D_301.xml gerekir, betiğin başına bakın), ~20 sn
 .venv/bin/python scripts/eval/eval_versions.py run --dict v1 v2 v3 v4 v5 v3_claude   # ölçüm
 .venv/bin/python scripts/eval/eval_versions.py report     # tablolar, results/versions.json
-.venv/bin/python scripts/eval/check_lipids.py labelled   # lipit adımı açık ve kapalı, ~1 dk (atlas: gönderenin dosyaları gerekir)
+.venv/bin/python scripts/eval/check_lipids.py labelled   # lipit adımı ve formül kontrolü açık ve kapalı, ~6 dk (atlas: gönderenin dosyaları gerekir)
 .venv/bin/python scripts/eval/compare_metabolitics.py versions   # Metabolitics aynı setlerde (RefMet için internet gerekir)
 ```
 

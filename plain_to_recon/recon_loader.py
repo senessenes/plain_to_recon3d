@@ -29,6 +29,7 @@ class ReconMetabolite:
     name: str
     clean_name: str
     formula: str = ""
+    charge: int = 0
     compartments: list[str] = field(default_factory=list)
     annotations: dict[str, list[str]] = field(default_factory=dict)
 
@@ -119,6 +120,7 @@ def load_recon3d(json_path: str | Path) -> list[ReconMetabolite]:
                 name=raw_name,
                 clean_name=clean_recon_name(raw_name, formula),
                 formula=formula,
+                charge=int(entry.get("charge") or 0),
                 compartments=[comp] if comp else [],
                 annotations=ann,
             )

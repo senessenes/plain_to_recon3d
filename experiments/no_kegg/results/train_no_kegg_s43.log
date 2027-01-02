@@ -1,0 +1,17 @@
+Device: cuda | bf16: True | Backbone: /home/suleyman/Documents/Projects/plain_to_recon/models/sapbert
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9452.09it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: /home/suleyman/Documents/Projects/plain_to_recon/models/sapbert
+Key               | Status  | 
+------------------+---------+-
+classifier.bias   | MISSING | 
+classifier.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Epoch 1/3 (108.6s) | train_loss=0.6985 | val_loss=0.2572 | val_R@1=92.7% | val_MRR=0.9580
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.50it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.50it/s]
+  -> Saved new best checkpoint to experiments/no_kegg/models/no_kegg_s43 (val_MRR=0.9580)
+Epoch 2/3 (62.4s) | train_loss=0.1365 | val_loss=0.2391 | val_R@1=94.3% | val_MRR=0.9658
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.20it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.20it/s]
+  -> Saved new best checkpoint to experiments/no_kegg/models/no_kegg_s43 (val_MRR=0.9658)
+Epoch 3/3 (76.9s) | train_loss=0.0869 | val_loss=0.2375 | val_R@1=94.3% | val_MRR=0.9657

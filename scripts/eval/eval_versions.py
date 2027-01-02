@@ -23,6 +23,7 @@ import argparse
 import csv
 import json
 
+from plain_to_recon.review_policy import NOT_EXACT
 from scripts.eval.score_real import SETS, load
 
 EXT = ROOT / "data" / "external"
@@ -111,7 +112,7 @@ def counts(rows: list[dict], given) -> dict:
 
 VIEWS = {
     "AUTO": lambda r: r["base_id"] if r["status"] == "AUTO" else "",
-    "AUTO+REVIEW": lambda r: r["base_id"] if r["status"] != "CLASS_ONLY" else "",
+    "AUTO+REVIEW": lambda r: r["base_id"] if r["status"] not in NOT_EXACT else "",
     "no-review": lambda r: r["full_base_id"] if r["full_status"] == "MATCHED" else "",
 }
 

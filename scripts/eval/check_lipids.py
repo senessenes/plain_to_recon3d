@@ -1,9 +1,9 @@
-"""Check of the lipid rules (plain_to_recon/lipid_rules.py), each with the step on and off:
+"""Check of the lipid rules (lipid_rules.py) and the formula check (name_formula.py), with both steps on and both off:
 
   atlas     agreement with the Claude map of the tumor atlas names (data/external/compare_methods/inputs/claude_map.csv
             and the relation same / class / none in metabolite_map.json; both stay out of git) and the score
             against the answer key
-  labelled  the eight sets of eval_versions.py (run that with --dict v5 first): exact matches must not get worse
+  labelled  the eight sets of eval_versions.py (run that with --dict v5 first: it writes the sets): exact matches must not get worse
 
   .venv/bin/python scripts/eval/check_lipids.py atlas
   .venv/bin/python scripts/eval/check_lipids.py labelled
@@ -13,7 +13,6 @@ from __future__ import annotations
 
 import csv
 import json
-import random
 import sys
 from collections import Counter
 from pathlib import Path
@@ -23,6 +22,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
+from plain_to_recon.review_policy import NOT_EXACT  # noqa: E402
 from reconcile import Reconciler  # noqa: E402
 from scripts.eval.eval_versions import ALL_SETS, VIEWS, counts, read  # noqa: E402
 
@@ -43,15 +43,12 @@ def remember_scores(rec: Reconciler) -> None:
 
 
 def both(rec: Reconciler, names: list[str], review: bool = False):
-    """Results with and without the step. A name without a lipid takes the same path in both, so it runs once."""
-    on, rules = rec.match(names, review=review), rec.lipids
-    touched = [i for i, n in enumerate(names) if any(rules.find(p) for p in (rec._parts(n) or [n]))]
-    rec.lipids = None
-    off = list(on)
-    for i, r in zip(touched, rec.match([names[i] for i in touched], review=review)):
-        off[i] = r
-    rec.lipids = rules
-    print(f"{len(touched)} of {len(names)} names hold a lipid that the rules read")
+    """Results with both steps on, and with both off (the version before them)."""
+    on, kept = rec.match(names, review=review), (rec.lipids, rec.formulas)
+    rec.lipids = rec.formulas = rec.bigg.formulas = None
+    off = rec.match(names, review=review)
+    rec.lipids, rec.formulas = kept
+    rec.bigg.formulas = rec.formulas
     return on, off
 
 
@@ -68,7 +65,7 @@ def changes(names, on, off, accepted=None) -> None:
             if b.base_id or a.status == "MATCHED":
                 print("  ", repr(n[:90]), "|", b.status, b.base_id, "->", a.status, a.base_id, "|", "; ".join(a.review_reasons),
                       "" if accepted is None else f"| accepted {accepted.get(n) or '-'}")
-    print("  changed by the step:", dict(diff))
+    print("  changed by the steps:", dict(diff))
 
 
 def atlas(rec: Reconciler) -> None:
@@ -82,6 +79,8 @@ def atlas(rec: Reconciler) -> None:
         print(f"  {v:5d}", *k, sep="  ")
     ours = [r for r in on if r.status == "CLASS_ONLY"]
     print(f"  class links: {len(ours)} names, {len({r.base_id for r in ours})} class records")
+    several = [n for n, r in zip(names, on) if r.status == "ONE_OF_SEVERAL"]
+    print(f"  one of several lipids: {len(several)} names, {sum(atlas_id(r) == linked[r.query] for r in on if r.status == 'ONE_OF_SEVERAL')} with the record of the map")
     for n, r in zip(names, on):
         if (r.status == "CLASS_ONLY") != (relation[n] == "class") or (r.status == "CLASS_ONLY" and r.base_id != linked[n]):
             print("  differs:", repr(n), "| map:", relation[n], linked[n] or "-", "| ours:", r.status, r.base_id or "-")
@@ -92,37 +91,32 @@ def atlas(rec: Reconciler) -> None:
         strict = sum(got.get(n) == k["correct_entry"] for n, k in key.items())
         wide = sum(got.get(n) in {k["correct_entry"], *k["double_entries"].replace(";", " ").replace("|", " ").split()} for n, k in key.items())
         given = sum(n in got for n in key)
-        print(f"  step {label}: {len(got)} names matched; of the {len(key)} names in the answer key {given} got an answer, "
+        print(f"  steps {label}: {len(got)} names matched; of the {len(key)} names in the answer key {given} got an answer, "
               f"right {strict} ({strict / given:.1%}), with double entries {wide} ({wide / given:.1%})")
 
 
 def labelled(rec: Reconciler) -> None:
-    """Names with a lipid are matched again with the step on and off; the other names keep the stored answers of
-    eval_versions.py (v5), which a random sample of them confirms."""
+    """Every name of the eight sets is matched again (about six minutes on a GPU)."""
     stored = [r for name in ALL_SETS for r in read("v5", name)]
-    parts = {r["query"]: rec._parts(r["query"]) or [r["query"]] for r in stored}
-    lipids = [n for n in parts if any(rec.lipids.find(p) for p in parts[n])]
-    others = random.Random(0).sample([n for n in parts if n not in set(lipids)], 300)
+    names = list(dict.fromkeys(r["query"] for r in stored))
     accepted = {r["query"]: r["accepted"] for r in stored}
-    new = {}
+    answers = {}
     for review in (False, True):
         print("--review" if review else "default")
-        on, off = both(rec, lipids, review)
-        new[review] = {n: (x.status, x.base_id or "") for n, x in zip(lipids, on)}
-        changes(lipids, on, off, accepted)
-        st, bid = ("status", "base_id") if review else ("full_status", "full_base_id")
-        was = {r["query"]: (r[st], r[bid]) for r in stored}
-        print("  stored answers confirmed:", sum((x.status, x.base_id or "") == was[n] for n, x in zip(lipids, off)), "of", len(lipids),
-              "lipids (step off),", sum((x.status, x.base_id or "") == was[n] for n, x in zip(others, rec.match(others, review=review))), "of", len(others), "others")
+        on, off = both(rec, names, review)
+        changes(names, on, off, accepted)
+        answers[review] = {"on": dict(zip(names, on)), "off": dict(zip(names, off))}
     for label in ("off", "on"):
-        rows = stored if label == "off" else [
-            {**r, "status": new[True][q][0], "base_id": new[True][q][1], "full_status": new[False][q][0], "full_base_id": new[False][q][1]}
-            if (q := r["query"]) in new[True] else r for r in stored]
+        full, auto = answers[False][label], answers[True][label]
+        rows = [{**r, "status": auto[q].status, "base_id": auto[q].base_id or "", "full_status": full[q].status,
+                 "full_base_id": full[q].base_id or ""} for r in stored for q in [r["query"]]]
         for view in ("no-review", "AUTO"):
             c = counts(rows, VIEWS[view])
-            print(f"step {label:3s} {view:9s} {c['n']} labelled names: matched {c['given']} ({c['given'] / c['n']:.1%}), right "
+            print(f"steps {label:3s} {view:9s} {c['n']} labelled names: matched {c['given']} ({c['given'] / c['n']:.1%}), right "
                   f"{c['right'] / c['given']:.1%}, wrong {c['given'] - c['right']} | without a label {c['out_given']} of {c['out_n']} matched")
-        print(f"step {label:3s} class only:", Counter(r["label_status"] for r in rows if r["full_status"] == "CLASS_ONLY"))
+        for status in NOT_EXACT:
+            sub = [r for r in rows if r["full_status"] == status]
+            print(f"steps {label:3s} {status}:", dict(Counter(r["label_status"] for r in sub)), "| label = this record:", sum(r["full_base_id"] in r["accepted"].split("|") for r in sub))
 
 
 if __name__ == "__main__":

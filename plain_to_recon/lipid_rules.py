@@ -3,8 +3,12 @@
 A lipid name states a class and its fatty acids: "PC(16:0/18:1)", "1-palmitoyl-2-oleoyl-GPC". The step reads
 both (parse) and answers in this order (LipidRules.find):
   exact   Recon3D has this very lipid:            PC(16:0/0:0)  -> pcholpalm_hs
+  one_of  the name lists several lipids measured as one signal, and Recon3D has no single record for all of them:
+          sphingomyelin (d18:1/14:0, d16:1/16:0) -> sphmyln18114_hs   (ONE_OF_SEVERAL, right for one of them only)
   class   it only has the record of the class:    PC(16:0/18:1) -> pchol_hs   (CLASS_ONLY, not an exact match)
   none    it has neither:                         PC(P-16:0/18:1)
+Acylcarnitines, fatty acids and their ethanolamides are read as well (_fatty): "carnitine(16:0)", "mead acid (20:3n9)",
+"suberoylcarnitine (C8-DC)". Recon3D has no class record for them, so they are exact, one_of or none.
 Names it cannot read completely (other compounds, oxidized chains, one chain where the class has two) get None
 and go to the model as before.
 
@@ -40,7 +44,9 @@ CLASS_ENTRIES: dict[str, tuple[str, ...]] = {
     "HexCer": ("gluside_hs",), "GalCer": ("galside_hs",), "LacCer": ("galgluside_hs",), "SulfoHexCer": ("sgalside_hs",),
     "Gb3": ("thcrm_hs",), "Gb4": ("gbside_hs",), "GM1": ("gm1_hs",), "GM2": ("gm2_hs",), "GM3": ("gm3_hs",), "GD3": ("gd3_hs",),
     "CE": ("xolest_hs", "xolest2_hs"),
+    "CAR": (), "FA": (), "NAE": (),
 }
+FATTY = ("CAR", "FA", "NAE")  # acylcarnitine, free fatty acid, N-acylethanolamine
 _LYSO = {"PC": "LPC", "PE": "LPE", "PS": "LPS", "PI": "LPI", "PG": "LPG", "PA": "LPA"}
 _SPHINGO = {"SM", "Cer", "CerP", "CerPE", "HexCer", "GalCer", "LacCer", "SulfoHexCer", "Gb3", "Gb4", "GM1", "GM2", "GM3", "GD3"}
 # Fatty acids of the class, and the fewest carbons of a name that gives only their sum: "TG(54:6)", "SM(d34:1)"
@@ -128,11 +134,14 @@ class Lipid:
     sn_given: bool = True  # False: "LPC(18:1)", the position on glycerol is not stated
 
 
+KINDS = ("exact", "one_of", "class", "none")
+
+
 @dataclass(frozen=True)
 class LipidHit:
-    kind: str  # "exact", "class" or "none"
+    kind: str  # one of KINDS
     base_id: str | None
-    listed: bool = False  # the name lists several isomers and only some of them have this exact record
+    records: tuple[str | None, ...] = ()  # the exact record of each lipid in the name
     lipids: tuple[Lipid, ...] = field(default=(), compare=False)
 
 
@@ -144,6 +153,12 @@ def _acyl(word: str) -> str | None:
     if plain != word:
         return f"{code}(oh)" if (code := _acyl(plain)) else None
     return next((code for rx, code in _ACYL_LIST if rx.fullmatch(word)), None)
+
+
+def chain_of(word: str) -> str | None:
+    """"palmitoyl" -> "16:0"; None for a word that is no plain fatty acid."""
+    code = _acyl(word)
+    return code if code and "(" not in code else "18:1" if code == "18:1(11)" else None
 
 
 def _bonds(pos: str | None, omega: str | None, c: int, d: int) -> tuple[int, ...]:
@@ -267,6 +282,8 @@ def parse(name: str) -> list[Lipid]:
     s = unicodedata.normalize("NFKC", name or "").strip().translate(str.maketrans("αγ‐‑–", "ag---"))
     s = re.sub(r"^((?:di|tri|mono)acylglycerol) \([dtm]a?g\)", r"\1", s, flags=re.I)
     s = re.sub(r"(?<![a-z])a(?=-linolen)", "alpha", re.sub(r"(?<![a-z])g(?=-linolen)", "gamma", _TAIL_RE.sub("", s)))
+    if fatty := _fatty(s):
+        return fatty
     sn = re.match(r"sn-?([12])-(?=l)", s, re.I)  # "SN2-LPC (16:1)"
     s = s[sn.end():] if sn else s
     m = _HEAD_RE.match(s)
@@ -290,10 +307,109 @@ def parse(name: str) -> list[Lipid]:
     return _from_words(low, None) if not w or not re.search(r"\d+:\d", w["codes"]) else []
 
 
+# ---------------------------------------------------------------- acylcarnitines, fatty acids, ethanolamides
+_STEMS = {"but": 4, "pent": 5, "hex": 6, "hept": 7, "oct": 8, "non": 9, "dec": 10, "undec": 11, "dodec": 12, "tridec": 13,
+          "tetradec": 14, "pentadec": 15, "hexadec": 16, "heptadec": 17, "octadec": 18, "nonadec": 19, "icos": 20, "eicos": 20,
+          "henicos": 21, "heneicos": 21, "docos": 22, "tricos": 23, "tetracos": 24, "pentacos": 25, "hexacos": 26}
+_DOUBLE = {"an": 0, "en": 1, "dien": 2, "trien": 3, "tetraen": 4, "pentaen": 5, "hexaen": 6}
+# Common names without their ending -> fatty acid and its double bonds (minus: trans; none given: the name leaves them open)
+_COMMON: dict[str, tuple[str, tuple[int, ...]]] = {
+    "acet": ("2:0", ()), "propion": ("3:0", ()), "butyr": ("4:0", ()), "valer": ("5:0", ()), "capro": ("6:0", ()),
+    "capryl": ("8:0", ()), "pelargon": ("9:0", ()), "capr": ("10:0", ()), "laur": ("12:0", ()), "myrist": ("14:0", ()),
+    "myristole": ("14:1", (9,)), "palmit": ("16:0", ()), "palmitole": ("16:1", (9,)), "margar": ("17:0", ()),
+    "stear": ("18:0", ()), "ole": ("18:1", (9,)), "elaid": ("18:1", (-9,)), "vaccen": ("18:1", (11,)),
+    "linole": ("18:2", (9, 12)), "linoelaid": ("18:2", (-9, -12)), "linolen": ("18:3", ()), "alpha-linolen": ("18:3", (9, 12, 15)),
+    "gamma-linolen": ("18:3", (6, 9, 12)), "stearidon": ("18:4", (6, 9, 12, 15)), "arachid": ("20:0", ()), "gondo": ("20:1", (11,)),
+    "dihomo-linole": ("20:2", (11, 14)), "dihomo-linolen": ("20:3", ()), "dihomo-gamma-linolen": ("20:3", (8, 11, 14)),
+    "mead": ("20:3", (5, 8, 11)), "arachidon": ("20:4", (5, 8, 11, 14)), "timnodon": ("20:5", (5, 8, 11, 14, 17)),
+    "behen": ("22:0", ()), "eruc": ("22:1", (13,)), "adren": ("22:4", (7, 10, 13, 16)), "clupanodon": ("22:5", (7, 10, 13, 16, 19)),
+    "cervon": ("22:6", (4, 7, 10, 13, 16, 19)), "lignocer": ("24:0", ()), "nervon": ("24:1", (15,)), "nisin": ("24:6", (6, 9, 12, 15, 18, 21)),
+    "cerot": ("26:0", ()), "ximen": ("26:1", (17,)), "isobutyr": ("4:0-iso", ()), "isovaler": ("5:0-iso", ()),
+    "malon": ("3:0-dc", ()), "succin": ("4:0-dc", ()), "glutar": ("5:0-dc", ()), "adip": ("6:0-dc", ()), "pimel": ("7:0-dc", ()),
+    "suber": ("8:0-dc", ()), "azela": ("9:0-dc", ()), "sebac": ("10:0-dc", ()),
+}
+_AT = r"\(?\d+[zec]?(?:,\s?\d+[zec]?)*\)?"
+_SYSTEMATIC = re.compile(
+    rf"^(?P<geo>(?:(?:all-)?(?:cis|trans)(?:,(?:cis|trans))*|\(z(?:,z)*\))-)?(?:delta-)?(?:(?P<pre>{_AT})-)?(?P<stem>{'|'.join(sorted(_STEMS, key=len, reverse=True))})a?"
+    rf"(?:-(?P<mid>{_AT})-)?(?P<double>{'|'.join(_DOUBLE)})(?P<dc>edi)?o?$")
+# "C18:1", "18:3n3", "C20:3n3 or 6", "C24", "C8-DC"
+_FATTY_CODE = re.compile(r"(?:n-)?c?(?P<c>\d{1,2})(?::(?P<d>\d))?(?:\((?P<pos>\d+[ez]?(?:,\d+[ez]?)*)\)|[ -]?\(?(?:n|w|ω|omega)-?(?P<omega>\d{1,2})(?: ?or ?n?-?(?P<other>\d{1,2}))?\)?)?(?P<dc>-dc)?$")
+_CARNITINE = re.compile(r"^(?P<acyl>.+?)(?:-(?:l|\(r\))-|[ -])?carnitines?$")
+_ETHANOLAMIDE = re.compile(r"^(?:n-)?(?P<acyl>.+?)(?: acid)?[ -]?ethanolamid?n?e$")
+_BY_CODE = re.compile(r"^(?:(?P<CAR>(?:acyl)?carnitine|a?car|acylcarnitines?)|(?P<FA>f?fa|fatty acid)|(?P<NAE>anandamide|nae))[ -]?\(?(?P<code>c?\d{1,2}:\d[^()]*(?:\([^()]*\))?)\)?$")
+
+
+def _fatty_word(word: str) -> tuple[str, tuple[int, ...]] | None:
+    """"palmitoleo" -> ("16:1", (9,)), "8z,11z-eicosadieno" -> ("20:2", (8, 11)). The ending (-yl, -ate, -ic) is off."""
+    oh = re.match(r"(?:3|beta)-hydroxy-?", word)
+    word = word[oh.end():] if oh else word
+    found = next((_COMMON[w] for w in (word, word.removesuffix("o"), word.removesuffix("eno")) if w in _COMMON), None)
+    if not found and (m := _SYSTEMATIC.match(word)):
+        c, d, at = _STEMS[m["stem"]], _DOUBLE[m["double"]], m["pre"] if re.search("[ze]", m["pre"] or "") else m["mid"] or m["pre"]
+        trans = "trans" in (m["geo"] or "")
+        places = [int(re.sub(r"\D", "", p)) * (-1 if trans or p.strip("()").endswith("e") else 1) for p in at.split(",")] if at else []
+        if 2 * d >= c or (places and (len(places) != d or max(map(abs, places)) >= c)) or (trans and "cis" in m["geo"]):
+            return None
+        found = f"{c}:{d}" + ("-dc" if m["dc"] else ""), tuple(places)
+    return (found[0] + "(3oh)", found[1]) if found and oh else found
+
+
+def _fatty(name: str) -> list[Lipid]:
+    """An acylcarnitine, a free fatty acid or an ethanolamide. Two if the name leaves the double bonds open: "(20:3n3 or 6)"."""
+    def coded(m: re.Match[str]) -> list[tuple[str, tuple[int, ...]]]:
+        c, d = int(m["c"]), int(m["d"] or 0)
+        if 2 * d >= c:
+            return []
+        code = f"{c}:{d}" + (m["dc"] or "")
+        return [(code, _bonds(m["pos"], o, c, d)) for o in ((m["omega"], m["other"]) if m["other"] else (m["omega"],))]
+
+    s = re.sub(r"\s+\(\d\)$|\s*\*+$", "", name.lower())  # "... (1)": the number of a peak
+    if m := _BY_CODE.match(s):
+        code = _FATTY_CODE.match(m["code"])
+        return [Lipid(next(c for c in FATTY if m[c]), (x,), False, b) for x, b in coded(code)] if code else []
+    if m := re.match(r"^(c\d{1,2}(?::\d)?(?:-dc)?)[ -](?:l-)?carnitine$", s):
+        return [Lipid("CAR", (x,), False, b) for x, b in coded(_FATTY_CODE.match(m[1]))]
+    s = re.sub(r",? \(?n-(\d)\)?$", r" (n-\1)", s)  # "Tetracosapentaenoic acid, n-3"
+    note = re.search(r"\s*[(\[](?P<in>[^()\[\]]*(?:\([^()]*\)[^()\[\]]*)*)[)\]]$", s)
+    places = ()
+    if note:
+        s = s[:note.start()]
+        if re.fullmatch(r"\d{1,2}", note["in"]) and s.endswith("carnitine"):  # "Octadecenoylcarnitine(11)"
+            places, note = (int(note["in"]),), None
+    only = re.fullmatch(r"n-(\d)", note["in"]) if note else None
+    if m := _CARNITINE.match(s):
+        cls, word, ending = "CAR", re.sub(r"^o-", "", m["acyl"]), "yl"
+    elif m := _ETHANOLAMIDE.match(s):
+        cls, word, ending = "NAE", m["acyl"], "yl|ic"
+    else:
+        cls, word, ending = "FA", s, "ate|ic acid| acid"
+    end = re.search(f"(?:{ending})$", word)
+    if s == "anandamide" and note:
+        return []
+    word = word[:end.start()] if end else ""
+    read = _fatty_word(word[1:] if word.startswith("(") and ")" not in word else word)  # "(9Z-octadecenoyl)"
+    if not read or (cls == "FA" and ("oh" in read[0] or int(read[0].split(":")[0]) < 6)):
+        return []
+    if not note or only:
+        c, d = map(int, re.match(r"(\d+):(\d+)", read[0]).groups())
+        return [Lipid(cls, (read[0],), False, places or read[1] or _bonds(None, only and only[1], c, d))]
+    texts = [t.strip(" ()") for t in re.split(r";", note["in"])]
+    codes = [m for t in texts if (m := _FATTY_CODE.match(t))]
+    if len(codes) != 1 or any(not _FATTY_CODE.match(t) and not re.fullmatch(r"(?:n-?\d )?[a-z]{2,4}|alpha or gamma", t) for t in texts):
+        return []
+    out = []
+    for code, bonds in coded(codes[0]):
+        if code != read[0].replace("(3oh)", "") or (bonds and read[1] and tuple(map(abs, read[1])) != bonds):
+            return []  # the brackets contradict the word
+        out.append(Lipid(cls, (read[0],), False, read[1] or bonds))
+    return out
+
+
 # ---------------------------------------------------------------- lookup
 class LipidRules:
     def __init__(self, metabolites: list[ReconMetabolite], synonyms: dict[str, list[str]] | None = None) -> None:
         ids = {m.base_id for m in metabolites}
+        self._name = {m.base_id: m.name.lower() for m in metabolites}
         self.class_of = {c: next((e for e in entries if e in ids), None) for c, entries in CLASS_ENTRIES.items()}
         self.class_entries = {e for entries in CLASS_ENTRIES.values() for e in entries} & ids
         # (class, fatty acids) -> {base id: (rank, double bonds)}; rank 0: a Recon3D name says so, 1: a synonym does
@@ -322,7 +438,7 @@ class LipidRules:
 
     @staticmethod
     def _key(x: Lipid) -> tuple[str, tuple[str, ...]]:
-        return x.cls, x.chains if x.cls in _SPHINGO or x.cls.startswith("DHCer") else tuple(sorted(x.chains))
+        return x.cls, x.chains if x.cls in FATTY or x.cls in _SPHINGO or x.cls.startswith("DHCer") else tuple(sorted(x.chains))
 
     def exact(self, x: Lipid) -> str | None:
         """The Recon3D record of this very lipid. Without double-bond positions the usual fatty acid is meant."""
@@ -333,12 +449,38 @@ class LipidRules:
         fits = {b: r for b, (r, bonds) in hits.items() if not want or (bonds or usual) == want}
         return min(fits, key=lambda b: fits[b]) if fits else None  # the first of the best rank, in the order of Recon3D
 
+    def _fatty_record(self, x: Lipid, name: str) -> tuple[str | None, bool]:
+        """(record, clear) of an acylcarnitine, fatty acid or ethanolamide. Not clear: Recon3D has this chain, but not with
+        these double bonds, or the name leaves them open, no form is the usual one, and Recon3D has several."""
+        hits = self._exact.get(self._key(x), {})
+        usual = _USUAL.get(re.sub(r"\(3oh\)", "", x.chains[0]), ())
+        want = x.bonds or usual
+        fits = {b: r for b, r in hits.items() if not want or (r[1] or usual) == want}
+        if not fits:
+            return None, not hits
+        if not want and len(fits) > 1 and (":0" not in x.chains[0] or len({bonds for _, bonds in fits.values()}) > 1):
+            return None, False
+        # Of two records for one compound: the one with this very name, then one that gives the double bonds as the name does
+        return min(fits, key=lambda b: (self._name[b] != name.lower(), fits[b][0], bool(fits[b][1]) != bool(x.bonds))), True
+
     def find(self, name: str) -> LipidHit | None:
         lipids = tuple(parse(name))
         if not lipids:
             return None
-        exact = [self.exact(x) for x in lipids]
-        if any(exact):
-            return LipidHit("exact", next(b for b in exact if b), len(lipids) > 1, lipids)
-        entry = next((e for x in lipids if (e := self.class_of[x.cls])), None)
-        return LipidHit("class", entry, False, lipids) if entry else LipidHit("none", None, False, lipids)
+        hits = []
+        for x in lipids:
+            record, clear = self._fatty_record(x, name) if x.cls in FATTY else (self.exact(x), True)
+            if not clear:
+                return None
+            entry = self.class_of[x.cls]
+            hits.append(LipidHit("exact" if record else "class" if entry else "none", record or entry, (record,), (x,)))
+        return self.together(hits)
+
+    @staticmethod
+    def together(hits: list[LipidHit]) -> LipidHit:
+        """One answer for lipids that are named together: "exact" only if all of them have the same record."""
+        records, lipids = tuple(b for h in hits for b in h.records), tuple(x for h in hits for x in h.lipids)
+        if any(records):
+            return LipidHit("exact" if len(set(records)) == 1 else "one_of", next(b for b in records if b), records, lipids)
+        best = min(hits, key=lambda h: KINDS.index(h.kind))
+        return LipidHit(best.kind, best.base_id, records, lipids)

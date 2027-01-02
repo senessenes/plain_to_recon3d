@@ -1,0 +1,1262 @@
+[
+ {
+  "model": "in_use",
+  "mode": "no-review",
+  "set": "set1",
+  "n": 1214,
+  "given": 1163,
+  "right": 1151,
+  "out_n": 1011,
+  "out_given": 137
+ },
+ {
+  "model": "in_use",
+  "mode": "no-review",
+  "set": "holdout",
+  "n": 409,
+  "given": 383,
+  "right": 373,
+  "out_n": 1025,
+  "out_given": 104
+ },
+ {
+  "model": "in_use",
+  "mode": "no-review",
+  "set": "fresh",
+  "n": 177,
+  "given": 172,
+  "right": 171,
+  "out_n": 2011,
+  "out_given": 244
+ },
+ {
+  "model": "in_use",
+  "mode": "no-review",
+  "set": "metapd",
+  "n": 448,
+  "given": 406,
+  "right": 398,
+  "out_n": 782,
+  "out_given": 102
+ },
+ {
+  "model": "in_use",
+  "mode": "no-review",
+  "set": "nutrition",
+  "n": 218,
+  "given": 143,
+  "right": 136,
+  "out_n": 436,
+  "out_given": 49
+ },
+ {
+  "model": "in_use",
+  "mode": "no-review",
+  "set": "humangem",
+  "n": 803,
+  "given": 629,
+  "right": 575,
+  "out_n": 1245,
+  "out_given": 1152
+ },
+ {
+  "model": "in_use",
+  "mode": "no-review",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1920,
+  "right": 1910,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "in_use",
+  "mode": "no-review",
+  "set": "metabolon",
+  "n": 354,
+  "given": 314,
+  "right": 307,
+  "out_n": 853,
+  "out_given": 84
+ },
+ {
+  "model": "in_use",
+  "mode": "no-review",
+  "set": "ALL",
+  "n": 5543,
+  "given": 5130,
+  "right": 5021,
+  "out_n": 7363,
+  "out_given": 1872
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "no-review",
+  "set": "set1",
+  "n": 1214,
+  "given": 1164,
+  "right": 1152,
+  "out_n": 1011,
+  "out_given": 139
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "no-review",
+  "set": "holdout",
+  "n": 409,
+  "given": 382,
+  "right": 372,
+  "out_n": 1025,
+  "out_given": 108
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "no-review",
+  "set": "fresh",
+  "n": 177,
+  "given": 172,
+  "right": 171,
+  "out_n": 2011,
+  "out_given": 247
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "no-review",
+  "set": "metapd",
+  "n": 448,
+  "given": 407,
+  "right": 398,
+  "out_n": 782,
+  "out_given": 107
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "no-review",
+  "set": "nutrition",
+  "n": 218,
+  "given": 143,
+  "right": 136,
+  "out_n": 436,
+  "out_given": 55
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "no-review",
+  "set": "humangem",
+  "n": 803,
+  "given": 635,
+  "right": 578,
+  "out_n": 1245,
+  "out_given": 1155
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "no-review",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1920,
+  "right": 1910,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "no-review",
+  "set": "metabolon",
+  "n": 354,
+  "given": 315,
+  "right": 307,
+  "out_n": 853,
+  "out_given": 89
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "no-review",
+  "set": "ALL",
+  "n": 5543,
+  "given": 5138,
+  "right": 5024,
+  "out_n": 7363,
+  "out_given": 1900
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "no-review",
+  "set": "set1",
+  "n": 1214,
+  "given": 1161,
+  "right": 1146,
+  "out_n": 1011,
+  "out_given": 140
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "no-review",
+  "set": "holdout",
+  "n": 409,
+  "given": 381,
+  "right": 371,
+  "out_n": 1025,
+  "out_given": 110
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "no-review",
+  "set": "fresh",
+  "n": 177,
+  "given": 173,
+  "right": 170,
+  "out_n": 2011,
+  "out_given": 246
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "no-review",
+  "set": "metapd",
+  "n": 448,
+  "given": 409,
+  "right": 400,
+  "out_n": 782,
+  "out_given": 107
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "no-review",
+  "set": "nutrition",
+  "n": 218,
+  "given": 144,
+  "right": 134,
+  "out_n": 436,
+  "out_given": 53
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "no-review",
+  "set": "humangem",
+  "n": 803,
+  "given": 641,
+  "right": 578,
+  "out_n": 1245,
+  "out_given": 1154
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "no-review",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1920,
+  "right": 1908,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "no-review",
+  "set": "metabolon",
+  "n": 354,
+  "given": 313,
+  "right": 308,
+  "out_n": 853,
+  "out_given": 86
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "no-review",
+  "set": "ALL",
+  "n": 5543,
+  "given": 5142,
+  "right": 5015,
+  "out_n": 7363,
+  "out_given": 1896
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "no-review",
+  "set": "set1",
+  "n": 1214,
+  "given": 1166,
+  "right": 1152,
+  "out_n": 1011,
+  "out_given": 139
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "no-review",
+  "set": "holdout",
+  "n": 409,
+  "given": 381,
+  "right": 371,
+  "out_n": 1025,
+  "out_given": 116
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "no-review",
+  "set": "fresh",
+  "n": 177,
+  "given": 172,
+  "right": 171,
+  "out_n": 2011,
+  "out_given": 251
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "no-review",
+  "set": "metapd",
+  "n": 448,
+  "given": 409,
+  "right": 401,
+  "out_n": 782,
+  "out_given": 102
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "no-review",
+  "set": "nutrition",
+  "n": 218,
+  "given": 146,
+  "right": 138,
+  "out_n": 436,
+  "out_given": 46
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "no-review",
+  "set": "humangem",
+  "n": 803,
+  "given": 633,
+  "right": 576,
+  "out_n": 1245,
+  "out_given": 1155
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "no-review",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1920,
+  "right": 1910,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "no-review",
+  "set": "metabolon",
+  "n": 354,
+  "given": 316,
+  "right": 308,
+  "out_n": 853,
+  "out_given": 101
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "no-review",
+  "set": "ALL",
+  "n": 5543,
+  "given": 5143,
+  "right": 5027,
+  "out_n": 7363,
+  "out_given": 1910
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "no-review",
+  "set": "set1",
+  "n": 1214,
+  "given": 1163,
+  "right": 1149,
+  "out_n": 1011,
+  "out_given": 137
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "no-review",
+  "set": "holdout",
+  "n": 409,
+  "given": 379,
+  "right": 367,
+  "out_n": 1025,
+  "out_given": 105
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "no-review",
+  "set": "fresh",
+  "n": 177,
+  "given": 173,
+  "right": 172,
+  "out_n": 2011,
+  "out_given": 241
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "no-review",
+  "set": "metapd",
+  "n": 448,
+  "given": 409,
+  "right": 400,
+  "out_n": 782,
+  "out_given": 106
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "no-review",
+  "set": "nutrition",
+  "n": 218,
+  "given": 139,
+  "right": 132,
+  "out_n": 436,
+  "out_given": 48
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "no-review",
+  "set": "humangem",
+  "n": 803,
+  "given": 631,
+  "right": 576,
+  "out_n": 1245,
+  "out_given": 1152
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "no-review",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1920,
+  "right": 1908,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "no-review",
+  "set": "metabolon",
+  "n": 354,
+  "given": 319,
+  "right": 312,
+  "out_n": 853,
+  "out_given": 84
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "no-review",
+  "set": "ALL",
+  "n": 5543,
+  "given": 5133,
+  "right": 5016,
+  "out_n": 7363,
+  "out_given": 1873
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "no-review",
+  "set": "set1",
+  "n": 1214,
+  "given": 1161,
+  "right": 1147,
+  "out_n": 1011,
+  "out_given": 138
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "no-review",
+  "set": "holdout",
+  "n": 409,
+  "given": 379,
+  "right": 369,
+  "out_n": 1025,
+  "out_given": 103
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "no-review",
+  "set": "fresh",
+  "n": 177,
+  "given": 172,
+  "right": 171,
+  "out_n": 2011,
+  "out_given": 245
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "no-review",
+  "set": "metapd",
+  "n": 448,
+  "given": 410,
+  "right": 402,
+  "out_n": 782,
+  "out_given": 108
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "no-review",
+  "set": "nutrition",
+  "n": 218,
+  "given": 141,
+  "right": 135,
+  "out_n": 436,
+  "out_given": 52
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "no-review",
+  "set": "humangem",
+  "n": 803,
+  "given": 637,
+  "right": 580,
+  "out_n": 1245,
+  "out_given": 1151
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "no-review",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1920,
+  "right": 1910,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "no-review",
+  "set": "metabolon",
+  "n": 354,
+  "given": 314,
+  "right": 309,
+  "out_n": 853,
+  "out_given": 85
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "no-review",
+  "set": "ALL",
+  "n": 5543,
+  "given": 5134,
+  "right": 5023,
+  "out_n": 7363,
+  "out_given": 1882
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "no-review",
+  "set": "set1",
+  "n": 1214,
+  "given": 1162,
+  "right": 1147,
+  "out_n": 1011,
+  "out_given": 132
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "no-review",
+  "set": "holdout",
+  "n": 409,
+  "given": 377,
+  "right": 367,
+  "out_n": 1025,
+  "out_given": 104
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "no-review",
+  "set": "fresh",
+  "n": 177,
+  "given": 173,
+  "right": 172,
+  "out_n": 2011,
+  "out_given": 245
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "no-review",
+  "set": "metapd",
+  "n": 448,
+  "given": 408,
+  "right": 400,
+  "out_n": 782,
+  "out_given": 97
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "no-review",
+  "set": "nutrition",
+  "n": 218,
+  "given": 140,
+  "right": 133,
+  "out_n": 436,
+  "out_given": 46
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "no-review",
+  "set": "humangem",
+  "n": 803,
+  "given": 628,
+  "right": 573,
+  "out_n": 1245,
+  "out_given": 1152
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "no-review",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1920,
+  "right": 1909,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "no-review",
+  "set": "metabolon",
+  "n": 354,
+  "given": 318,
+  "right": 310,
+  "out_n": 853,
+  "out_given": 79
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "no-review",
+  "set": "ALL",
+  "n": 5543,
+  "given": 5126,
+  "right": 5011,
+  "out_n": 7363,
+  "out_given": 1855
+ },
+ {
+  "model": "in_use",
+  "mode": "AUTO",
+  "set": "set1",
+  "n": 1214,
+  "given": 1112,
+  "right": 1111,
+  "out_n": 1011,
+  "out_given": 107
+ },
+ {
+  "model": "in_use",
+  "mode": "AUTO",
+  "set": "holdout",
+  "n": 409,
+  "given": 351,
+  "right": 350,
+  "out_n": 1025,
+  "out_given": 65
+ },
+ {
+  "model": "in_use",
+  "mode": "AUTO",
+  "set": "fresh",
+  "n": 177,
+  "given": 166,
+  "right": 166,
+  "out_n": 2011,
+  "out_given": 186
+ },
+ {
+  "model": "in_use",
+  "mode": "AUTO",
+  "set": "metapd",
+  "n": 448,
+  "given": 373,
+  "right": 369,
+  "out_n": 782,
+  "out_given": 71
+ },
+ {
+  "model": "in_use",
+  "mode": "AUTO",
+  "set": "nutrition",
+  "n": 218,
+  "given": 122,
+  "right": 118,
+  "out_n": 436,
+  "out_given": 26
+ },
+ {
+  "model": "in_use",
+  "mode": "AUTO",
+  "set": "humangem",
+  "n": 803,
+  "given": 511,
+  "right": 498,
+  "out_n": 1245,
+  "out_given": 1080
+ },
+ {
+  "model": "in_use",
+  "mode": "AUTO",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1890,
+  "right": 1890,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "in_use",
+  "mode": "AUTO",
+  "set": "metabolon",
+  "n": 354,
+  "given": 290,
+  "right": 288,
+  "out_n": 853,
+  "out_given": 44
+ },
+ {
+  "model": "in_use",
+  "mode": "AUTO",
+  "set": "ALL",
+  "n": 5543,
+  "given": 4815,
+  "right": 4790,
+  "out_n": 7363,
+  "out_given": 1579
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "AUTO",
+  "set": "set1",
+  "n": 1214,
+  "given": 1113,
+  "right": 1112,
+  "out_n": 1011,
+  "out_given": 107
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "AUTO",
+  "set": "holdout",
+  "n": 409,
+  "given": 354,
+  "right": 353,
+  "out_n": 1025,
+  "out_given": 66
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "AUTO",
+  "set": "fresh",
+  "n": 177,
+  "given": 166,
+  "right": 166,
+  "out_n": 2011,
+  "out_given": 187
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "AUTO",
+  "set": "metapd",
+  "n": 448,
+  "given": 375,
+  "right": 371,
+  "out_n": 782,
+  "out_given": 71
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "AUTO",
+  "set": "nutrition",
+  "n": 218,
+  "given": 122,
+  "right": 118,
+  "out_n": 436,
+  "out_given": 26
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "AUTO",
+  "set": "humangem",
+  "n": 803,
+  "given": 514,
+  "right": 499,
+  "out_n": 1245,
+  "out_given": 1080
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "AUTO",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1890,
+  "right": 1890,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "AUTO",
+  "set": "metabolon",
+  "n": 354,
+  "given": 292,
+  "right": 290,
+  "out_n": 853,
+  "out_given": 44
+ },
+ {
+  "model": "with_kegg_s42",
+  "mode": "AUTO",
+  "set": "ALL",
+  "n": 5543,
+  "given": 4826,
+  "right": 4799,
+  "out_n": 7363,
+  "out_given": 1581
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "AUTO",
+  "set": "set1",
+  "n": 1214,
+  "given": 1113,
+  "right": 1112,
+  "out_n": 1011,
+  "out_given": 106
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "AUTO",
+  "set": "holdout",
+  "n": 409,
+  "given": 355,
+  "right": 354,
+  "out_n": 1025,
+  "out_given": 66
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "AUTO",
+  "set": "fresh",
+  "n": 177,
+  "given": 166,
+  "right": 166,
+  "out_n": 2011,
+  "out_given": 188
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "AUTO",
+  "set": "metapd",
+  "n": 448,
+  "given": 374,
+  "right": 370,
+  "out_n": 782,
+  "out_given": 72
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "AUTO",
+  "set": "nutrition",
+  "n": 218,
+  "given": 123,
+  "right": 119,
+  "out_n": 436,
+  "out_given": 26
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "AUTO",
+  "set": "humangem",
+  "n": 803,
+  "given": 513,
+  "right": 498,
+  "out_n": 1245,
+  "out_given": 1080
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "AUTO",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1890,
+  "right": 1890,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "AUTO",
+  "set": "metabolon",
+  "n": 354,
+  "given": 293,
+  "right": 291,
+  "out_n": 853,
+  "out_given": 44
+ },
+ {
+  "model": "with_kegg_s43",
+  "mode": "AUTO",
+  "set": "ALL",
+  "n": 5543,
+  "given": 4827,
+  "right": 4800,
+  "out_n": 7363,
+  "out_given": 1582
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "AUTO",
+  "set": "set1",
+  "n": 1214,
+  "given": 1112,
+  "right": 1111,
+  "out_n": 1011,
+  "out_given": 106
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "AUTO",
+  "set": "holdout",
+  "n": 409,
+  "given": 355,
+  "right": 354,
+  "out_n": 1025,
+  "out_given": 65
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "AUTO",
+  "set": "fresh",
+  "n": 177,
+  "given": 166,
+  "right": 166,
+  "out_n": 2011,
+  "out_given": 186
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "AUTO",
+  "set": "metapd",
+  "n": 448,
+  "given": 375,
+  "right": 371,
+  "out_n": 782,
+  "out_given": 71
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "AUTO",
+  "set": "nutrition",
+  "n": 218,
+  "given": 122,
+  "right": 118,
+  "out_n": 436,
+  "out_given": 26
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "AUTO",
+  "set": "humangem",
+  "n": 803,
+  "given": 513,
+  "right": 497,
+  "out_n": 1245,
+  "out_given": 1079
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "AUTO",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1890,
+  "right": 1890,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "AUTO",
+  "set": "metabolon",
+  "n": 354,
+  "given": 293,
+  "right": 291,
+  "out_n": 853,
+  "out_given": 45
+ },
+ {
+  "model": "with_kegg_s44",
+  "mode": "AUTO",
+  "set": "ALL",
+  "n": 5543,
+  "given": 4826,
+  "right": 4798,
+  "out_n": 7363,
+  "out_given": 1578
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "AUTO",
+  "set": "set1",
+  "n": 1214,
+  "given": 1112,
+  "right": 1111,
+  "out_n": 1011,
+  "out_given": 108
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "AUTO",
+  "set": "holdout",
+  "n": 409,
+  "given": 354,
+  "right": 353,
+  "out_n": 1025,
+  "out_given": 65
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "AUTO",
+  "set": "fresh",
+  "n": 177,
+  "given": 166,
+  "right": 166,
+  "out_n": 2011,
+  "out_given": 187
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "AUTO",
+  "set": "metapd",
+  "n": 448,
+  "given": 374,
+  "right": 370,
+  "out_n": 782,
+  "out_given": 71
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "AUTO",
+  "set": "nutrition",
+  "n": 218,
+  "given": 122,
+  "right": 118,
+  "out_n": 436,
+  "out_given": 26
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "AUTO",
+  "set": "humangem",
+  "n": 803,
+  "given": 510,
+  "right": 497,
+  "out_n": 1245,
+  "out_given": 1076
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "AUTO",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1890,
+  "right": 1890,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "AUTO",
+  "set": "metabolon",
+  "n": 354,
+  "given": 293,
+  "right": 291,
+  "out_n": 853,
+  "out_given": 45
+ },
+ {
+  "model": "no_kegg_s42",
+  "mode": "AUTO",
+  "set": "ALL",
+  "n": 5543,
+  "given": 4821,
+  "right": 4796,
+  "out_n": 7363,
+  "out_given": 1578
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "AUTO",
+  "set": "set1",
+  "n": 1214,
+  "given": 1112,
+  "right": 1111,
+  "out_n": 1011,
+  "out_given": 108
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "AUTO",
+  "set": "holdout",
+  "n": 409,
+  "given": 353,
+  "right": 352,
+  "out_n": 1025,
+  "out_given": 66
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "AUTO",
+  "set": "fresh",
+  "n": 177,
+  "given": 166,
+  "right": 166,
+  "out_n": 2011,
+  "out_given": 187
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "AUTO",
+  "set": "metapd",
+  "n": 448,
+  "given": 374,
+  "right": 370,
+  "out_n": 782,
+  "out_given": 71
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "AUTO",
+  "set": "nutrition",
+  "n": 218,
+  "given": 122,
+  "right": 118,
+  "out_n": 436,
+  "out_given": 26
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "AUTO",
+  "set": "humangem",
+  "n": 803,
+  "given": 508,
+  "right": 495,
+  "out_n": 1245,
+  "out_given": 1077
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "AUTO",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1890,
+  "right": 1890,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "AUTO",
+  "set": "metabolon",
+  "n": 354,
+  "given": 292,
+  "right": 290,
+  "out_n": 853,
+  "out_given": 46
+ },
+ {
+  "model": "no_kegg_s43",
+  "mode": "AUTO",
+  "set": "ALL",
+  "n": 5543,
+  "given": 4817,
+  "right": 4792,
+  "out_n": 7363,
+  "out_given": 1581
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "AUTO",
+  "set": "set1",
+  "n": 1214,
+  "given": 1112,
+  "right": 1111,
+  "out_n": 1011,
+  "out_given": 106
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "AUTO",
+  "set": "holdout",
+  "n": 409,
+  "given": 354,
+  "right": 352,
+  "out_n": 1025,
+  "out_given": 65
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "AUTO",
+  "set": "fresh",
+  "n": 177,
+  "given": 166,
+  "right": 166,
+  "out_n": 2011,
+  "out_given": 187
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "AUTO",
+  "set": "metapd",
+  "n": 448,
+  "given": 376,
+  "right": 371,
+  "out_n": 782,
+  "out_given": 71
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "AUTO",
+  "set": "nutrition",
+  "n": 218,
+  "given": 123,
+  "right": 119,
+  "out_n": 436,
+  "out_given": 27
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "AUTO",
+  "set": "humangem",
+  "n": 803,
+  "given": 509,
+  "right": 495,
+  "out_n": 1245,
+  "out_given": 1074
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "AUTO",
+  "set": "humangem_same",
+  "n": 1920,
+  "given": 1890,
+  "right": 1890,
+  "out_n": 0,
+  "out_given": 0
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "AUTO",
+  "set": "metabolon",
+  "n": 354,
+  "given": 292,
+  "right": 290,
+  "out_n": 853,
+  "out_given": 45
+ },
+ {
+  "model": "no_kegg_s44",
+  "mode": "AUTO",
+  "set": "ALL",
+  "n": 5543,
+  "given": 4822,
+  "right": 4794,
+  "out_n": 7363,
+  "out_given": 1575
+ }
+]

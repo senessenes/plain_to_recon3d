@@ -24,6 +24,7 @@ import re
 
 from plain_to_recon.input_filter import repair_symbols
 from plain_to_recon.recon_loader import load_recon3d
+from plain_to_recon.review_policy import NOT_EXACT
 from reconcile import Reconciler
 from scripts.eval.score_real import SETS, load
 
@@ -52,7 +53,7 @@ def by_name(path: Path, rec: Reconciler, maps: dict[str, dict[str, str]]) -> Non
         names = [r[0] for r in csv.reader(f) if r][1:]
     out = ROOT / "results" / f"compare_{path.stem}.csv"
     res = rec.match(names, review=True)
-    res = [replace(r, status="UNMATCHED", base_id=None, recon_name=None) if r.status == "CLASS_ONLY" else r for r in res]  # no exact match
+    res = [replace(r, status="UNMATCHED", base_id=None, recon_name=None) if r.status in NOT_EXACT else r for r in res]  # no exact match
     counts = {m: {"found": 0, "same_auto": 0, "other_auto": 0, "same_review": 0, "other_review": 0, "we_unmatched": 0} for m in maps}
     with out.open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)

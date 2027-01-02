@@ -4,6 +4,10 @@
   .venv/bin/python scripts/eval/compare_claude_map.py run      # our model on the 2,114 names of the map; also with --recon bigg
   .venv/bin/python scripts/eval/compare_claude_map.py metabolitics   # Metabolitics on the same names (asks RefMet for new ones)
   .venv/bin/python scripts/eval/compare_claude_map.py report   # results/claude_map_comparison.{json,csv}
+  .venv/bin/python scripts/eval/compare_claude_map.py lipid_rules   # answers of "Plain-to-Recon + lipid rules v2", a file of its own
+
+The comparison is about Plain-to-Recon without the lipid rules (--no-lipid-rules). The class table of these rules was made with
+the help of Claude and corrected on this very map, so with them the two methods would not be independent.
 
 Right answers come from database numbers, never from the name or from either method. Kinds of numbers:
   hmdb, kegg   the numbers in the atlas (sheet metanno)
@@ -48,6 +52,7 @@ from scripts.data.build_expert_testsets import EXT, plain_id, read_xlsx
 from scripts.eval.compare_pancancer import POOLS, hmdb, kegg
 
 ATLAS = EXT / "tumor_atlas"
+LIPID_RULES = EXT / "compare_methods" / "inputs" / "plain_to_recon_lipid_rules_v2.csv"  # v1: without the formula check, acylcarnitines and fatty acids
 OURS = {"bigg": EXT / "tumor_atlas_ours.csv", "3.01": EXT / "tumor_atlas_ours_301.csv"}
 METABOLITICS = EXT / "tumor_atlas_metabolitics.csv"
 MODELS = ("recon", "humangem", "kegg")
@@ -70,14 +75,26 @@ def the_map() -> dict[str, dict]:
 def run(version: str) -> None:
     from reconcile import Reconciler
 
-    rec, names = Reconciler(curation=False, recon=version), sorted(the_map())
+    rec, names = Reconciler(curation=False, recon=version, lipid_rules=False, formula_check=False), sorted(the_map())
     with OURS[version].open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["name", "ours", "p", "reasons", "in_dictionary"])
         for n, r in zip(names, rec.match(names)):
-            entry = r.base_id if r.base_id and r.status != "CLASS_ONLY" else ""  # a lipid class is no exact match
-            w.writerow([n, entry, f"{r.probability:.4f}", "; ".join(r.review_reasons), rec.evidence.lookup(n) or ""])
+            w.writerow([n, r.base_id or "", f"{r.probability:.4f}", "; ".join(r.review_reasons), rec.evidence.lookup(n) or ""])
     print(len(names), "names")
+
+
+def run_lipid_rules() -> None:
+    """name, entry as in the other files of compare_methods.py; label says which entries are exact (MATCHED)."""
+    from reconcile import Reconciler
+
+    names, over = list(the_map()), carry_over(recon301(), {})["recon"]
+    results = Reconciler(curation=False).match(names)
+    with LIPID_RULES.open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["name", "entry", "label"])
+        w.writerows([n, (over.get(r.base_id) or [""])[0] if r.base_id else "", r.status] for n, r in zip(names, results))
+    print(LIPID_RULES.relative_to(ROOT), dict(Counter(r.status for r in results)))
 
 
 def run_metabolitics() -> None:
@@ -393,7 +410,7 @@ def report() -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["run", "metabolitics", "report"])
+    ap.add_argument("cmd", choices=["run", "metabolitics", "report", "lipid_rules"])
     ap.add_argument("--recon", choices=list(OURS), default="3.01", help="run: the Recon3D version our model searches in")
     a = ap.parse_args()
-    run(a.recon) if a.cmd == "run" else run_metabolitics() if a.cmd == "metabolitics" else report()
+    run(a.recon) if a.cmd == "run" else {"metabolitics": run_metabolitics, "report": report, "lipid_rules": run_lipid_rules}[a.cmd]()

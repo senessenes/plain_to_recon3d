@@ -1,0 +1,4 @@
+# Weights and the files derived from licensed data stay local
+models/*/
+data/
+results/answers_*.csv

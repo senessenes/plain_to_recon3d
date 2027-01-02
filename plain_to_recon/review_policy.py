@@ -19,6 +19,7 @@ import re
 
 from plain_to_recon.query_rules import CANDIDATE_LIST_RE as _CANDIDATE_LIST_RE
 
+NOT_EXACT = ("ONE_OF_SEVERAL", "CLASS_ONLY")  # statuses whose base_id is no exact match; never count them as one
 T_AUTO = 0.60
 SIBLING_P = 0.03
 
@@ -32,9 +33,13 @@ REASON_AMBIGUOUS = "name_shared_with"
 REASON_RELATED = "related_dictionary_name"  # ChEBI connects the names only loosely (stereo form, wider name)
 REASON_TYPO = "possible_typo"  # one letter away from a dictionary name: "Olic acid" -> oleate / folate
 REASON_CODE = "code_also_a_name"  # "nac" is the code of nicotinate and an abbreviation of N-acetylcysteine
-REASON_LISTED = "one_of_the_listed_isomers"  # "sphingomyelin (d18:1/14:0, d16:1/16:0)" -> the record of d18:1/14:0
+# "sphingomyelin (d18:1/14:0, d16:1/16:0)" -> the record of d18:1/14:0; ":<ids>" follows if several of them have one
+REASON_LISTED = "one_of_the_listed_isomers"
 REASON_CLASS = "only_lipid_class_in_recon"  # "ceramide (d18:1/20:0)" -> "Ceramide": the fatty acids are not in Recon3D
 REASON_NO_LIPID = "lipid_class_not_in_recon"  # "PC(P-16:0/18:1)": neither the lipid nor its class is in Recon3D
+REASON_NO_FATTY = "lipid_not_in_recon"  # "3-hydroxyhexanoylcarnitine": Recon3D has other acylcarnitines, not this one
+REASON_FORMULA = "formula_differs"  # "leucylglutamine" -> Leucyl-glycine: a part of the name is missing (name_formula.py)
+REASON_OTHER_ISOMER = "other_isomer"  # "allo-threonine" -> L-Threonine
 REASON_ISOMER = "isomer_not_stated_in_recon"  # "cis-vaccenic acid" -> "Vaccenic acid"
 
 
@@ -88,6 +93,7 @@ def accept_without_review(reasons: list[str], probability: float, t_model: float
 
     Decided by what the reasons say about the name, not by the probability alone:
       the name belongs to another compound            -> no match, however sure the model is
+      the name implies another formula or isomer      -> no match, however sure the model is
       the name states the fatty acids, the record is
       the whole lipid class                           -> no match, however sure the model is
       one of the isomers in the name has a record     -> match
@@ -97,7 +103,7 @@ def accept_without_review(reasons: list[str], probability: float, t_model: float
       everything else (the name fits this metabolite, but also another one, or the model is unsure) -> match
     Measured per reason in scripts/eval/eval_versions.py (yenilikler.md)."""
     kinds = {r.split(":")[0]: r for r in reasons}
-    if REASON_CONFLICT in kinds or REASON_CLASS in kinds:
+    if kinds.keys() & {REASON_CONFLICT, REASON_CLASS, REASON_FORMULA, REASON_OTHER_ISOMER}:
         return False
     if REASON_TYPO in kinds:
         return "," not in kinds[REASON_TYPO] and probability >= t_model

@@ -1,0 +1,20 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 11371.94it/s]
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 8845.77it/s]
+DEV features (full): 542 queries, 10840 pairs
+DEV features (holdout): 542 queries, 10840 pairs
+
+Saved calibrator -> /home/suleyman/Documents/Projects/plain_to_recon/experiments/no_kegg/models/with_kegg_s43.json
+Selected tau on DEV: {'greedy': 0.3, 'hungarian': 0.3}
+  DEV OOF (full   ): top-1 98.0%  ECE@1 0.016  Brier@1 0.025  greedy open_dup P/R/F1 95.7/97.4/96.5
+  DEV OOF (holdout): top-1 88.9%  ECE@1 0.038  Brier@1 0.065  greedy open_dup P/R/F1 89.9/86.0/87.9
+
+TEST check through reconcile.Reconciler (locked split, query rules on):
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8664.48it/s]
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 8638.57it/s]
+  ChEBI on  greedy   : top-1 96.5%  ECE@1 0.014  Brier@1 0.035  open_dup P/R/F1 95.1/95.4/95.2  decoy rej 90.0%  dup rec 94.2%
+  ChEBI on  hungarian: top-1 96.5%  ECE@1 0.014  Brier@1 0.035  open_dup P/R/F1 96.5/83.3/89.4  decoy rej 93.5%  dup rec 45.2%
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8439.76it/s]
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 8831.59it/s]
+  ChEBI off greedy   : top-1 78.8%  ECE@1 0.040  Brier@1 0.079  open_dup P/R/F1 88.4/75.3/81.3  decoy rej 92.0%  dup rec 76.9%
+  ChEBI off hungarian: top-1 78.8%  ECE@1 0.040  Brier@1 0.079  open_dup P/R/F1 91.1/66.8/77.1  decoy rej 95.5%  dup rec 38.5%
+Done in 92s

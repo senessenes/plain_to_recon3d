@@ -1,8 +1,10 @@
 # Son test sonuçları (29 Aralık 2026)
 
-> **2 Ocak 2027:** Varsayılan artık Recon3D 3.01'i de kapsıyor (sözlük v5). Aşağıdaki tablo BiGG listesiyle ölçüldü (`--recon bigg`). Yeni varsayılanla toplam satırı: REVIEW'suz 5.128 (%92,5) · doğru %97,9 · yanlış 109; `--review` ile AUTO 4.806 (%86,7) · doğru %99,5 · yanlış 25. Etiketi olmayan 7.363 adda eşleşme 663'ten 1.821'e çıktı; artışın çoğu, etiketi yalnızca 3.01'de olan Human-GEM adları. Ayrıntı: `yenilikler.md`, bölüm 2.
+> **2 Ocak 2027:** Varsayılan artık Recon3D 3.01'i de kapsıyor (sözlük v5). Aşağıdaki tablo BiGG listesiyle ölçüldü (`--recon bigg`). Yeni varsayılanla toplam satırı: REVIEW'suz 5.128 (%92,5) · doğru %97,9 · yanlış 110; `--review` ile AUTO 4.806 (%86,7) · doğru %99,5 · yanlış 25. Etiketi olmayan 7.363 adda eşleşme 663'ten 1.821'e çıktı; artışın çoğu, etiketi yalnızca 3.01'de olan Human-GEM adları. Ayrıntı: `yenilikler.md`, bölüm 2.
 >
-> Aynı gün modelden önce çalışan lipit adımı eklendi: REVIEW'suz 5.130 (%92,5) · doğru %97,9 · yanlış 108; `--review` ile AUTO 4.815 (%86,9) · doğru %99,5 · yanlış 25. Sınıf bağları (`CLASS_ONLY`) bu sayılarda yok. Ayrıntı: `yenilikler.md`, bölüm 3.
+> Aynı gün modelden önce çalışan lipit adımı eklendi: REVIEW'suz 5.128 (%92,5) · doğru %97,9 · yanlış 109; `--review` ile AUTO 4.815 (%86,9) · doğru %99,5 · yanlış 25. Sınıf bağları (`CLASS_ONLY`) ve birleşik adlar (`ONE_OF_SEVERAL`) bu sayılarda yok. Ayrıntı: `yenilikler.md`, bölüm 3.
+>
+> Son olarak formül kontrolü ile karnitin ve yağ asidi kuralları eklendi (güncel varsayılan): REVIEW'suz 5.158 (%93,1) · doğru %98,0 · yanlış 104; `--review` ile AUTO 4.875 (%87,9) · doğru %99,4 · yanlış 30.
 
 BiGG listesinin sözlüğü (v4, Claude'un adları olmadan) ve düzeltilmiş MetaboLights etiketleriyle. v4, v3'e her metabolitin Recon3D kodunu ve adını ekler; v3'e göre yalnızca iki Human-GEM satırı ve toplam değişti (Recon3D koduyla yazılmış 4 ad). 31 Aralık'ta genel lipit kaydı kuralı eklendi; yalnızca Metabolon satırının REVIEW'suz sütunu, toplam ve etiketsiz ad sayısı değişti.
 

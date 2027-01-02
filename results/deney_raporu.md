@@ -69,8 +69,11 @@ python3 -m venv .venv
 - `code_also_a_name:<id>`: Yazılan, bir Recon3D kodu ama başka bir bileşiğin de adı ya da kısaltması (`nac`: nikotinatın kodu, N-asetil-sisteinin kısaltması). `<id>` öteki metabolit; `ChEBI` ise bileşik ChEBI'de.
 - `isomer_not_stated_in_recon`: Ad cis/trans belirtiyor, Recon3D kaydı belirtmiyor.
 - `related_dictionary_name`: Model uygun bir şey bulamadı; ChEBI adı bu metabolite gevşek biçimde bağlıyor.
-- `one_of_the_listed_isomers`: Ad birkaç izomeri birlikte sayıyor (`sphingomyelin (d18:1/14:0, d16:1/16:0)`); önerilen kayıt bunlardan biri.
+- `one_of_the_listed_isomers`: Ad birkaç izomeri birlikte sayıyor (`sphingomyelin (d18:1/14:0, d16:1/16:0)`); önerilen kayıt bunlardan biri. Lipit adımı açıkken (varsayılan) etiketi `ONE_OF_SEVERAL` olur ve kesin eşleşme sayılmaz.
 - `only_lipid_class_in_recon:<id>`: Ad yağ asidi zincirini söylüyor, Recon3D'de ise yalnızca bütün sınıfın kaydı var (`ceramide (d18:1/20:0)` → "Ceramide"). Varsayılan modda `UNMATCHED` olur.
+- `lipid_not_in_recon`: Karnitin ya da yağ asidi adı okundu, ama Recon3D'de bu zincirin kaydı yok (`3-hydroxyhexanoylcarnitine`).
+- `formula_differs`: Adın parçalarından çıkan formül, önerilen kaydınkinden farklı (`leucylglutamine` ≠ Leucyl-glycine). Varsayılan modda `UNMATCHED` olur.
+- `other_isomer`: Ad başka bir izomeri söylüyor (`allo-threonine` ≠ L-Threonine). Varsayılan modda `UNMATCHED` olur.
 - `possible_typo:<id'ler>`: Ad hiçbir sözlükte yok, ama bir harf farkla bu metabolit(ler)in adı.
 - `same_formula_alternative:<id>`: İlk 3'te aynı formüllü (H hariç) başka bir aday P ≥ 0.03 ile var. Bu durum Recon3D kopyalarını (`hxa` / `caproic`), D/L çiftlerini ve konum izomerlerini (`2pg` / `3pg`) kapsar.
 - `several_names_in_query`: Hücre `A;B;C` / `A|B|C` biçiminde bir aday listesi (hedefsiz MS anotasyonu).
@@ -657,7 +660,7 @@ plain_to_recon/                        (proje kökü)
 │   │   ├── compare_claude_map.py      # Claude ile yapılmış tümör atlası eşlemesiyle karşılaştırma (15 kohort; Recon3D 3.01, Human-GEM, KEGG)
 │   │   ├── compare_metabolitics.py    # Metabolitics ad eşlemesiyle karşılaştırma (5k)
 │   │   ├── compare_mappings.py        # Hazır eşleme dosyalarıyla karşılaştırma (5j)
-│   │   ├── check_lipids.py            # Lipit adımı (lipid_rules.py) açık ve kapalı: atlas adları ve sekiz etiketli set
+│   │   ├── check_lipids.py            # Lipit adımı ve formül kontrolü açık ve kapalı: atlas adları ve sekiz etiketli set
 │   │   ├── eval_versions.py           # Eski/yeni sözlük ve REVIEW'lu/REVIEW'suz mod, sekiz sette
 │   │   ├── eval_auto_accuracy.py      # AUTO doğruluğu: eski kural / ad kontrolü
 │   │   ├── eval_nucleotides.py        # Nükleotid adlarına hedefli test

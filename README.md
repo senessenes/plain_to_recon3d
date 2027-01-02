@@ -30,7 +30,19 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```
 
-The first run downloads two models (about 420 MB each). After that, no internet connection is needed.
+### Get access to the trained model
+
+The trained model is free, but you need to ask for access once:
+
+1. Log in to [Hugging Face](https://huggingface.co) (an account is free), open the [model page](https://huggingface.co/lalettayin48/plain-to-recon-ce) and ask for access. I see your username and email address, and approve requests by hand.
+2. Create a token of the type "Read" in your [Hugging Face settings](https://huggingface.co/settings/tokens).
+3. Log in on your computer with this token:
+
+```bash
+.venv/bin/hf auth login
+```
+
+The first run then downloads two models (about 420 MB each): the trained model and SapBERT, which is public. After that, no internet connection is needed.
 
 ### Run
 
@@ -114,7 +126,7 @@ Exact name matches come first. The rest of the 20 places is filled from both sea
 
 ### Step 2: Score the candidates
 
-- **Cross-encoder:** a model that reads the written name and one candidate together and scores how well they fit. We trained it for this task, starting from SapBERT. The weights are [on Hugging Face](https://huggingface.co/lalettayin48/plain-to-recon-ce).
+- **Cross-encoder:** a model that reads the written name and one candidate together and scores how well they fit. We trained it for this task, starting from SapBERT. The weights are [on Hugging Face](https://huggingface.co/lalettayin48/plain-to-recon-ce); you need to [ask for access](#get-access-to-the-trained-model).
 - **Calibrator:** turns the scores into probabilities. It also gives a probability for "none of these", so the tool can leave a name unmatched.
 
 ### Step 3: Check and decide

@@ -1,7 +1,7 @@
 """Fetch the trained Stage 2 cross-encoder from the Hugging Face Hub when it is not on disk.
 
-The weights (~420 MB) are not in the git repository. The repository is private: log in once with
-`.venv/bin/hf auth login` (or set HF_TOKEN) with an account that can read it.
+The weights (~420 MB) are not in the git repository. Access is given on request: ask for it on the model
+page, then log in once with `.venv/bin/hf auth login` (or set HF_TOKEN) with the approved account.
 """
 
 from __future__ import annotations
@@ -27,12 +27,23 @@ def ensure_ce_model(model_dir: Path) -> Path:
     if not HF_MODEL_REPO:
         raise FileNotFoundError(f"{model_dir} is missing and no Hugging Face repository is configured")
     from huggingface_hub import snapshot_download
+    from huggingface_hub.errors import RepositoryNotFoundError  # also the parent of GatedRepoError
 
     print(f"[hub] {model_dir.relative_to(ROOT)} missing; downloading {HF_MODEL_REPO} ...", file=sys.stderr)
-    snapshot_download(
-        HF_MODEL_REPO,
-        revision=HF_MODEL_REVISION,
-        local_dir=model_dir,
-        allow_patterns=_MODEL_FILES,
-    )
+    try:
+        snapshot_download(
+            HF_MODEL_REPO,
+            revision=HF_MODEL_REVISION,
+            local_dir=model_dir,
+            allow_patterns=_MODEL_FILES,
+        )
+    except RepositoryNotFoundError:
+        pass
+    # Without access the Hub raises, or only returns the folder if something is already in it
+    if not all((model_dir / f).exists() for f in _MODEL_FILES):
+        raise PermissionError(
+            f"the trained model could not be downloaded. Ask for access on https://huggingface.co/{HF_MODEL_REPO}, "
+            "then log in with `.venv/bin/hf auth login` and run this again (see README, section 1). "
+            "If you already have access, check your internet connection."
+        )
     return model_dir

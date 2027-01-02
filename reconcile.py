@@ -539,13 +539,16 @@ def main(argv: list[str] | None = None) -> None:
               f"{repaired[0]!r} -> {repair_symbols(repaired[0])!r}", file=sys.stderr)
 
     t0 = time.perf_counter()
-    rec = Reconciler(args.calibrator, model_dir=args.model_dir, use_chebi=not args.no_chebi, device=args.device,
-                     synonyms_path={"v1": DEFAULT_SYNONYMS, "v2": SYNONYMS_V2, "v3": SYNONYMS_V3, "v4": SYNONYMS_V4, "v5": SYNONYMS_V5}.get(args.dictionary),
-                     recon=args.recon,
-                     claude_names=args.claude_names,
-                     query_rules=not args.no_query_rules,
-                     name_check=not args.no_name_check,
-                     curation=False if args.no_curation else (args.curation or True))
+    try:
+        rec = Reconciler(args.calibrator, model_dir=args.model_dir, use_chebi=not args.no_chebi, device=args.device,
+                         synonyms_path={"v1": DEFAULT_SYNONYMS, "v2": SYNONYMS_V2, "v3": SYNONYMS_V3, "v4": SYNONYMS_V4, "v5": SYNONYMS_V5}.get(args.dictionary),
+                         recon=args.recon,
+                         claude_names=args.claude_names,
+                         query_rules=not args.no_query_rules,
+                         name_check=not args.no_name_check,
+                         curation=False if args.no_curation else (args.curation or True))
+    except PermissionError as e:  # no access to the trained model on Hugging Face
+        raise SystemExit(f"error: {e}") from None
     t1 = time.perf_counter()
     results = rec.match(names, method=args.method, tau=args.tau, top_n=args.top_n, t_auto=args.t_auto,
                         review=args.review, t_model=args.t_model)
